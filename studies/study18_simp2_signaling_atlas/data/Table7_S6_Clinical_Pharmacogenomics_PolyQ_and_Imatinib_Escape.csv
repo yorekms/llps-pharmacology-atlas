@@ -1,0 +1,7 @@
+job_id,sub_suite,c_dense_mg_mL,c_dilute_mg_mL,Kp_scaffold,Kp_block_SEM,slab_order_O,drug_probe_name,Kp_Drug,dG_Drug_Transfer_kJ_mol
+S6_AR_PolyQ_AFR_19Q,S6_AR_PolyQ_and_Drug_Sponge,104.775,72.717,1.441,0.108,0.3713,Anionic_Homing_M4,1.799,-1.514
+S6_AR_PolyQ_EAS_24Q,S6_AR_PolyQ_and_Drug_Sponge,112.161,52.582,2.133,0.1347,0.384,Anionic_Homing_M4,0.65,1.111
+S6_AR_PolyQ_EUR_22Q,S6_AR_PolyQ_and_Drug_Sponge,97.034,70.109,1.384,0.0807,0.343,Anionic_Homing_M4,1.799,-1.514
+S6_AR_PolyQ_Kennedy_Pathogenic_46Q,S6_AR_PolyQ_and_Drug_Sponge,113.596,74.03,1.534,0.0908,0.3629,Anionic_Homing_M4,0.571,1.445
+S6_AcidicSponge_IMAT_MOD1_MORPH_Q0,S6_Acidic_Condensate_Trap_Escape,207.673,0.05,4153.452,6.4629,1.0,IMAT_MOD1_MORPH_Q0,0.945,0.146
+S6_AcidicSponge_Imatinib_Parent_Qplus2,S6_Acidic_Condensate_Trap_Escape,207.566,0.05,4151.324,14.8254,1.0,Imatinib_Parent_Q+2,3.613,-3.312

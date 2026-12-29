@@ -85,6 +85,46 @@
       parent:   { mode: 'base',    pka1: 9.3, pka2: 6.0, clogp: 3.4, ph: 7.4, lyso: 3.0, psi: -6.1 },
       redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.2, ph: 7.4, lyso: 3.0, psi: -6.1 },
     },
+    nlrp3_cmod: {
+      label: 'Studies 8–9: NLRP3 (+7 mV) vs cGAS (−11 mV) Mirror',
+      wave: 'Studies 8 & 9 · Innate Immune 18 mV Donnan Inversion',
+      parentName: 'Hydroxychloroquine (Q = +1.9, Excluded 0.87× in NLRP3)',
+      redesignName: 'Cromolyn / MCC950 Anionic c-Mod (Q = −1..−2, 1.93× & 484× Fluidizer!)',
+      noteParent: 'Polybasic NLRP3–FISNA–NEK7 (+7.0 mV Donnan) electrostatically repels cationic Hydroxychloroquine while lysosomal trapping sequesters it away from cytosol (whereas −11.0 mV cGAS–dsDNA enriches HCQ 2.19×!).',
+      noteRedesign: 'Anionic c-Mods (MCC950 Q = −1, Atorvastatin Q = −1, Cromolyn Q = −2) evade lysosomal trapping (0%) and selectively enter +7.0 mV NLRP3 condensates to fluidize them 162–484×!',
+      parent:   { mode: 'dibase', pka1: 9.7, pka2: 8.3, clogp: 3.8, ph: 7.4, lyso: 3.0, psi: 7.0 },
+      redesign: { mode: 'acid',   pka1: 3.8, pka2: 4.5, clogp: 2.6, ph: 7.4, lyso: 3.0, psi: 7.0 },
+    },
+    npm1c_sponge: {
+      label: 'Study 11: NPM1c+ AML C-Body Sponge & IMAT_MOD1',
+      wave: 'Studies 11 & 18 · Acidic Nuclear C-Body (−9.5 mV) Escape',
+      parentName: 'Imatinib / Revumenib (Basic Piperazine, C-Body & Vacuole Trapped)',
+      redesignName: 'IMAT_MOD1 Neutral Morpholine (Q = 0, 2.4–3.8× Sponge Escape!)',
+      noteParent: 'Unfolded NPM1c+ W288fs pentamers (−97.5e) form dense nuclear C-bodies that team up with leukemic lysosomes to trap basic piperazine/amine oncology drugs (Imatinib Kp_scaf = 2.03, Venetoclax 1.42, Revumenib 1.22).',
+      noteRedesign: 'Swapping the solvent-exposed piperazine exit vector to neutral morpholine (IMAT_MOD1, Q = 0) eliminates both lysosomal trapping and C-body sequestration (Kp_scaf → 0.84, r flips +0.85 → −0.45)!',
+      parent:   { mode: 'dibase',  pka1: 8.1, pka2: 7.2, clogp: 3.5, ph: 7.2, lyso: 3.5, psi: -9.5 },
+      redesign: { mode: 'neutral', pka1: 4.5, pka2: 4.0, clogp: 3.2, ph: 7.2, lyso: 3.5, psi: -9.5 },
+    },
+    channelome_pka: {
+      label: 'Studies 15 & 17: Channelome PKA & Suzetrigine (Q=0)',
+      wave: 'Studies 15 & 17 · CFTR 9pS (−4.8 mV) & Nav1.8 Anti-Trapping',
+      parentName: 'Basic Channel Blocker (pKa 8.6, Lysosome-Sunk & Donnan-Shifted)',
+      redesignName: 'Suzetrigine / VX-548 & Ivacaftor (Neutral Q = 0, Zero Sink Loss!)',
+      noteParent: 'Basic amine channel blockers suffer heavy lysosomal trapping and dramatic local concentration swings whenever PKA phosphorylation flips channel IDRs (e.g. CFTR R-domain +1.4 → −4.8 mV) or ictal acidosis hits pH 6.4.',
+      noteRedesign: 'Neutral clinical modulators like Suzetrigine (VX-548, FDA 2025) and Ivacaftor maintain Kp ≈ 0.95–0.99 across cytosolic IDRs with 0% acidic organelle loss, delivering clean transmembrane VSD/gating engagement.',
+      parent:   { mode: 'base',    pka1: 8.6, pka2: 6.0, clogp: 4.2, ph: 7.4, lyso: 2.5, psi: -4.8 },
+      redesign: { mode: 'neutral', pka1: 4.2, pka2: 4.0, clogp: 4.1, ph: 7.4, lyso: 2.5, psi: -4.8 },
+    },
+    anesthetic_synapse: {
+      label: 'Study 16: Synaptic Anesthetics (SYN1 +5 mV vs PSD)',
+      wave: 'Study 16 · Presynaptic SYN1 (+5.0 mV) vs Excitatory PSD',
+      parentName: 'Lidocaine (+1e Cation, Donnan-Excluded from +5 mV SYN1 Core)',
+      redesignName: 'Propofol (Q = 0, λ = 0.86) — Melts Excitatory PSD / Boosts Inhibitory!',
+      noteParent: 'Cationic local anesthetics like Lidocaine (pKa 7.9, +1e) get trapped in acidic synaptic vesicles and electrostatically repelled from the +5.03 mV presynaptic Synapsin-1 core into an interfacial ring.',
+      noteRedesign: 'Neutral hyper-sticky Propofol (Q = 0, pKa 11.1 phenolic OH) bypasses vesicle trapping and +5 mV Donnan barriers, selectively demixing excitatory PSD-95/SynGAP1 (3.85× drop) while enhancing inhibitory Gephyrin/GABRA1!',
+      parent:   { mode: 'base',    pka1: 7.9, pka2: 5.0, clogp: 2.4, ph: 7.4, lyso: 2.2, psi: 5.03 },
+      redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.8, ph: 7.4, lyso: 2.2, psi: 5.03 },
+    },
   };
 
   function calcPhysics(st) {
@@ -168,6 +208,8 @@
     };
 
     // Build preset buttons
+    const presetBadge = document.getElementById('cockpit-preset-badge');
+    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Study Presets (Parent vs. Redesign)`;
     els.presetBar.innerHTML = Object.entries(PRESETS).map(([k, pr]) =>
       `<button class="preset-btn ${k === activeKey ? 'active' : ''}" data-preset="${k}">${pr.label}</button>`
     ).join('');

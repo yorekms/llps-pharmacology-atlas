@@ -1,0 +1,9 @@
+job_id,condition,pde4d_state,phi_pde4d,psi_donnan_kbt,psi_donnan_mV_37C,D_over_D0_mackie_meares,emergent_eta_cond,catalytic_branch,pct_hydrolyzed_total,pct_hydrolyzed_in_moat,pct_escaped_spine_neck,pct_reach_CaV12_Ser1928,pct_leak_GluA1_Ser845,pct_leak_SE_4000walkers,specificity_ratio_Ser1928_vs_GluA1
+S1_cAMP_3DRD_WT_Condensed_Baseline,WT_Condensed_Baseline,WT_condensed,0.24,1.15,30.7,0.3757,1.9357,Branch_A_Facilitated_Sink,99.97,99.97,0.03,100.0,0.05,0.029,1666.833
+S1_cAMP_3DRD_PKA_pSer190_197_HyperCond,PKA_pSer190_197_HyperCond,PKA_pSer2,0.42,1.55,41.4,0.1668,1.9244,Branch_A_Facilitated_Sink,100.0,100.0,0.0,100.0,0.0,0.0,10001.0
+S1_cAMP_3DRD_PEP_STAB28_CondensateBetaBlocker,PEP_STAB28_CondensateBetaBlocker,PEP_STAB28,0.36,1.25,33.4,0.2215,1.6425,Branch_A_Facilitated_Sink,100.0,100.0,0.0,100.0,0.0,0.0,10001.0
+S1_cAMP_3DRD_DNAJB1_PRKACA_Oncofusion,DNAJB1_PRKACA_Oncofusion,WT_condensed,0.2,0.95,25.4,0.4444,1.7238,Branch_A_Facilitated_Sink,99.93,99.93,0.07,100.0,0.07,0.034,1304.478
+S1_cAMP_3DRD_ClinVar_S190A_Acrodysostosis,ClinVar_S190A_Acrodysostosis,ClinVar_S190A,0.12,0.55,14.7,0.6173,1.3618,Branch_A_Facilitated_Sink,99.62,99.62,0.35,100.0,0.57,0.097,173.428
+S1_cAMP_3DRD_Rolipram_ActiveSite_Block,Rolipram_ActiveSite_Block,rolipram_inhibited,0.28,1.2,32.1,0.3164,1.8676,Branch_A_Facilitated_Sink,91.23,91.23,8.28,100.0,10.9,0.402,9.167
+S1_cAMP_3DRD_Fever_42C_Melted_Firewall,Fever_42C_Melted_Firewall,dispersed_dilute,0.04,0.0,0.0,0.8521,1.0,Branch_B_Crowded_Silencer,95.72,15.37,4.27,94.45,24.08,0.552,3.921
+S1_cAMP_3DRD_ExtremeCrowding_SilencerTest,ExtremeCrowding_SilencerTest,crowded_gel,0.72,0.3,8.0,0.0265,0.2197,Branch_B_Crowded_Silencer,100.0,100.0,0.0,100.0,0.0,0.0,10001.0

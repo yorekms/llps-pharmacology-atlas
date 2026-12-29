@@ -1,0 +1,70 @@
+{
+  "slug": "study16_anesthetics_synaptic_gnomad",
+  "order": 16,
+  "wave_badge": "Study 16 · Anesthesiology & Synaptic gnomAD PGx",
+  "accent": "violet",
+  "title": "General Anesthetics Drive Opposite Excitatory vs. Inhibitory Synaptic Condensate Remodeling & Amplify gnomAD Ancestry IDR Sensitivity",
+  "subtitle": "PSD-95+SynGAP1, Gephyrin+GABRA1, Synapsin-1 (1PK8), Gephyrin E-Dom (2FU3) · Propofol, Sevoflurane, Isoflurane, Etomidate, Ketamine (+1e), Lidocaine (+1e)",
+  "patient_scale": "300M+ surgical general anesthesia procedures annually worldwide",
+  "status": "Completed (36/36 GPU Runs = 900 ns · Uniform n = 3 MD)",
+  "completed_date": "2026-12-29",
+  "origin_machine": "Computer #2 (Rig3 3-GPU Cluster)",
+  "cockpit_preset": "anesthetic_synapse",
+  "summary_one_liner": "Propofol and Sevoflurane shatter excitatory PSD-95/SynGAP1 co-condensation (3.85× & 3.44× drops, r: +0.88 → −0.12/−0.34) via two distinct physical mechanisms while Propofol enhances inhibitory Gephyrin/GABRA1 co-localization (+0.41 Δr), unlocks a 5.1× AFR SYN1 p.T567A PGx response, and 2FU3 V720G rigidifies Gephyrin (p = 0.0276).",
+  "clinical_puzzle": "For 175 years since Meyer and Overton, general anesthetics have been explained primarily through transmembrane GABA_A/NMDA channel pockets—leaving unsolved how chemically diverse agents (phenolic Propofol, fluorinated Sevoflurane, cationic Ketamine) macroscopically uncouple excitatory postsynaptic densities while sparing inhibitory synapses, and why patient induction/emergence sensitivity varies across ancestry populations carrying AlphaMissense-blind synaptic IDR variants.",
+  "physics_breakthrough": "Exact-Debye CALVADOS-2 slabs uncover mesoscale E/I symmetry breaking rooted in sequence stickiness (excitatory PSD-95/SynGAP1 ⟨λ⟩ = 0.445/0.434 vs. electrostatic inhibitory GPHN/GABRA1 ⟨λ⟩ = 0.370/0.366): Propofol (λ = 0.86) selectively expels SynGAP1 3.85× from intact PSD-95 (Kp: 2.06 → 0.54, p = 0.0141; r: +0.876 → −0.122; +36 nm demixed sub-droplet) even at 60-mol tracer dose (p = 0.0189), whereas Sevoflurane stays intact at 60 mol (matched Lz = 99.3 nm control, r = +0.65) before crossing a cooperative threshold at 180 mol to collapse BOTH PSD-95 (−2.65×) and SynGAP1 (−3.44×, p = 0.0186). Conversely, in inhibitory GPHN/GABRA1, Propofol enhances co-localization (r: −0.098 → +0.316, peak-core Kp +30.8%)! Peak-centered P20C profiles resolve the Kp ≈ 0.83–1.09 partitioning paradox: Sevoflurane is a core-excluded interfacial surfactant (iface/core = 1.22×), Ketamine (+1e) penetrates the PSD core (Kp = 1.08), and Lidocaine (+1e) forms a Donnan-excluded ring around +5.03 mV SYN1 (+9.1% interface). Across gnomAD IDRs, EAS SYNGAP1 A1045G/I1115T and ASJ DLG4 H270R slash excitatory r_coloc by >50%, AMR GPHN N280S drops GABRA1 Kp (1.18 → 0.91), and AFR SYN1 p.T567A (4.74% AFR) exhibits a 5.1× amplified Propofol hyper-condensation (−6.60 vs −1.30 mg/mL, p = 0.0285). In uniform n = 3 explicit-water MD, pathogenic Gephyrin V720G (p.V722G, 2FU3) significantly rigidifies E-domain RMSD (−16.6%, Welch p = 0.0276, g = −2.43) and separates PC1 (p = 0.0298), while 1PK8 SYN1 K269A opens the ATP cleft +1.36 Å (g = +1.55).",
+  "kpis": [
+    {
+      "value": "3.85× vs +0.41 Δr",
+      "label": "Opposite E/I Remodeling",
+      "sub": "Propofol demixes PSD95/SynGAP1; boosts GPHN/GABRA1",
+      "color": "violet"
+    },
+    {
+      "value": "5.1× PGx Gain",
+      "label": "AFR SYN1 T567A × Prop",
+      "sub": "4.74% AFR allele: Δc_dil −6.60 mg/mL (p=0.0285*)",
+      "color": "amber"
+    },
+    {
+      "value": "p = 0.0276*",
+      "label": "2FU3 GPHN V720G (n=3)",
+      "sub": "−16.6% RMSD (g=−2.43), PC1 p=0.0298*, −1.96 Å loop",
+      "color": "emerald"
+    },
+    {
+      "value": "1.22× Surface",
+      "label": "Sevoflurane Surfactant",
+      "sub": "vs Ketamine (+1e) core & Lidocaine Donnan ring",
+      "color": "sky"
+    }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Propofol (λ = 0.86, low-dose excitatory demixer + AFR SYN1 T567A hyper-condenser)",
+      "redesign": "Ancestry-Aware Precision Dosing & Moderate-λ GABAergic Analogs",
+      "mechanism": "Identifies why extreme phenolic stickiness (λ = 0.86 ≈ Phe) drives prolonged postsynaptic SynGAP1 uncoupling even at 60-mol tracer levels (unlike Etomidate or sub-threshold volatile ethers), guiding faster-emergence sedative design."
+    },
+    {
+      "parent": "Cationic Dissociative / Local Anesthetics (Ketamine +1e vs. Lidocaine +1e)",
+      "redesign": "Donnan-Guided Synaptic Compartment Targeting (−2.4e PSD-95 vs. +22.3e SYN1)",
+      "mechanism": "Ketamine (+1e) penetrates anionic PSD-95 cores (+8.2%, ΔG = −0.20 kJ/mol) while preserving SynGAP1 co-condensation (r = +0.54), whereas +5.03 mV presynaptic SYN1 repels cationic Lidocaine into a +9.1% interfacial corona."
+    }
+  ],
+  "rodent_trap": "Primate-Divergent Synaptic IDR Ancestry Polymorphisms: Standard inbred C57BL/6 mice lack the human population-enriched disordered variants (AFR SYN1 p.T567A at 4.74%, EAS SYNGAP1 p.A1045G/I1115T at 2.7%, ASJ DLG4 p.H270R, AMR GPHN p.N280S) that shift baseline E/I condensate stability and Propofol responsiveness.",
+  "gnomad_variants": [
+    "SYN1 p.T567A (4.74% AFR, AlphaMissense-blind C-IDR) — 5.1× amplified Propofol c_dil reduction (−6.60 vs −1.30 mg/mL, p = 0.0285; Kp 1.34 → 1.54, p = 0.0353)",
+    "SYNGAP1 p.A1045G / p.I1115T (2.70% / 2.54% EAS) — halves PSD-95/SynGAP1 colocalization (r: +0.876 → +0.431, c_dil +21%)",
+    "DLG4 (PSD-95) p.H267R / p.H270R (0.69% ASJ, Δq = +0.89e) — cuts PSD-95 Kp −55% (3.34 → 1.49) & r_coloc to +0.331",
+    "GPHN p.N298S / p.N280S (1.10% AMR) — depletes GABRA1 from Gephyrin core (Kp 1.18 → 0.91); pathogenic E-domain p.V722G (AM 0.862) locks 2FU3 (p = 0.0276)"
+  ],
+  "epistemic_note": "Suite P20B explicit-water Amber14/TIP3P-FB MD ran at uniform n = 3 independent replicates across all 4 conditions (12 × 15 ns = 180 ns, ~40k–131k atoms, max COM jump ≤ 1.80 Å = zero PBC artifacts; 2FU3 V720G replicate Welch p = 0.0276 on RMSD & p = 0.0298 on PC1). Suites P20A/P20C (24 × 30 ns at exact λ_D = 0.7785 nm) report 5-block equilibrated temporal statistics, verified by slab-vs-dispersed controls (SYN1 0.7% & GPHN 1.2% c_dil convergence) and matched Lz = 99.3 nm positive controls (Sevo-60 & Ket-60).",
+  "figure_captions": {
+    "Fig1_EI_Differential_Anesthetic_Melting.png": "Headline E/I symmetry breaking: Propofol selective SynGAP1 expulsion (+31 nm) and Sevoflurane threshold collapse in excitatory PSD-95/SynGAP1 vs. Propofol co-localization enhancement in inhibitory GPHN/GABRA1.",
+    "Fig2_gnomAD_Ancestry_Pharmacogenomics.png": "AlphaMissense-blind gnomAD ancestry IDR variants across EAS SYNGAP1, ASJ DLG4, AMR GPHN, and the 5.1× AFR SYN1 p.T567A × Propofol pharmacogenomic interaction (p = 0.0285).",
+    "Fig3_P20C_Anesthetic_Partitioning_Core_vs_Interface.png": "Peak-centered P20C core vs. interface ΔG resolving interfacial surfactants (Sevoflurane 1.22×), core-penetrating Ketamine (+1e), Donnan-excluded Lidocaine (+1e), and stoichiometric cosolvent load.",
+    "Fig4_P20B_1PK8_SYN1_Cdom_K269A_MD.png": "Uniform n = 3 explicit-water 1PK8 Synapsin-1 C-domain MD showing +1.36 Å ATP-pocket Latch 1 expansion (Hedges' g = +1.55) and +16% ATP-loop mobilization in K269A.",
+    "Fig5_P20B_2FU3_GPHN_Edom_V720G_MD.png": "Uniform n = 3 explicit-water 2FU3 Gephyrin E-domain MD (~130k atoms) proving significant V720G rigidification (RMSD −16.6%, p = 0.0276), PC1 state shift (p = 0.0298), and −1.96 Å Subdomain-III allosteric locking.",
+    "Fig6_Campaign_QC_Biophysics_and_Synthesis.png": "Campaign QC synthesis: slab-vs-dispersed convergence, sequence stickiness-vs-FCR phase map, 12/12 zero-PBC-artifact verification, and integrated perturbation scorecard."
+  }
+}

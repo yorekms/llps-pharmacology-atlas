@@ -1,0 +1,7 @@
+job_id,pdb_id,construct,temperature_C,n_solvated_atoms,prod_ns,backbone_rmsd_eq_A,backbone_rmsd_sd_A,rmsd_late_drift_Q3_vs_Q4_A,backbone_rmsf_max_A,radius_of_gyration_eq_A,gate_Phe196_Phe538_CA_eq_A,UCR2_to_Catalytic_COM_eq_A,UCR2_to_Catalytic_COM_sd_A
+S2_AllAtom_2HYY_ABL1_ExitVector_pH74,2HYY,2HYY_ABL1_ExitVector_pH74,37.0,27557,20.0,1.435,0.093,0.085,2.225,19.001,,,
+S2_AllAtom_3ERT_ERa_ExitVector_pH74,3ERT,3ERT_ERa_ExitVector_pH74,37.0,31472,20.0,2.502,0.152,0.013,4.508,19.319,,,
+S2_AllAtom_3G4G_Avian_Phe196Tyr_42C,3G4G,3G4G_Avian_Phe196Tyr_42C,42.0,49218,20.0,1.344,0.478,0.462,3.579,24.753,9.314,78.878,0.729
+S2_AllAtom_3G4G_WT_Phe196_37C,3G4G,3G4G_WT_Phe196_37C,37.0,49187,20.0,1.436,0.092,0.091,5.357,20.025,9.727,20.957,0.301
+S2_AllAtom_3G4G_WT_Phe196_42C_Fever,3G4G,3G4G_WT_Phe196_42C_Fever,42.0,49136,20.0,1.239,0.079,0.066,3.574,19.855,9.483,21.005,0.281
+S2_AllAtom_5L2S_CDK6_ExitVector_pH74,5L2S,5L2S_CDK6_ExitVector_pH74,37.0,41005,20.0,1.656,1.184,0.416,2.479,50.383,,,

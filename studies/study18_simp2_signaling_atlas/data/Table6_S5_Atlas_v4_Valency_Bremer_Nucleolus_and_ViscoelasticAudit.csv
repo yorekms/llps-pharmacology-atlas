@@ -1,0 +1,16 @@
+job_id,sub_suite,engine,c_dense_mg_mL,c_dilute_mg_mL,Kp_scaffold,Kp_block_SEM,slab_order_O,client_Kp_notes,mechanistic_verdict
+S5A_StarValency_STIM1_v1,S5A_StarPolymer_Valency_Law_C15,calvados_cg_slab,53.222,47.93,1.11,0.0239,0.3139,,Monotonic oligomer valency gain (v=1->4)
+S5A_StarValency_STIM1_v2,S5A_StarPolymer_Valency_Law_C15,calvados_cg_slab,54.205,46.797,1.158,0.0306,0.3215,,Monotonic oligomer valency gain (v=1->4)
+S5A_StarValency_STIM1_v4,S5A_StarPolymer_Valency_Law_C15,calvados_cg_slab,55.111,45.811,1.203,0.0229,0.3285,,Monotonic oligomer valency gain (v=1->4)
+S5A_StarValency_STIM1_v8,S5A_StarPolymer_Valency_Law_C15,calvados_cg_slab,71.664,63.22,1.134,0.0155,0.3162,,Intramolecular star-arm self-crowding turnover at v=8
+S5A_StarValency_SYN1_v1,S5A_StarPolymer_Valency_Law_C15,calvados_cg_slab,73.195,61.076,1.198,0.0211,0.3274,,Monotonic oligomer valency gain (v=1->4)
+S5A_StarValency_SYN1_v2,S5A_StarPolymer_Valency_Law_C15,calvados_cg_slab,70.822,59.887,1.183,0.007,0.3268,,Monotonic oligomer valency gain (v=1->4)
+S5A_StarValency_SYN1_v4,S5A_StarPolymer_Valency_Law_C15,calvados_cg_slab,73.685,58.647,1.256,0.0689,0.3338,,Monotonic oligomer valency gain (v=1->4)
+S5B_Bremer_A1_AllF,S5B_AllY_vs_AllF_and_Nucleolus_rRNA,calvados_cg_slab,70.17,54.982,1.276,0.0793,0.339,,Reproduces Bremer 2022 Tyr > Phe sticker hierarchy
+S5B_Bremer_A1_AllY,S5B_AllY_vs_AllF_and_Nucleolus_rRNA,calvados_cg_slab,76.225,53.024,1.438,0.0827,0.3511,,Reproduces Bremer 2022 Tyr > Phe sticker hierarchy
+S5B_Bremer_A1_WT,S5B_AllY_vs_AllF_and_Nucleolus_rRNA,calvados_cg_slab,74.13,52.312,1.417,0.0887,0.3457,,Reproduces Bremer 2022 Tyr > Phe sticker hierarchy
+S5B_Nucleolus_NPM1v5_FBL_rRNA,S5B_AllY_vs_AllF_and_Nucleolus_rRNA,calvados_cg_slab,28.003,17.119,1.636,0.1257,0.3923,"Kp_NPM1=1.112, Kp_rRNA=0.982",3-component FBL core + NPM1(v=5) shell coexistence
+S5C_3DActiveVisco_ALS_Mutant_HyperAging_FUS_P525L,S5C_3D_Active_CahnHilliard_Viscoelastic_Aging,s5c_active_viscoelastic_3d,,,,,,"ATP_clamp=0.2 mM, chi_eff=2.4173 < chi_spinodal=2.4802 (d2f/dphi2=+0.1257>0)","Sub-spinodal metastable relaxation (phi=0.28007 +/- 0.000296, max=0.28075<0.46); requires heterogeneous seed or chi>=2.65"
+S5C_3DActiveVisco_Acute_Clamp_0p1mM_EarlyRescue,S5C_3D_Active_CahnHilliard_Viscoelastic_Aging,s5c_active_viscoelastic_3d,,,,,,"ATP_clamp=0.1 mM, chi_eff=2.4330 < chi_spinodal=2.4802 (d2f/dphi2=+0.0944>0)","Sub-spinodal metastable relaxation (phi=0.28017 +/- 0.000348, max=0.28103<0.46); requires heterogeneous seed or chi>=2.65"
+S5C_3DActiveVisco_Fed_Homeostasis_3p5mM_ATP,S5C_3D_Active_CahnHilliard_Viscoelastic_Aging,s5c_active_viscoelastic_3d,,,,,,"ATP_clamp=3.5 mM, chi_eff=2.2093 < chi_spinodal=2.4802 (d2f/dphi2=+0.5417>0)","Sub-spinodal metastable relaxation (phi=0.28012 +/- 0.00016, max=0.28054<0.46); requires heterogeneous seed or chi>=2.65"
+S5C_3DActiveVisco_Prolonged_Starv_Aged_Irreversible,S5C_3D_Active_CahnHilliard_Viscoelastic_Aging,s5c_active_viscoelastic_3d,,,,,,"ATP_clamp=0.05 mM, chi_eff=2.4413 < chi_spinodal=2.4802 (d2f/dphi2=+0.0777>0)","Sub-spinodal metastable relaxation (phi=0.27994 +/- 0.000377, max=0.28087<0.46); requires heterogeneous seed or chi>=2.65"

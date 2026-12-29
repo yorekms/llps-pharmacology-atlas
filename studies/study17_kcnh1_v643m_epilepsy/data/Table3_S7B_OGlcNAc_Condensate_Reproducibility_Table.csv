@@ -1,0 +1,15 @@
+Job_ID,Condition,Init_Geometry,Live_Run_c_dense_mg_mL,Pilot_Run_c_dense_mg_mL,CrossRun_Delta_Pct,Mean_c_dense_mg_mL,c_dilute_mg_mL,Kp_Scaffold,Slab_Order_O,Kp_Cul7_Client
+S7B_CTail_DeltaTCC_Monomer_Ctrl_dispersed,DeltaTCC_Monomer_Ctrl,dispersed,135.92,134.88,0.77,135.4,118.12,1.151,0.3215,0.001
+S7B_CTail_DeltaTCC_Monomer_Ctrl_slab,DeltaTCC_Monomer_Ctrl,slab,132.86,141.53,6.32,137.2,111.71,1.189,0.3231,0.457
+S7B_CTail_HyperPhos7x_pH74_dispersed,HyperPhos7x_pH74,dispersed,159.56,161.49,1.2,160.52,145.45,1.097,0.3148,0.334
+S7B_CTail_HyperPhos7x_pH74_slab,HyperPhos7x_pH74,slab,158.52,166.17,4.71,162.34,147.07,1.078,0.3147,0.626
+S7B_CTail_Phos3x_pH74_dispersed,Phos3x_pH74,dispersed,,170.05,,170.05,127.58,1.333,0.3361,0.001
+S7B_CTail_Phos3x_pH74_slab,Phos3x_pH74,slab,168.72,174.02,3.1,171.37,134.71,1.252,0.3278,0.0
+S7B_CTail_ThiametG_OGlcNAc_pH65_dispersed,ThiametG_OGlcNAc_pH65,dispersed,173.49,170.1,1.97,171.8,136.74,1.269,0.3272,0.661
+S7B_CTail_ThiametG_OGlcNAc_pH65_slab,ThiametG_OGlcNAc_pH65,slab,169.69,180.47,6.16,175.08,142.16,1.194,0.3316,4.072
+S7B_CTail_ThiametG_OGlcNAc_pH74_dispersed,ThiametG_OGlcNAc_pH74,dispersed,169.81,174.34,2.63,172.07,142.81,1.189,0.3251,1.059
+S7B_CTail_ThiametG_OGlcNAc_pH74_slab,ThiametG_OGlcNAc_pH74,slab,170.47,174.65,2.42,172.56,136.92,1.245,0.3318,0.794
+S7B_CTail_WT_0P_pH65_CO2_dispersed,WT_0P_pH65_CO2,dispersed,154.85,169.65,9.12,162.25,139.54,1.11,0.3168,1.222
+S7B_CTail_WT_0P_pH65_CO2_slab,WT_0P_pH65_CO2,slab,,162.9,,162.9,124.85,1.305,0.3286,46.066
+S7B_CTail_WT_0P_pH74_dispersed,WT_0P_pH74,dispersed,162.06,168.38,3.83,165.22,133.21,1.217,0.3288,0.965
+S7B_CTail_WT_0P_pH74_slab,WT_0P_pH74,slab,158.02,,,158.02,135.51,1.166,0.3251,0.425

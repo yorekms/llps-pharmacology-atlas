@@ -1,0 +1,4 @@
+system,slab_job,disp_job,Kp_scaffold_slab,Kp_scaffold_disp,Kp_focal_slab,Kp_focal_disp,Kp_client_ownPk_slab,Kp_client_ownPk_disp,c_dil_focal_slab,c_dil_focal_disp,c_dil_rel_diff_pct,r_prot_prot_slab,r_prot_prot_disp,sep_slab_nm,sep_disp_nm
+Presynaptic SYN1 WT,P20A_01_SYN1_WT_slab,P20A_02_SYN1_WT_disp,1.4623,1.3358,1.4623,1.3358,1.4623,1.3358,50.0203,49.6572,0.73,,,,
+Excitatory PSD95+SynGAP1 WT,P20A_08_PSD95_SynGAP1_WT_slab,P20A_09_PSD95_SynGAP1_WT_disp,3.3358,3.1845,2.0626,1.1406,2.0626,1.906,31.034,41.0657,32.32,0.876,0.3243,2.23,18.29
+Inhibitory GPHN+GABRA1 WT,P20A_14_GPHN_GABRA1_WT_slab,P20A_15_GPHN_GABRA1_WT_disp,1.6394,1.2563,1.1745,1.0334,1.1794,1.1778,18.3092,18.5246,1.18,-0.0975,0.1938,18.89,20.54

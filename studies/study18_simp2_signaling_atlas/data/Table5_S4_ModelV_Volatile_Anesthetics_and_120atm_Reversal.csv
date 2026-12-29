@@ -1,0 +1,9 @@
+job_id,condition,pressure_bar,c_dense_mg_mL,c_dilute_mg_mL,Kp_scaffold,Kp_scaffold_block_SEM,slab_order_O,Kp_AnestheticProbe,dG_Probe_Transfer_kJ_mol
+S4_ModelV_Kcnh1_CTail_NonImmobF6_1atm,Kcnh1_CTail_NonImmobF6_1atm,1.0,133.171,86.819,1.534,0.1073,0.3695,0.884,0.318
+S4_ModelV_Kcnh1_CTail_Sevoflurane_1atm,Kcnh1_CTail_Sevoflurane_1atm,1.0,122.354,90.169,1.357,0.087,0.346,0.883,0.321
+S4_ModelV_Syn1_WT_NonImmobF6_1atm,Syn1_WT_NonImmobF6_1atm,1.0,92.688,79.115,1.172,0.0244,0.3219,1.519,-1.078
+S4_ModelV_Syn1_WT_Sevoflurane_120atm,Syn1_WT_Sevoflurane_120atm,120.0,91.302,78.649,1.161,0.0201,0.3254,0.812,0.537
+S4_ModelV_Syn1_WT_Sevoflurane_1atm,Syn1_WT_Sevoflurane_1atm,1.0,88.716,78.72,1.127,0.0123,0.3175,1.094,-0.232
+S4_ModelV_Syn1_WT_Vehicle_1atm,Syn1_WT_Vehicle_1atm,1.0,90.175,78.94,1.142,0.0128,0.3186,,
+S4_ModelV_Syn1_gnomAD_H433Y_Sevo_1atm,Syn1_gnomAD_H433Y_Sevo_1atm,1.0,91.656,78.419,1.169,0.0212,0.3216,0.914,0.232
+S4_ModelV_Syn1_gnomAD_T567A_Sevo_1atm,Syn1_gnomAD_T567A_Sevo_1atm,1.0,91.709,78.284,1.171,0.0138,0.3238,1.664,-1.313

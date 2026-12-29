@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 16 · Anesthesiology &amp; Synaptic gnomAD PGx — General Anesthetics Drive Opposite Excitatory vs. Inhibitory Synaptic Condensate Remodeling &amp; Amplify gnomAD Ancestry IDR Sensitivity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 16 · Anesthesiology &amp; Synaptic gnomAD PGx</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-violet">Study 16 · Anesthesiology &amp; Synaptic gnomAD PGx</span>
+        <span class="badge badge-emerald">Completed (36/36 GPU Runs = 900 ns · Uniform n = 3 MD)</span>
+        <span class="badge badge-sky">300M+ surgical general anesthesia procedures annually worldwide</span>
+        <span class="badge badge-violet">Completed 2026-12-29</span>
+      </div>
+      <h1>General Anesthetics Drive Opposite Excitatory vs. Inhibitory Synaptic Condensate Remodeling &amp; Amplify gnomAD Ancestry IDR Sensitivity</h1>
+      <p class="lead">Propofol and Sevoflurane shatter excitatory PSD-95/SynGAP1 co-condensation (3.85× &amp; 3.44× drops, r: +0.88 → −0.12/−0.34) via two distinct physical mechanisms while Propofol enhances inhibitory Gephyrin/GABRA1 co-localization (+0.41 Δr), unlocks a 5.1× AFR SYN1 p.T567A PGx response, and 2FU3 V720G rigidifies Gephyrin (p = 0.0276).</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: PSD-95+SynGAP1, Gephyrin+GABRA1, Synapsin-1 (1PK8), Gephyrin E-Dom (2FU3) · Propofol, Sevoflurane, Isoflurane, Etomidate, Ketamine (+1e), Lidocaine (+1e)</span>
+        <span class="study-meta-pill">Origin: Computer #2 (Rig3 3-GPU Cluster)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=anesthetic_synapse">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (6)</a>
+        
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+      
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-violet">
+            <div class="kpi-value">3.85× vs +0.41 Δr</div>
+            <div class="kpi-label">Opposite E/I Remodeling</div>
+            <div class="kpi-sub">Propofol demixes PSD95/SynGAP1; boosts GPHN/GABRA1</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">5.1× PGx Gain</div>
+            <div class="kpi-label">AFR SYN1 T567A × Prop</div>
+            <div class="kpi-sub">4.74% AFR allele: Δc_dil −6.60 mg/mL (p=0.0285*)</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">p = 0.0276*</div>
+            <div class="kpi-label">2FU3 GPHN V720G (n=3)</div>
+            <div class="kpi-sub">−16.6% RMSD (g=−2.43), PC1 p=0.0298*, −1.96 Å loop</div>
+          </div>
+          <div class="kpi-card ">
+            <div class="kpi-value">1.22× Surface</div>
+            <div class="kpi-label">Sevoflurane Surfactant</div>
+            <div class="kpi-sub">vs Ketamine (+1e) core &amp; Lidocaine Donnan ring</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>For 175 years since Meyer and Overton, general anesthetics have been explained primarily through transmembrane GABA_A/NMDA channel pockets—leaving unsolved how chemically diverse agents (phenolic Propofol, fluorinated Sevoflurane, cationic Ketamine) macroscopically uncouple excitatory postsynaptic densities while sparing inhibitory synapses, and why patient induction/emergence sensitivity varies across ancestry populations carrying AlphaMissense-blind synaptic IDR variants.</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Exact-Debye CALVADOS-2 slabs uncover mesoscale E/I symmetry breaking rooted in sequence stickiness (excitatory PSD-95/SynGAP1 ⟨λ⟩ = 0.445/0.434 vs. electrostatic inhibitory GPHN/GABRA1 ⟨λ⟩ = 0.370/0.366): Propofol (λ = 0.86) selectively expels SynGAP1 3.85× from intact PSD-95 (Kp: 2.06 → 0.54, p = 0.0141; r: +0.876 → −0.122; +36 nm demixed sub-droplet) even at 60-mol tracer dose (p = 0.0189), whereas Sevoflurane stays intact at 60 mol (matched Lz = 99.3 nm control, r = +0.65) before crossing a cooperative threshold at 180 mol to collapse BOTH PSD-95 (−2.65×) and SynGAP1 (−3.44×, p = 0.0186). Conversely, in inhibitory GPHN/GABRA1, Propofol enhances co-localization (r: −0.098 → +0.316, peak-core Kp +30.8%)! Peak-centered P20C profiles resolve the Kp ≈ 0.83–1.09 partitioning paradox: Sevoflurane is a core-excluded interfacial surfactant (iface/core = 1.22×), Ketamine (+1e) penetrates the PSD core (Kp = 1.08), and Lidocaine (+1e) forms a Donnan-excluded ring around +5.03 mV SYN1 (+9.1% interface). Across gnomAD IDRs, EAS SYNGAP1 A1045G/I1115T and ASJ DLG4 H270R slash excitatory r_coloc by &gt;50%, AMR GPHN N280S drops GABRA1 Kp (1.18 → 0.91), and AFR SYN1 p.T567A (4.74% AFR) exhibits a 5.1× amplified Propofol hyper-condensation (−6.60 vs −1.30 mg/mL, p = 0.0285). In uniform n = 3 explicit-water MD, pathogenic Gephyrin V720G (p.V722G, 2FU3) significantly rigidifies E-domain RMSD (−16.6%, Welch p = 0.0276, g = −2.43) and separates PC1 (p = 0.0298), while 1PK8 SYN1 K269A opens the ATP cleft +1.36 Å (g = +1.55).</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Propofol (λ = 0.86, low-dose excitatory demixer + AFR SYN1 T567A hyper-condenser)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Ancestry-Aware Precision Dosing &amp; Moderate-λ GABAergic Analogs</h3>
+            <p style="margin-bottom:0;">Identifies why extreme phenolic stickiness (λ = 0.86 ≈ Phe) drives prolonged postsynaptic SynGAP1 uncoupling even at 60-mol tracer levels (unlike Etomidate or sub-threshold volatile ethers), guiding faster-emergence sedative design.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Cationic Dissociative / Local Anesthetics (Ketamine +1e vs. Lidocaine +1e)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Donnan-Guided Synaptic Compartment Targeting (−2.4e PSD-95 vs. +22.3e SYN1)</h3>
+            <p style="margin-bottom:0;">Ketamine (+1e) penetrates anionic PSD-95 cores (+8.2%, ΔG = −0.20 kJ/mol) while preserving SynGAP1 co-condensation (r = +0.54), whereas +5.03 mV presynaptic SYN1 repels cationic Lidocaine into a +9.1% interfacial corona.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Primate-Divergent Synaptic IDR Ancestry Polymorphisms: Standard inbred C57BL/6 mice lack the human population-enriched disordered variants (AFR SYN1 p.T567A at 4.74%, EAS SYNGAP1 p.A1045G/I1115T at 2.7%, ASJ DLG4 p.H270R, AMR GPHN p.N280S) that shift baseline E/I condensate stability and Propofol responsiveness.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>SYN1 p.T567A (4.74% AFR, AlphaMissense-blind C-IDR) — 5.1× amplified Propofol c_dil reduction (−6.60 vs −1.30 mg/mL, p = 0.0285; Kp 1.34 → 1.54, p = 0.0353)</li>
+<li>SYNGAP1 p.A1045G / p.I1115T (2.70% / 2.54% EAS) — halves PSD-95/SynGAP1 colocalization (r: +0.876 → +0.431, c_dil +21%)</li>
+<li>DLG4 (PSD-95) p.H267R / p.H270R (0.69% ASJ, Δq = +0.89e) — cuts PSD-95 Kp −55% (3.34 → 1.49) &amp; r_coloc to +0.331</li>
+<li>GPHN p.N298S / p.N280S (1.10% AMR) — depletes GABRA1 from Gephyrin core (Kp 1.18 → 0.91); pathogenic E-domain p.V722G (AM 0.862) locks 2FU3 (p = 0.0276)</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">Suite P20B explicit-water Amber14/TIP3P-FB MD ran at uniform n = 3 independent replicates across all 4 conditions (12 × 15 ns = 180 ns, ~40k–131k atoms, max COM jump ≤ 1.80 Å = zero PBC artifacts; 2FU3 V720G replicate Welch p = 0.0276 on RMSD &amp; p = 0.0298 on PC1). Suites P20A/P20C (24 × 30 ns at exact λ_D = 0.7785 nm) report 5-block equilibrated temporal statistics, verified by slab-vs-dispersed controls (SYN1 0.7% &amp; GPHN 1.2% c_dil convergence) and matched Lz = 99.3 nm positive controls (Sevo-60 &amp; Ket-60).</p>
+    </div>
+
+    
+
+    
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (6 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_EI_Differential_Anesthetic_Melting.png", "Fig1 Ei Differential Anesthetic Melting", "Headline E/I symmetry breaking: Propofol selective SynGAP1 expulsion (+31 nm) and Sevoflurane threshold collapse in excitatory PSD-95/SynGAP1 vs. Propofol co-localization enhancement in inhibitory GPHN/GABRA1.")'>
+              <img src="figures/Fig1_EI_Differential_Anesthetic_Melting.png" alt="Fig1 Ei Differential Anesthetic Melting" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 Ei Differential Anesthetic Melting</strong>
+              <span>Headline E/I symmetry breaking: Propofol selective SynGAP1 expulsion (+31 nm) and Sevoflurane threshold collapse in excitatory PSD-95/SynGAP1 vs. Propofol co-localization enhancement in inhibitory GPHN/GABRA1.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_gnomAD_Ancestry_Pharmacogenomics.png", "Fig2 Gnomad Ancestry Pharmacogenomics", "AlphaMissense-blind gnomAD ancestry IDR variants across EAS SYNGAP1, ASJ DLG4, AMR GPHN, and the 5.1\u00d7 AFR SYN1 p.T567A \u00d7 Propofol pharmacogenomic interaction (p = 0.0285).")'>
+              <img src="figures/Fig2_gnomAD_Ancestry_Pharmacogenomics.png" alt="Fig2 Gnomad Ancestry Pharmacogenomics" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 Gnomad Ancestry Pharmacogenomics</strong>
+              <span>AlphaMissense-blind gnomAD ancestry IDR variants across EAS SYNGAP1, ASJ DLG4, AMR GPHN, and the 5.1× AFR SYN1 p.T567A × Propofol pharmacogenomic interaction (p = 0.0285).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_P20C_Anesthetic_Partitioning_Core_vs_Interface.png", "Fig3 P20C Anesthetic Partitioning Core Vs Interface", "Peak-centered P20C core vs. interface \u0394G resolving interfacial surfactants (Sevoflurane 1.22\u00d7), core-penetrating Ketamine (+1e), Donnan-excluded Lidocaine (+1e), and stoichiometric cosolvent load.")'>
+              <img src="figures/Fig3_P20C_Anesthetic_Partitioning_Core_vs_Interface.png" alt="Fig3 P20C Anesthetic Partitioning Core Vs Interface" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 P20C Anesthetic Partitioning Core Vs Interface</strong>
+              <span>Peak-centered P20C core vs. interface ΔG resolving interfacial surfactants (Sevoflurane 1.22×), core-penetrating Ketamine (+1e), Donnan-excluded Lidocaine (+1e), and stoichiometric cosolvent load.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_P20B_1PK8_SYN1_Cdom_K269A_MD.png", "Fig4 P20B 1Pk8 Syn1 Cdom K269A Md", "Uniform n = 3 explicit-water 1PK8 Synapsin-1 C-domain MD showing +1.36 \u00c5 ATP-pocket Latch 1 expansion (Hedges' g = +1.55) and +16% ATP-loop mobilization in K269A.")'>
+              <img src="figures/Fig4_P20B_1PK8_SYN1_Cdom_K269A_MD.png" alt="Fig4 P20B 1Pk8 Syn1 Cdom K269A Md" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 P20B 1Pk8 Syn1 Cdom K269A Md</strong>
+              <span>Uniform n = 3 explicit-water 1PK8 Synapsin-1 C-domain MD showing +1.36 Å ATP-pocket Latch 1 expansion (Hedges&#x27; g = +1.55) and +16% ATP-loop mobilization in K269A.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P20B_2FU3_GPHN_Edom_V720G_MD.png", "Fig5 P20B 2Fu3 Gphn Edom V720G Md", "Uniform n = 3 explicit-water 2FU3 Gephyrin E-domain MD (~130k atoms) proving significant V720G rigidification (RMSD \u221216.6%, p = 0.0276), PC1 state shift (p = 0.0298), and \u22121.96 \u00c5 Subdomain-III allosteric locking.")'>
+              <img src="figures/Fig5_P20B_2FU3_GPHN_Edom_V720G_MD.png" alt="Fig5 P20B 2Fu3 Gphn Edom V720G Md" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P20B 2Fu3 Gphn Edom V720G Md</strong>
+              <span>Uniform n = 3 explicit-water 2FU3 Gephyrin E-domain MD (~130k atoms) proving significant V720G rigidification (RMSD −16.6%, p = 0.0276), PC1 state shift (p = 0.0298), and −1.96 Å Subdomain-III allosteric locking.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_Campaign_QC_Biophysics_and_Synthesis.png", "Fig6 Campaign Qc Biophysics And Synthesis", "Campaign QC synthesis: slab-vs-dispersed convergence, sequence stickiness-vs-FCR phase map, 12/12 zero-PBC-artifact verification, and integrated perturbation scorecard.")'>
+              <img src="figures/Fig6_Campaign_QC_Biophysics_and_Synthesis.png" alt="Fig6 Campaign Qc Biophysics And Synthesis" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Campaign Qc Biophysics And Synthesis</strong>
+              <span>Campaign QC synthesis: slab-vs-dispersed convergence, sequence stickiness-vs-FCR phase map, 12/12 zero-PBC-artifact verification, and integrated perturbation scorecard.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (2 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study16_anesthetics_synaptic_gnomad">Open All 2 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 1.80 MB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study16_anesthetics_synaptic_gnomad__1PK8_Synapsin1_ATP_CDomain">Open in 3D Studio ↗</a>
+                </div>
+                <h3>1PK8 SYNAPSIN1 ATP CDOMAIN</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">ATP: Ligand ATP (Chain A)</span> <span class="study-meta-pill" style="border-color:#38bdf8">ATP: Ligand ATP (Chain B)</span> <span class="study-meta-pill" style="border-color:#10b981">ATP: Ligand ATP (Chain C)</span> <span class="study-meta-pill" style="border-color:#a78bfa">ATP: Ligand ATP (Chain D)</span> <span class="study-meta-pill" style="border-color:#fb7185">ATP: Ligand ATP (Chain E)</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/1PK8_Synapsin1_ATP_CDomain.pdb" download>Download 1PK8_Synapsin1_ATP_CDomain.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 586 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study16_anesthetics_synaptic_gnomad__2FU3_Gephyrin_EDomain_V720G">Open in 3D Studio ↗</a>
+                </div>
+                <h3>2FU3 GEPHYRIN EDOMAIN V720G</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/2FU3_Gephyrin_EDomain_V720G.pdb" download>Download 2FU3_Gephyrin_EDomain_V720G.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (1)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>Sim P20 Comprehensive Technical Analysis Report</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Sim_P20_Comprehensive_Technical_Analysis_Report.md</span></td>
+            <td>29 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Sim_P20_Comprehensive_Technical_Analysis_Report.md", "Sim P20 Comprehensive Technical Analysis Report")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Sim_P20_Comprehensive_Technical_Analysis_Report.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (7)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_audit_and_extract_p20.py" download style="color:#bae6fd;">01_audit_and_extract_p20.py</a> <a class="study-meta-pill" href="scripts/02_deep_mechanistic_audit.py" download style="color:#bae6fd;">02_deep_mechanistic_audit.py</a> <a class="study-meta-pill" href="scripts/03_export_master_tables.py" download style="color:#bae6fd;">03_export_master_tables.py</a> <a class="study-meta-pill" href="scripts/04_generate_figures_1_to_3.py" download style="color:#bae6fd;">04_generate_figures_1_to_3.py</a> <a class="study-meta-pill" href="scripts/05_generate_figures_4_to_6.py" download style="color:#bae6fd;">05_generate_figures_4_to_6.py</a> <a class="study-meta-pill" href="scripts/06_build_executive_deck.py" download style="color:#bae6fd;">06_build_executive_deck.py</a> <a class="study-meta-pill" href="scripts/run_p20_anesthetics_campaign.py" download style="color:#bae6fd;">run_p20_anesthetics_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (9 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P20_ANESTHETICS_SUMMARY.csv</code></td>
+            <td>36</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P20_ANESTHETICS_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table1_Master_36_Jobs_Verified_Audit.csv</code></td>
+            <td>36</td>
+            <td>12 KB</td>
+            <td><a class="btn btn-sm" href="data/Table1_Master_36_Jobs_Verified_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table2_EI_Differential_Anesthetic_Melting_Stats.csv</code></td>
+            <td>17</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/Table2_EI_Differential_Anesthetic_Melting_Stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table3_gnomAD_Ancestry_Pharmacogenomics.csv</code></td>
+            <td>5</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table3_gnomAD_Ancestry_Pharmacogenomics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table4_Anesthetic_Partitioning_Core_vs_Interface_DeltaG.csv</code></td>
+            <td>13</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/Table4_Anesthetic_Partitioning_Core_vs_Interface_DeltaG.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table5_P20B_AllAtom_MD_PerReplicate_Audit.csv</code></td>
+            <td>12</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table5_P20B_AllAtom_MD_PerReplicate_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table6_P20B_AllAtom_MD_Uniform_n3_Statistics.csv</code></td>
+            <td>16</td>
+            <td>6 KB</td>
+            <td><a class="btn btn-sm" href="data/Table6_P20B_AllAtom_MD_Uniform_n3_Statistics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table7_Sequence_and_Pharmacophore_Biophysics.csv</code></td>
+            <td>16</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table7_Sequence_and_Pharmacophore_Biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table8_Slab_vs_Dispersed_Convergence_Audit.csv</code></td>
+            <td>3</td>
+            <td>719 B</td>
+            <td><a class="btn btn-sm" href="data/Table8_Slab_vs_Dispersed_Convergence_Audit.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

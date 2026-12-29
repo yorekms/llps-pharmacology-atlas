@@ -1,0 +1,5 @@
+construct,n_total_runs,Kp_dispersed_mean_sd,Kp_slab_mean_sd,slab_vs_dispersed_diff_pct,hysteresis_welch_p,Kp_pooled_mean,Kp_pooled_SEM,Kp_95CI_lo,Kp_95CI_hi,c_dense_pooled_mg_mL,c_dilute_csat_pooled_mg_mL,slab_order_O_pooled,dG_transfer_kJ_mol
+CFTR_R_WT,6,1.575 +/- 0.196,1.491 +/- 0.053,5.46,0.5406,1.5328,0.0556,1.4525,1.6432,87.23,57.19,0.3576,-1.101
+CFTR_R_9xPKA,6,1.282 +/- 0.072,1.242 +/- 0.047,3.14,0.4783,1.2618,0.024,1.2205,1.3057,84.03,66.63,0.335,-0.6
+HCN2_CTail_WT,6,1.053 +/- 0.005,1.054 +/- 0.004,0.03,0.9287,1.0535,0.0016,1.0508,1.0563,82.63,78.42,0.3079,-0.134
+HCN2_CTail_6xpSer,6,1.089 +/- 0.020,1.092 +/- 0.016,0.31,0.8341,1.0907,0.0067,1.0785,1.1023,85.45,78.35,0.3135,-0.224

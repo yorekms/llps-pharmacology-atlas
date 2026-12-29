@@ -22,24 +22,24 @@
     <!-- HERO -->
     <section class="hero">
       <div class="badge-row">
-        <span class="badge badge-emerald">7 Completed Studies (Waves 1–6 + SCN8A Nav1.6)</span>
-        <span class="badge badge-sky">2,699 ns Explicit MD (2,079 ns CG + 620 ns All-Atom)</span>
-        <span class="badge badge-violet">38 Interactive 3D Receptor Complexes</span>
-        <span class="badge badge-amber">65 High-Res Plates · 4 HD Movies · 2 Interactive Apps</span>
+        <span class="badge badge-emerald" id="hero-badge-studies">18 Completed Multiscale Studies</span>
+        <span class="badge badge-sky" id="hero-badge-md">13.65 &mu;s Explicit MD (470 CALVADOS-2 + 263 All-Atom)</span>
+        <span class="badge badge-violet" id="hero-badge-pdbs">58 Interactive 3D Complexes</span>
+        <span class="badge badge-amber" id="hero-badge-files">132 Plates · 4 HD Movies · 610+ Verified Files</span>
       </div>
-      <h1>Biomolecular Condensates, Electrostatic Drug Partitioning &amp; Phase-Steering Pharmacology Across Six Clinical Worlds</h1>
+      <h1>Biomolecular Condensates, Electrostatic Drug Partitioning &amp; Phase-Steering Pharmacology Across Clinical &amp; Biophysical Worlds</h1>
       <p class="lead">
         Classical pharmacology treats a human cell like a well-mixed beaker of neutral water. Living cells are actually packed with
         electrically charged biomolecular condensates (spanning <strong>&minus;18 mV to +14 mV</strong>) and acidic organelles (<strong>pH 4.6&ndash;5.5</strong>)
-        that trap, repel, or concentrate everyday medicines by <strong>10&times; to 350,000&times;</strong>. This open atlas puts all six completed studies—spanning
-        <strong>&gt;1 billion patients</strong> across psychiatry, cardiology, oncology, arrhythmias, epilepsy, asthma, and autoimmunity—out in the open with
-        interactive physics simulators, 3D docking studios, downloadable CSVs, and wet-lab falsification protocols.
+        that trap, repel, or concentrate everyday medicines by <strong>10&times; to 350,000&times;</strong>. This open atlas puts all <strong id="hero-lead-count">18 completed studies</strong>—spanning
+        <strong>&gt;1 billion patients</strong> across psychiatry, cardiology, oncology, arrhythmias, epilepsy, anesthesia, innate immunity, aging neurodegeneration, and autoimmunity—out in the open with
+        interactive physics simulators, 3D docking &amp; all-atom MD studios, downloadable CSVs, and wet-lab falsification protocols.
       </p>
       <div class="btn-row">
         <a class="btn btn-primary" href="scn8a-atlas.html">Open SCN8A Mutations, Movies &amp; 35-Drug Atlas →</a>
         <a class="btn btn-emerald" href="cockpit.html">Interactive Phase-Steering Cockpit</a>
-        <a class="btn" href="viewer3d.html">Explore 38 3D Complexes (WebGL)</a>
-        <a class="btn" href="gallery.html">Browse 65 High-Res Figures</a>
+        <a class="btn" id="btn-hero-3d" href="viewer3d.html">Explore 58 3D Complexes (WebGL)</a>
+        <a class="btn" id="btn-hero-figs" href="gallery.html">Browse 132 High-Res Figures</a>
         <a class="btn" href="data-explorer.html">Interactive Charts &amp; Data Explorer</a>
         <button class="btn" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Read Capstone Synthesis</button>
       </div>
@@ -113,8 +113,8 @@
           <text x="267" y="146" fill="#94a3b8" font-size="8.6" text-anchor="middle">MTX-Glu5 · ARBs · Cromolyn</text>
         </svg>
         <p style="margin-bottom:0;">
-          Across <strong>189 explicit OpenMM CALVADOS-2 slabs</strong>, Arg-rich hubs (`SRRM2`, `MED1`, `PDE4D`, `SYN1`) hold positive
-          voltage while phospho-activated hubs (`LAT 6pY`, `NPM1`, `CFTR 8pS`, `NR3C1 8pS`) plunge negative—and <strong>acidosis or kinase
+          Across <strong id="intuition2-slabs-count">470 explicit OpenMM CALVADOS-2 trajectories</strong>, Arg-rich hubs (`SRRM2`, `MED1`, `PDE4D`, `SYN1`, `NLRP3`) hold positive
+          voltage while phospho-activated &amp; nucleic-acid hubs (`LAT 6pY`, `NPM1`, `CFTR 9pS`, `cGAS–dsDNA`) plunge negative—and <strong>acidosis or kinase
           phosphorylation can flip a droplet's sign on demand</strong>!
         </p>
       </article>
@@ -152,8 +152,8 @@
     <!-- COMPLETED STUDIES + MULTI-COMPUTER DROP-IN CARD -->
     <div class="section-head" id="studies">
       <div>
-        <h2>Completed Studies (Waves 1–6 + Dedicated SCN8A All-Atom Channelopathy &amp; Plug-and-Play Registry)</h2>
-        <p>Each study has its own dedicated educational walkthrough page, interactive simulator preset, 300-DPI figures, 3D complexes, CSV datasets, and reproducible scripts.</p>
+        <h2 id="studies-heading">All Completed Multiscale Studies (Waves 1–6 + Studies 7–18 &amp; Plug-and-Play Registry)</h2>
+        <p>Each study has its own dedicated educational walkthrough page, interactive simulator preset, 300–350 DPI figures, 3D complexes, CSV datasets, and reproducible scripts.</p>
       </div>
       <a class="btn btn-sm" href="ADD_NEW_STUDY_GUIDE.md" target="_blank">+ How to Add Simulations From Another Computer</a>
     </div>
@@ -213,14 +213,38 @@
       const D = window.ATLAS_DATA;
       if (!D) return;
 
+      const nStudies = D.kpis.registered_studies || D.studies.length;
+      const cgSlabs = D.kpis.total_completed_slabs_with_n3 || 470;
+      const cgNs = D.kpis.total_md_ns_with_n3 || 10264;
+      const aaRuns = D.kpis.total_allatom_runs || 263;
+      const aaNs = D.kpis.total_allatom_ns || 3385;
+      const totNs = D.kpis.total_combined_md_ns || (cgNs + aaNs);
+      const totUs = (totNs / 1000).toFixed(2);
+      const nPdbs = D.kpis.total_pdbs || D.pdbs.length;
+      const nFigs = D.kpis.total_figures || D.figures.length;
+      const nVids = D.kpis.total_videos || 4;
+      const nApps = D.kpis.total_apps || 2;
+      const nFiles = D.kpis.manifest_file_count || 610;
+
+      const setTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+      setTxt('hero-badge-studies', `${nStudies} Completed Multiscale Studies`);
+      setTxt('hero-badge-md', `${totUs} μs Explicit MD (${cgSlabs} CALVADOS-2 + ${aaRuns} All-Atom)`);
+      setTxt('hero-badge-pdbs', `${nPdbs} Interactive 3D Complexes`);
+      setTxt('hero-badge-files', `${nFigs} Plates · ${nVids} HD Movies · ${nFiles.toLocaleString()} Verified Files`);
+      setTxt('hero-lead-count', `${nStudies} completed studies`);
+      setTxt('btn-hero-3d', `Explore ${nPdbs} 3D Complexes (WebGL)`);
+      setTxt('btn-hero-figs', `Browse ${nFigs} High-Res Figures`);
+      setTxt('intuition2-slabs-count', `${cgSlabs} explicit OpenMM CALVADOS-2 trajectories`);
+      setTxt('studies-heading', `All ${nStudies} Completed Studies (Waves 1–6 + Studies 7–${nStudies} & Plug-and-Play Registry)`);
+
       // Render KPIs
       const kpis = [
-        { val: `${D.kpis.registered_studies} Studies`, lbl: 'Completed Clinical Programs', sub: 'Waves 1–6 LLPS + Study 7 SCN8A Nav1.6', cls: '' },
-        { val: '2,699 ns', lbl: 'Explicit OpenMM MD', sub: `${D.kpis.total_md_ns_with_n3.toLocaleString()} ns CALVADOS-2 + 620 ns All-Atom Nav1.6`, cls: 'k-emerald' },
+        { val: `${nStudies} Studies`, lbl: 'Completed Clinical Programs', sub: `Waves 1–6 LLPS + Studies 7–${nStudies} Multiscale MD`, cls: '' },
+        { val: `${totUs} μs`, lbl: 'Explicit OpenMM GPU MD', sub: `${cgNs.toLocaleString()} ns CALVADOS-2 (${cgSlabs}) + ${aaNs.toLocaleString()} ns All-Atom (${aaRuns})`, cls: 'k-emerald' },
         { val: '5,662 Runs', lbl: 'AutoDock Vina Ensemble', sub: '2,295 n=5 LLPS + 3,367 SCN8A (ROC 1.000)', cls: 'k-amber' },
-        { val: '32.02 mV', lbl: 'Peak Condensate Dipole', sub: '25.13 mV core (+11.5 to −13.6 mV)', cls: 'k-violet' },
-        { val: `${D.kpis.total_pdbs} PDBs`, lbl: '3D Molecular Complexes', sub: 'WebGL 3Dmol.js multi-ligand toggles', cls: 'k-rose' },
-        { val: `${D.kpis.total_figures} Plates`, lbl: '300-DPI Audited Figures', sub: '+ 4 HD 1080p MD Movies & 2 Interactive Apps', cls: '' },
+        { val: '32.02 mV', lbl: 'Peak Condensate Dipole', sub: '−13.6 to +14 mV + 18 mV cGAS/NLRP3 flip', cls: 'k-violet' },
+        { val: `${nPdbs} PDBs`, lbl: '3D Molecular Complexes', sub: 'WebGL 3Dmol.js multi-ligand & cryo-EM loci', cls: 'k-rose' },
+        { val: `${nFigs} Plates`, lbl: '300–350 DPI Audited Figures', sub: `+ ${nVids} HD Movies · ${nApps} Apps · ${nFiles.toLocaleString()} SHA-256 files`, cls: '' },
       ];
       document.getElementById('home-kpis').innerHTML = kpis.map(k => `
         <div class="kpi-card ${k.cls}">
@@ -266,16 +290,18 @@
         `;
       }).join('');
 
+      const maxOrd = D.studies.reduce((m, s) => Math.max(m, s.order || 0), D.studies.length);
+      const nextOrd = maxOrd + 1;
       const dropInCard = `
         <article class="study-card" style="border-style:dashed;border-left:4px dashed #38bdf8;background:rgba(15,23,42,0.55);">
           <div>
             <div class="badge-row" style="margin-bottom:0.55rem;">
               <span class="badge badge-sky">Plug-and-Play Multi-Computer Slot</span>
-              <span class="badge badge-amber">Ready for Study 7+</span>
+              <span class="badge badge-amber">Ready for Study ${nextOrd}+</span>
             </div>
             <h3 style="margin:0 0 0.4rem;font-size:1.12rem;color:#f8fafc;">Add Simulations From Your Other Computer</h3>
             <p style="margin:0 0 0.7rem;font-size:0.88rem;color:#cbd5e1;">
-              Copy <code>studies/_template/</code> to <code>studies/study07_your_topic/</code>, drop in your PNG figures, CSV tables, optional 3D PDBs, and Markdown reports, then run <code>python3 scripts/build_hub.py</code>. This hub, the 3D Studio, the Figures Gallery, and <code>MANIFEST_SHA256.json</code> update automatically.
+              Copy <code>studies/_template/</code> to <code>studies/study${nextOrd}_your_topic/</code>, drop in your PNG figures, CSV tables, optional 3D PDBs, and Markdown reports, then run <code>python3 scripts/build_hub.py</code>. This hub, the 3D Studio, the Figures Gallery, and <code>MANIFEST_SHA256.json</code> update automatically.
             </p>
           </div>
           <div class="btn-row" style="margin-top:0.5rem;">
