@@ -10,6 +10,7 @@
       if (!navEl) return;
       const items = [
         { id: 'home',     label: 'Atlas Hub',         href: p + 'index.html' },
+        { id: 'sims',     label: 'Simulators & Cinema', href: p + 'simulations.html' },
         { id: 'scn8a',    label: 'SCN8A Atlas',       href: p + 'scn8a-atlas.html' },
         { id: 'cockpit',  label: 'Interactive Cockpit', href: p + 'cockpit.html' },
         { id: 'viewer3d', label: '3D Molecular Studio', href: p + 'viewer3d.html' },
@@ -174,6 +175,7 @@
           </p>
           <p style="margin:0;">
             <a href="${p}index.html">Atlas Hub</a> ·
+            <a href="${p}simulations.html">Simulators &amp; Cinema</a> ·
             <a href="${p}cockpit.html">Phase-Steering Cockpit</a> ·
             <a href="${p}viewer3d.html">3D Molecular Studio</a> ·
             <a href="${p}gallery.html">300-DPI Gallery</a> ·

@@ -65,5 +65,11 @@
     "Fig4_P13B_7PY2_TDP43_ALS_Fibril_Stability_and_Thr315_Latch.png": "Explicit-water 7PY2 ALS TDP-43 double-spiral filament stability (B–A–D–C topology), M337V core strain, and 2.81 Å A315T Thr315 inter-layer polar zipper.",
     "Fig5_P13C_Orthogonal_cMod_Charge_Selectivity_and_Host_Remodeling.png": "Orthogonal c-Mod charge selectivity across anionic Tau+RNA vs. cationic TDP-43 and opposite host-remodeling directions (Methylene Blue softening vs. Atorvastatin compaction).",
     "Fig6_Sim_P13_Unified_Liquid_to_Amyloid_Synthesis_and_Campaign_Audit.png": "Unified 36-job liquid-to-amyloid multiscale synthesis and exact Debye/PBC audit scorecard."
+  },
+  "app_captions": {
+    "tau_tdp43_aging_rheology_cockpit.html": "Interactive Tau & TDP-43 Liquid-to-Amyloid Viscoelastic Aging, Click-to-Bleach Confocal Laser-FRAP Stage, Real CALVADOS-2 c(z) Slab Profiles, and Cryo-EM 5O3L/7PY2 Fibril Mechanics Cockpit."
+  },
+  "video_captions": {
+    "01_Tau_TDP43_Aging_and_5O3L_7PY2_Amyloid_AllAtom_1080p.mp4": "1080p Split-Screen Multiscale MD Cinema: ALS TDP-43 Condensation vs. CK1 pS409/pS410 Liquid Brake + Explicit-Water 5O3L AD Tau PHF I308P β-Breaker Unzipping (p = 0.00122) & 7PY2 A315T Polar Zipper."
   }
 }

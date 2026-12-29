@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2026-12-29T13:56:18+00:00",
-  "file_count": 638,
-  "total_bytes": 316342336,
+  "generated_at": "2026-12-29T14:36:00+00:00",
+  "file_count": 656,
+  "total_bytes": 353583810,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -335,6 +335,11 @@
       "sha256": "e2bdde5e18331a7d8c3ed8a68adf1db808e5d808b10f9fa7ffd937019fb5f86f"
     },
     {
+      "path": "studies/study08_nlrp3_inflammasome/apps/innate_immune_nlrp3_cgas_cockpit.html",
+      "bytes": 222388,
+      "sha256": "36ebbd685f3e8326a71af2cc87572afbac4db9cbab1a87ecdbbdce9ae18c3698"
+    },
+    {
       "path": "studies/study08_nlrp3_inflammasome/data/LIVE_SIM_P10_V2_CG_SUMMARY.csv",
       "bytes": 8947,
       "sha256": "80f88f13ba5d2446b29e6132c18109e8966e48c7305beb3ef20992097d70aa63"
@@ -471,8 +476,18 @@
     },
     {
       "path": "studies/study08_nlrp3_inflammasome/study.json",
-      "bytes": 7437,
-      "sha256": "d374110a043261a3f73344240b3a9c00c480d2c96af11ea761328bd076236e03"
+      "bytes": 8478,
+      "sha256": "3da5171bd22d1b30525ade38ad1f4b9019ba04ce243d82b1f00fa096d044f79c"
+    },
+    {
+      "path": "studies/study08_nlrp3_inflammasome/videos/01_NLRP3_KEfflux_Ignition_and_7ALV_AllAtom_1080p.mp4",
+      "bytes": 6218475,
+      "sha256": "99d5009524f414b006d76339e0f5726ff074678a03c1b7fdccc849449dededba"
+    },
+    {
+      "path": "studies/study09_cgas_sting_savi/apps/cgas_sting_savi_switch_cockpit.html",
+      "bytes": 222388,
+      "sha256": "01cb8f83721c1f50ea5ceb2bffb41d2468238045ac0c7ab4c824219e736c6b43"
     },
     {
       "path": "studies/study09_cgas_sting_savi/data/LIVE_SIM_P12_CGAS_STING_SUMMARY.csv",
@@ -596,8 +611,18 @@
     },
     {
       "path": "studies/study09_cgas_sting_savi/study.json",
-      "bytes": 6761,
-      "sha256": "0edb055716c0b569c20a6165568934f7259147eeb752f13ecff279eafcdaca56"
+      "bytes": 7732,
+      "sha256": "65a9fd14e9c7cba628036264857de0933b43b69fe158a5bc5660b54d02e27f5c"
+    },
+    {
+      "path": "studies/study09_cgas_sting_savi/videos/01_cGAS_dsDNA_Ruler_18mV_Inversion_and_4KSY_SAVI_1080p.mp4",
+      "bytes": 3538304,
+      "sha256": "895055ee202a84b5a1f21b42768d0051cfc4a8e780ec4e72c0f1fef16b4ee554"
+    },
+    {
+      "path": "studies/study10_tau_tdp43_aging/apps/tau_tdp43_aging_rheology_cockpit.html",
+      "bytes": 154710,
+      "sha256": "2675dccdd8d0530116e1998d47e70c0b6e39d53816e34f921acf23fc4203e95b"
     },
     {
       "path": "studies/study10_tau_tdp43_aging/data/LIVE_SIM_P13_TAU_TDP43_SUMMARY.csv",
@@ -736,8 +761,18 @@
     },
     {
       "path": "studies/study10_tau_tdp43_aging/study.json",
-      "bytes": 7508,
-      "sha256": "a7bc76319f83143370bff8c3eb6f9639d62572c678503ac523227641ca68d77e"
+      "bytes": 8070,
+      "sha256": "ec1a627ae25744a02a1fe6c0418e7b5e4b5804cb3b67071739a5ffc1b1a53621"
+    },
+    {
+      "path": "studies/study10_tau_tdp43_aging/videos/01_Tau_TDP43_Aging_and_5O3L_7PY2_Amyloid_AllAtom_1080p.mp4",
+      "bytes": 3472428,
+      "sha256": "7ce44a7a99cf07e845797c7278a4abf39ce8b3f1581e122e1a7c8b30dc6ef7be"
+    },
+    {
+      "path": "studies/study11_npm1c_aml_cbody/apps/npm1c_cbody_drugsponge_cockpit.html",
+      "bytes": 204181,
+      "sha256": "e9944de990f61a91b5471f340fc778c6c81716fe19878a12ac8de843ea49471b"
     },
     {
       "path": "studies/study11_npm1c_aml_cbody/data/LIVE_SIM_P14_NPM1C_SUMMARY.csv",
@@ -896,8 +931,18 @@
     },
     {
       "path": "studies/study11_npm1c_aml_cbody/study.json",
-      "bytes": 6960,
-      "sha256": "06de5ffa39bd33c4c70a41e87dd23d47b1eeb6485a0b9b50dc9c728e6563bb65"
+      "bytes": 7528,
+      "sha256": "24b2f62cf265c7d6a5a5069969426010450cc8b4d0fb8dee1558f807f850ecfd"
+    },
+    {
+      "path": "studies/study11_npm1c_aml_cbody/videos/01_NPM1c_CBody_Sponge_IMAT_MOD1_Escape_and_2VXD_MD_1080p.mp4",
+      "bytes": 6519771,
+      "sha256": "cb4577bc9fe3acbc3cbc6b6235e5c263041013bd684a41aaab6f268e36e317d2"
+    },
+    {
+      "path": "studies/study12_prkar1a_flc_ar_polyq/apps/dual_pole_camp_ar_polyq_cockpit.html",
+      "bytes": 204166,
+      "sha256": "a14f37c5039bfea7592abc4a6732163964efad22040b7c59517321129096ddbd"
     },
     {
       "path": "studies/study12_prkar1a_flc_ar_polyq/data/LIVE_SIM_P15_PRKAR1A_AR_SUMMARY.csv",
@@ -1066,8 +1111,18 @@
     },
     {
       "path": "studies/study12_prkar1a_flc_ar_polyq/study.json",
-      "bytes": 7566,
-      "sha256": "838838dde92cbe92ca2a795f0c22a34ff0854e948a2cd1319296a1a9e2729bcc"
+      "bytes": 8780,
+      "sha256": "3f10ba5f61326d02e549617149ffc5f18e872b035e8a6f9fdffa2be6ff236f4f"
+    },
+    {
+      "path": "studies/study12_prkar1a_flc_ar_polyq/videos/01_PRKAR1A_FLC_4WB7_Oncofusion_and_AR_PolyQ_Ladder_1080p.mp4",
+      "bytes": 4150577,
+      "sha256": "d184c879fa575c83cdbe25a834daadb1898266c65650c76a26612a7fc27e9f8f"
+    },
+    {
+      "path": "studies/study13_bioelectric_batteries/apps/bioelectric_condensate_battery_oscillator.html",
+      "bytes": 39905,
+      "sha256": "b8bc7fe2695a7670df10a5082e21ebb9159a1e79d8f53473c7f6ec3c5a4ff928"
     },
     {
       "path": "studies/study13_bioelectric_batteries/data/LIVE_SIM_P16_BIOELECTRIC_SUMMARY.csv",
@@ -1161,8 +1216,18 @@
     },
     {
       "path": "studies/study13_bioelectric_batteries/study.json",
-      "bytes": 7158,
-      "sha256": "c0fb210715b6e4e882ca9a490757a1ed3f8fee14864e669b808142b358f4657c"
+      "bytes": 8087,
+      "sha256": "568d41f4e0d367cc701413483cab1710f3826d63f7d9d20a57ce5a7e3f88df78"
+    },
+    {
+      "path": "studies/study13_bioelectric_batteries/videos/01_176kAtom_Bioelectric_Condensate_Battery_Polarization_1080p.mp4",
+      "bytes": 3375661,
+      "sha256": "f8cb58bdd8ee52a119b837b9eadf68267a64c8f7dbfc83fd0e91a1ab10d45519"
+    },
+    {
+      "path": "studies/study14_larp1_mato_omm/apps/larp1_omm_mato_contact_cockpit.html",
+      "bytes": 158020,
+      "sha256": "051c9c1506694440d0da1316abf5edf8ffaba63b844eb333ec9d696a32c02269"
     },
     {
       "path": "studies/study14_larp1_mato_omm/data/LIVE_SIM_P17_LARP1_MATOS_SUMMARY.csv",
@@ -1291,8 +1356,18 @@
     },
     {
       "path": "studies/study14_larp1_mato_omm/study.json",
-      "bytes": 7089,
-      "sha256": "e06d1f6dded44a04c9d6823ff748d6ea06edc06527e85ef5a605d7adbcaa03cf"
+      "bytes": 7618,
+      "sha256": "85e196f5a7d2302ebf462e31b188be0f342a81823835116b620bb4b0cb2d058d"
+    },
+    {
+      "path": "studies/study14_larp1_mato_omm/videos/01_LARP1_OMM_MATO_Switch_and_5V4R_4BEJ_DRP1_MD_1080p.mp4",
+      "bytes": 2341838,
+      "sha256": "e2412f8fe2cdd53cac19b96b8953e1b47aa720c9dc40a4b978af1f2c502bbab8"
+    },
+    {
+      "path": "studies/study15_channelome_phospho/apps/channelome_pka_phospho_cockpit.html",
+      "bytes": 146065,
+      "sha256": "ca47d0142f1bfdcbc0399be09d109d2ce76e51012ae94f4b5c9901e1020531b5"
     },
     {
       "path": "studies/study15_channelome_phospho/data/LIVE_SIM_P19_CHANNELOME_SUMMARY.csv",
@@ -1431,13 +1506,18 @@
     },
     {
       "path": "studies/study15_channelome_phospho/study.json",
-      "bytes": 7356,
-      "sha256": "b45192e4593f35e041c83d0e2d37a5dda4fdfd84f54b2d2bc339635904f1ade8"
+      "bytes": 8237,
+      "sha256": "4e448f9a2a5490d046233e11adebb856ad9f327134bf01056feafd4b2faab5cb"
+    },
+    {
+      "path": "studies/study15_channelome_phospho/videos/01_Channelome_PKA_Binary_Switch_CFTR_vs_SCN8A_AKAP5_1080p.mp4",
+      "bytes": 1388295,
+      "sha256": "2da569dcaa20081862bc289f19fc7912ac083c074dafa2552d3cace81bbd8d39"
     },
     {
       "path": "studies/study16_anesthetics_synaptic_gnomad/apps/synaptic_allatom_3d_studio.html",
-      "bytes": 758335,
-      "sha256": "b18fb09e8b07fc613aef5e4b12ea7536323864aa990d31b5912b216695e29c9a"
+      "bytes": 758760,
+      "sha256": "f58616bfa6caa6b449645d7848ecbed00506a66ea27fcb42648d86750858ea7f"
     },
     {
       "path": "studies/study16_anesthetics_synaptic_gnomad/apps/synaptic_anesthesia_ei_cockpit.html",
@@ -1740,6 +1820,11 @@
       "sha256": "fbf34d679e88d69142b7984efcb65ae1470b271380eb7ff8f32f01781832cf9a"
     },
     {
+      "path": "studies/study18_simp2_signaling_atlas/apps/hell_80nm_spine_camp_firewall_cockpit.html",
+      "bytes": 64145,
+      "sha256": "5d792d48737d50497e64f95eba757b1e4e334bc7e434217b812b3f415f6a9dd0"
+    },
+    {
       "path": "studies/study18_simp2_signaling_atlas/data/Raw_67Jobs_LIVE_RESULTS_SUMMARY.csv",
       "bytes": 33604,
       "sha256": "12b12692d662d68803336e9bdd1664604d6a42af8c4a1d30bd94d6bc561b97cc"
@@ -1816,8 +1901,13 @@
     },
     {
       "path": "studies/study18_simp2_signaling_atlas/study.json",
-      "bytes": 7192,
-      "sha256": "821317a792fa8c5fedd46b0110eaa9dbfccdeaf6a69953bdc8bcbfe33d1cdde1"
+      "bytes": 8387,
+      "sha256": "69968d2177b7a3f89ca584d5e1e6abbda025f5a6aaa9daf5b449d3a4eea5a983"
+    },
+    {
+      "path": "studies/study18_simp2_signaling_atlas/videos/01_SimP2_80nm_cAMP_Firewall_and_120atm_Anesthetic_Reversal_1080p.mp4",
+      "bytes": 4811842,
+      "sha256": "4b790e6a95bee846977aaf92134d6ad93ac99a6ab28a00b9525ac6de9fc63fd9"
     },
     {
       "path": "studies/wave01_synaptic_neuropsych/data/bootstrap_and_exact_tests_summary.json",

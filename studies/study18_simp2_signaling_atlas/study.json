@@ -64,5 +64,19 @@
     "Fig3_SimP2_S4_Volatile_Anesthetics_and_120atm_Reversal.png": "Volatile anesthetic fluidization (Sevoflurane vs. non-immobilizer F6), 120-atm hydrostatic pressure reversal (−25.8% expulsion), and gnomAD SYN1 T567A vs. H433Y divergence.",
     "Fig4_SimP2_S5_Atlas_v4_Valency_Bremer_Nucleolus_and_SpinodalAudit.png": "Oligomeric valency ceiling at v = 8 (cis-crowding), Bremer hnRNPA1 Tyr > Phe hierarchy, 3-component nucleolus, and exact 3D Cahn–Hilliard / Flory–Huggins spinodal proof.",
     "Fig5_SimP2_S6_Clinical_Condensate_Pharmacogenomics.png": "Ancestry/SBMA AR-NTD PolyQ −3.15× sieving switch (19Q/22Q vs. 24Q/46Q) and 3.82× escape of IMAT_MOD1_MORPH from 208 mg/mL CLK2/SRPK2 acidic speckles."
+  },
+  "app_captions": {
+    "hell_80nm_spine_camp_firewall_cockpit.html": "Interactive 80 nm Dendritic-Spine Brownian-Donnan cAMP Facilitated-Sink Firewall (η_cond = 1.94 > 1, 1,667× Specificity), 120-atm Sevoflurane Reversal, STIM1 Valency Ceiling & Flory–Huggins Spinodal Cockpit."
+  },
+  "video_captions": {
+    "01_SimP2_80nm_cAMP_Firewall_and_120atm_Anesthetic_Reversal_1080p.mp4": "1080p Split-Screen Multiscale MD Cinema: 80 nm Dendritic-Spine Facilitated-Sink cAMP Firewall & 120-atm Sevoflurane Pressure Reversal + Explicit-Water 3G4G PDE4D & 2HYY ABL1 Exit-Vector MD."
+  },
+  "related_study": {
+    "title": "Connected Flagship PDE4 Signalosome & Study 16 Synaptic Anesthesia Studios",
+    "note": "Explore the full postsynaptic PDE4D/AKAP5/PKA studio and Study 16's excitatory/inhibitory synaptic condensate bifurcation cockpit.",
+    "href": "../study16_anesthetics_synaptic_gnomad/apps/synaptic_anesthesia_ei_cockpit.html",
+    "button_label": "Open Study 16 Synaptic Anesthesia Cockpit →",
+    "secondary_href": "https://yorekms.github.io/condensate-pharmacology/pde4-spine-signalosome.html",
+    "secondary_label": "Open Flagship PDE4 Signalosome Studio ↗"
   }
 }

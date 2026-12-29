@@ -65,5 +65,11 @@
     "Fig4_P17B_5V4R_LARP1_DM15_CapPocket_Dynamics.png": "Uniform n = 3 explicit-water 5V4R LARP1 DM15 MD showing −0.67 Å cap-entry gate collapse and 10.6× variance lock in Y883A/R847E.",
     "Fig5_P17B_4BEJ_DRP1_PBC_Correction_and_Stalk_Allostery.png": "Exact 5-segment PBC reconstruction of 220k-atom 4BEJ DRP1 Stalk+BSE exposing the orthogonal G362D (Interface-2) vs. A395D (Interface-3) double-dissociation.",
     "Fig6_Sim_P17_Integrated_Mechanism_and_QC_Audit.png": "Integrated MATO × OMM contact-site mechanistic synthesis and 32-job trajectory quality-control scorecard."
+  },
+  "app_captions": {
+    "larp1_omm_mato_contact_cockpit.html": "Interactive LARP1 5'TOP mRNA MATO Switch × 2D Outer-Mitochondrial-Membrane Corona Wetting (AMPK MFF-2pS vs. AKAP1) & PBC-Repaired 4BEJ DRP1 Stalk Double-Dissociation Cockpit."
+  },
+  "video_captions": {
+    "01_LARP1_OMM_MATO_Switch_and_5V4R_4BEJ_DRP1_MD_1080p.mp4": "1080p Split-Screen Multiscale MD Cinema: 5'TOP mRNA MATO Switch & mTORC1 6pS Dissolution + Explicit-Water 5V4R DM15 Cap-Gate & 220k-Atom 4BEJ DRP1 G362D vs. A395D Double-Dissociation."
   }
 }

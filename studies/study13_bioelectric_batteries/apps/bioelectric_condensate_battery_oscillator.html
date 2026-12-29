@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>176,000-Atom Bioelectric Condensate Battery &amp; S4-VSD Ion-Channel Gating Oscillator</title>
+<style>
+  :root{--bg:#060b16;--panel:#0e172a;--card:#142038;--border:#233554;--text:#e2e8f0;--muted:#94a3b8;--sky:#38bdf8;--emerald:#10b981;--amber:#f59e0b;--rose:#fb7185;--violet:#a78bfa;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;}
+  header{padding:12px 20px;background:#0a1120;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
+  header h1{font-size:15.4px;font-weight:800;color:#f8fafc;}
+  header .sub{font-size:11.4px;color:var(--muted);margin-top:2px;}
+  .nav-pills{display:flex;gap:8px;flex-wrap:wrap;}
+  .nav-pills a{text-decoration:none;font-size:11.4px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:#132038;color:#cbd5e1;}
+  .nav-pills a:hover{border-color:var(--sky);color:#fff;}
+  .layout{flex:1;display:grid;grid-template-columns:345px 1fr;gap:12px;padding:12px;max-width:1820px;width:100%;margin:0 auto;}
+  aside{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:13px;display:flex;flex-direction:column;gap:11px;}
+  .sec-title{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;color:var(--sky);margin-bottom:4px;}
+  .preset-list{display:flex;flex-direction:column;gap:5px;}
+  .preset-btn{padding:7px 9px;font-size:11.2px;font-weight:700;text-align:left;border-radius:7px;border:1px solid var(--border);background:var(--card);color:#e2e8f0;cursor:pointer;}
+  .preset-btn.active{border-color:var(--amber);background:rgba(245,158,11,.14);color:#fef3c7;box-shadow:inset 3px 0 0 var(--amber);}
+  .slider-row{display:flex;flex-direction:column;gap:3px;margin-bottom:7px;}
+  .slider-lbl{display:flex;justify-content:space-between;font-size:11.1px;color:#cbd5e1;font-weight:600;}
+  .slider-lbl span.val{color:var(--amber);font-weight:800;font-family:var(--mono);}
+  input[type=range]{width:100%;accent-color:var(--sky);cursor:pointer;}
+  select{width:100%;padding:6px 8px;border-radius:6px;border:1px solid var(--border);background:var(--card);color:#f8fafc;font-size:11.4px;font-weight:600;}
+  .workspace{display:flex;flex-direction:column;gap:12px;min-width:0;}
+  .kpi-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;}
+  .kpi{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:9px 11px;}
+  .kpi .k-lbl{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-weight:700;}
+  .kpi .k-val{font-size:17.2px;font-weight:800;margin-top:3px;font-family:var(--mono);}
+  .kpi .k-sub{font-size:10.1px;color:#94a3b8;margin-top:2px;}
+  .top-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:12px;}
+  .bot-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:12px;}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0;}
+  .card-hdr{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}
+  .card-hdr h2{font-size:13px;font-weight:800;color:#f8fafc;}
+  canvas{width:100%;border-radius:8px;background:#050a14;border:1px solid #1e293b;display:block;}
+  .inspector{background:#091122;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:11.3px;line-height:1.45;color:#cbd5e1;}
+  table.bat{width:100%;border-collapse:collapse;font-size:10.8px;}
+  table.bat th{text-align:left;padding:5px 6px;border-bottom:1px solid var(--border);color:var(--sky);font-weight:800;}
+  table.bat td{padding:5px 6px;border-bottom:1px solid #1a263d;color:#cbd5e1;}
+  @media(max-width:1180px){.layout,.top-grid,.bot-grid{grid-template-columns:1fr;}.kpi-strip{grid-template-columns:repeat(3,1fr);}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>176,000-Atom Bioelectric Condensate Battery &amp; S4-VSD Voltage-Gated Channel Oscillator</h1>
+    <div class="sub">Study 13 (Sim_P16) • Explicit-Water POPC Bilayer PME Electrostatics (20 ns × 12 Runs) Coupled to Nav1.6 (SCN8A), CaV1.2 &amp; KCNH1 Boltzmann Gating</div>
+  </div>
+  <div class="nav-pills">
+    <a href="../index.html">&larr; Study 13</a>
+    <a href="../../study15_channelome_phospho/apps/channelome_pka_phospho_cockpit.html">Study 15 PKA Channelome &rarr;</a>
+    <a href="../../../scn8a-atlas.html">SCN8A Nav1.6 Atlas</a>
+    <a href="https://yorekms.github.io/trpm8-osmo-cold/" target="_blank" rel="noopener">TRPM8 Oscillator ↗</a>
+  </div>
+</header>
+
+<div class="layout">
+  <aside>
+    <div>
+      <div class="sec-title">1. All-Atom &amp; Kinase Battery Presets</div>
+      <div class="preset-list" id="presetList"></div>
+    </div>
+    <div>
+      <div class="sec-title">2. Battery &amp; S4 Voltage-Sensor Controls</div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>Wetted Condensate Battery State</span></div>
+        <select id="sel_bat">
+          <option value="pos40_150">All-Atom Cationic +40e (150 mM: +30.64 mV)</option>
+          <option value="pos40_60">All-Atom Cationic +40e (60 mM: +43.20 mV)</option>
+          <option value="neg40_150">All-Atom Anionic −40e (150 mM: −28.43 mV)</option>
+          <option value="neg40_60">All-Atom Anionic −40e (60 mM: −42.62 mV)</option>
+          <option value="pka_cav">CG AKAP5–CaV1.2 6pS PKA Switch (−10.91 mV)</option>
+          <option value="camkii_stg">CG Stargazin 9pS CaMKII Flip (−10.07 mV)</option>
+          <option value="neut_150">All-Atom Neutral Q=0 Control (−0.05 mV)</option>
+          <option value="bare_150">Bare POPC Bilayer Reference (+0.14 mV)</option>
+        </select>
+      </div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>Embedded Voltage-Gated Ion Channel</span></div>
+        <select id="sel_chan">
+          <option value="nav16">Nav1.6 (SCN8A · z = 4.86e, V½ = −30 mV)</option>
+          <option value="cav12">CaV1.2 (CACNA1C · z = 4.31e, V½ = −12 mV)</option>
+          <option value="kcnh1">KCNH1 (Kv10.1 Eag1 · z = 2.23e, V½ = +5 mV)</option>
+        </select>
+      </div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>S4-VSD Double-Layer Coupling (&alpha;)</span><span class="val" id="val_alpha">0.50</span></div>
+        <input type="range" id="sl_alpha" min="0.0" max="1.0" step="0.05" value="0.50">
+      </div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>Probe Membrane Voltage (V<sub>m</sub>)</span><span class="val" id="val_vm">−40 mV</span></div>
+        <input type="range" id="sl_vm" min="-75" max="20" step="1" value="-40">
+      </div>
+    </div>
+    <div class="inspector" id="bannerNote"></div>
+  </aside>
+
+  <div class="workspace">
+    <div class="kpi-strip">
+      <div class="kpi"><div class="k-lbl">Donnan Battery &Delta;V</div><div class="k-val" id="k_dv" style="color:var(--emerald)">+30.64 mV</div><div class="k-sub" id="ks_dv">87.9% Cl⁻ neutralized</div></div>
+      <div class="kpi"><div class="k-lbl">Intra-Droplet K⁺ : Cl⁻</div><div class="k-val" id="k_ratio" style="color:var(--sky)">0.06 : 0.58 M</div><div class="k-sub" id="ks_ratio">13.8× Cl⁻ enrichment</div></div>
+      <div class="kpi"><div class="k-lbl">Boltzmann &Delta;V<sub>1/2</sub></div><div class="k-val" id="k_dvh" style="color:var(--amber)">−15.32 mV</div><div class="k-sub" id="ks_dvh">V½ = −45.3 mV</div></div>
+      <div class="kpi"><div class="k-lbl">P<sub>open</sub>(V<sub>m</sub>) Fold Shift</div><div class="k-val" id="k_fold" style="color:var(--rose)">5.19×</div><div class="k-sub" id="ks_fold">0.140 &rarr; 0.725</div></div>
+      <div class="kpi"><div class="k-lbl">&Delta;&Delta;G<sub>gating</sub></div><div class="k-val" id="k_ddg" style="color:var(--violet)">−7.18 kJ/mol</div><div class="k-sub">Zero ATP consumed!</div></div>
+      <div class="kpi"><div class="k-lbl">Excitability Regime</div><div class="k-val" id="k_reg" style="color:var(--rose)">HYPER-PRIMED</div><div class="k-sub" id="ks_reg">Depolarizing S4 bias</div></div>
+    </div>
+
+    <div class="top-grid">
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Live Membrane-Wetted Condensate Double-Layer &amp; Embedded S4 Voltage-Sensor Arena</h2>
+          <span style="font-size:11px;color:var(--muted);" id="arenaSub">POPC Bilayer + Counterion Cloud</span>
+        </div>
+        <canvas id="cvBattery" width="660" height="330"></canvas>
+      </div>
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Real 176k-Atom Explicit-Water PME Profiles: K⁺ (Amber), Cl⁻ (Sky), Peptide &amp; POPC Headgroups</h2>
+          <span style="font-size:11px;color:var(--muted);">Verbatim pme_electrostatics_profiles.npz</span>
+        </div>
+        <canvas id="cvPME" width="640" height="330"></canvas>
+      </div>
+    </div>
+
+    <div class="bot-grid">
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Boltzmann Conductance G/G<sub>max</sub>(V) Shift (Left) &amp; Coupled Action-Potential Bursting Trace (Right)</h2>
+          <span style="font-size:11px;color:var(--muted);">Solid = Wetted Condensate Battery • Dashed = Bare POPC Bilayer</span>
+        </div>
+        <canvas id="cvGating" width="760" height="235"></canvas>
+      </div>
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Explicit-Water All-Atom Battery Table (Table 2)</h2>
+          <span style="font-size:10.8px;color:var(--muted);">20 ns Replicated POPC + KCl MD</span>
+        </div>
+        <div style="overflow-y:auto;max-height:235px;">
+          <table class="bat">
+            <thead><tr><th>Condition</th><th>[K⁺] / [Cl⁻]<sub>in</sub></th><th>&Delta;V<sub>Donnan</sub></th><th>Nav1.6 (&alpha;=0.5)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Bare POPC (150 mM)</strong></td><td>0.137 / 0.143 M</td><td>+0.15 mV</td><td>1.01× (Ref)</td></tr>
+              <tr><td><strong>Neutral Q=0 (150 mM)</strong></td><td>0.149 / 0.170 M</td><td>−0.05 mV</td><td>1.00× (Null!)</td></tr>
+              <tr><td><strong>Anionic −40e (150 mM)</strong></td><td>0.621 / 0.083 M</td><td style="color:#7dd3fc;font-weight:700;">−28.43 mV</td><td>0.087× (Silenced)</td></tr>
+              <tr><td><strong>Anionic −40e (60 mM)</strong></td><td>0.553 / 0.023 M</td><td style="color:#7dd3fc;font-weight:700;">−42.62 mV</td><td>0.024× (41× brake)</td></tr>
+              <tr><td><strong>Cationic +40e (150 mM)</strong></td><td>0.060 / 0.581 M</td><td style="color:#6ee7b7;font-weight:700;">+30.64 mV</td><td><strong>5.19× Gain!</strong></td></tr>
+              <tr><td><strong>Cationic +40e (60 mM)</strong></td><td>0.016 / 0.544 M</td><td style="color:#6ee7b7;font-weight:700;">+43.20 mV</td><td><strong>6.39× Gain!</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const PME = {"bare_150":{"lz":11.73,"K":[0.0879,0.0961,0.1002,0.1288,0.1206,0.0777,0.1124,0.139,0.1022,0.1206,0.1206,0.0981,0.1267,0.1268,0.1554,0.0879,0.1125,0.1329,0.1063,0.1226,0.1288,0.1206,0.1145,0.1186,0.0981,0.0879,0.1043,0.0675,0.047,0.0777,0.0573,0.047,0.0164,0.0266,0.0102,0.0123,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.002,0.0123,0.0102,0.0266,0.0266,0.0307,0.0184,0.0327,0.0327,0.0429,0.0532,0.0654,0.0777,0.0695,0.0858,0.1022,0.1185,0.1043,0.1104,0.1002,0.0981,0.0838,0.1043,0.0818,0.0654,0.0941,0.0981,0.0961,0.0675,0.1001,0.0736,0.0756,0.0593,0.0859,0.0756,0.0715,0.0532,0.1185,0.0981],"Cl":[-0.1145,-0.0797,-0.0941,-0.1022,-0.0961,-0.1166,-0.1104,-0.0879,-0.0961,-0.141,-0.0941,-0.1247,-0.1063,-0.1288,-0.1083,-0.094,-0.1533,-0.1124,-0.0941,-0.1227,-0.1349,-0.1227,-0.1084,-0.1186,-0.1656,-0.1063,-0.1165,-0.1043,-0.0981,-0.0532,-0.0409,-0.0184,-0.0061,-0.002,-0.0061,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0061,-0.0123,-0.0163,-0.0634,-0.0389,-0.0695,-0.0982,-0.1288,-0.0981,-0.1226,-0.0695,-0.1022,-0.0982,-0.0798,-0.094,-0.0859,-0.0858,-0.0919,-0.0695,-0.0613,-0.094,-0.0777,-0.1145,-0.1166,-0.0695,-0.09,-0.1063,-0.1124,-0.0777,-0.0899,-0.1001,-0.1165,-0.0961],"Pep":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Lip":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.002,0.0087,0.0424,0.1317,0.3759,0.5618,0.8293,0.6099,0.0798,-0.599,-0.8298,-0.7246,-0.393,-0.2756,-0.2935,-0.0866,0.1691,0.1876,0.1206,0.0086,-0.0514,0.0153,-0.0318,0.0266,0.0546,0.0336,0.0255,0.0052,0.0592,0.0463,0.0067,0.0117,-0.0133,-0.0422,0.0744,0.1272,0.1197,0.1286,-0.0695,-0.0648,-0.5221,-0.4099,-0.8324,-0.5429,-0.5294,0.125,0.4705,0.7059,0.5747,0.3518,0.1479,0.0465,0.0181,0.0065,0.0024,-0.0004,0.0008,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"neut_150":{"lz":11.24,"K":[0.1284,0.1076,0.1097,0.1034,0.1138,0.0931,0.0724,0.0993,0.0848,0.1138,0.0869,0.0766,0.0952,0.1097,0.0724,0.0787,0.1015,0.0745,0.0766,0.0683,0.0848,0.0807,0.0724,0.091,0.0662,0.0703,0.0683,0.0683,0.0455,0.0393,0.0476,0.031,0.0414,0.0662,0.029,0.0373,0.0207,0.0104,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0021,0.0083,0.0269,0.0249,0.0497,0.0662,0.0559,0.0662,0.0456,0.0745,0.0538,0.0579,0.0435,0.0621,0.0724,0.0683,0.0621,0.0579,0.0704,0.0683,0.0786,0.0766,0.06,0.0786,0.089,0.089,0.089,0.0931,0.1304,0.0952,0.1325,0.1593,0.1386,0.1573,0.1428,0.1428,0.1325,0.1304,0.1118],"Cl":[-0.0931,-0.1262,-0.0931,-0.1117,-0.1118,-0.1097,-0.12,-0.1097,-0.0952,-0.1014,-0.1117,-0.0973,-0.0972,-0.091,-0.1221,-0.0931,-0.0745,-0.1242,-0.0807,-0.1159,-0.0931,-0.1035,-0.1035,-0.0972,-0.0766,-0.0786,-0.0538,-0.0393,-0.0248,-0.0103,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0021,-0.0062,-0.0103,-0.0165,-0.0145,-0.0497,-0.0807,-0.0683,-0.1242,-0.12,-0.1262,-0.0931,-0.1262,-0.0993,-0.0973,-0.0993,-0.1138,-0.0931,-0.0993,-0.0766,-0.1221,-0.0973,-0.1242,-0.1263,-0.1014,-0.1387,-0.1076,-0.1283,-0.1325,-0.1179,-0.1077,-0.0952,-0.1097,-0.1097,-0.1056],"Pep":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0013,0.006,-0.0,0.0323,0.0369,-0.0209,0.0533,-0.0321,0.035,-0.0126,0.0423,0.0964,-0.0643,0.0631,0.0221,0.0595,0.0934,0.0131,0.03,-0.0623,-0.0617,-0.097,-0.0714,-0.0838,-0.078,-0.0184,0.0189,0.0016,-0.0002,0.0,0.0,0.0,0.0],"Lip":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0008,0.0024,0.0168,0.054,0.0955,0.1882,0.2916,0.4158,0.5865,0.5103,0.1936,-0.1174,-0.5818,-0.689,-0.7276,-0.3561,-0.3748,0.0281,-0.0101,0.0822,0.1921,0.0706,0.0127,0.0299,-0.0073,-0.0321,0.0057,0.0396,0.0349,0.0283,0.0398,0.0564,0.0798,0.0203,-0.0521,-0.0929,-0.0247,0.0827,0.2332,0.0318,0.3063,-0.088,-0.2065,-0.1656,-0.5881,-0.6716,-0.8634,-0.8846,-0.3557,0.6164,0.8538,0.7112,0.5474,0.2631,0.1121,0.0387,0.0119,0.0044,0.0004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"neg40_150":{"lz":11.33,"K":[0.1515,0.112,0.1578,0.1391,0.1246,0.139,0.1308,0.1454,0.1765,0.1474,0.1744,0.1889,0.1868,0.1557,0.1516,0.1723,0.1869,0.1806,0.1951,0.1598,0.1329,0.1329,0.166,0.1162,0.164,0.0975,0.1059,0.0934,0.1163,0.0976,0.0914,0.0851,0.0768,0.0789,0.0416,0.0332,0.0228,0.0104,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0062,0.0291,0.0519,0.054,0.1059,0.0955,0.1806,0.1349,0.1474,0.2034,0.2532,0.3092,0.3217,0.3134,0.3799,0.3862,0.4462,0.4195,0.49,0.4339,0.465,0.4131,0.4068,0.3903,0.3757,0.3943,0.353,0.272,0.2886,0.2303,0.1952,0.2054,0.1598,0.1578,0.1516,0.1266,0.137],"Cl":[-0.1121,-0.1266,-0.1018,-0.1204,-0.1266,-0.1329,-0.1288,-0.1723,-0.1599,-0.1349,-0.1453,-0.1578,-0.1515,-0.1764,-0.1557,-0.1868,-0.1661,-0.2076,-0.1682,-0.1785,-0.2075,-0.1765,-0.1889,-0.2242,-0.1703,-0.1536,-0.137,-0.1287,-0.081,-0.0415,-0.0332,-0.0021,0.0,-0.0021,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0021,0.0,-0.0125,-0.0042,-0.0083,-0.0166,-0.0311,-0.0395,-0.0311,-0.0457,-0.0353,-0.0373,-0.0498,-0.0207,-0.0291,-0.0249,-0.0291,-0.0291,-0.0249,-0.0228,-0.029,-0.0311,-0.0332,-0.0477,-0.0436,-0.0436,-0.0581,-0.0747,-0.0643,-0.0685,-0.0955,-0.054,-0.0685,-0.0892,-0.081,-0.0872],"Pep":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0034,-0.0205,-0.0258,-0.0707,-0.1181,-0.1708,-0.2033,-0.2456,-0.3398,-0.3327,-0.4741,-0.5908,-0.608,-0.6191,-0.6649,-0.5862,-0.5981,-0.5011,-0.4931,-0.4427,-0.3845,-0.3102,-0.2288,-0.1918,-0.064,-0.0137,-0.0017,0.0,0.0,0.0,0.0,0.0],"Lip":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0081,0.0198,0.0656,0.1398,0.2868,0.5197,0.6262,0.7468,0.2502,-0.3368,-0.7437,-0.6358,-0.5773,-0.425,-0.4125,-0.0037,-0.1736,0.2894,0.1612,0.073,0.0167,0.0174,-0.0511,-0.0054,0.0286,0.0392,0.0427,0.0423,0.0226,0.0638,0.0356,0.0056,-0.0055,-0.0406,-0.0071,0.0448,0.04,0.1555,0.1124,0.0449,-0.1868,-0.1562,-0.4036,-0.7328,-0.6612,-0.5267,-0.4021,0.3298,0.5979,0.6172,0.5378,0.2986,0.1292,0.0577,0.0151,0.0048,0.0004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"neg40_60":{"lz":11.12,"K":[0.0685,0.0498,0.0539,0.0726,0.0643,0.0622,0.0726,0.0643,0.0768,0.0892,0.0601,0.0498,0.0664,0.056,0.0394,0.0767,0.0643,0.0934,0.0602,0.0622,0.0768,0.0705,0.0954,0.056,0.0601,0.056,0.0477,0.0456,0.0519,0.0539,0.0415,0.0477,0.0311,0.0228,0.0249,0.0249,0.0332,0.0228,0.0041,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0145,0.0062,0.0332,0.0436,0.0685,0.0643,0.0643,0.0643,0.0788,0.1016,0.139,0.1452,0.1679,0.2136,0.2406,0.2738,0.4045,0.3775,0.4003,0.4189,0.4272,0.4543,0.4066,0.3816,0.4376,0.4189,0.3983,0.3194,0.3401,0.2697,0.249,0.2158,0.2218,0.1597,0.1617,0.112,0.1348,0.1058,0.0809],"Cl":[-0.054,-0.0415,-0.0643,-0.0664,-0.0519,-0.0643,-0.0581,-0.056,-0.0747,-0.0477,-0.0456,-0.0768,-0.0747,-0.0684,-0.0788,-0.0664,-0.0872,-0.0539,-0.056,-0.0768,-0.0519,-0.0664,-0.0726,-0.0892,-0.0829,-0.0643,-0.0435,-0.0456,-0.0457,-0.0374,-0.0104,-0.0104,-0.0021,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0042,-0.0062,-0.0124,-0.0042,-0.0145,-0.0083,-0.0145,-0.0083,-0.0166,-0.0145,-0.0145,-0.0207,-0.0083,-0.0062,-0.0041,-0.0021,-0.0021,-0.0062,-0.0021,-0.0021,-0.0062,-0.0166,-0.0145,-0.0228,-0.0187,-0.027,-0.027,-0.0394,-0.0353,-0.029,-0.0311,-0.0518,-0.056,-0.056],"Pep":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0153,-0.0227,-0.047,-0.0162,-0.0378,-0.0296,-0.0991,-0.1283,-0.1454,-0.2358,-0.3455,-0.4305,-0.4117,-0.5139,-0.7016,-0.6478,-0.6912,-0.6059,-0.7071,-0.537,-0.5751,-0.4674,-0.3893,-0.2325,-0.1505,-0.0902,-0.0137,-0.0085,0.0,0.0,0.0,0.0,0.0],"Lip":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0008,0.0161,0.0331,0.1021,0.2601,0.4851,0.7931,0.6757,0.4582,-0.2668,-0.7234,-0.9039,-0.6459,-0.5193,-0.2744,-0.095,0.0222,0.1636,0.1422,0.1719,0.0736,0.0043,-0.0851,-0.0785,0.0425,0.0618,0.0423,0.0552,0.0279,0.0518,0.0598,-0.0038,-0.0341,-0.0399,-0.037,0.1127,0.1687,0.1271,0.1216,-0.0744,-0.1323,-0.0676,-0.3333,-0.9236,-0.8753,-0.5547,-0.2534,0.3825,0.5841,0.6437,0.4605,0.294,0.1832,0.072,0.0207,0.0056,0.002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"pos40_150":{"lz":11.63,"K":[0.0816,0.1255,0.1234,0.1151,0.1151,0.115,0.1255,0.1067,0.1255,0.1255,0.1381,0.1067,0.1402,0.1276,0.1338,0.1192,0.1339,0.1255,0.1256,0.136,0.1339,0.1234,0.1193,0.1172,0.0837,0.0774,0.1067,0.1277,0.1025,0.092,0.0795,0.0753,0.0585,0.0711,0.0377,0.0418,0.023,0.0104,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0021,0.0042,0.0126,0.0272,0.0377,0.0356,0.0461,0.0439,0.0795,0.0816,0.0628,0.0293,0.046,0.0335,0.0607,0.046,0.0439,0.0649,0.067,0.0586,0.0523,0.0816,0.0648,0.0523,0.0607,0.0606,0.0628,0.0711,0.0941,0.1088,0.0899,0.0983,0.0795,0.0921,0.0774,0.1109],"Cl":[-0.1653,-0.1799,-0.1841,-0.1401,-0.1506,-0.1527,-0.1297,-0.1046,-0.1485,-0.1067,-0.1527,-0.1025,-0.136,-0.1276,-0.1318,-0.1527,-0.1276,-0.1485,-0.1339,-0.1423,-0.1506,-0.1611,-0.1465,-0.1444,-0.2008,-0.1423,-0.1422,-0.1172,-0.1004,-0.0377,-0.0272,-0.0105,-0.0042,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0084,-0.0021,-0.0167,-0.0816,-0.1213,-0.1883,-0.3222,-0.3766,-0.3871,-0.4414,-0.4729,-0.4372,-0.4665,-0.3953,-0.3933,-0.3912,-0.3285,-0.3431,-0.364,-0.3682,-0.4016,-0.3849,-0.4435,-0.4498,-0.3934,-0.3725,-0.3138,-0.3096,-0.2741,-0.2448,-0.1925,-0.228,-0.1737,-0.1443],"Pep":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0019,0.0137,0.0296,0.0288,0.0879,0.1223,0.1209,0.1814,0.1776,0.2037,0.2363,0.2921,0.4061,0.3981,0.4591,0.3823,0.4821,0.4792,0.4914,0.4582,0.5455,0.5007,0.4911,0.5175,0.4029,0.3688,0.2508,0.1679,0.0484,0.0196,0.0021,0.0,0.0,0.0,0.0],"Lip":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0008,0.0061,0.0268,0.0837,0.2257,0.4481,0.7543,0.7475,0.5543,0.0154,-0.6812,-0.8187,-0.8065,-0.4959,-0.2789,-0.3144,0.0363,0.1196,0.2133,0.0849,0.0138,-0.0329,-0.0226,-0.0165,0.0322,0.0487,0.0222,0.0245,0.0322,0.0458,0.064,0.0242,-0.0168,-0.0453,-0.0704,0.0467,0.1791,0.1974,0.0582,0.0539,-0.2703,-0.1143,-0.3268,-0.8897,-0.8248,-0.513,-0.2356,0.4762,0.805,0.6575,0.4244,0.1788,0.056,0.0145,0.0024,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},"pos40_60":{"lz":11.47,"K":[0.0355,0.0188,0.0606,0.0564,0.0522,0.0418,0.0585,0.0397,0.0585,0.0439,0.0564,0.0334,0.0794,0.0731,0.0648,0.0647,0.0752,0.0689,0.0501,0.0501,0.0585,0.0585,0.0815,0.0501,0.0585,0.0397,0.048,0.0502,0.094,0.069,0.046,0.0522,0.0251,0.0146,0.0042,0.0125,0.0105,0.0167,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0021,0.0021,0.0,0.0,0.0,0.0042,0.0042,0.0021,0.0063,0.0063,0.0105,0.0042,0.0084,0.0125,0.0104,0.0063,0.0209,0.0146,0.0125,0.0104,0.0251,0.0272,0.0355,0.0209,0.0251,0.0355,0.0272,0.0271,0.023,0.0418],"Cl":[-0.0774,-0.0982,-0.0773,-0.0794,-0.0794,-0.0731,-0.069,-0.0564,-0.0627,-0.0836,-0.0606,-0.0898,-0.048,-0.0648,-0.0898,-0.0794,-0.0961,-0.0877,-0.0815,-0.0668,-0.1149,-0.0627,-0.0982,-0.0836,-0.0606,-0.0898,-0.0773,-0.0732,-0.0376,-0.0418,-0.0334,-0.0104,0.0,-0.0021,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.0021,-0.0063,0.0,-0.0063,-0.0459,-0.0418,-0.0877,-0.1546,-0.2444,-0.3176,-0.328,-0.3698,-0.4074,-0.3845,-0.3635,-0.4263,-0.3718,-0.3595,-0.3573,-0.305,-0.3572,-0.374,-0.3176,-0.2842,-0.2654,-0.2507,-0.2779,-0.2048,-0.2069,-0.211,-0.2068,-0.1798,-0.1462,-0.1693,-0.117,-0.0941,-0.1066],"Pep":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0019,0.0163,0.0464,0.0373,0.0654,0.1453,0.0837,0.1368,0.1709,0.2085,0.2925,0.3074,0.4244,0.4042,0.4287,0.4608,0.5492,0.5097,0.5404,0.4156,0.4975,0.3892,0.4764,0.4039,0.3523,0.3202,0.2371,0.202,0.0862,0.0963,0.0313,0.0186,0.0009,0.0,0.0,0.0],"Lip":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0004,0.0032,0.0222,0.0533,0.1199,0.2995,0.4472,0.4897,0.5662,0.2434,-0.1552,-0.3578,-0.6109,-0.5873,-0.5575,-0.3613,-0.1264,0.0188,0.0959,0.1532,0.1438,0.0333,-0.0389,-0.0385,0.0163,0.0239,0.0378,0.0399,0.0361,-0.0057,0.055,0.0724,0.0226,0.0044,-0.0806,-0.0245,0.0956,0.1188,0.0091,0.1391,0.1196,-0.1892,-0.1852,-0.5324,-0.4601,-0.9081,-0.6097,-0.2327,0.4644,0.6746,0.6123,0.455,0.2461,0.0922,0.0311,0.0027,0.0029,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}};
+const BATS = {
+  pos40_150:  { dv: 30.64, kM:0.060, clM:0.581, neut:87.9, pme:"pos40_150", lbl:"Cationic +40e (150 mM)" },
+  pos40_60:   { dv: 43.20, kM:0.016, clM:0.544, neut:85.6, pme:"pos40_60",  lbl:"Cationic +40e (60 mM)" },
+  neg40_150:  { dv:-28.43, kM:0.621, clM:0.083, neut:82.7, pme:"neg40_150", lbl:"Anionic −40e (150 mM)" },
+  neg40_60:   { dv:-42.62, kM:0.553, clM:0.023, neut:81.5, pme:"neg40_60",  lbl:"Anionic −40e (60 mM)" },
+  pka_cav:    { dv:-10.91, kM:0.245, clM:0.105, neut:80.0, pme:"neg40_150", lbl:"PKA AKAP5–CaV1.2 6pS" },
+  camkii_stg: { dv:-10.07, kM:0.238, clM:0.110, neut:79.5, pme:"neg40_150", lbl:"CaMKII Stargazin 9pS Flip" },
+  neut_150:   { dv: -0.05, kM:0.149, clM:0.170, neut: 0.0, pme:"neut_150",  lbl:"Neutral Q=0 Control" },
+  bare_150:   { dv:  0.14, kM:0.137, clM:0.143, neut: 0.0, pme:"bare_150",  lbl:"Bare POPC Bilayer" }
+};
+const CHANS = {
+  nav16: { lbl:"Nav1.6 (SCN8A)", z:4.86, vh:-30.0, k:5.5, defVm:-40 },
+  cav12: { lbl:"CaV1.2 (CACNA1C)", z:4.31, vh:-12.0, k:6.2, defVm:-25 },
+  kcnh1: { lbl:"KCNH1 (Kv10.1)", z:2.23, vh:  5.0, k:12.0, defVm:-20 }
+};
+
+const PRESETS = [
+  { name:"1. Cationic +40e Battery on Nav1.6 (5.19× Trigger!)", bat:"pos40_150", chan:"nav16", alpha:0.50, vm:-40,
+    note:"<strong>Depolarizing Cationic Battery (P16B_09):</strong> Wetting a +40e condensate onto inner-leaflet POPC enriches Cl⁻ 13.8-fold (0.581 vs 0.060 M K⁺), creating a <strong>+30.64 mV Donnan potential</strong> that left-shifts Nav1.6 V½ by −15.3 mV and boosts P_open(−40 mV) <strong>5.19-fold</strong> with zero ATP!" },
+  { name:"2. Anionic −40e Battery on Nav1.6 (11.5× Brake!)", bat:"neg40_150", chan:"nav16", alpha:0.50, vm:-40,
+    note:"<strong>Hyperpolarizing Anionic Brake (P16B_05):</strong> An anionic −40e droplet enriches K⁺ 8.27-fold (0.621 vs 0.083 M Cl⁻), holding <strong>−28.43 mV</strong> across the inner leaflet—right-shifting Nav1.6 V½ +14.2 mV, slashing P_open 11.5×, and boosting resting h-gate availability at −65 mV by 1.52×!" },
+  { name:"3. Low-Salt 60 mM Anionic −42.6 mV Extreme Battery", bat:"neg40_60", chan:"nav16", alpha:0.50, vm:-40,
+    note:"<strong>Debye Expansion Amplification (P16B_07):</strong> Lowering local ionic strength to 60 mM expands K⁺:Cl⁻ partitioning to <strong>26.2 : 1</strong> and deepens the passive Donnan potential to <strong>−42.62 mV</strong> (ΔV½ = +21.3 mV at α=0.5)." },
+  { name:"4. PKA AKAP5–CaV1.2 6pS Phospho-Battery", bat:"pka_cav", chan:"cav12", alpha:0.50, vm:-25,
+    note:"<strong>Reversible Kinase Polarity Switch (P16A_08):</strong> PKA 6×pSer phosphorylation shifts the AKAP5–CaV1.2 nanodomain to −10.91 mV, providing an automatic negative-feedback electrostatic brake on L-type Ca²⁺ influx." },
+  { name:"5. CaMKII Stargazin 9pS Excitatory PSD Charge Flip", bat:"camkii_stg", chan:"kcnh1", alpha:0.50, vm:-20,
+    note:"<strong>Synaptic Plasticity Charge Inversion (P16A_11):</strong> 9×pSer phosphorylation flips cationic Stargazin C-tail from membrane-buried to anionic (−10.07 mV), remodeling postsynaptic wetting and Kv10.1/AMPAR gating." },
+  { name:"6. Neutral Q = 0 Peptide Control (0.00 mV Null Proof!)", bat:"neut_150", chan:"nav16", alpha:0.50, vm:-40,
+    note:"<strong>Falsification Control (P16B_03):</strong> Dense neutral Q = 0 condensates wet POPC without Recruiting excess K⁺ or Cl⁻ (ΔV = −0.05 ± 2.48 mV; Nav1.6 P_open fold = 0.996×), proving the voltage shift is purely Donnan-electrostatic!" }
+];
+
+let st = { bat:"pos40_150", chan:"nav16", alpha:0.50, vm:-40 };
+let tick = 0;
+
+function calc() {
+  const b = BATS[st.bat], c = CHANS[st.chan];
+  const dVh = -st.alpha * b.dv;
+  const vhShift = c.vh + dVh;
+  const pBare = 1 / (1 + Math.exp((c.vh - st.vm)/c.k));
+  const pShift = 1 / (1 + Math.exp((vhShift - st.vm)/c.k));
+  const fold = pShift / Math.max(1e-6, pBare);
+  const ddG = (c.z * 96.485 * (dVh / 1000)); // kJ/mol
+  return { b, c, dVh, vhShift, pBare, pShift, fold, ddG };
+}
+
+const pBox = document.getElementById("presetList");
+PRESETS.forEach((p, idx) => {
+  const btn = document.createElement("button");
+  btn.className = "preset-btn" + (idx===0?" active":"");
+  btn.textContent = p.name;
+  btn.onclick = () => {
+    document.querySelectorAll(".preset-btn").forEach((el,i)=>el.classList.toggle("active", i===idx));
+    st = { bat:p.bat, chan:p.chan, alpha:p.alpha, vm:p.vm };
+    sync();
+    document.getElementById("bannerNote").innerHTML = p.note;
+  };
+  pBox.appendChild(btn);
+});
+document.getElementById("bannerNote").innerHTML = PRESETS[0].note;
+
+function sync() {
+  document.getElementById("sel_bat").value = st.bat;
+  document.getElementById("sel_chan").value = st.chan;
+  document.getElementById("sl_alpha").value = st.alpha;
+  document.getElementById("sl_vm").value = st.vm;
+  refresh();
+}
+
+function refresh() {
+  document.getElementById("val_alpha").textContent = st.alpha.toFixed(2);
+  document.getElementById("val_vm").textContent = st.vm + " mV";
+  const m = calc();
+  document.getElementById("k_dv").textContent = (m.b.dv>=0?"+":"") + m.b.dv.toFixed(2) + " mV";
+  document.getElementById("k_dv").style.color = m.b.dv > 2 ? "#10b981" : (m.b.dv < -2 ? "#38bdf8" : "#94a3b8");
+  document.getElementById("ks_dv").textContent = m.b.neut>0 ? `${m.b.neut}% counterion screened` : "Zero Donnan bias";
+  document.getElementById("k_ratio").textContent = `${m.b.kM.toFixed(2)} : ${m.b.clM.toFixed(2)} M`;
+  document.getElementById("k_dvh").textContent = (m.dVh>=0?"+":"") + m.dVh.toFixed(2) + " mV";
+  document.getElementById("ks_dvh").textContent = `V½ = ${m.vhShift.toFixed(1)} mV`;
+  document.getElementById("k_fold").textContent = m.fold >= 1 ? m.fold.toFixed(2)+"×" : `1/${(1/m.fold).toFixed(1)}×`;
+  document.getElementById("ks_fold").textContent = `${(m.pBare*100).toFixed(1)}% → ${(m.pShift*100).toFixed(1)}%`;
+  document.getElementById("k_ddg").textContent = (m.ddG>=0?"+":"") + m.ddG.toFixed(2) + " kJ/mol";
+  const reg = m.dVh < -4 ? "HYPER-PRIMED" : (m.dVh > 4 ? "SILENCED / BRAKED" : "NEUTRAL BASELINE");
+  document.getElementById("k_reg").textContent = reg;
+  document.getElementById("k_reg").style.color = m.dVh < -4 ? "#fb7185" : (m.dVh > 4 ? "#38bdf8" : "#10b981");
+  document.getElementById("arenaSub").textContent = `${m.b.lbl} × ${m.c.lbl} (α = ${st.alpha.toFixed(2)})`;
+}
+
+document.getElementById("sel_chan").onchange = e => { st.chan = e.target.value; st.vm = CHANS[st.chan].defVm; sync(); };
+["sel_bat","sl_alpha","sl_vm"].forEach(id => {
+  document.getElementById(id).oninput = () => {
+    st.bat = document.getElementById("sel_bat").value;
+    st.alpha = parseFloat(document.getElementById("sl_alpha").value);
+    st.vm = parseInt(document.getElementById("sl_vm").value, 10);
+    refresh();
+  };
+});
+
+function drawBattery(m) {
+  const cv = document.getElementById("cvBattery");
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle = "#050a14"; ctx.fillRect(0,0,W,H);
+
+  // POPC lipid bilayer across middle-top
+  ctx.fillStyle = "rgba(245,158,11,0.10)";
+  ctx.fillRect(24, 62, W-48, 54);
+  ctx.strokeStyle = "#b45309"; ctx.lineWidth = 1.6;
+  ctx.strokeRect(24, 62, W-48, 54);
+  ctx.fillStyle = "#fcd34d"; ctx.font = "bold 10.5px Inter, sans-serif"; ctx.textAlign = "left";
+  ctx.fillText("EXPLICIT POPC BILAYER (EXTRACELLULAR TOP / INTRACELLULAR INNER LEAFLET BOTTOM)", 34, 52);
+
+  // Embedded Channel S4 VSD + Pore in center
+  const cx = 330;
+  const s4Shift = Math.max(-14, Math.min(14, -m.dVh * 0.55));
+  ctx.fillStyle = "#1e293b"; ctx.strokeStyle = "#cbd5e1"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.roundRect(cx-64, 52, 46, 74, 8); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.roundRect(cx+18, 52, 46, 74, 8); ctx.fill(); ctx.stroke();
+  // Moving positively charged S4 paddle!
+  ctx.fillStyle = "#f59e0b";
+  ctx.beginPath(); ctx.roundRect(cx-56, 68 - s4Shift, 30, 38, 6); ctx.fill();
+  ctx.beginPath(); ctx.roundRect(cx+26, 68 - s4Shift, 30, 38, 6); ctx.fill();
+  ctx.fillStyle = "#060b16"; ctx.font = "bold 10px JetBrains Mono, monospace"; ctx.textAlign = "center";
+  ctx.fillText("S4++++", cx-41, 90 - s4Shift);
+  ctx.fillText("S4++++", cx+41, 90 - s4Shift);
+
+  // Wetted Intracellular Condensate Dome beneath inner leaflet
+  const isPos = m.b.dv > 2, isNeg = m.b.dv < -2;
+  const domeCol = isPos ? "rgba(16,185,129,0.34)" : (isNeg ? "rgba(56,189,248,0.34)" : "rgba(148,163,184,0.20)");
+  const strokeCol = isPos ? "#10b981" : (isNeg ? "#38bdf8" : "#94a3b8");
+  ctx.fillStyle = domeCol;
+  ctx.beginPath();
+  ctx.ellipse(cx, 126, 210, 145, 0, 0, Math.PI);
+  ctx.fill();
+  ctx.strokeStyle = strokeCol; ctx.lineWidth = 2.4; ctx.setLineDash([6,4]); ctx.stroke(); ctx.setLineDash([]);
+
+  // Animated K+ (amber) and Cl- (sky) counterions inside droplet
+  const nK = Math.round(4 + m.b.kM * 36), nCl = Math.round(4 + m.b.clM * 36);
+  for (let i=0; i<nK; i++) {
+    const a = (i*2.399 + tick*0.008) % Math.PI;
+    const r = 35 + ((i*37)%145);
+    ctx.fillStyle = "#f59e0b";
+    ctx.beginPath(); ctx.arc(cx + Math.cos(a)*r, 132 + Math.sin(a)*r*0.62, 3.8, 0, Math.PI*2); ctx.fill();
+  }
+  for (let i=0; i<nCl; i++) {
+    const a = (i*1.93 + tick*0.009) % Math.PI;
+    const r = 30 + ((i*43)%150);
+    ctx.fillStyle = "#38bdf8";
+    ctx.beginPath(); ctx.arc(cx + Math.cos(a)*r, 132 + Math.sin(a)*r*0.62, 3.8, 0, Math.PI*2); ctx.fill();
+  }
+
+  ctx.fillStyle = "#f8fafc"; ctx.font = "bold 12px Inter, sans-serif";
+  ctx.fillText(`WETTED CONDENSATE BATTERY: ${(m.b.dv>=0?"+":"")+m.b.dv.toFixed(2)} mV`, cx, 294);
+  ctx.fillStyle = "#cbd5e1"; ctx.font = "10.8px JetBrains Mono, monospace";
+  ctx.fillText(`Amber ● K⁺ (${m.b.kM.toFixed(2)} M)   |   Sky ● Cl⁻ (${m.b.clM.toFixed(2)} M)   |   S4 Bias = ${(m.dVh>=0?"+":"")+m.dVh.toFixed(1)} mV`, cx, 314);
+}
+
+function drawPME(m) {
+  const cv = document.getElementById("cvPME");
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle = "#050a14"; ctx.fillRect(0,0,W,H);
+  const dat = PME[m.b.pme];
+  const pad = { l:48, r:18, t:28, b:32 }, pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+  ctx.strokeStyle = "#1e293b"; ctx.strokeRect(pad.l, pad.t, pw, ph);
+
+  let maxIon = 0.35;
+  dat.K.forEach(v => { if (v > maxIon) maxIon = v; });
+  dat.Cl.forEach(v => { if (v > maxIon) maxIon = v; });
+
+  const plotArr = (arr, scale, col, lw) => {
+    ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath();
+    arr.forEach((v, i) => {
+      const px = pad.l + (i/(arr.length-1))*pw;
+      const py = pad.t + ph - Math.min(1, (v*scale)/(maxIon*1.12))*ph;
+      if (i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    });
+    ctx.stroke();
+  };
+
+  plotArr(dat.Lip, 0.12, "rgba(148,163,184,0.45)", 1.5);
+  plotArr(dat.Pep, 0.45, "#a78bfa", 2.0);
+  plotArr(dat.K,   1.0,  "#f59e0b", 2.6);
+  plotArr(dat.Cl,  1.0,  "#38bdf8", 2.6);
+
+  ctx.fillStyle = "#cbd5e1"; ctx.font = "bold 11px Inter, sans-serif"; ctx.textAlign = "left";
+  ctx.fillText(`Equilibrated 20 ns All-Atom Z-Profile (Lz = ${dat.lz} nm)`, pad.l+6, 18);
+  ctx.font = "bold 10px JetBrains Mono, monospace"; ctx.textAlign = "right";
+  ctx.fillStyle = "#f59e0b"; ctx.fillText("K⁺ (M)", W-195, 18);
+  ctx.fillStyle = "#38bdf8"; ctx.fillText("Cl⁻ (M)", W-135, 18);
+  ctx.fillStyle = "#a78bfa"; ctx.fillText("Peptide", W-70, 18);
+  ctx.fillStyle = "#94a3b8"; ctx.fillText("POPC", W-20, 18);
+}
+
+function drawGating(m) {
+  const cv = document.getElementById("cvGating");
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle = "#050a14"; ctx.fillRect(0,0,W,H);
+
+  // Left: Boltzmann G/Gmax (-90 to +40 mV)
+  const L = { x:44, y:22, w:280, h:184 };
+  ctx.strokeStyle = "#1e293b"; ctx.strokeRect(L.x, L.y, L.w, L.h);
+  const drawBoltz = (vh, col, dash) => {
+    ctx.strokeStyle = col; ctx.lineWidth = dash ? 1.6 : 2.7;
+    if (dash) ctx.setLineDash([5,4]); else ctx.setLineDash([]);
+    ctx.beginPath();
+    for (let v=-90; v<=40; v+=2) {
+      const p = 1 / (1 + Math.exp((vh - v)/m.c.k));
+      const px = L.x + ((v+90)/130)*L.w, py = L.y + L.h - p*L.h;
+      if (v===-90) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    }
+    ctx.stroke(); ctx.setLineDash([]);
+  };
+  drawBoltz(m.c.vh, "#64748b", true);
+  drawBoltz(m.vhShift, m.b.dv>=0?"#10b981":"#38bdf8", false);
+  // Probe Vm cursor
+  const vx = L.x + ((st.vm+90)/130)*L.w;
+  ctx.strokeStyle = "#f59e0b"; ctx.beginPath(); ctx.moveTo(vx, L.y); ctx.lineTo(vx, L.y+L.h); ctx.stroke();
+  ctx.fillStyle = "#cbd5e1"; ctx.font = "10.5px JetBrains Mono, monospace"; ctx.textAlign = "center";
+  ctx.fillText(`${m.c.lbl} G/Gmax(V) [Gold = Vm ${st.vm} mV]`, L.x+L.w/2, L.y+L.h+18);
+
+  // Right: Firing waveform
+  const R = { x:368, y:22, w:372, h:184 };
+  ctx.strokeStyle = "#1e293b"; ctx.strokeRect(R.x, R.y, R.w, R.h);
+  const freq = Math.max(0.4, 3.5 - m.dVh * 0.22);
+  ctx.strokeStyle = m.dVh < -2 ? "#fb7185" : (m.dVh > 2 ? "#38bdf8" : "#10b981");
+  ctx.lineWidth = 2.3; ctx.beginPath();
+  for (let i=0; i<=280; i++) {
+    const t = i / 280;
+    const phs = (t * freq + tick*0.004) % 1.0;
+    let v = -68;
+    if (m.dVh <= 12) {
+      if (phs < 0.08) v = -66 + Math.sin((phs/0.08)*Math.PI)*98;
+      else if (phs < 0.20) v = -75 + (phs-0.08)*55;
+    } else {
+      v = -68 + Math.sin(t*18 + tick*0.05)*3.5; // subthreshold silenced!
+    }
+    const px = R.x + t*R.w, py = R.y + R.h - ((v+82)/125)*R.h;
+    if (i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+  }
+  ctx.stroke();
+  ctx.fillStyle = "#cbd5e1";
+  ctx.fillText(m.dVh > 12 ? "Spiking Silenced by Anionic Battery Brake" : `Spiking Rate Scale: ${(freq*4.2).toFixed(1)} Hz`, R.x+R.w/2, R.y+R.h+18);
+}
+
+function loop() {
+  tick++;
+  const m = calc();
+  drawBattery(m);
+  drawPME(m);
+  drawGating(m);
+  requestAnimationFrame(loop);
+}
+sync();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

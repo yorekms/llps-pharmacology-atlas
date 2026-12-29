@@ -66,5 +66,19 @@
     "Fig4_4WB5_WT_vs_4WB7_DNAJB1_PRKACA_FLC_ExplicitWater_MD_n3.png": "Uniform n = 3 explicit-water 4WB5 vs. 4WB7 MD proving a 2.59× hyper-mobile J-domain propeller (p = 7e-5) mounted on an invariant 336-residue kinase core (p = 0.960).",
     "Fig5_P15C_Hormone_and_cAMP_Condensate_Pharmacology.png": "AR+MED1 and PRKAR1A condensate pharmacology: Enzalutamide depletion (Kp = 0.88) vs. EPI-001 co-organization, H-89 enrichment, and 2.0× Zatolmilast pole sorting.",
     "Fig6_CrossAtlas_Donnan_DrugGrammar_and_Clinical_Condensate_Genetics_Synthesis.png": "Five-campaign cross-atlas Donnan drug-charge grammar (30 drug slabs across P10–P15) and Tier-1 clinical condensate genetics synthesis."
+  },
+  "app_captions": {
+    "dual_pole_camp_ar_polyq_cockpit.html": "Interactive Dual-Pole cAMP (PRKAR1A RIα Sponge vs. DNAJB1–PRKACA FLC J-Domain Propeller) & Ancestry AR-NTD PolyQ (19Q AFR → 24Q EAS → 46Q SBMA + Aro2A Rescue) Multiphysics Cockpit."
+  },
+  "video_captions": {
+    "01_PRKAR1A_FLC_4WB7_Oncofusion_and_AR_PolyQ_Ladder_1080p.mp4": "1080p Split-Screen Multiscale MD Cinema: Ancestry AR PolyQ Ladder & RIα Dissolution + Uniform n=3 Explicit-Water 4WB5 WT vs. 4WB7 DNAJB1–PRKACA Hyper-Mobile J-Domain Propeller (p = 7e-5 vs Core p = 0.960)."
+  },
+  "related_study": {
+    "title": "Companion 80 nm Dendritic-Spine PDE4D cAMP Firewall & Postsynaptic Signalosome",
+    "note": "Compare the cytosolic PRKAR1A RIα cAMP-buffering pole directly against the postsynaptic PDE4D5 degradation firewall across Study 18 and our dedicated PDE4 Signalosome Studio.",
+    "href": "../study18_simp2_signaling_atlas/apps/hell_80nm_spine_camp_firewall_cockpit.html",
+    "button_label": "Launch 80 nm Spine cAMP Firewall →",
+    "secondary_href": "https://yorekms.github.io/condensate-pharmacology/pde4-spine-signalosome.html",
+    "secondary_label": "Open Flagship PDE4 Signalosome Hub ↗"
   }
 }
