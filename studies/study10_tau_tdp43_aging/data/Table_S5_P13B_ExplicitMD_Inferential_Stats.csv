@@ -1,0 +1,38 @@
+comparison,metric,col_key,mean_mut,sd_mut,mean_wt,sd_wt,delta_mut_minus_wt,pct_change,n_reps_per_group,rep_welch_p,rep_hedges_g,n_blocks_per_group,block_welch_p,block_mwu_p,block_hedges_g
+5O3L: I308P vs WT,Runner Interface (A-C) CA Stacking (A),stack_runner_if_A,5.113,0.08,4.952,0.099,0.161,3.24,3,0.09754,1.425,15,9.4e-05,0.00078,1.644
+5O3L: I308P vs WT,All-3-Interface Mean CA Stacking (A),stack_all3_mean_A,5.08,0.019,4.94,0.03,0.139,2.82,3,0.00428,4.492,15,0.0,3e-06,4.113
+5O3L: I308P vs WT,Interior Core (C-E) CA Stacking (A),stack_core_if1_A,4.998,0.087,4.905,0.018,0.093,1.89,3,0.20143,1.185,15,0.000598,9.7e-05,1.454
+5O3L: I308P vs WT,PHF6 (306-311) Local CA Stacking (A),phf6_306_311_CA_stack_A,6.104,0.273,5.094,0.101,1.01,19.84,3,0.01463,3.924,15,0.0,3e-06,4.545
+5O3L: I308P vs WT,Site 308 (I308P) CA Stacking (A),site308_CA_stack_A,5.675,0.78,4.809,0.017,0.865,17.99,3,0.19469,1.254,15,0.000198,3e-06,1.77
+5O3L: I308P vs WT,Total Cross-Beta Backbone H-Bond Occupancy (%),hbond_occ_all3_pct,62.65,3.386,66.677,3.376,-4.027,-6.04,3,0.2184,-0.953,15,0.001009,0.004795,-1.304
+5O3L: I308P vs WT,PHF6 (306-311) Backbone H-Bond Occupancy (%),phf6_hbond_occ_pct,45.493,4.044,73.477,2.547,-27.983,-38.08,3,0.00122,-6.625,15,0.0,3e-06,-6.624
+5O3L: I308P vs WT,Full 4-Layer CA RMSD (A),rmsd_all_eq_A,3.339,0.639,3.065,0.907,0.274,8.94,3,0.69327,0.279,15,0.3456,0.430648,0.341
+5O3L: I308P vs WT,Interior Core (C+E) CA RMSD (A),rmsd_core2_eq_A,2.904,0.66,2.912,0.855,-0.008,-0.27,3,0.99042,-0.008,15,0.976651,0.771551,-0.01
+5O3L: I308P vs WT,Region 1 (306-316) Mean RMSF (A),rmsf_region1_mean_A,1.573,0.277,1.372,0.33,0.201,14.67,3,0.46492,0.529,0,,,
+5O3L: I308P vs WT,Region 2 (330-355) Mean RMSF (A),rmsf_region2_mean_A,1.417,0.168,1.41,0.171,0.007,0.52,3,0.96024,0.035,0,,,
+5O3L: I308P vs WT,Global Mean CA RMSF (A),rmsf_all_mean_A,1.296,0.222,1.207,0.184,0.089,7.4,3,0.62105,0.35,0,,,
+5O3L: I308P vs WT,Native Contact Fraction Q,q_native_eq,0.878,0.009,0.912,0.018,-0.034,-3.78,3,0.05891,-1.946,15,1e-06,1.6e-05,-2.341
+7PY2: M337V vs WT,Full 4-Layer CA RMSD (A),rmsd_all_eq_A,1.694,0.059,1.485,0.124,0.209,14.04,2,0.21447,1.225,10,0.000568,0.001315,1.833
+7PY2: M337V vs WT,Interior Core (A+D) CA RMSD (A),rmsd_core2_eq_A,1.468,0.071,1.153,0.039,0.314,27.22,2,0.05438,3.12,10,5e-06,0.000183,2.741
+7PY2: M337V vs WT,Runner Interface (B-A) CA Stacking (A),stack_runner_if_A,4.919,0.034,4.853,0.004,0.066,1.36,2,0.21748,1.559,10,0.000548,0.002827,1.869
+7PY2: M337V vs WT,All-3-Interface Mean CA Stacking (A),stack_all3_mean_A,4.956,0.071,4.903,0.023,0.053,1.07,2,0.47625,0.57,10,0.021606,0.075662,1.133
+7PY2: M337V vs WT,Interior Core (A-D) CA Stacking (A),stack_core_if1_A,4.914,0.095,4.896,0.087,0.018,0.38,2,0.85775,0.116,10,0.600184,0.57075,0.229
+7PY2: M337V vs WT,Site 337 (M337V) CA Stacking (A),site337_CA_stack_A,4.865,0.029,4.756,0.039,0.109,2.29,2,0.09549,1.816,10,0.000419,0.001315,1.967
+7PY2: M337V vs WT,Total Cross-Beta Backbone H-Bond Occupancy (%),hbond_occ_all3_pct,62.26,3.097,62.96,0.552,-0.7,-1.11,2,0.80347,-0.18,10,0.414993,0.791337,-0.363
+7PY2: M337V vs WT,Region 1 (310-325) Mean RMSF (A),rmsf_region1_mean_A,0.581,0.1,0.478,0.011,0.102,21.42,2,0.38358,0.82,0,,,
+7PY2: M337V vs WT,Region 2 (326-345) Mean RMSF (A),rmsf_region2_mean_A,0.571,0.005,0.561,0.085,0.01,1.87,2,0.88974,0.1,0,,,
+7PY2: M337V vs WT,Latch 1 (A:315-B:315) Heavy Min Dist (A),latch1_dist_A,3.256,0.008,3.247,0.003,0.01,0.29,2,0.31186,0.928,10,0.105051,0.121225,0.733
+7PY2: M337V vs WT,Latch 2 (A:337-B:337) Heavy Min Dist (A),latch2_dist_A,3.477,0.008,3.442,0.011,0.034,1.0,2,0.08428,2.031,10,0.100895,0.161972,0.753
+7PY2: M337V vs WT,Native Contact Fraction Q,q_native_eq,0.945,0.001,0.966,0.005,-0.021,-2.16,2,0.108,-3.059,10,0.0,0.000183,-3.77
+7PY2: A315T vs WT,Full 4-Layer CA RMSD (A),rmsd_all_eq_A,1.623,0.373,1.485,0.124,0.138,9.26,2,0.69495,0.283,10,0.194917,0.520523,0.587
+7PY2: A315T vs WT,Interior Core (A+D) CA RMSD (A),rmsd_core2_eq_A,1.288,0.313,1.153,0.039,0.135,11.7,2,0.65124,0.346,10,0.135442,0.307489,0.683
+7PY2: A315T vs WT,Runner Interface (B-A) CA Stacking (A),stack_runner_if_A,4.885,0.043,4.853,0.004,0.032,0.65,2,0.48868,0.587,10,0.032419,0.075662,1.001
+7PY2: A315T vs WT,All-3-Interface Mean CA Stacking (A),stack_all3_mean_A,4.901,0.002,4.903,0.023,-0.003,-0.06,2,0.88559,-0.103,10,0.7333,0.909722,-0.148
+7PY2: A315T vs WT,Interior Core (A-D) CA Stacking (A),stack_core_if1_A,4.876,0.057,4.896,0.087,-0.019,-0.4,2,0.81883,-0.152,10,0.541165,0.427355,-0.267
+7PY2: A315T vs WT,Site 315 (A315T) CA Stacking (A),site315_CA_stack_A,4.869,0.04,4.722,0.015,0.147,3.12,2,0.08774,2.819,10,0.0,0.000183,5.569
+7PY2: A315T vs WT,Total Cross-Beta Backbone H-Bond Occupancy (%),hbond_occ_all3_pct,61.185,2.143,62.96,0.552,-1.775,-2.82,2,0.44224,-0.648,10,0.014478,0.014019,-1.21
+7PY2: A315T vs WT,Region 1 (310-325) Mean RMSF (A),rmsf_region1_mean_A,0.497,0.024,0.478,0.011,0.019,3.87,2,0.46231,0.569,0,,,
+7PY2: A315T vs WT,Region 2 (326-345) Mean RMSF (A),rmsf_region2_mean_A,0.528,0.033,0.561,0.085,-0.033,-5.97,2,0.67777,-0.297,0,,,
+7PY2: A315T vs WT,Latch 1 (A:315-B:315) Heavy Min Dist (A),latch1_dist_A,3.026,0.305,3.247,0.003,-0.22,-6.79,2,0.49269,-0.585,10,0.015301,0.140465,-1.278
+7PY2: A315T vs WT,Latch 2 (A:337-B:337) Heavy Min Dist (A),latch2_dist_A,3.484,0.009,3.442,0.011,0.042,1.21,2,0.06048,2.301,10,0.004452,0.01133,1.392
+7PY2: A315T vs WT,Native Contact Fraction Q,q_native_eq,0.96,0.014,0.966,0.005,-0.006,-0.66,2,0.63743,-0.342,10,0.119772,0.344704,-0.713

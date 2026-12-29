@@ -1,0 +1,69 @@
+{
+  "slug": "study11_npm1c_aml_cbody",
+  "order": 11,
+  "wave_badge": "Study 11 · AML Oncology: NPM1c+ C-Bodies & Menin",
+  "accent": "rose",
+  "title": "Human NPM1c+ (W288fs) AML Nuclear C-Body Ignition, 4GQ6 Menin–MLL1 Revumenib Resistance & IMAT_MOD1 Oncology Drug-Sponge Escape",
+  "subtitle": "NPM1c+ Pentamer, KMT2A, NUP98-FG, Menin–MLL1 (4GQ6), 2VXD 3HB · Venetoclax, Revumenib, Imatinib vs. IMAT_MOD1, Doxorubicin",
+  "patient_scale": "30–35% of adult Acute Myeloid Leukemia (AML) patients globally",
+  "status": "Completed (36/36 GPU Runs = 900 ns · Drug-Sponge Escape)",
+  "completed_date": "2026-12-23",
+  "origin_machine": "Computer #2 (Rig3 3-GPU Cluster)",
+  "cockpit_preset": "npm1c_sponge",
+  "summary_one_liner": "Exon-12 frameshift unfolding of the NPM1 3-helix bundle ignites 1,091× electrostatic C-body co-condensation with KMT2A that sequesters cationic oncology drugs (Venetoclax, Imatinib, Revumenib)—escaped 2.41× by neutral morpholine bioisostere IMAT_MOD1 while 4GQ6 MD resolves M327I/G331R Revumenib resistance.",
+  "clinical_puzzle": "NPM1c+ (p.Trp288fs) drives one-third of adult AML yet leaves the catalytic pockets of therapeutic targets (Menin, BCL-2, kinases) 100% wild-type—making it invisible to folded-pocket predictors. Clinically, NPM1c+ blasts assemble aberrant HOXA9/MEIS1-activating nuclear 'C-bodies' that concentrate cationic drugs off-target, while patients treated with the FDA-approved Menin inhibitor Revumenib rapidly acquire MEN1 p.M327I or p.G331R mutations that evade the drug without losing oncogenic MLL1 binding.",
+  "physics_breakthrough": "In n = 3 explicit-water 2VXD MD, mutating the twin-Trp core (W288C/W290A) collapses Helix H3 inward onto H2 (−0.33 Å, Welch p = 0.00477, g = −3.71; Latch L2 −0.84 Å, block p = 6.5e-4), priming C-tail unfolding. Unfolding increases NPM1c pentamer stickiness +17.6% and negative charge (−97.5e), igniting 1,091× co-condensation with polybasic KMT2A (+39.1e; Kp = 3,947 vs WT 3.62, p = 1.58e-5, r = +0.987). Neutralizing acidic tracts (AcidicNull) collapses Kp 4,235× and inverts colocalization (r = −0.950), whereas NES4A retains condensation (Kp = 2,069), proving the acidic electrostatic engine drives C-bodies. Inside these C-bodies, cationic Venetoclax (+1, Kp = 1.42), Revumenib (+1, 1.22), and Imatinib (+2, Kp_scaf = 2.025, r = +0.851) are trapped—whereas neutral morpholine IMAT_MOD1 (Q = 0) escapes 2.41× (Kp_scaf = 0.841, p = 0.00365, r = −0.452)! Meanwhile, 113k-atom 4GQ6 Menin–MLL1 MD reveals M327I dynamically constricts the pocket (−0.56 Å Latch L2, p = 1.7e-5) while G331R projects a cationic steric wall (loop p = 0.044) while keeping MLL1 F9 locked.",
+  "kpis": [
+    {
+      "value": "1,091× Ignition",
+      "label": "NPM1c+ / KMT2A C-Body",
+      "sub": "Kp = 3,947 (r = +0.987); AcidicNull −4,235×",
+      "color": "rose"
+    },
+    {
+      "value": "p = 0.00477",
+      "label": "2VXD 3HB Collapse (n=3)",
+      "sub": "W288C/W290A H2–H3 −0.33 Å (g = −3.71)",
+      "color": "amber"
+    },
+    {
+      "value": "2.41× Escape",
+      "label": "IMAT_MOD1 Morpholine",
+      "sub": "Kp_scaf 2.03 → 0.84 (p=0.0037); r +0.85 → −0.45",
+      "color": "emerald"
+    },
+    {
+      "value": "p = 0.014 / 0.044",
+      "label": "4GQ6 Revumenib Escape",
+      "sub": "M327I constricts cleft; G331R wall spares MLL1",
+      "color": "violet"
+    }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Imatinib (Q = +2 piperazine, Kp_scaf = 2.03, r = +0.851 C-Body Trapped)",
+      "redesign": "IMAT_MOD1 Neutral Morpholine Bioisostere (Q = 0, Kp_scaf = 0.84)",
+      "mechanism": "Swapping the solvent-exposed piperazine exit vector to neutral morpholine abolishes acidic C-body sequestration (2.41× drop, p = 0.00365), flips spatial correlation from +0.851 to −0.452, and stops bimodal condensate splitting."
+    },
+    {
+      "parent": "Revumenib / SNDX-5613 (Q = +1 amine, Kp = 1.22 trapped + M327I/G331R vulnerable)",
+      "redesign": "Low-pKa / Neutral Exit-Vector Menin Leads Avoiding the G331 Wall",
+      "mechanism": "Lowering basic amine pKa escapes NPM1c+ C-body sponge depletion while trimming rigid steric bulk against Gly331 accommodates the G331R guanidinium wall and M327I −0.56 Å loop constriction."
+    }
+  ],
+  "rodent_trap": "Human-Specific Exon-12 Frameshift Grammar & Nuclear Export Balance: Human NPM1c+ clinical response depends sensitively on the quantitative ratio between cytoplasmic XPO1 export and nuclear KMT2A acidic-tract retention (proven by NES4A retaining Kp = 2,069 nuclear co-condensation); mouse knock-in models show altered cytoplasmic-to-nuclear C-body partitioning stoichiometry.",
+  "gnomad_variants": [
+    "NPM1 p.W288Cfs*12 (ClinVar VID:13998, somatic AML founder in 30–35% adult AML) — unfolds 2VXD 3HB & ignites 1,091× KMT2A C-bodies",
+    "MEN1 p.M327I (Acquired clinical Revumenib resistance) — dynamic pocket constriction (−0.165 Å loop width, p = 0.0143; −0.56 Å Latch L2)",
+    "MEN1 p.G331R (Acquired clinical Revumenib resistance) — steric/cationic sub-pocket wall (p = 0.0440) preserving MLL1 F9 binding (15.25 vs 15.15 Å)"
+  ],
+  "epistemic_note": "2VXD NPM1 3HB explicit-water MD ran at uniform n = 3 replicates per genotype (replicate Welch p = 0.00477, g = −3.71), while 113k-atom 4GQ6 Menin–MLL1 MD ran at n = 2 replicates per genotype (reported with replicate Welch p and block-pooled checks). Suite P14A/P14C CG runs (24 × 30 ns at exact λ_D = 0.7785 / 0.5505 nm) include matched slab/dispersed pairs and geometry-agnostic scaffold-masked Kp_scaf verification.",
+  "figure_captions": {
+    "Fig1_NPM1c_W288fs_CBody_Ignition_and_AcidicNull_Inversion.png": "1,091× NPM1c+ W288fs / KMT2A C-body ignition vs. 4,235× AcidicNull electrostatic eviction, NES4A retention, and 300 mM high-salt screening.",
+    "Fig2_Multiphase_Client_Sorting_NUP98FG_Menin_and_Convergence.png": "Core-shell multiphase demixing of NUP98-FG vs. Menin-IDR exclusion inside NPM1c+/KMT2A C-bodies.",
+    "Fig3_2VXD_NPM1_3HB_W288C_W290A_HydrophobicCore_Collapse.png": "Uniform n = 3 explicit-water 2VXD NPM1 3-helix bundle MD proving reproducible Helix H3 cavity collapse (p = 0.00477) upon Trp-core ablation.",
+    "Fig4_4GQ6_Menin_MLL1_Revumenib_Resistance_Dynamics.png": "Explicit-water 4GQ6 Menin–MLL1 MD resolving M327I dynamic constriction vs. G331R steric-wall Revumenib resistance with preserved MLL1 engagement.",
+    "Fig5_P14C_Oncology_DrugSponge_and_IMAT_MOD1_Escape.png": "Oncology drug-sponge trapping (Venetoclax, Imatinib, Revumenib) inside NPM1c+ C-bodies and 2.41× escape by neutral morpholine IMAT_MOD1.",
+    "Fig6_CrossAtlas_DrugCharge_Grammar_NLRP3_cGAS_NPM1c_and_Clinical_Translation.png": "Cross-atlas Donnan drug-charge grammar uniting polybasic NLRP3, polyanionic cGAS–dsDNA, Tau+RNA, and polyampholytic NPM1c+ AML C-bodies."
+  }
+}

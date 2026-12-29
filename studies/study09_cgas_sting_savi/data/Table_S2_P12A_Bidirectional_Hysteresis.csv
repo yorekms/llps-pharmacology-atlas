@@ -1,0 +1,7 @@
+condition,slab_job,disp_job,Kp_slab,Kp_disp,Kp_ratio_slab_over_disp,hysteresis_log10_Kp,c_dil_slab_mg_mL,c_dil_disp_mg_mL,f_core40_slab,f_core40_disp,delta_f_core40,convergence_class
+15 bp dsDNA (Short),P12A_01_cGAS_dsDNA15bp_Short_slab,P12A_02_cGAS_dsDNA15bp_Short_disp,60.845,5.321,11.435,1.0582,2.3517,21.0594,0.9629,0.7305,0.2324,High Nucleation Barrier / Hysteresis
+30 bp dsDNA (Mid),P12A_03_cGAS_dsDNA30bp_Mid_slab,P12A_04_cGAS_dsDNA30bp_Mid_disp,7989.711,101.238,78.92,1.8972,0.0,1.5864,0.9995,0.9756,0.0239,High Nucleation Barrier / Hysteresis
+50 bp dsDNA (Long),P12A_05_cGAS_dsDNA50bp_Long_slab,P12A_06_cGAS_dsDNA50bp_Long_disp,8428.799,8407.724,1.003,0.0011,0.0,0.0,1.0,1.0,0.0,Zero-Hysteresis Equilibrium
+75 bp dsDNA (Pathogen),P12A_07_cGAS_dsDNA75bp_Pathogen_slab,P12A_08_cGAS_dsDNA75bp_Pathogen_disp,8544.605,8538.945,1.001,0.0003,0.0,0.0,1.0,1.0,0.0,Zero-Hysteresis Equilibrium
+50 bp + 12RK->Q Kill-Switch,P12A_11_KillSwitch_NIDR_12Q_50bp_slab,P12A_12_KillSwitch_NIDR_12Q_50bp_disp,87.429,12.856,6.801,0.8325,1.3259,6.5596,0.9494,0.8385,0.1109,High Nucleation Barrier / Hysteresis
+2D-ER STING WT Resting,P12A_15_2DER_STING_WT_Rest_slab,P12A_16_2DER_STING_WT_Rest_disp,1.506,1.348,1.117,0.0481,41.4259,43.4739,0.476,0.452,0.024,Zero-Hysteresis Equilibrium

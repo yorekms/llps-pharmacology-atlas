@@ -1,0 +1,6 @@
+comparison,Kp_A,Kp_B_IMAT_MOD1,Kp_fold_ratio,Kp_welch_p,Kp_hedges_g,ddG_kcal_mol,dG_welch_p
+Imatinib_Cat2 vs IMAT_MOD1_Neutral (Scaffold-Masked),2.033,0.835,2.436,0.00365,3.151,-0.542,0.00017
+Venetoclax_Cat1 vs IMAT_MOD1_Neutral (Scaffold-Masked),1.35,0.835,1.617,0.00576,2.421,-0.294,0.00162
+Revumenib_Cat1 vs IMAT_MOD1_Neutral (Scaffold-Masked),1.215,0.835,1.456,0.00272,2.493,-0.233,0.00257
+Doxorubicin_Cat1 vs IMAT_MOD1_Neutral (Scaffold-Masked),1.04,0.835,1.247,0.0555,1.297,-0.135,0.05507
+Cromolyn_Dianion vs IMAT_MOD1_Neutral (Scaffold-Masked),1.096,0.835,1.313,0.02983,1.551,-0.166,0.02832

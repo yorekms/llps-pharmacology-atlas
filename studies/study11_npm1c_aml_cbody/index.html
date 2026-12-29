@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 11 · AML Oncology: NPM1c+ C-Bodies &amp; Menin — Human NPM1c+ (W288fs) AML Nuclear C-Body Ignition, 4GQ6 Menin–MLL1 Revumenib Resistance &amp; IMAT_MOD1 Oncology Drug-Sponge Escape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 11 · AML Oncology: NPM1c+ C-Bodies &amp; Menin</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-rose">Study 11 · AML Oncology: NPM1c+ C-Bodies &amp; Menin</span>
+        <span class="badge badge-emerald">Completed (36/36 GPU Runs = 900 ns · Drug-Sponge Escape)</span>
+        <span class="badge badge-sky">30–35% of adult Acute Myeloid Leukemia (AML) patients globally</span>
+        <span class="badge badge-violet">Completed 2026-12-23</span>
+      </div>
+      <h1>Human NPM1c+ (W288fs) AML Nuclear C-Body Ignition, 4GQ6 Menin–MLL1 Revumenib Resistance &amp; IMAT_MOD1 Oncology Drug-Sponge Escape</h1>
+      <p class="lead">Exon-12 frameshift unfolding of the NPM1 3-helix bundle ignites 1,091× electrostatic C-body co-condensation with KMT2A that sequesters cationic oncology drugs (Venetoclax, Imatinib, Revumenib)—escaped 2.41× by neutral morpholine bioisostere IMAT_MOD1 while 4GQ6 MD resolves M327I/G331R Revumenib resistance.</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: NPM1c+ Pentamer, KMT2A, NUP98-FG, Menin–MLL1 (4GQ6), 2VXD 3HB · Venetoclax, Revumenib, Imatinib vs. IMAT_MOD1, Doxorubicin</span>
+        <span class="study-meta-pill">Origin: Computer #2 (Rig3 3-GPU Cluster)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=npm1c_sponge">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (6)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">1,091× Ignition</div>
+            <div class="kpi-label">NPM1c+ / KMT2A C-Body</div>
+            <div class="kpi-sub">Kp = 3,947 (r = +0.987); AcidicNull −4,235×</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">p = 0.00477</div>
+            <div class="kpi-label">2VXD 3HB Collapse (n=3)</div>
+            <div class="kpi-sub">W288C/W290A H2–H3 −0.33 Å (g = −3.71)</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">2.41× Escape</div>
+            <div class="kpi-label">IMAT_MOD1 Morpholine</div>
+            <div class="kpi-sub">Kp_scaf 2.03 → 0.84 (p=0.0037); r +0.85 → −0.45</div>
+          </div>
+          <div class="kpi-card k-violet">
+            <div class="kpi-value">p = 0.014 / 0.044</div>
+            <div class="kpi-label">4GQ6 Revumenib Escape</div>
+            <div class="kpi-sub">M327I constricts cleft; G331R wall spares MLL1</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>NPM1c+ (p.Trp288fs) drives one-third of adult AML yet leaves the catalytic pockets of therapeutic targets (Menin, BCL-2, kinases) 100% wild-type—making it invisible to folded-pocket predictors. Clinically, NPM1c+ blasts assemble aberrant HOXA9/MEIS1-activating nuclear &#x27;C-bodies&#x27; that concentrate cationic drugs off-target, while patients treated with the FDA-approved Menin inhibitor Revumenib rapidly acquire MEN1 p.M327I or p.G331R mutations that evade the drug without losing oncogenic MLL1 binding.</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>In n = 3 explicit-water 2VXD MD, mutating the twin-Trp core (W288C/W290A) collapses Helix H3 inward onto H2 (−0.33 Å, Welch p = 0.00477, g = −3.71; Latch L2 −0.84 Å, block p = 6.5e-4), priming C-tail unfolding. Unfolding increases NPM1c pentamer stickiness +17.6% and negative charge (−97.5e), igniting 1,091× co-condensation with polybasic KMT2A (+39.1e; Kp = 3,947 vs WT 3.62, p = 1.58e-5, r = +0.987). Neutralizing acidic tracts (AcidicNull) collapses Kp 4,235× and inverts colocalization (r = −0.950), whereas NES4A retains condensation (Kp = 2,069), proving the acidic electrostatic engine drives C-bodies. Inside these C-bodies, cationic Venetoclax (+1, Kp = 1.42), Revumenib (+1, 1.22), and Imatinib (+2, Kp_scaf = 2.025, r = +0.851) are trapped—whereas neutral morpholine IMAT_MOD1 (Q = 0) escapes 2.41× (Kp_scaf = 0.841, p = 0.00365, r = −0.452)! Meanwhile, 113k-atom 4GQ6 Menin–MLL1 MD reveals M327I dynamically constricts the pocket (−0.56 Å Latch L2, p = 1.7e-5) while G331R projects a cationic steric wall (loop p = 0.044) while keeping MLL1 F9 locked.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Imatinib (Q = +2 piperazine, Kp_scaf = 2.03, r = +0.851 C-Body Trapped)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">IMAT_MOD1 Neutral Morpholine Bioisostere (Q = 0, Kp_scaf = 0.84)</h3>
+            <p style="margin-bottom:0;">Swapping the solvent-exposed piperazine exit vector to neutral morpholine abolishes acidic C-body sequestration (2.41× drop, p = 0.00365), flips spatial correlation from +0.851 to −0.452, and stops bimodal condensate splitting.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Revumenib / SNDX-5613 (Q = +1 amine, Kp = 1.22 trapped + M327I/G331R vulnerable)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Low-pKa / Neutral Exit-Vector Menin Leads Avoiding the G331 Wall</h3>
+            <p style="margin-bottom:0;">Lowering basic amine pKa escapes NPM1c+ C-body sponge depletion while trimming rigid steric bulk against Gly331 accommodates the G331R guanidinium wall and M327I −0.56 Å loop constriction.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Human-Specific Exon-12 Frameshift Grammar &amp; Nuclear Export Balance: Human NPM1c+ clinical response depends sensitively on the quantitative ratio between cytoplasmic XPO1 export and nuclear KMT2A acidic-tract retention (proven by NES4A retaining Kp = 2,069 nuclear co-condensation); mouse knock-in models show altered cytoplasmic-to-nuclear C-body partitioning stoichiometry.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>NPM1 p.W288Cfs*12 (ClinVar VID:13998, somatic AML founder in 30–35% adult AML) — unfolds 2VXD 3HB &amp; ignites 1,091× KMT2A C-bodies</li>
+<li>MEN1 p.M327I (Acquired clinical Revumenib resistance) — dynamic pocket constriction (−0.165 Å loop width, p = 0.0143; −0.56 Å Latch L2)</li>
+<li>MEN1 p.G331R (Acquired clinical Revumenib resistance) — steric/cationic sub-pocket wall (p = 0.0440) preserving MLL1 F9 binding (15.25 vs 15.15 Å)</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">2VXD NPM1 3HB explicit-water MD ran at uniform n = 3 replicates per genotype (replicate Welch p = 0.00477, g = −3.71), while 113k-atom 4GQ6 Menin–MLL1 MD ran at n = 2 replicates per genotype (reported with replicate Welch p and block-pooled checks). Suite P14A/P14C CG runs (24 × 30 ns at exact λ_D = 0.7785 / 0.5505 nm) include matched slab/dispersed pairs and geometry-agnostic scaffold-masked Kp_scaf verification.</p>
+    </div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (6 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_NPM1c_W288fs_CBody_Ignition_and_AcidicNull_Inversion.png", "Fig1 Npm1C W288Fs Cbody Ignition And Acidicnull Inversion", "1,091\u00d7 NPM1c+ W288fs / KMT2A C-body ignition vs. 4,235\u00d7 AcidicNull electrostatic eviction, NES4A retention, and 300 mM high-salt screening.")'>
+              <img src="figures/Fig1_NPM1c_W288fs_CBody_Ignition_and_AcidicNull_Inversion.png" alt="Fig1 Npm1C W288Fs Cbody Ignition And Acidicnull Inversion" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 Npm1C W288Fs Cbody Ignition And Acidicnull Inversion</strong>
+              <span>1,091× NPM1c+ W288fs / KMT2A C-body ignition vs. 4,235× AcidicNull electrostatic eviction, NES4A retention, and 300 mM high-salt screening.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_Multiphase_Client_Sorting_NUP98FG_Menin_and_Convergence.png", "Fig2 Multiphase Client Sorting Nup98Fg Menin And Convergence", "Core-shell multiphase demixing of NUP98-FG vs. Menin-IDR exclusion inside NPM1c+/KMT2A C-bodies.")'>
+              <img src="figures/Fig2_Multiphase_Client_Sorting_NUP98FG_Menin_and_Convergence.png" alt="Fig2 Multiphase Client Sorting Nup98Fg Menin And Convergence" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 Multiphase Client Sorting Nup98Fg Menin And Convergence</strong>
+              <span>Core-shell multiphase demixing of NUP98-FG vs. Menin-IDR exclusion inside NPM1c+/KMT2A C-bodies.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_2VXD_NPM1_3HB_W288C_W290A_HydrophobicCore_Collapse.png", "Fig3 2Vxd Npm1 3Hb W288C W290A Hydrophobiccore Collapse", "Uniform n = 3 explicit-water 2VXD NPM1 3-helix bundle MD proving reproducible Helix H3 cavity collapse (p = 0.00477) upon Trp-core ablation.")'>
+              <img src="figures/Fig3_2VXD_NPM1_3HB_W288C_W290A_HydrophobicCore_Collapse.png" alt="Fig3 2Vxd Npm1 3Hb W288C W290A Hydrophobiccore Collapse" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 2Vxd Npm1 3Hb W288C W290A Hydrophobiccore Collapse</strong>
+              <span>Uniform n = 3 explicit-water 2VXD NPM1 3-helix bundle MD proving reproducible Helix H3 cavity collapse (p = 0.00477) upon Trp-core ablation.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_4GQ6_Menin_MLL1_Revumenib_Resistance_Dynamics.png", "Fig4 4Gq6 Menin Mll1 Revumenib Resistance Dynamics", "Explicit-water 4GQ6 Menin\u2013MLL1 MD resolving M327I dynamic constriction vs. G331R steric-wall Revumenib resistance with preserved MLL1 engagement.")'>
+              <img src="figures/Fig4_4GQ6_Menin_MLL1_Revumenib_Resistance_Dynamics.png" alt="Fig4 4Gq6 Menin Mll1 Revumenib Resistance Dynamics" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 4Gq6 Menin Mll1 Revumenib Resistance Dynamics</strong>
+              <span>Explicit-water 4GQ6 Menin–MLL1 MD resolving M327I dynamic constriction vs. G331R steric-wall Revumenib resistance with preserved MLL1 engagement.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P14C_Oncology_DrugSponge_and_IMAT_MOD1_Escape.png", "Fig5 P14C Oncology Drugsponge And Imat Mod1 Escape", "Oncology drug-sponge trapping (Venetoclax, Imatinib, Revumenib) inside NPM1c+ C-bodies and 2.41\u00d7 escape by neutral morpholine IMAT_MOD1.")'>
+              <img src="figures/Fig5_P14C_Oncology_DrugSponge_and_IMAT_MOD1_Escape.png" alt="Fig5 P14C Oncology Drugsponge And Imat Mod1 Escape" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P14C Oncology Drugsponge And Imat Mod1 Escape</strong>
+              <span>Oncology drug-sponge trapping (Venetoclax, Imatinib, Revumenib) inside NPM1c+ C-bodies and 2.41× escape by neutral morpholine IMAT_MOD1.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_CrossAtlas_DrugCharge_Grammar_NLRP3_cGAS_NPM1c_and_Clinical_Translation.png", "Fig6 Crossatlas Drugcharge Grammar Nlrp3 Cgas Npm1C And Clinical Translation", "Cross-atlas Donnan drug-charge grammar uniting polybasic NLRP3, polyanionic cGAS\u2013dsDNA, Tau+RNA, and polyampholytic NPM1c+ AML C-bodies.")'>
+              <img src="figures/Fig6_CrossAtlas_DrugCharge_Grammar_NLRP3_cGAS_NPM1c_and_Clinical_Translation.png" alt="Fig6 Crossatlas Drugcharge Grammar Nlrp3 Cgas Npm1C And Clinical Translation" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Crossatlas Drugcharge Grammar Nlrp3 Cgas Npm1C And Clinical Translation</strong>
+              <span>Cross-atlas Donnan drug-charge grammar uniting polybasic NLRP3, polyanionic cGAS–dsDNA, Tau+RNA, and polyampholytic NPM1c+ AML C-bodies.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (2 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study11_npm1c_aml_cbody">Open All 2 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 85 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study11_npm1c_aml_cbody__2VXD_NPM1_CTerm_3HB_Model1">Open in 3D Studio ↗</a>
+                </div>
+                <h3>2VXD NPM1 CTERM 3HB MODEL1</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/2VXD_NPM1_CTerm_3HB_Model1.pdb" download>Download 2VXD_NPM1_CTerm_3HB_Model1.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 690 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study11_npm1c_aml_cbody__4GQ6_Menin_MLL1_Revumenib_Pocket">Open in 3D Studio ↗</a>
+                </div>
+                <h3>4GQ6 MENIN MLL1 REVUMENIB POCKET</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">1PE: Ligand 1PE (Chain A)</span> <span class="study-meta-pill" style="border-color:#38bdf8">1PE: Ligand 1PE (Chain A)</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/4GQ6_Menin_MLL1_Revumenib_Pocket.pdb" download>Download 4GQ6_Menin_MLL1_Revumenib_Pocket.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (2)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>SIM P14 DELIVERABLES INDEX</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">SIM_P14_DELIVERABLES_INDEX.md</span></td>
+            <td>4 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/SIM_P14_DELIVERABLES_INDEX.md", "SIM P14 DELIVERABLES INDEX")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/SIM_P14_DELIVERABLES_INDEX.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>SIM P14 EXECUTIVE ANALYSIS REPORT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">SIM_P14_EXECUTIVE_ANALYSIS_REPORT.md</span></td>
+            <td>23 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/SIM_P14_EXECUTIVE_ANALYSIS_REPORT.md", "SIM P14 EXECUTIVE ANALYSIS REPORT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/SIM_P14_EXECUTIVE_ANALYSIS_REPORT.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (6)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_analyze_p14_cg_condensates.py" download style="color:#bae6fd;">01_analyze_p14_cg_condensates.py</a> <a class="study-meta-pill" href="scripts/02_analyze_p14b_allatom_md.py" download style="color:#bae6fd;">02_analyze_p14b_allatom_md.py</a> <a class="study-meta-pill" href="scripts/03_build_master_summary_tables.py" download style="color:#bae6fd;">03_build_master_summary_tables.py</a> <a class="study-meta-pill" href="scripts/04_generate_publication_figures_350dpi.py" download style="color:#bae6fd;">04_generate_publication_figures_350dpi.py</a> <a class="study-meta-pill" href="scripts/05_build_executive_powerpoint.py" download style="color:#bae6fd;">05_build_executive_powerpoint.py</a> <a class="study-meta-pill" href="scripts/run_p14_npm1c_campaign.py" download style="color:#bae6fd;">run_p14_npm1c_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (15 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P14_NPM1C_SUMMARY.csv</code></td>
+            <td>36</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P14_NPM1C_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>MASTER_SIM_P14_36JOBS_ALL_METRICS.csv</code></td>
+            <td>36</td>
+            <td>11 KB</td>
+            <td><a class="btn btn-sm" href="data/MASTER_SIM_P14_36JOBS_ALL_METRICS.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table1_Master_CG_Condensate_and_DrugSponge_Summary.csv</code></td>
+            <td>24</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/Table1_Master_CG_Condensate_and_DrugSponge_Summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table2_P14A_Slab_vs_Dispersed_Convergence.csv</code></td>
+            <td>9</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/Table2_P14A_Slab_vs_Dispersed_Convergence.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table3_CG_Hypothesis_Tests_and_EffectSizes.csv</code></td>
+            <td>72</td>
+            <td>18 KB</td>
+            <td><a class="btn btn-sm" href="data/Table3_CG_Hypothesis_Tests_and_EffectSizes.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table4_P14C_Oncology_DrugSponge_and_IMAT_MOD1_Escape.csv</code></td>
+            <td>6</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table4_P14C_Oncology_DrugSponge_and_IMAT_MOD1_Escape.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table4B_P14C_ScaffoldMasked_Escape_Tests.csv</code></td>
+            <td>5</td>
+            <td>604 B</td>
+            <td><a class="btn btn-sm" href="data/Table4B_P14C_ScaffoldMasked_Escape_Tests.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table5_CrossAtlas_DrugCharge_Partitioning_P10_P12_P13_P14.csv</code></td>
+            <td>24</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table5_CrossAtlas_DrugCharge_Partitioning_P10_P12_P13_P14.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table6_P14B_ExplicitWater_MD_AllReplicates.csv</code></td>
+            <td>12</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table6_P14B_ExplicitWater_MD_AllReplicates.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table7_P14B_ExplicitWater_MD_Statistical_Summary.csv</code></td>
+            <td>31</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/Table7_P14B_ExplicitWater_MD_Statistical_Summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS1_Sequence_and_Probe_Biophysics.csv</code></td>
+            <td>13</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS1_Sequence_and_Probe_Biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS2_AllSpecies_Detailed_Thermodynamics_and_Interfaces.csv</code></td>
+            <td>54</td>
+            <td>15 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS2_AllSpecies_Detailed_Thermodynamics_and_Interfaces.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS3_2VXD_PerResidue_RMSF.csv</code></td>
+            <td>54</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS3_2VXD_PerResidue_RMSF.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS4_4GQ6_Pocket_and_MLL1_PerResidue_RMSF.csv</code></td>
+            <td>83</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS4_4GQ6_Pocket_and_MLL1_PerResidue_RMSF.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS5_Clinical_FDA_Oncology_Condensate_Alignment.csv</code></td>
+            <td>10</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS5_Clinical_FDA_Oncology_Condensate_Alignment.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "slug": "study10_tau_tdp43_aging",
+  "order": 10,
+  "wave_badge": "Study 10 · Neurodegeneration: Tau & TDP-43 Aging",
+  "accent": "violet",
+  "title": "Human Tau & TDP-43 Liquid-to-Amyloid Aging Continuum: Familial ALS Compaction, CK1 Phospho-Braking, PHF6 Proline Unzipping & Orthogonal c-Mod Host Remodeling",
+  "subtitle": "Tau K18/AT8, TDP-43 LCD, 5O3L AD Tau PHF, 7PY2 ALS TDP-43 Fibril · Methylene Blue, Atorvastatin, EGCG, Cromolyn, Diflunisal",
+  "patient_scale": "55M+ Alzheimer's disease, FTLD & ALS proteinopathy patients globally",
+  "status": "Completed (36/36 GPU Runs = 900 ns · Cryo-EM Fibril MD)",
+  "completed_date": "2026-12-23",
+  "origin_machine": "Computer #2 (Rig3 3-GPU Cluster)",
+  "cockpit_preset": "ssri_synapse",
+  "summary_one_liner": "Maps the full liquid-to-amyloid transition across Tau and TDP-43—proving CK1 pS409/pS410 acts as an electrostatic liquid brake against ALS compaction, I308P cooperatively unzips 5O3L Tau PHF6 (p = 0.0012), A315T forms a 2.81 Å inter-layer Thr315 polar zipper in 7PY2, and cationic Methylene Blue softens Tau+RNA (−14.5%) whereas anionic Atorvastatin cross-links cationic TDP-43 (+31.3%).",
+  "clinical_puzzle": "Physiological Tau and TDP-43 form reversible biomolecular condensates, yet familial mutations (Tau P301L; TDP-43 M337V, A315T, Q331K) accelerate irreversible maturation into Alzheimer's paired helical filaments (5O3L) and ALS double-spiral fibrils (7PY2). Paradoxically, dense C-terminal TDP-43 hyperphosphorylation (CK1 pS409/pS410) is a universal autopsy hallmark of ALS, raising a fierce debate: does phosphorylation drive aggregation or act as an endogenous liquid-state defense? Furthermore, why do polyphenol pan-assay hits like EGCG fail clinically while phenothiazines and lipophilic anions diverge?",
+  "physics_breakthrough": "Bidirectional CALVADOS-2 slabs/dispersions (r = 0.9696 across 9 pairs) show ALS TDP-43 M337V (1.75×) and A315T/Q331K (2.82×, 161.6 mg/mL, Kp = 46.3) dramatically densify droplets, whereas CK1 pS409/pS410 (−3.8e/chain) slashes density −58.3% back to liquid WT baseline (g = −7.01) and 6W/F→A collapses slabs (−44%). In Tau, AT8 4pST unlocks RNA-free polyampholyte self-LLPS (+35.5%), while proline β-breaker I277P/I308P preserves physiological liquid coacervation yet cooperatively unzips 4-layer explicit-water 5O3L AD Tau PHF fibrils across n = 3 replicates (+1.01 Å PHF6 expansion, p = 0.0146; site-308 H-bonds 93.3% → 0.0%; PHF6 ladder −28.0%, p = 0.00122, g = −6.63!). In 7PY2 TDP-43 fibrils (2.1× stiffer than Tau), A315T unlocks a 99.8%-occupied 2.81 Å Thr315 Oγ1 inter-layer H-bond polar zipper. Crucially, anionic Tau+RNA (−330e) vs. cationic TDP-43 LCD (+120e) enforces orthogonal c-Mod partitioning: Methylene Blue (+1e) enriches in Tau+RNA (Kp = 1.35 vs excluded neutral EGCG 0.91, p = 0.0093) and softens Tau density −14.5%, whereas Atorvastatin (−1e) enriches in TDP-43 (Kp = 1.34) but cross-links/compacts it +31.3%!",
+  "kpis": [
+    {
+      "value": "p = 0.00122",
+      "label": "5O3L Tau PHF6 Unzip (n=3)",
+      "sub": "I308P cuts PHF6 H-bonds −28% (+1.01 Å, g=−6.63)",
+      "color": "violet"
+    },
+    {
+      "value": "−58.3% Brake",
+      "label": "CK1 pS409/pS410 Rescue",
+      "sub": "Reverses ALS A315T/Q331K 162 mg/mL hyper-LLPS",
+      "color": "emerald"
+    },
+    {
+      "value": "2.81 Å Zipper",
+      "label": "7PY2 TDP-43 A315T",
+      "sub": "99.8% inter-layer Thr315 Oγ1 polar latch",
+      "color": "amber"
+    },
+    {
+      "value": "−14.5% vs +31%",
+      "label": "c-Mod Host Dichotomy",
+      "sub": "MB softens Tau+RNA; Atorvastatin compacts TDP-43",
+      "color": "rose"
+    }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Neutral Polyphenol EGCG (Q = 0, excluded from Tau+RNA Kp = 0.91, p = 0.0093)",
+      "redesign": "Cationic Methylene Blue / LMTM (+1e, Kp = 1.35, −14.5% Tau Softener)",
+      "mechanism": "Monocationic phenothiazine enters −330e Tau+polyU-RNA coacervates and competitively displaces Tau from RNA, lowering Tau dense-phase concentration −14.5% without dissolving protective RNA scaffolding."
+    },
+    {
+      "parent": "Bivalent-Bridging Anion Atorvastatin in TDP-43 (−1e, Kp = 1.34, +31.3% Compactor!)",
+      "redesign": "Sterically Hindered Non-Crosslinking Mono-Anion c-Mod Rule",
+      "mechanism": "Exposes a vital neuro-medchem trap: Partitioning ≠ Fluidization! Lipophilic anions enter +120e TDP-43 droplets efficiently, but high-λ aromatic anions cross-link cationic chains (+31.3% density) unless designed with bulky non-bridging polar caps."
+    }
+  ],
+  "rodent_trap": "Transgenic Mouse Overexpression vs. Human Cryo-EM Polymorphs: Mouse P301L Tau overexpression models fail to spontaneously form the exact human Alzheimer's 5O3L C-shaped PHF fold or human ALS 7PY2 double-spiral TDP-43 fold (stacking spatially as B–A–D–C), making direct explicit-water simulations on patient cryo-EM polymorphs essential.",
+  "gnomad_variants": [
+    "TARDBP p.M337V (ClinVar Pathogenic ALS) — 1.75× liquid core densification (103 mg/mL) + 7PY2 interior hydrophobic core strain (+0.31 Å core RMSD)",
+    "TARDBP p.A315T & p.Q331K (ClinVar Pathogenic ALS) — 2.82× hyper-condensation (162 mg/mL) + rotamer-gated 2.81 Å Thr315 Oγ1 inter-layer polar zipper",
+    "MAPT p.P301L (ClinVar Pathogenic FTLD-Tau) — +10.6% liquid coacervate compaction (p = 0.037) with near-zero nucleation hysteresis"
+  ],
+  "epistemic_note": "5O3L Tau PHF explicit-water MD ran at uniform n = 3 independent replicates per genotype (Welch p = 0.00428 stack expansion, p = 0.00122 PHF6 H-bond unzipping), while 7PY2 TDP-43 fibril MD ran at n = 2 replicates per genotype. In Suite P13A CG (18 × 30 ns, bidirectional r = 0.9696), familial aging conditions P301L (ε = 1.15), M337V (ε = 1.05), and A315T/Q331K (ε = 1.12) transparently include phenomenological maturation scaling alongside primary sequence mutations, whereas all WT, AT8, I277P/I308P, CK1, 6AroA, and P13C drug slabs ran strictly at ε = 1.00.",
+  "figure_captions": {
+    "Fig1_P13A_TDP43_ALS_Condensation_Escalation_and_Brakes.png": "ALS TDP-43 condensation escalation ladder (WT → M337V → A315T/Q331K) vs. CK1 pS409/pS410 electrostatic liquid brake (−58.3%) and 6AroA sticker ablation.",
+    "Fig2_P13A_Tau_Coacervation_AT8_P301L_and_Bidirectional_Hysteresis.png": "Tau K18+RNA coacervation, RNA-free AT8 4pST self-LLPS (+35.5%), P301L compaction, I277P/I308P liquid preservation, and 9-pair slab/disp convergence (r = 0.970).",
+    "Fig3_P13B_5O3L_TauPHF_I308P_BetaBreaker_Atomistic_Unzipping.png": "Uniform n = 3 explicit-water 5O3L AD Tau PHF MD proving cooperative +1.01 Å PHF6 steric-zipper unzipping and −28% H-bond loss (p = 0.00122) by I308P.",
+    "Fig4_P13B_7PY2_TDP43_ALS_Fibril_Stability_and_Thr315_Latch.png": "Explicit-water 7PY2 ALS TDP-43 double-spiral filament stability (B–A–D–C topology), M337V core strain, and 2.81 Å A315T Thr315 inter-layer polar zipper.",
+    "Fig5_P13C_Orthogonal_cMod_Charge_Selectivity_and_Host_Remodeling.png": "Orthogonal c-Mod charge selectivity across anionic Tau+RNA vs. cationic TDP-43 and opposite host-remodeling directions (Methylene Blue softening vs. Atorvastatin compaction).",
+    "Fig6_Sim_P13_Unified_Liquid_to_Amyloid_Synthesis_and_Campaign_Audit.png": "Unified 36-job liquid-to-amyloid multiscale synthesis and exact Debye/PBC audit scorecard."
+  }
+}

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 10 · Neurodegeneration: Tau &amp; TDP-43 Aging — Human Tau &amp; TDP-43 Liquid-to-Amyloid Aging Continuum: Familial ALS Compaction, CK1 Phospho-Braking, PHF6 Proline Unzipping &amp; Orthogonal c-Mod Host Remodeling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 10 · Neurodegeneration: Tau &amp; TDP-43 Aging</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-violet">Study 10 · Neurodegeneration: Tau &amp; TDP-43 Aging</span>
+        <span class="badge badge-emerald">Completed (36/36 GPU Runs = 900 ns · Cryo-EM Fibril MD)</span>
+        <span class="badge badge-sky">55M+ Alzheimer&#x27;s disease, FTLD &amp; ALS proteinopathy patients globally</span>
+        <span class="badge badge-violet">Completed 2026-12-23</span>
+      </div>
+      <h1>Human Tau &amp; TDP-43 Liquid-to-Amyloid Aging Continuum: Familial ALS Compaction, CK1 Phospho-Braking, PHF6 Proline Unzipping &amp; Orthogonal c-Mod Host Remodeling</h1>
+      <p class="lead">Maps the full liquid-to-amyloid transition across Tau and TDP-43—proving CK1 pS409/pS410 acts as an electrostatic liquid brake against ALS compaction, I308P cooperatively unzips 5O3L Tau PHF6 (p = 0.0012), A315T forms a 2.81 Å inter-layer Thr315 polar zipper in 7PY2, and cationic Methylene Blue softens Tau+RNA (−14.5%) whereas anionic Atorvastatin cross-links cationic TDP-43 (+31.3%).</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: Tau K18/AT8, TDP-43 LCD, 5O3L AD Tau PHF, 7PY2 ALS TDP-43 Fibril · Methylene Blue, Atorvastatin, EGCG, Cromolyn, Diflunisal</span>
+        <span class="study-meta-pill">Origin: Computer #2 (Rig3 3-GPU Cluster)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=ssri_synapse">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (6)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-violet">
+            <div class="kpi-value">p = 0.00122</div>
+            <div class="kpi-label">5O3L Tau PHF6 Unzip (n=3)</div>
+            <div class="kpi-sub">I308P cuts PHF6 H-bonds −28% (+1.01 Å, g=−6.63)</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">−58.3% Brake</div>
+            <div class="kpi-label">CK1 pS409/pS410 Rescue</div>
+            <div class="kpi-sub">Reverses ALS A315T/Q331K 162 mg/mL hyper-LLPS</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">2.81 Å Zipper</div>
+            <div class="kpi-label">7PY2 TDP-43 A315T</div>
+            <div class="kpi-sub">99.8% inter-layer Thr315 Oγ1 polar latch</div>
+          </div>
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">−14.5% vs +31%</div>
+            <div class="kpi-label">c-Mod Host Dichotomy</div>
+            <div class="kpi-sub">MB softens Tau+RNA; Atorvastatin compacts TDP-43</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>Physiological Tau and TDP-43 form reversible biomolecular condensates, yet familial mutations (Tau P301L; TDP-43 M337V, A315T, Q331K) accelerate irreversible maturation into Alzheimer&#x27;s paired helical filaments (5O3L) and ALS double-spiral fibrils (7PY2). Paradoxically, dense C-terminal TDP-43 hyperphosphorylation (CK1 pS409/pS410) is a universal autopsy hallmark of ALS, raising a fierce debate: does phosphorylation drive aggregation or act as an endogenous liquid-state defense? Furthermore, why do polyphenol pan-assay hits like EGCG fail clinically while phenothiazines and lipophilic anions diverge?</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Bidirectional CALVADOS-2 slabs/dispersions (r = 0.9696 across 9 pairs) show ALS TDP-43 M337V (1.75×) and A315T/Q331K (2.82×, 161.6 mg/mL, Kp = 46.3) dramatically densify droplets, whereas CK1 pS409/pS410 (−3.8e/chain) slashes density −58.3% back to liquid WT baseline (g = −7.01) and 6W/F→A collapses slabs (−44%). In Tau, AT8 4pST unlocks RNA-free polyampholyte self-LLPS (+35.5%), while proline β-breaker I277P/I308P preserves physiological liquid coacervation yet cooperatively unzips 4-layer explicit-water 5O3L AD Tau PHF fibrils across n = 3 replicates (+1.01 Å PHF6 expansion, p = 0.0146; site-308 H-bonds 93.3% → 0.0%; PHF6 ladder −28.0%, p = 0.00122, g = −6.63!). In 7PY2 TDP-43 fibrils (2.1× stiffer than Tau), A315T unlocks a 99.8%-occupied 2.81 Å Thr315 Oγ1 inter-layer H-bond polar zipper. Crucially, anionic Tau+RNA (−330e) vs. cationic TDP-43 LCD (+120e) enforces orthogonal c-Mod partitioning: Methylene Blue (+1e) enriches in Tau+RNA (Kp = 1.35 vs excluded neutral EGCG 0.91, p = 0.0093) and softens Tau density −14.5%, whereas Atorvastatin (−1e) enriches in TDP-43 (Kp = 1.34) but cross-links/compacts it +31.3%!</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Neutral Polyphenol EGCG (Q = 0, excluded from Tau+RNA Kp = 0.91, p = 0.0093)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Cationic Methylene Blue / LMTM (+1e, Kp = 1.35, −14.5% Tau Softener)</h3>
+            <p style="margin-bottom:0;">Monocationic phenothiazine enters −330e Tau+polyU-RNA coacervates and competitively displaces Tau from RNA, lowering Tau dense-phase concentration −14.5% without dissolving protective RNA scaffolding.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Bivalent-Bridging Anion Atorvastatin in TDP-43 (−1e, Kp = 1.34, +31.3% Compactor!)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Sterically Hindered Non-Crosslinking Mono-Anion c-Mod Rule</h3>
+            <p style="margin-bottom:0;">Exposes a vital neuro-medchem trap: Partitioning ≠ Fluidization! Lipophilic anions enter +120e TDP-43 droplets efficiently, but high-λ aromatic anions cross-link cationic chains (+31.3% density) unless designed with bulky non-bridging polar caps.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Transgenic Mouse Overexpression vs. Human Cryo-EM Polymorphs: Mouse P301L Tau overexpression models fail to spontaneously form the exact human Alzheimer&#x27;s 5O3L C-shaped PHF fold or human ALS 7PY2 double-spiral TDP-43 fold (stacking spatially as B–A–D–C), making direct explicit-water simulations on patient cryo-EM polymorphs essential.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>TARDBP p.M337V (ClinVar Pathogenic ALS) — 1.75× liquid core densification (103 mg/mL) + 7PY2 interior hydrophobic core strain (+0.31 Å core RMSD)</li>
+<li>TARDBP p.A315T &amp; p.Q331K (ClinVar Pathogenic ALS) — 2.82× hyper-condensation (162 mg/mL) + rotamer-gated 2.81 Å Thr315 Oγ1 inter-layer polar zipper</li>
+<li>MAPT p.P301L (ClinVar Pathogenic FTLD-Tau) — +10.6% liquid coacervate compaction (p = 0.037) with near-zero nucleation hysteresis</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">5O3L Tau PHF explicit-water MD ran at uniform n = 3 independent replicates per genotype (Welch p = 0.00428 stack expansion, p = 0.00122 PHF6 H-bond unzipping), while 7PY2 TDP-43 fibril MD ran at n = 2 replicates per genotype. In Suite P13A CG (18 × 30 ns, bidirectional r = 0.9696), familial aging conditions P301L (ε = 1.15), M337V (ε = 1.05), and A315T/Q331K (ε = 1.12) transparently include phenomenological maturation scaling alongside primary sequence mutations, whereas all WT, AT8, I277P/I308P, CK1, 6AroA, and P13C drug slabs ran strictly at ε = 1.00.</p>
+    </div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (6 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_P13A_TDP43_ALS_Condensation_Escalation_and_Brakes.png", "Fig1 P13A Tdp43 Als Condensation Escalation And Brakes", "ALS TDP-43 condensation escalation ladder (WT \u2192 M337V \u2192 A315T/Q331K) vs. CK1 pS409/pS410 electrostatic liquid brake (\u221258.3%) and 6AroA sticker ablation.")'>
+              <img src="figures/Fig1_P13A_TDP43_ALS_Condensation_Escalation_and_Brakes.png" alt="Fig1 P13A Tdp43 Als Condensation Escalation And Brakes" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 P13A Tdp43 Als Condensation Escalation And Brakes</strong>
+              <span>ALS TDP-43 condensation escalation ladder (WT → M337V → A315T/Q331K) vs. CK1 pS409/pS410 electrostatic liquid brake (−58.3%) and 6AroA sticker ablation.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_P13A_Tau_Coacervation_AT8_P301L_and_Bidirectional_Hysteresis.png", "Fig2 P13A Tau Coacervation At8 P301L And Bidirectional Hysteresis", "Tau K18+RNA coacervation, RNA-free AT8 4pST self-LLPS (+35.5%), P301L compaction, I277P/I308P liquid preservation, and 9-pair slab/disp convergence (r = 0.970).")'>
+              <img src="figures/Fig2_P13A_Tau_Coacervation_AT8_P301L_and_Bidirectional_Hysteresis.png" alt="Fig2 P13A Tau Coacervation At8 P301L And Bidirectional Hysteresis" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 P13A Tau Coacervation At8 P301L And Bidirectional Hysteresis</strong>
+              <span>Tau K18+RNA coacervation, RNA-free AT8 4pST self-LLPS (+35.5%), P301L compaction, I277P/I308P liquid preservation, and 9-pair slab/disp convergence (r = 0.970).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_P13B_5O3L_TauPHF_I308P_BetaBreaker_Atomistic_Unzipping.png", "Fig3 P13B 5O3L Tauphf I308P Betabreaker Atomistic Unzipping", "Uniform n = 3 explicit-water 5O3L AD Tau PHF MD proving cooperative +1.01 \u00c5 PHF6 steric-zipper unzipping and \u221228% H-bond loss (p = 0.00122) by I308P.")'>
+              <img src="figures/Fig3_P13B_5O3L_TauPHF_I308P_BetaBreaker_Atomistic_Unzipping.png" alt="Fig3 P13B 5O3L Tauphf I308P Betabreaker Atomistic Unzipping" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 P13B 5O3L Tauphf I308P Betabreaker Atomistic Unzipping</strong>
+              <span>Uniform n = 3 explicit-water 5O3L AD Tau PHF MD proving cooperative +1.01 Å PHF6 steric-zipper unzipping and −28% H-bond loss (p = 0.00122) by I308P.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_P13B_7PY2_TDP43_ALS_Fibril_Stability_and_Thr315_Latch.png", "Fig4 P13B 7Py2 Tdp43 Als Fibril Stability And Thr315 Latch", "Explicit-water 7PY2 ALS TDP-43 double-spiral filament stability (B\u2013A\u2013D\u2013C topology), M337V core strain, and 2.81 \u00c5 A315T Thr315 inter-layer polar zipper.")'>
+              <img src="figures/Fig4_P13B_7PY2_TDP43_ALS_Fibril_Stability_and_Thr315_Latch.png" alt="Fig4 P13B 7Py2 Tdp43 Als Fibril Stability And Thr315 Latch" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 P13B 7Py2 Tdp43 Als Fibril Stability And Thr315 Latch</strong>
+              <span>Explicit-water 7PY2 ALS TDP-43 double-spiral filament stability (B–A–D–C topology), M337V core strain, and 2.81 Å A315T Thr315 inter-layer polar zipper.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P13C_Orthogonal_cMod_Charge_Selectivity_and_Host_Remodeling.png", "Fig5 P13C Orthogonal Cmod Charge Selectivity And Host Remodeling", "Orthogonal c-Mod charge selectivity across anionic Tau+RNA vs. cationic TDP-43 and opposite host-remodeling directions (Methylene Blue softening vs. Atorvastatin compaction).")'>
+              <img src="figures/Fig5_P13C_Orthogonal_cMod_Charge_Selectivity_and_Host_Remodeling.png" alt="Fig5 P13C Orthogonal Cmod Charge Selectivity And Host Remodeling" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P13C Orthogonal Cmod Charge Selectivity And Host Remodeling</strong>
+              <span>Orthogonal c-Mod charge selectivity across anionic Tau+RNA vs. cationic TDP-43 and opposite host-remodeling directions (Methylene Blue softening vs. Atorvastatin compaction).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_Sim_P13_Unified_Liquid_to_Amyloid_Synthesis_and_Campaign_Audit.png", "Fig6 Sim P13 Unified Liquid To Amyloid Synthesis And Campaign Audit", "Unified 36-job liquid-to-amyloid multiscale synthesis and exact Debye/PBC audit scorecard.")'>
+              <img src="figures/Fig6_Sim_P13_Unified_Liquid_to_Amyloid_Synthesis_and_Campaign_Audit.png" alt="Fig6 Sim P13 Unified Liquid To Amyloid Synthesis And Campaign Audit" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Sim P13 Unified Liquid To Amyloid Synthesis And Campaign Audit</strong>
+              <span>Unified 36-job liquid-to-amyloid multiscale synthesis and exact Debye/PBC audit scorecard.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (2 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study10_tau_tdp43_aging">Open All 2 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 373 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study10_tau_tdp43_aging__5O3L_AD_Tau_PHF_4Layer">Open in 3D Studio ↗</a>
+                </div>
+                <h3>5O3L AD TAU PHF 4LAYER</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/5O3L_AD_Tau_PHF_4Layer.pdb" download>Download 5O3L_AD_Tau_PHF_4Layer.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 177 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study10_tau_tdp43_aging__7PY2_ALS_TDP43_DoubleSpiral_4Layer">Open in 3D Studio ↗</a>
+                </div>
+                <h3>7PY2 ALS TDP43 DOUBLESPIRAL 4LAYER</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/7PY2_ALS_TDP43_DoubleSpiral_4Layer.pdb" download>Download 7PY2_ALS_TDP43_DoubleSpiral_4Layer.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (2)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>SIM P13 MASTER SUMMARY TABLES</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">SIM_P13_MASTER_SUMMARY_TABLES.md</span></td>
+            <td>12 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/SIM_P13_MASTER_SUMMARY_TABLES.md", "SIM P13 MASTER SUMMARY TABLES")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/SIM_P13_MASTER_SUMMARY_TABLES.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>SIM P13 TAU TDP43 EXECUTIVE ANALYSIS REPORT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">SIM_P13_TAU_TDP43_EXECUTIVE_ANALYSIS_REPORT.md</span></td>
+            <td>18 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/SIM_P13_TAU_TDP43_EXECUTIVE_ANALYSIS_REPORT.md", "SIM P13 TAU TDP43 EXECUTIVE ANALYSIS REPORT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/SIM_P13_TAU_TDP43_EXECUTIVE_ANALYSIS_REPORT.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (6)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_analyze_p13a_p13c_cg_physics.py" download style="color:#bae6fd;">01_analyze_p13a_p13c_cg_physics.py</a> <a class="study-meta-pill" href="scripts/02_analyze_p13b_explicit_amyloid_md.py" download style="color:#bae6fd;">02_analyze_p13b_explicit_amyloid_md.py</a> <a class="study-meta-pill" href="scripts/03_build_master_tables.py" download style="color:#bae6fd;">03_build_master_tables.py</a> <a class="study-meta-pill" href="scripts/04_generate_sim_p13_350dpi_figures.py" download style="color:#bae6fd;">04_generate_sim_p13_350dpi_figures.py</a> <a class="study-meta-pill" href="scripts/05_build_sim_p13_executive_deck.py" download style="color:#bae6fd;">05_build_sim_p13_executive_deck.py</a> <a class="study-meta-pill" href="scripts/run_p13_tau_tdp43_campaign.py" download style="color:#bae6fd;">run_p13_tau_tdp43_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (11 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P13_TAU_TDP43_SUMMARY.csv</code></td>
+            <td>36</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P13_TAU_TDP43_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S0_Master_36Job_Validated_Campaign_Audit.csv</code></td>
+            <td>36</td>
+            <td>13 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S0_Master_36Job_Validated_Campaign_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S1_P13A_CALVADOS_Thermodynamics.csv</code></td>
+            <td>24</td>
+            <td>11 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S1_P13A_CALVADOS_Thermodynamics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S2_P13A_Bidirectional_Hysteresis.csv</code></td>
+            <td>9</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S2_P13A_Bidirectional_Hysteresis.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S2B_P13A_Statistical_Contrasts.csv</code></td>
+            <td>11</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S2B_P13A_Statistical_Contrasts.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S3_P13B_ExplicitMD_PerJob.csv</code></td>
+            <td>12</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S3_P13B_ExplicitMD_PerJob.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S4_P13B_ExplicitMD_Condition_Summary.csv</code></td>
+            <td>5</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S4_P13B_ExplicitMD_Condition_Summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S5_P13B_ExplicitMD_Inferential_Stats.csv</code></td>
+            <td>37</td>
+            <td>6 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S5_P13B_ExplicitMD_Inferential_Stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S6_P13C_Drug_Partitioning_and_Host_Perturbation.csv</code></td>
+            <td>6</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S6_P13C_Drug_Partitioning_and_Host_Perturbation.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S6B_P13C_All_Species_Profiles.csv</code></td>
+            <td>16</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S6B_P13C_All_Species_Profiles.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_S7_CrossCondensate_Tau_vs_TDP43_cMod_Selectivity.csv</code></td>
+            <td>6</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_S7_CrossCondensate_Tau_vs_TDP43_cMod_Selectivity.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

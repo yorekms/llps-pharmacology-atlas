@@ -1,0 +1,7 @@
+host_condensate,host_net_charge_e,drug_name,drug_charge_e,drug_mean_lambda,electrostatic_regime,Kp_drug,Kp_boot95_CI,dG_transfer_kJ_mol,f_core40_drug,excess_f_core40_pct,host_c_dense_delta_pct,p_host_perturbation,mechanistic_class
+Tau_K18 + polyU-RNA,-330.1,EGCG_Polyphenol,0.0,0.84,ELECTROSTATICALLY_NEUTRAL,0.907,"[0.82, 1.00]",0.252,0.3739,-2.61,-5.19,0.41744,Excluded Neutral Polyphenol
+Tau_K18 + polyU-RNA,-330.1,MethyleneBlue_Cation,1.0,0.8,ATTRACTIVE_COMPLEMENTARY,1.351,"[1.05, 1.71]",-0.776,0.4454,4.54,-14.46,0.03718,Enriched Softener (Counterion Dispersal)
+Tau_K18 + polyU-RNA,-330.1,Cromolyn_Dianion,-2.0,0.78,REPULSIVE_LIKE_CHARGE,1.004,"[0.86, 1.16]",-0.011,0.4102,1.02,-5.96,0.38876,Weak/Neutral Partitioner
+Tau_K18 + polyU-RNA,-330.1,Diflunisal_Anion,-1.0,0.73,REPULSIVE_LIKE_CHARGE,1.05,"[0.95, 1.16]",-0.126,0.4029,0.29,-1.47,0.84504,Weak/Neutral Partitioner
+TDP-43 LCD,120.1,EGCG_Polyphenol,0.0,0.84,ELECTROSTATICALLY_NEUTRAL,1.034,"[0.91, 1.22]",-0.087,0.3975,-0.25,-11.91,0.27781,Weak/Neutral Partitioner
+TDP-43 LCD,120.1,Atorvastatin_Anion,-1.0,0.86,ATTRACTIVE_COMPLEMENTARY,1.341,"[0.97, 1.81]",-0.756,0.4621,6.21,31.29,0.04254,Enriched Cross-Linker (Anionic Bridge)

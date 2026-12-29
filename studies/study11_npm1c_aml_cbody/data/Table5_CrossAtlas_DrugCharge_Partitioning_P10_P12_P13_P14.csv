@@ -1,0 +1,25 @@
+atlas,condensate_polarity,ionic_M,drug,drug_charge_Q,Kp,Kp_SEM,f_core40,dG_kcal_mol
+Sim_P10_v2: NLRP3 Inflammasome,Polybasic (+),0.06,MCC950_Anion,-1,1.444,0.268,0.4464,-0.226
+Sim_P10_v2: NLRP3 Inflammasome,Polybasic (+),0.06,Colchicine_Neutral,0,0.91,0.17,0.3825,0.058
+Sim_P10_v2: NLRP3 Inflammasome,Polybasic (+),0.06,Cromolyn_Dianion,-2,1.926,0.267,0.4981,-0.404
+Sim_P10_v2: NLRP3 Inflammasome,Polybasic (+),0.06,Atorvastatin_Anion,-1,1.323,0.221,0.4487,-0.173
+Sim_P10_v2: NLRP3 Inflammasome,Polybasic (+),0.06,Diflunisal_Anion,-1,1.011,0.055,0.4075,-0.007
+Sim_P10_v2: NLRP3 Inflammasome,Polybasic (+),0.06,HCQ_Cation_Ctrl,1,0.869,0.118,0.3879,0.087
+Sim_P12: cGAS + dsDNA,Polyanionic (-),0.15,RU521_Neutral,0,1.016,0.147,0.4025,-0.01
+Sim_P12: cGAS + dsDNA,Polyanionic (-),0.15,H151_Neutral,0,1.02,0.034,0.3989,-0.012
+Sim_P12: cGAS + dsDNA,Polyanionic (-),0.15,Cromolyn_Dianion,-2,0.571,0.079,0.3196,0.345
+Sim_P12: cGAS + dsDNA,Polyanionic (-),0.15,Atorvastatin_Anion,-1,0.8,0.101,0.3569,0.138
+Sim_P12: cGAS + dsDNA,Polyanionic (-),0.15,Suramin_Polyanion,-6,0.807,0.128,0.3807,0.132
+Sim_P12: cGAS + dsDNA,Polyanionic (-),0.15,HCQ_Cation,1,2.187,0.116,0.5217,-0.482
+Sim_P13: Tau-K18 + RNA,Polyampholyte (Tau+RNA),0.15,EGCG_Polyphenol,0,0.907,0.049,0.3739,0.06
+Sim_P13: Tau-K18 + RNA,Polyampholyte (Tau+RNA),0.15,MethyleneBlue_Cation,1,1.351,0.195,0.4454,-0.185
+Sim_P13: Tau-K18 + RNA,Polyampholyte (Tau+RNA),0.15,Cromolyn_Dianion,-2,1.004,0.085,0.4102,-0.002
+Sim_P13: Tau-K18 + RNA,Polyampholyte (Tau+RNA),0.15,Diflunisal_Anion,-1,1.05,0.064,0.4029,-0.03
+Sim_P13: TDP-43 LCD,Aromatic/Neutral,0.15,EGCG_Polyphenol,0,1.034,0.093,0.3975,-0.021
+Sim_P13: TDP-43 LCD,Aromatic/Neutral,0.15,Atorvastatin_Anion,-1,1.341,0.253,0.4621,-0.181
+Sim_P14: NPM1c+ + KMT2A AML C-Body,Acidic-Rich Polyampholyte,0.15,Venetoclax_Cat1,1,1.418,0.126,0.457,-0.215
+Sim_P14: NPM1c+ + KMT2A AML C-Body,Acidic-Rich Polyampholyte,0.15,Imatinib_Cat2,2,1.169,0.1,0.522,-0.096
+Sim_P14: NPM1c+ + KMT2A AML C-Body,Acidic-Rich Polyampholyte,0.15,IMAT_MOD1_Neutral,0,0.9,0.078,0.366,0.065
+Sim_P14: NPM1c+ + KMT2A AML C-Body,Acidic-Rich Polyampholyte,0.15,Doxorubicin_Cat1,1,1.102,0.099,0.4085,-0.06
+Sim_P14: NPM1c+ + KMT2A AML C-Body,Acidic-Rich Polyampholyte,0.15,Revumenib_Cat1,1,1.223,0.077,0.4373,-0.124
+Sim_P14: NPM1c+ + KMT2A AML C-Body,Acidic-Rich Polyampholyte,0.15,Cromolyn_Dianion,-2,1.174,0.14,0.4278,-0.099

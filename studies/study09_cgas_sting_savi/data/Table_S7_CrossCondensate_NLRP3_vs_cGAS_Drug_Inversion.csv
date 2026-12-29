@@ -1,0 +1,13 @@
+condensate,condensate_Q_host_e,host_charge_breakdown,job_id,drug_name,drug_charge_e,Kp,Kp_SEM,c_dil_raw_mg_mL,f_core40,dG_transfer_kcal_mol,dG_transfer_SEM,p_vs_neutral
+"NLRP3-ASC-NEK7 (Sim_P10_v2, 60 mM)",66.0,NLRP3_FISNA=+45.7e; ASC_PYCARD=-23.8e; NEK7=+44.1e,P10C_01_DrugPart_MCC950_Anion_in_NLRP3_60mM,MCC950,-1.0,1.444,0.268,0.5063,0.4464,-0.2265,0.1143,0.11503
+"NLRP3-ASC-NEK7 (Sim_P10_v2, 60 mM)",66.0,NLRP3_FISNA=+45.7e; ASC_PYCARD=-23.8e; NEK7=+44.1e,P10C_02_DrugPart_Colchicine_Neutral_in_NLRP3_60mM,Colchicine,0.0,0.91,0.17,0.5827,0.3825,0.0581,0.0941,0.59041
+"NLRP3-ASC-NEK7 (Sim_P10_v2, 60 mM)",66.0,NLRP3_FISNA=+45.7e; ASC_PYCARD=-23.8e; NEK7=+44.1e,P10C_03_DrugPart_Cromolyn_Dianion_in_NLRP3_60mM,Cromolyn,-2.0,1.926,0.267,0.5008,0.4981,-0.404,0.0793,0.00757
+"NLRP3-ASC-NEK7 (Sim_P10_v2, 60 mM)",66.0,NLRP3_FISNA=+45.7e; ASC_PYCARD=-23.8e; NEK7=+44.1e,P10C_04_DrugPart_Atorvastatin_Anion_in_NLRP3_60mM,Atorvastatin,-1.0,1.323,0.221,0.6437,0.4487,-0.1725,0.0865,0.1022
+"NLRP3-ASC-NEK7 (Sim_P10_v2, 60 mM)",66.0,NLRP3_FISNA=+45.7e; ASC_PYCARD=-23.8e; NEK7=+44.1e,P10C_05_DrugPart_Diflunisal_Anion_in_NLRP3_60mM,Diflunisal,-1.0,1.011,0.055,0.3645,0.4075,-0.0067,0.0331,0.91455
+"NLRP3-ASC-NEK7 (Sim_P10_v2, 60 mM)",66.0,NLRP3_FISNA=+45.7e; ASC_PYCARD=-23.8e; NEK7=+44.1e,P10C_06_DrugPart_Hydroxychloroquine_Cation_Ctrl_60mM,Hydroxychloroquine,1.0,0.869,0.118,0.4932,0.3879,0.0865,0.0917,0.34547
+"cGAS + 50 bp dsDNA (Sim_P12, 150 mM)",-755.9,cGAS_NIDR=+444.1e; dsDNA_50bp=-1200.0e,P12C_01_DrugPart_RU521_Neutral_cGAS_50bp,RU.521,0.0,1.016,0.147,0.6723,0.4025,-0.0098,0.0761,0.88366
+"cGAS + 50 bp dsDNA (Sim_P12, 150 mM)",-755.9,cGAS_NIDR=+444.1e; dsDNA_50bp=-1200.0e,P12C_02_DrugPart_H151_Neutral_cGAS_50bp,H-151,0.0,1.02,0.034,0.4768,0.3989,-0.0124,0.0207,0.59278
+"cGAS + 50 bp dsDNA (Sim_P12, 150 mM)",-755.9,cGAS_NIDR=+444.1e; dsDNA_50bp=-1200.0e,P12C_03_DrugPart_Cromolyn_Dianion_cGAS_50bp,Cromolyn,-2.0,0.571,0.079,0.9307,0.3196,0.3451,0.0897,0.01598
+"cGAS + 50 bp dsDNA (Sim_P12, 150 mM)",-755.9,cGAS_NIDR=+444.1e; dsDNA_50bp=-1200.0e,P12C_04_DrugPart_Atorvastatin_Anion_cGAS_50bp,Atorvastatin,-1.0,0.8,0.101,1.0137,0.3569,0.1375,0.0806,0.1531
+"cGAS + 50 bp dsDNA (Sim_P12, 150 mM)",-755.9,cGAS_NIDR=+444.1e; dsDNA_50bp=-1200.0e,P12C_05_DrugPart_Suramin_Polyanion_cGAS_50bp,Suramin,-6.0,0.807,0.128,1.9294,0.3807,0.132,0.1232,0.31506
+"cGAS + 50 bp dsDNA (Sim_P12, 150 mM)",-755.9,cGAS_NIDR=+444.1e; dsDNA_50bp=-1200.0e,P12C_06_DrugPart_HCQ_Cation_cGAS_50bp,Hydroxychloroquine,1.0,2.187,0.116,0.4392,0.5217,-0.4823,0.0321,0.00011
