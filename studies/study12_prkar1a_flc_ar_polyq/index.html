@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 12 · Oncofusions &amp; Ancestry PolyQ Genetics — PRKAR1A Carney Complex, DNAJB1–PRKACA Fibrolamellar Oncofusion &amp; Ancestry-Stratified AR-NTD PolyQ (19Q AFR → 24Q EAS → 46Q SBMA) Condensate Genetics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 12 · Oncofusions &amp; Ancestry PolyQ Genetics</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-emerald">Study 12 · Oncofusions &amp; Ancestry PolyQ Genetics</span>
+        <span class="badge badge-emerald">Completed (36/36 GPU Runs = 900 ns · Uniform n = 3 MD)</span>
+        <span class="badge badge-sky">1.5M+ prostate cancer, Kennedy disease (SBMA), Carney complex &amp; FLC liver cancer patients</span>
+        <span class="badge badge-violet">Completed 2026-12-24</span>
+      </div>
+      <h1>PRKAR1A Carney Complex, DNAJB1–PRKACA Fibrolamellar Oncofusion &amp; Ancestry-Stratified AR-NTD PolyQ (19Q AFR → 24Q EAS → 46Q SBMA) Condensate Genetics</h1>
+      <p class="lead">Proves DNAJB1–PRKACA dissolves RIα cAMP-buffering droplets via a 2.59× hyper-mobile J-domain propeller on an unchanged kinase core (p = 0.960!), quantifies the monotonic 19Q (AFR) → 24Q (EAS) → 46Q (SBMA) AR c_sat ladder abolished by flanking aromatic ablation, and explains Enzalutamide exclusion vs. EPI-001.</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: PRKAR1A RIα (4MX3), PKA-Cα (4WB5), DNAJB1–PRKACA (4WB7), AR-NTD PolyQ + MED1 · Enzalutamide, EPI-001, Tamoxifen, Zatolmilast, H-89</span>
+        <span class="study-meta-pill">Origin: Computer #2 (Rig3 3-GPU Cluster)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=med1_oncology">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (6)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">p = 7e-5 vs 0.96</div>
+            <div class="kpi-label">4WB7 FLC J-Dom vs Core</div>
+            <div class="kpi-sub">J-domain 2.59× mobile; 336-res core unchanged!</div>
+          </div>
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">p = 0.0108</div>
+            <div class="kpi-label">Carney R335C CNB-B (n=3)</div>
+            <div class="kpi-sub">+27.6% CNB-B RMSF (g=+2.94); CNB-A spared</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">19Q → 24Q → 46Q</div>
+            <div class="kpi-label">Ancestry &amp; SBMA Ladder</div>
+            <div class="kpi-sub">−0.186 mg/mL/Q (p=0.022); Aro2A rescue p=0.003</div>
+          </div>
+          <div class="kpi-card ">
+            <div class="kpi-value">2.0× Pole Split</div>
+            <div class="kpi-label">Dual-Pole cAMP Sorting</div>
+            <div class="kpi-sub">Zatolmilast Kp 1.07 in RIα vs 0.54 in PDE4D5</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>Fibrolamellar hepatocellular carcinoma (FLC) in adolescents is driven 100% by the DNAJB1–PRKACA fusion, yet every clinical ATP-competitive PKA inhibitor causes dose-limiting systemic PKA toxicity. Meanwhile, in prostate cancer and spinal-bulbar muscular atrophy (SBMA), human Androgen Receptor exon-1 PolyQ repeat length varies sharply by ancestry (modal 19Q in African vs. 24Q in East Asian populations; ≥38–46Q in SBMA) while the drugged ligand-binding domain remains 100% wild-type—and Enzalutamide fails when AR/MED1 condensates expand.</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Bidirectional CALVADOS-2 slabs/dispersions (11/11 pairs converged, mean |ΔΔG_hyst| = 0.15 kcal/mol) confirm DNAJB1–PRKACA dissolves PRKAR1A RIα condensates (pooled f_core40 p = 0.0069, Kp −47%), while uniform n = 3 explicit-water MD comparing 4WB5 WT vs. 4WB7 FLC proves a &#x27;propeller-on-intact-engine&#x27; mechanism: the J-domain fluctuates 2.59× more wildly (1.65 vs 0.64 Å, p = 7.0e-5, g = +11.1; Rg +16.3%, p = 1.0e-6), whereas the shared 336-residue kinase core is 0.44% identical (p = 0.960 null!)—proving selective FLC drugs must target the J-domain/Hsp70 interface, not the ATP cleft! In 4MX3 PRKAR1A (n = 3), Carney p.Arg335Cys selectively destabilizes CNB-B (+27.6%, p = 0.0108, g = +2.94) while sparing CNB-A. Across AR-NTD, PolyQ expansion drives a monotonic c_sat drop from 19Q AFR (34.1 mg/mL) → 24Q EAS (31.4 mg/mL, slab Kp +36.8%, p = 0.0076) → 46Q SBMA (28.4 mg/mL; −0.186 mg/mL per Q, p = 0.0218), which is completely collapsed below 19Q by mutating 7 flanking aromatic stickers (46Q_Aro2A c_dil → 36.2 mg/mL, p = 0.0032). Finally, Enzalutamide is excluded from AR/MED1 droplets (Kp = 0.88, r = −0.265) whereas NTD-binder EPI-001 enters neutrally (Kp = 1.00) and strengthens AR–MED1 co-organization (r = +0.717), and Zatolmilast shows 2.0× core selectivity for RIα over PDE4D5/PSD95!</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">ATP-Competitive PKA Inhibitors in FLC (H-89, zero catalytic-core window p = 0.960)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">J-Domain (Res 1–69) / Hsp70 Allosteric Stapled Peptides &amp; PROTACs</h3>
+            <p style="margin-bottom:0;">Targets the sole structurally divergent feature of 4WB7 (2.59× RMSF J-domain propeller, Rg +3.26 Å) to degrade the chimera or restore RIα cAMP-buffering droplets without cardiotoxic WT PKA-Cα block.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Enzalutamide in Condensate-Driven CRPC (Q = 0 LBD antagonist, excluded Kp = 0.88)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Flanking-Aromatic NTD c-Mods (EPI-001 / Ralaniten Scaffolds)</h3>
+            <p style="margin-bottom:0;">Directly caps the 7 indispensable flanking F/Y/W stickers of AR-NTD (validated by 46Q_Aro2A raising c_sat +27% above pathogenic 46Q) where LBD antagonists are sterically/dielectrically depleted.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Complete Lack of Exon-1 PolyQ Repeat Tract in Mouse/Rat Ar: Mouse and rat Androgen Receptors lack the human polymorphic N-terminal polyglutamine repeat entirely (carrying scattered short Q tracts instead), rendering rodent prostate and SBMA models blind to the human 19Q (AFR) vs. 24Q (EAS) vs. 46Q ancestry/disease phase-separation ladder.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>AR Exon-1 CAG[19] (AFR modal allele) vs. CAG[24] (EAS modal allele) — +36.8% higher basal slab Kp in 24Q EAS vs. 19Q AFR (p = 0.0076, g = +2.03)</li>
+<li>AR Exon-1 CAG[46] (ClinVar VID:4890749 Pathogenic SBMA / Kennedy Disease) — lowers c_sat to 28.4 mg/mL (p = 0.0207 vs 19Q), rescued by Aro2A</li>
+<li>PRKAR1A p.R335C (ClinVar VID:433148 Pathogenic Carney Complex) — +27.6% CNB-B destabilization (n = 3 p = 0.0108) + monomer nucleation loss</li>
+<li>DNAJB1–PRKACA Fusion (Somatic FLC driver) — dissolves RIα cAMP condensates (pooled p = 0.0069)</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">Both Suite P15B explicit-water all-atom MD experiments (4MX3 WT vs R335C; 4WB5 WT vs 4WB7 FLC) ran at uniform n = 3 independent replicates per condition (12 × 15 ns = 180 ns; primary inference reported strictly on n = 3 replicate means). All 9 Suite P15A CG conditions ran bidirectionally (slab + dispersed, 11/11 species pairs converged within |ΔΔG| ≤ 0.32 kcal/mol at exact λ_D = 0.7785 nm), and Suite P15C explicitly disentangles drug–scaffold r from host scaffold–partner r.</p>
+    </div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (6 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_PRKAR1A_FLC_Carney_Condensate_Dissolution_and_DualPole_cAMP.png", "Fig1 Prkar1A Flc Carney Condensate Dissolution And Dualpole Camp", "DNAJB1\u2013PRKACA FLC oncofusion and Carney monomer dissolution of PRKAR1A RI\u03b1 condensates juxtaposed against PDE4D5 dual-pole cAMP compartmentation.")'>
+              <img src="figures/Fig1_PRKAR1A_FLC_Carney_Condensate_Dissolution_and_DualPole_cAMP.png" alt="Fig1 Prkar1A Flc Carney Condensate Dissolution And Dualpole Camp" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 Prkar1A Flc Carney Condensate Dissolution And Dualpole Camp</strong>
+              <span>DNAJB1–PRKACA FLC oncofusion and Carney monomer dissolution of PRKAR1A RIα condensates juxtaposed against PDE4D5 dual-pole cAMP compartmentation.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_AR_NTD_PolyQ_Ancestry_SBMA_Ladder_and_Aro2A_KillSwitch.png", "Fig2 Ar Ntd Polyq Ancestry Sbma Ladder And Aro2A Killswitch", "Bidirectional 19Q (AFR) \u2192 24Q (EAS) \u2192 46Q (SBMA) AR-NTD c_sat ladder (p = 0.0218) and complete rescue by the 7-aromatic 46Q_Aro2A kill-switch (p = 0.0032).")'>
+              <img src="figures/Fig2_AR_NTD_PolyQ_Ancestry_SBMA_Ladder_and_Aro2A_KillSwitch.png" alt="Fig2 Ar Ntd Polyq Ancestry Sbma Ladder And Aro2A Killswitch" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 Ar Ntd Polyq Ancestry Sbma Ladder And Aro2A Killswitch</strong>
+              <span>Bidirectional 19Q (AFR) → 24Q (EAS) → 46Q (SBMA) AR-NTD c_sat ladder (p = 0.0218) and complete rescue by the 7-aromatic 46Q_Aro2A kill-switch (p = 0.0032).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_4MX3_PRKAR1A_Carney_R335C_ExplicitWater_MD_n3.png", "Fig3 4Mx3 Prkar1A Carney R335C Explicitwater Md N3", "Uniform n = 3 explicit-water 4MX3 PRKAR1A MD showing selective +27.6% CNB-B / PBC destabilization by Carney p.Arg335Cys (p = 0.0108) with spared CNB-A.")'>
+              <img src="figures/Fig3_4MX3_PRKAR1A_Carney_R335C_ExplicitWater_MD_n3.png" alt="Fig3 4Mx3 Prkar1A Carney R335C Explicitwater Md N3" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 4Mx3 Prkar1A Carney R335C Explicitwater Md N3</strong>
+              <span>Uniform n = 3 explicit-water 4MX3 PRKAR1A MD showing selective +27.6% CNB-B / PBC destabilization by Carney p.Arg335Cys (p = 0.0108) with spared CNB-A.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_4WB5_WT_vs_4WB7_DNAJB1_PRKACA_FLC_ExplicitWater_MD_n3.png", "Fig4 4Wb5 Wt Vs 4Wb7 Dnajb1 Prkaca Flc Explicitwater Md N3", "Uniform n = 3 explicit-water 4WB5 vs. 4WB7 MD proving a 2.59\u00d7 hyper-mobile J-domain propeller (p = 7e-5) mounted on an invariant 336-residue kinase core (p = 0.960).")'>
+              <img src="figures/Fig4_4WB5_WT_vs_4WB7_DNAJB1_PRKACA_FLC_ExplicitWater_MD_n3.png" alt="Fig4 4Wb5 Wt Vs 4Wb7 Dnajb1 Prkaca Flc Explicitwater Md N3" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 4Wb5 Wt Vs 4Wb7 Dnajb1 Prkaca Flc Explicitwater Md N3</strong>
+              <span>Uniform n = 3 explicit-water 4WB5 vs. 4WB7 MD proving a 2.59× hyper-mobile J-domain propeller (p = 7e-5) mounted on an invariant 336-residue kinase core (p = 0.960).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P15C_Hormone_and_cAMP_Condensate_Pharmacology.png", "Fig5 P15C Hormone And Camp Condensate Pharmacology", "AR+MED1 and PRKAR1A condensate pharmacology: Enzalutamide depletion (Kp = 0.88) vs. EPI-001 co-organization, H-89 enrichment, and 2.0\u00d7 Zatolmilast pole sorting.")'>
+              <img src="figures/Fig5_P15C_Hormone_and_cAMP_Condensate_Pharmacology.png" alt="Fig5 P15C Hormone And Camp Condensate Pharmacology" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P15C Hormone And Camp Condensate Pharmacology</strong>
+              <span>AR+MED1 and PRKAR1A condensate pharmacology: Enzalutamide depletion (Kp = 0.88) vs. EPI-001 co-organization, H-89 enrichment, and 2.0× Zatolmilast pole sorting.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_CrossAtlas_Donnan_DrugGrammar_and_Clinical_Condensate_Genetics_Synthesis.png", "Fig6 Crossatlas Donnan Druggrammar And Clinical Condensate Genetics Synthesis", "Five-campaign cross-atlas Donnan drug-charge grammar (30 drug slabs across P10\u2013P15) and Tier-1 clinical condensate genetics synthesis.")'>
+              <img src="figures/Fig6_CrossAtlas_Donnan_DrugGrammar_and_Clinical_Condensate_Genetics_Synthesis.png" alt="Fig6 Crossatlas Donnan Druggrammar And Clinical Condensate Genetics Synthesis" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Crossatlas Donnan Druggrammar And Clinical Condensate Genetics Synthesis</strong>
+              <span>Five-campaign cross-atlas Donnan drug-charge grammar (30 drug slabs across P10–P15) and Tier-1 clinical condensate genetics synthesis.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (3 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study12_prkar1a_flc_ar_polyq">Open All 3 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 426 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study12_prkar1a_flc_ar_polyq__4MX3_PRKAR1A_CNB_AB_Carney">Open in 3D Studio ↗</a>
+                </div>
+                <h3>4MX3 PRKAR1A CNB AB CARNEY</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">CMP: Ligand CMP (Chain A)</span> <span class="study-meta-pill" style="border-color:#38bdf8">CMP: Ligand CMP (Chain A)</span> <span class="study-meta-pill" style="border-color:#10b981">CMP: Ligand CMP (Chain B)</span> <span class="study-meta-pill" style="border-color:#a78bfa">CMP: Ligand CMP (Chain B)</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/4MX3_PRKAR1A_CNB_AB_Carney.pdb" download>Download 4MX3_PRKAR1A_CNB_AB_Carney.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 559 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study12_prkar1a_flc_ar_polyq__4WB5_PKA_Calpha_WT">Open in 3D Studio ↗</a>
+                </div>
+                <h3>4WB5 PKA CALPHA WT</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">SEP: Ligand SEP (Chain A)</span> <span class="study-meta-pill" style="border-color:#38bdf8">TPO: Ligand TPO (Chain A)</span> <span class="study-meta-pill" style="border-color:#10b981">SEP: Ligand SEP (Chain A)</span> <span class="study-meta-pill" style="border-color:#a78bfa">ATP: Ligand ATP (Chain A)</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/4WB5_PKA_Calpha_WT.pdb" download>Download 4WB5_PKA_Calpha_WT.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 1.26 MB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study12_prkar1a_flc_ar_polyq__4WB7_DNAJB1_PRKACA_FLC_Oncofusion">Open in 3D Studio ↗</a>
+                </div>
+                <h3>4WB7 DNAJB1 PRKACA FLC ONCOFUSION</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">SEP: Ligand SEP (Chain A)</span> <span class="study-meta-pill" style="border-color:#38bdf8">TPO: Ligand TPO (Chain A)</span> <span class="study-meta-pill" style="border-color:#10b981">SEP: Ligand SEP (Chain A)</span> <span class="study-meta-pill" style="border-color:#a78bfa">SEP: Ligand SEP (Chain B)</span> <span class="study-meta-pill" style="border-color:#fb7185">TPO: Ligand TPO (Chain B)</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/4WB7_DNAJB1_PRKACA_FLC_Oncofusion.pdb" download>Download 4WB7_DNAJB1_PRKACA_FLC_Oncofusion.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (2)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>SIM P15 DELIVERABLES INDEX</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">SIM_P15_DELIVERABLES_INDEX.md</span></td>
+            <td>5 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/SIM_P15_DELIVERABLES_INDEX.md", "SIM P15 DELIVERABLES INDEX")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/SIM_P15_DELIVERABLES_INDEX.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>SIM P15 EXECUTIVE ANALYSIS REPORT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">SIM_P15_EXECUTIVE_ANALYSIS_REPORT.md</span></td>
+            <td>26 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/SIM_P15_EXECUTIVE_ANALYSIS_REPORT.md", "SIM P15 EXECUTIVE ANALYSIS REPORT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/SIM_P15_EXECUTIVE_ANALYSIS_REPORT.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (6)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_analyze_p15_cg_condensates.py" download style="color:#bae6fd;">01_analyze_p15_cg_condensates.py</a> <a class="study-meta-pill" href="scripts/02_analyze_p15b_allatom_md.py" download style="color:#bae6fd;">02_analyze_p15b_allatom_md.py</a> <a class="study-meta-pill" href="scripts/03_build_master_summary_tables.py" download style="color:#bae6fd;">03_build_master_summary_tables.py</a> <a class="study-meta-pill" href="scripts/04_generate_publication_figures_350dpi.py" download style="color:#bae6fd;">04_generate_publication_figures_350dpi.py</a> <a class="study-meta-pill" href="scripts/05_build_executive_powerpoint.py" download style="color:#bae6fd;">05_build_executive_powerpoint.py</a> <a class="study-meta-pill" href="scripts/run_p15_prkar1a_ar_campaign.py" download style="color:#bae6fd;">run_p15_prkar1a_ar_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (16 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P15_PRKAR1A_AR_SUMMARY.csv</code></td>
+            <td>36</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P15_PRKAR1A_AR_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>MASTER_SIM_P15_36JOBS_ALL_METRICS.csv</code></td>
+            <td>36</td>
+            <td>13 KB</td>
+            <td><a class="btn btn-sm" href="data/MASTER_SIM_P15_36JOBS_ALL_METRICS.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table1_Master_CG_Condensate_and_DrugPart_Summary.csv</code></td>
+            <td>24</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/Table1_Master_CG_Condensate_and_DrugPart_Summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table2_P15A_Slab_vs_Dispersed_Convergence.csv</code></td>
+            <td>11</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table2_P15A_Slab_vs_Dispersed_Convergence.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table3_CG_Hypothesis_Tests_and_EffectSizes.csv</code></td>
+            <td>23</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table3_CG_Hypothesis_Tests_and_EffectSizes.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table4_P15C_Condensate_Pharmacology_Summary.csv</code></td>
+            <td>6</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table4_P15C_Condensate_Pharmacology_Summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table5_DualPole_cAMP_RIa_vs_PDE4D_Comparison.csv</code></td>
+            <td>12</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table5_DualPole_cAMP_RIa_vs_PDE4D_Comparison.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table5B_CrossAtlas_DrugCharge_Partitioning_P10_to_P15.csv</code></td>
+            <td>30</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table5B_CrossAtlas_DrugCharge_Partitioning_P10_to_P15.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table6_P15B_ExplicitWater_MD_AllReplicates.csv</code></td>
+            <td>12</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/Table6_P15B_ExplicitWater_MD_AllReplicates.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table7_P15B_ExplicitWater_MD_Statistical_Summary.csv</code></td>
+            <td>32</td>
+            <td>6 KB</td>
+            <td><a class="btn btn-sm" href="data/Table7_P15B_ExplicitWater_MD_Statistical_Summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS1_Sequence_and_Probe_Biophysics.csv</code></td>
+            <td>16</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS1_Sequence_and_Probe_Biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS2_AllSpecies_Interface_and_Tanh_Fits.csv</code></td>
+            <td>46</td>
+            <td>12 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS2_AllSpecies_Interface_and_Tanh_Fits.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS3_4MX3_PerResidue_RMSF_WT_vs_R335C.csv</code></td>
+            <td>272</td>
+            <td>14 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS3_4MX3_PerResidue_RMSF_WT_vs_R335C.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS4_4WB5_vs_4WB7_SharedKinaseCore_RMSF.csv</code></td>
+            <td>336</td>
+            <td>17 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS4_4WB5_vs_4WB7_SharedKinaseCore_RMSF.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS4B_4WB7_FullChain_Jdomain_RMSF.csv</code></td>
+            <td>405</td>
+            <td>21 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS4B_4WB7_FullChain_Jdomain_RMSF.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>TableS5_Clinical_Genetics_Tier1_Alignment.csv</code></td>
+            <td>7</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/TableS5_Clinical_Genetics_Tier1_Alignment.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

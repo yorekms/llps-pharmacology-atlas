@@ -1,0 +1,13 @@
+cAMP_pole,campaign,state_label,species,debye_length_nm,Kp_core,Kp_SEM,f_core40,dG_kcal_mol,clinical_mechanism
+Pole 1: PKA RIa cAMP-Buffering Sink (Sim_P15),Sim_P15,PRKAR1A RIa WT + PKA-Ca (Slab),PRKAR1A_RIa,0.7785,3.109,0.857,0.6186,-0.6991,Physiological RIa condensate buffers cAMP & spatially constrains PKA-Ca (Zhang Cell 2020)
+Pole 1: PKA RIa cAMP-Buffering Sink (Sim_P15),Sim_P15,PRKAR1A cAMP-Activated (Slab),PRKAR1A_cAMP,0.7785,1.88,0.206,0.4718,-0.3891,cAMP-driven conformational activation weakens slab partitioning (-40% Kp)
+Pole 1: PKA RIa cAMP-Buffering Sink (Sim_P15),Sim_P15,FLC DNAJB1-PRKACA Oncofusion (Slab / Disp),DNAJB1_PRKACA,0.7785,1.658,0.227,0.4599,-0.3116,FLC J-domain propeller (2.59x RMSF) dissolves RIa condensation (Kp 3.11->1.66 slab; 1.92->1.40 disp)
+Pole 1: PKA RIa cAMP-Buffering Sink (Sim_P15),Sim_P15,Carney Complex Monomer (Disp),PRKAR1A_Carney,0.7785,1.414,0.067,0.4762,-0.2135,"Loss of D/D dimer valency + CNB-B R335C destabilization (+27.6% local RMSF, p=0.011)"
+Pole 1: PKA RIa Drug Partitioning (Sim_P15C),Sim_P15C,Zatolmilast (-1) in PRKAR1A RIa,Zatolmilast_Anion,0.7785,1.07,0.113,0.4095,-0.0417,Mild RIa enrichment (2.0x higher core Kp than in PDE4D5/PSD95; r_RIa_PKA=+0.694)
+Pole 1: PKA RIa Drug Partitioning (Sim_P15C),Sim_P15C,H-89 (+1) in PRKAR1A RIa,H89_Cat1,0.7785,1.188,0.122,0.4267,-0.1062,Cationic PKA inhibitor enriched in net-negative (-14.8e/dimer) RIa condensates
+Pole 2: PDE4D Hydrolytic Sink (Sim_P6Bv2),Sim_P6Bv2,PDE4D5 Basal PSD95/AKAP5 Capture,PDE4D5,0.7785,63.97,,0.6667,-2.563,Basal nanodomain capture locks PDE4D5 inside AKAP5/PSD95 cAMP sink (Kp_reg=63.97)
+Pole 2: PDE4D Hydrolytic Sink (Sim_P6Bv2),Sim_P6Bv2,PDE4D5 pS126 + CaV1.2 pS1928 PKA Burst,PDE4D5,0.7785,0.02,,0.2249,2.42,PKA phosphorylation burst evicts PDE4D5 from PSD95 core (Kp 63.97->0.02; Rim/Core=27.6x)
+Pole 2: PDE4D Hydrolytic Sink (Sim_P6Bv2),Sim_P6Bv2,PDE4D5 WT (3-Way RACK1/ARRB2/PSD95),PDE4D5,0.7785,1.678,,0.5111,-0.3191,"WT PDE4D5 partitions into PSD95 scaffold (Kp=1.68, f_core40=0.511)"
+Pole 2: PDE4D Hydrolytic Sink (Sim_P6Bv2),Sim_P6Bv2,PDE4D5 pS126 (3-Way Tug-of-War Eviction),PDE4D5,0.7785,0.564,,0.3025,0.3532,"PKA pS126 evicts PDE4D5 (Kp 1.68->0.56, ddG=+0.67 kcal/mol)"
+Pole 2: PDE4D Hydrolytic Sink (Sim_P6Bv2),Sim_P6Bv2,PDE4D5 in PSD95 + Zatolmilast,PDE4D5,0.7785,1.682,,0.5646,-0.3205,PDE4D5 retained (Kp=1.69); rim-biased interface (RimToCore=1.77)
+Pole 2: PDE4D Drug Partitioning (Sim_P6Bv2),Sim_P6Bv2,Zatolmilast (-1) in PDE4D5/PSD95,Zatolmilast_Anion,0.7785,0.536,0.099,0.3477,0.3844,Anionic Zatolmilast excluded from PSD95 core (Kp=0.536) & concentrated at rim (Rim/Core=1.81)

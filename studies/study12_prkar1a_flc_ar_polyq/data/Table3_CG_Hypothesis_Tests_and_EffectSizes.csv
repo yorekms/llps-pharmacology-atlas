@@ -1,0 +1,24 @@
+contrast,metric,n_blocks_A,n_blocks_B,mean_A,sd_A,mean_B,sd_B,delta_A_minus_B,ratio_A_over_B,welch_t,p_welch_block,p_mwu_block,hedges_g
+RIa WT vs FLC (DNAJB1-PRKACA focal) [Slab],Kp_box,5,5,3.3727,1.9156,1.7117,0.5085,1.661,1.9704,1.874,0.1254,0.03175,1.071
+RIa WT vs FLC (DNAJB1-PRKACA focal) [Disp],Kp_box,5,5,1.9717,0.5138,1.4243,0.2681,0.5474,1.3843,2.112,0.07893,0.1508,1.207
+RIa WT vs FLC (RIa scaffold itself) [Slab],Kp_box,5,5,3.3727,1.9156,2.4202,1.1378,0.9525,1.3935,0.956,0.3733,0.2222,0.546
+RIa WT vs FLC (RIa scaffold itself) [Pooled Slab+Disp],Kp_box,10,10,2.6722,1.5144,2.4656,0.9999,0.2066,1.0838,0.36,0.7236,0.9698,0.154
+RIa WT vs FLC (f_core40 focal) [Pooled Slab+Disp],f_core40,10,10,0.5539,0.0936,0.4494,0.0399,0.1045,1.2326,3.249,0.006862,0.007285,1.391
+RIa WT vs Carney Monomer [Disp],Kp_box,5,5,1.9717,0.5138,1.4287,0.1488,0.543,1.3801,2.27,0.07624,0.09524,1.297
+RIa WT vs Carney Monomer [Pooled Slab+Disp],Kp_box,10,10,2.6722,1.5144,1.9259,0.6098,0.7463,1.3875,1.446,0.1742,0.1405,0.619
+RIa WT vs cAMP-Activated [Slab],Kp_box,5,5,3.3727,1.9156,1.9184,0.46,1.4543,1.7581,1.651,0.1668,0.09524,0.943
+PKA-Ca WT vs DNAJB1-PRKACA FLC partner recruitment [Slab],Kp_box,5,5,1.7117,0.5085,0.9677,0.3329,0.744,1.7688,2.737,0.02947,0.03175,1.564
+AR 24Q (EAS) vs 19Q (AFR) [Slab Kp],Kp_box,5,5,2.2761,0.2493,1.6811,0.2787,0.595,1.354,3.558,0.007571,0.01587,2.033
+AR 46Q (SBMA) vs 19Q (AFR) [Pooled Slab+Disp Kp],Kp_box,10,10,2.3963,1.0924,1.6175,0.2414,0.7788,1.4815,2.201,0.05265,0.03764,0.943
+AR 46Q (SBMA) vs 19Q (AFR) [Slab c_dil_raw],c_dil_raw_mg_mL,5,5,27.0818,6.7463,32.2217,3.9961,-5.1399,0.8405,-1.466,0.1894,0.2222,-0.837
+AR 46Q (SBMA) vs 19Q (AFR) [Disp c_dil_raw],c_dil_raw_mg_mL,5,5,29.8006,5.1986,35.8706,2.0047,-6.07,0.8308,-2.436,0.05737,0.1508,-1.392
+AR 46Q (SBMA) vs 19Q (AFR) [Pooled Slab+Disp c_dil_raw],c_dil_raw_mg_mL,10,10,28.4412,5.856,34.0461,3.5471,-5.6049,0.8354,-2.589,0.0207,0.03121,-1.109
+AR 46Q vs Aro2A Kill-Switch [Slab Kp],Kp_box,5,5,2.7933,1.4344,1.4325,0.1913,1.3609,1.95,2.103,0.1009,0.05556,1.201
+AR 46Q vs Aro2A Kill-Switch [Slab c_dil_raw],c_dil_raw_mg_mL,5,5,27.0818,6.7463,36.9641,2.0566,-9.8822,0.7327,-3.133,0.02784,0.007937,-1.79
+AR 46Q vs Aro2A Kill-Switch [Pooled Slab+Disp c_dil_raw],c_dil_raw_mg_mL,10,10,28.4412,5.856,36.1624,3.8434,-7.7212,0.7865,-3.486,0.00317,0.004586,-1.493
+P15C AR/MED1: Tamoxifen (+1) vs Enzalutamide (0) [Kp_box],Kp_box,5,5,1.0204,0.2222,0.8963,0.2035,0.1241,1.1384,0.921,0.3843,0.3095,0.526
+P15C AR/MED1: EPI-001 (0) vs Enzalutamide (0) [Kp_box],Kp_box,5,5,1.0115,0.1433,0.8963,0.2035,0.1152,1.1286,1.035,0.3341,0.3095,0.591
+P15C AR/MED1: Tamoxifen (+1) vs Enzalutamide (0) [Kp_scaf],Kp_scaf,5,5,0.9855,0.122,0.8744,0.1558,0.1111,1.1271,1.256,0.2465,0.2222,0.717
+P15C PRKAR1A: H-89 (+1) vs Rp-cAMPS (-1) [Kp_box],Kp_box,5,5,1.2125,0.2724,0.9614,0.1783,0.2511,1.2612,1.725,0.1289,0.1508,0.985
+P15C PRKAR1A: H-89 (+1) vs Rp-cAMPS (-1) [Kp_scaf],Kp_scaf,5,5,1.1582,0.2229,0.9052,0.1637,0.2531,1.2796,2.046,0.07811,0.1508,1.169
+P15C PRKAR1A: Zatolmilast (-1) vs Rp-cAMPS (-1) [Kp_box],Kp_box,5,5,1.0922,0.2527,0.9614,0.1783,0.1308,1.136,0.946,0.375,0.4206,0.54

@@ -1,0 +1,26 @@
+suite,hypothesis_test,metric,unit,sample_basis,group_1,mean_1,sem_1,n_1,group_2,mean_2,sem_2,n_2,diff_1_minus_2,welch_t,p_value,hedges_g
+P16B,Steric Control Falsification (Bare vs Neutral Q=0),dV_Donnan_sym,mV,Replicates (n=2 vs 2),Neutral Q=0 (150 mM),-0.05,2.48,2,Bare POPC (150 mM),0.145,0.585,2,-0.195,-0.077,0.9504,-0.04
+P16B,Steric Control Falsification (Bare vs Neutral Q=0),dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 10),Neutral Q=0 (150 mM),0.061,0.881,10,Bare POPC (150 mM),0.23,0.347,10,-0.17,-0.179,0.8609,-0.08
+P16B,Anionic -40e (150 mM) vs Pooled Controls,dV_Donnan_sym,mV,Replicates (n=2 vs 4),Anionic -40e (150 mM),-28.43,3.75,2,Bare+Neutral Controls,0.048,1.042,4,-28.477,-7.317,0.0655,-7.1
+P16B,Anionic -40e (150 mM) vs Pooled Controls,dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 20),Anionic -40e (150 mM),-28.812,1.689,10,Bare+Neutral Controls,0.145,0.461,20,-28.957,-16.536,8.732e-09,-8.11
+P16B,Anionic -40e (60 mM) vs Pooled Controls,dV_Donnan_sym,mV,Replicates (n=2 vs 4),Anionic -40e (60 mM),-42.615,4.095,2,Bare+Neutral Controls,0.048,1.042,4,-42.663,-10.097,0.0477,-10.0
+P16B,Anionic -40e (60 mM) vs Pooled Controls,dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 20),Anionic -40e (60 mM),-43.736,2.254,10,Bare+Neutral Controls,0.145,0.461,20,-43.881,-19.071,4.744e-09,-9.74
+P16B,Cationic +40e (150 mM) vs Pooled Controls,dV_Donnan_sym,mV,Replicates (n=2 vs 4),Cationic +40e (150 mM),30.64,7.92,2,Bare+Neutral Controls,0.048,1.042,4,30.593,3.83,0.156,4.16
+P16B,Cationic +40e (150 mM) vs Pooled Controls,dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 20),Cationic +40e (150 mM),30.846,2.75,10,Bare+Neutral Controls,0.145,0.461,20,30.701,11.011,1.006e-06,5.73
+P16B,Cationic +40e (60 mM) vs Pooled Controls,dV_Donnan_sym,mV,Replicates (n=2 vs 4),Cationic +40e (60 mM),43.195,5.165,2,Bare+Neutral Controls,0.048,1.042,4,43.148,8.189,0.0662,8.47
+P16B,Cationic +40e (60 mM) vs Pooled Controls,dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 20),Cationic +40e (60 mM),46.344,3.861,10,Bare+Neutral Controls,0.145,0.461,20,46.199,11.881,6.51e-07,6.31
+P16B,Mirror Polarity Inversion (150 mM),dV_Donnan_sym,mV,Replicates (n=2 vs 2),Cationic +40e (150 mM),30.64,7.92,2,Anionic -40e (150 mM),-28.43,3.75,2,59.07,6.741,0.0472,3.85
+P16B,Mirror Polarity Inversion (150 mM),dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 10),Cationic +40e (150 mM),30.846,2.75,10,Anionic -40e (150 mM),-28.812,1.689,10,59.659,18.486,1.046e-11,7.92
+P16B,Mirror Polarity Inversion (60 mM),dV_Donnan_sym,mV,Replicates (n=2 vs 2),Cationic +40e (60 mM),43.195,5.165,2,Anionic -40e (60 mM),-42.615,4.095,2,85.81,13.019,0.0071,7.44
+P16B,Mirror Polarity Inversion (60 mM),dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 10),Cationic +40e (60 mM),46.344,3.861,10,Anionic -40e (60 mM),-43.736,2.254,10,90.08,20.148,5.246e-12,8.63
+P16B,Low-Salt Amplification (Anionic 60 vs 150 mM),dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 10),Anionic -40e (60 mM),-43.736,2.254,10,Anionic -40e (150 mM),-28.812,1.689,10,-14.924,-5.298,6.281e-05,-2.27
+P16B,Low-Salt Amplification (Cationic 60 vs 150 mM),dV_Donnan_sym,mV,2-ns Blocks (n=10 vs 10),Cationic +40e (60 mM),46.344,3.861,10,Cationic +40e (150 mM),30.846,2.75,10,15.498,3.27,0.0047,1.4
+P16B,Raw PME Direct dVm Swing (Cationic vs Anionic 60 mM),dV_PME_direct,mV,Replicates (n=2 vs 2),Cationic +40e (60 mM),164.65,17.2,2,Anionic -40e (60 mM),-176.115,47.385,2,340.765,6.76,0.0609,3.86
+P16B,Bilayer Core Dipole Shift (Cationic vs Anionic 60 mM),phi_core_direct,mV,Replicates (n=2 vs 2),Cationic +40e (60 mM),1342.3,13.81,2,Anionic -40e (60 mM),1189.4,30.18,2,152.9,4.607,0.0822,2.63
+P16B,FFT Water Dipole Screening Response (Anionic vs Cationic 60 mM),phi_water_FFT,mV,2-ns Blocks (n=10 vs 10),Anionic -40e (60 mM),2195.634,193.942,10,Cationic +40e (60 mM),-2514.151,166.825,10,4709.784,18.411,6.05e-13,7.89
+P16A,PKA Polarity Flip at 150 mM (CaV1.2_6pS vs WT),donnan_Vm_est,mV,3-ns Blocks (n=5 vs 5),AKAP5+CaV12_6pS (150 mM),-2.572,0.112,5,AKAP5+CaV12_WT (150 mM),1.947,0.128,5,-4.519,-26.632,5.522e-09,-15.21
+P16A,PKA Polarity Flip at 60 mM (CaV1.2_6pS vs WT),donnan_Vm_est,mV,3-ns Blocks (n=5 vs 5),AKAP5+CaV12_6pS (60 mM),-8.045,0.208,5,AKAP5+CaV12_WT (60 mM),2.864,0.211,5,-10.909,-36.823,3.256e-10,-21.04
+P16A,CaMKII Stargazin 9pS Charge-Flip Potential (150 mM),donnan_Vm_est,mV,3-ns Blocks (n=5 vs 5),Stargazin_9pS+SYN1 (150 mM),-1.495,0.113,5,Stargazin_WT+SYN1 (150 mM),8.583,0.116,5,-10.078,-62.261,5.017e-12,-35.57
+P16A,CaMKII Stargazin 9pS SYN1 Recruitment Kp (150 mM),Kp_SYN1,ratio,3-ns Blocks (n=5 vs 5),Stargazin_9pS+SYN1 (150 mM),3.008,0.218,5,Stargazin_WT+SYN1 (150 mM),0.824,0.092,5,2.184,9.212,0.0001706,5.26
+P16A,CaMKII Stargazin 9pS Low-Salt SYN1 Recruitment Kp (60 vs 150 mM),Kp_SYN1,ratio,3-ns Blocks (n=5 vs 5),Stargazin_9pS+SYN1 (60 mM),16.08,5.666,5,Stargazin_9pS+SYN1 (150 mM),3.008,0.218,5,13.073,2.305,0.0823,1.32
+P16A,Bipolar Salt Titration (60 mM vs 300 mM),donnan_Vm_est,mV,3-ns Blocks (n=5 vs 5),Bipolar AKAP5+SYN1 (60 mM),8.433,0.502,5,Bipolar AKAP5+SYN1 (300 mM),1.326,0.062,5,7.107,14.061,0.0001226,8.03

@@ -1,0 +1,10 @@
+law_id,n,pearson_r,R2,p_value,spearman_rho,spearman_p,slope_mV_per_NCPR,intercept_mV,slope_mV_per_e,slope_mV_per_dNCPR,slope,intercept
+all_18_P19A_Vm_vs_system_NCPR,18,0.9828,0.9659,3.6384370699004095e-13,0.9746,7.967373635100216e-12,58.27,0.218,,,,
+6_slab_PKA_dVm_vs_dQ,6,0.9336,0.8715,0.006473798321796315,,,,0.677,0.343,,,
+6_slab_PKA_dVm_vs_dNCPR,6,0.932,0.8686,0.006784161327541627,,,,-0.169,,54.01,,
+8_all_PKA_dVm_vs_dQ,8,0.9526,0.9075,0.0002564368518063222,,,,,,,,
+8_all_PKA_dVm_vs_dNCPR,8,0.9549,0.9119,0.00022099349696372376,,,,,,,,
+6_slab_ddG_vs_d_abs_NCPR_scaffold,6,0.6576,0.4325,0.1557581034942297,,,,,,,4.645,-0.0255
+6_slab_ddG_vs_d_abs_Vm_scaffold,6,0.7646,0.5846,0.07658831403397376,,,,,,,0.0976,0.0168
+6_slab_ddG_vs_d_abs_NCPR_focal,6,0.8057,0.6492,0.05295405533275661,,,,,,,,
+6_slab_ddG_vs_d_abs_Vm_focal,6,0.8764,0.768,0.021982929664944865,,,,,,,,
