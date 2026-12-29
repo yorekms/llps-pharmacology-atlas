@@ -19,11 +19,11 @@
       <div class="badge-row">
         <span class="badge badge-sky">Live Interactive Physics Sandbox</span>
         <span class="badge badge-emerald">Exact Henderson–Hasselbalch + de Duve + Donnan Boltzmann</span>
-        <span class="badge badge-amber" id="cockpit-preset-badge">12 Clinical Study Presets (Parent vs. Redesign)</span>
+        <span class="badge badge-amber" id="cockpit-preset-badge">20 Clinical Presets Across All 19 Studies (Parent vs. Redesign)</span>
       </div>
       <h1>Phase-Steering &amp; Condensate Voltage Cockpit</h1>
       <p class="lead" style="margin-bottom:0.8rem;">
-        Move any slider—or pick a real clinical case from any study below—to watch drug molecules partition live between
+        Move any slider—or pick a real clinical case from <strong>Study 1 (Wave 1) through Study 19</strong> below—to watch drug molecules partition live between
         <strong>acidic lysosomes/vesicles (pH 4.8)</strong>, <strong>cytosol</strong>, and a <strong>charged biomolecular condensate (&minus;18 to +14 mV)</strong>.
         Toggle between the <strong>Parent FDA Drug</strong> and its <strong>Phase-Steered Redesign</strong> to see onset lag, retinal/lung trapping, and target occupancy transform in real time.
       </p>
@@ -114,13 +114,13 @@
     <div class="section-head">
       <div>
         <h2>Sample Calculations: Four Worked Proofs You Can Check on a Phone Calculator</h2>
-        <p>Zero black boxes—verify the four biggest quantitative discoveries across Waves 1–6 using nothing but basic logs and exponentials.</p>
+        <p>Zero black boxes—verify four landmark quantitative discoveries from Baseline Studies 1–6 (Waves 1–6) using nothing but basic logs and exponentials.</p>
       </div>
     </div>
 
     <div class="grid-2">
       <article class="proof-card">
-        <span class="badge badge-rose">Proof 1 · Wave 6 Record (700 L/kg!)</span>
+        <span class="badge badge-rose">Proof 1 · Study 6 (Wave 6) Record (700 L/kg!)</span>
         <h3>Why Hydroxychloroquine Traps 353,465&times; Inside Retinal Lysosomes</h3>
         <p style="font-size:0.86rem;color:#cbd5e1;">Hydroxychloroquine has modest lipophilicity (<code>cLogP = 1.79</code>), yet achieves the highest human <em>V<sub>d,ss</sub></em> in our entire 1,097-drug Lombardo audit (<code>700 L/kg</code> vs <code>Amiodarone 60 L/kg</code>). Why? Because it has <strong>two basic nitrogens</strong> (aliphatic <code>pKa1 = 9.7</code> + 4-aminoquinoline <code>pKa2 = 8.3</code>), making trans-lysosomal trapping <strong>quadratic</strong> in <code>[H⁺]<sub>lyso</sub> / [H⁺]<sub>cyto</sub></code>:</p>
         <div class="proof-math">
@@ -137,7 +137,7 @@ Mono-weak-base ratio: (1 + 10^(6.1 - 4.6)) / (1 + 10^(6.1 - 7.4))
       </article>
 
       <article class="proof-card">
-        <span class="badge badge-sky">Proof 2 · Waves 4 &amp; 5 In-Human Pairs</span>
+        <span class="badge badge-sky">Proof 2 · Studies 4 &amp; 5 (Waves 4 &amp; 5) In-Human Pairs</span>
         <h3>Why Amlodipine (17 L/kg) Beats Nifedipine (0.79) by 21.5&times; Despite Lower cLogP</h3>
         <p style="font-size:0.86rem;color:#cbd5e1;">Both are dihydropyridine Ca<sub>V</sub>1.2 blockers—in fact <code>Nifedipine</code> is <em>more</em> lipophilic (<code>cLogP 2.18</code> vs <code>1.55</code>). Yet adding a single cationic amine (<code>Q = +1</code>) shifts Donnan acidic-phase partitioning by <code>+0.55 × ΔQ</code> log units plus trans-lysosomal pH-trapping:</p>
         <div class="proof-math">
@@ -151,7 +151,7 @@ Empirical human IV Vd,ss: 17.0 / 0.79 = 21.5×  (Gefitinib 23.0 / Erlotinib 0.77
       </article>
 
       <article class="proof-card">
-        <span class="badge badge-amber">Proof 3 · Wave 4 Warburg pH Switch</span>
+        <span class="badge badge-amber">Proof 3 · Study 4 (Wave 4) Warburg pH Switch</span>
         <h3>Why DYRK1A's 13-Histidine Tract Flips +13.7e at Tumor pH 6.4</h3>
         <p style="font-size:0.86rem;color:#cbd5e1;">Histidine's imidazole side chain has <code>pK<sub>a</sub> = 6.5</code>—sitting right between healthy cytosol (<code>7.4</code>) and Warburg tumor acidosis (<code>6.4</code>). DYRK1A carries 25 Histidines in its C-IDR (including an uninterrupted 13-His tract conserved for 320 Myr from Chicken to Human):</p>
         <div class="proof-math">
@@ -167,7 +167,7 @@ Across DYRK1A's 25 His + terminal/acid shifts:
       </article>
 
       <article class="proof-card">
-        <span class="badge badge-emerald">Proof 4 · Wave 6 Nuclear Speckle Mirror</span>
+        <span class="badge badge-emerald">Proof 4 · Study 6 (Wave 6) Nuclear Speckle Mirror</span>
         <h3>Why Weekly Methotrexate Works for 4–8 Weeks With 0% Lysosomal Toxicity</h3>
         <p style="font-size:0.86rem;color:#cbd5e1;">Once Methotrexate (<code>MTX-Glu1, Q = −2</code>) enters a synoviocyte, the enzyme FPGS adds up to 4 extra γ-glutamates (<code>MTX-Glu5, Q = −6</code>). Look at Boltzmann partitioning into cationic <code>SRRM2</code> nuclear speckles (<code>+115e, ψ_Donnan = +36.8 mV</code>; thermal voltage <code>kT/e · ln10 = 61.5 mV</code> at 310 K):</p>
         <div class="proof-math">

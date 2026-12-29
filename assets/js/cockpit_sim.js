@@ -1,13 +1,64 @@
 /* ============================================================================
    Phase-Steering & Condensate Voltage Cockpit — Live Physics & Canvas Engine
    Exact Henderson–Hasselbalch + Diprotic de Duve + Donnan Boltzmann (T = 310 K)
+   Harmonized Sequential Presets Across All 19 Completed Studies (Studies 1–19)
    ============================================================================ */
 
 (function () {
   const PRESETS = {
+    ssri_synapse: {
+      label: 'Study 1 (Wave 1): SSRI Onset Lag & Haloperidol Escape',
+      wave: 'Study 1 (Wave 1) · Presynaptic SYN1 (+7.2 mV) & Acidic Synaptic Vesicles',
+      parentName: 'Fluoxetine / Haloperidol (pKa 9.5, 3-Wk Vesicle Depot Lag)',
+      redesignName: 'Citalopram_M7_Morph / (4S)-3,3-diF-Pip (Goldilocks pKa 6.5)',
+      noteParent: 'Strong bases (pKa ~9.5) pile up inside acidic synaptic vesicles & aged neuronal lysosomes while being repelled by +7.2 mV presynaptic SYN1 — driving 21-day SSRI onset lag.',
+      noteRedesign: 'Goldilocks pKa 6.5 preserves buried SERT Asp98 / D2R Asp114 salt bridges while slashing vesicle trapping 3–8× and cutting onset/washout lag ~3×!',
+      parent:   { mode: 'base', pka1: 9.5, pka2: 7.0, clogp: 4.1, ph: 7.4, lyso: 2.5, psi: 7.2 },
+      redesign: { mode: 'base', pka1: 6.5, pka2: 5.0, clogp: 3.4, ph: 7.4, lyso: 2.5, psi: 7.2 },
+    },
+    cardiac_gdmt: {
+      label: 'Study 2 (Wave 2): Failing Heart RyR2 (−8 mV) Carvedilol',
+      wave: 'Study 2 (Wave 2) · Heart Failure RyR2 6pS (−8.0 mV) Condensate Shock',
+      parentName: 'Carvedilol (pKa 7.9, +54% HF RyR2 Surge)',
+      redesignName: '(S)-Carvedilol_M7_Morph (pKa 6.6, Electrostatic-Buffered!)',
+      noteParent: 'Heart-failure CaMKII/PKA 6pS phosphorylation plunges RyR2 potential −9.2 mV (to −8.0 mV), pulling excess cationic Carvedilol into acidic dyad sinks.',
+      noteRedesign: 'Goldilocks (S)-Carvedilol_M7_Morph (pKa 6.6) preserves β1-AR Asp138 binding (2.5× Ki) while cutting HF RyR2 shock from +31% down to +5.8%.',
+      parent:   { mode: 'base', pka1: 7.9, pka2: 6.0, clogp: 4.2, ph: 7.2, lyso: 2.0, psi: -8.0 },
+      redesign: { mode: 'base', pka1: 6.6, pka2: 5.0, clogp: 3.6, ph: 7.2, lyso: 2.0, psi: -8.0 },
+    },
+    med1_oncology: {
+      label: 'Study 3 (Wave 3): ER+ Breast MED1 (+11.5 mV) & Abemaciclib',
+      wave: 'Study 3 (Wave 3) · Warburg Acidic Tumor (pH 6.4) + 93% Vacuole Trap',
+      parentName: 'Abemaciclib (pKa 8.8, 93% Vacuole Trapped!)',
+      redesignName: 'Abemaciclib_33diF_Pip / M7_Morph (Q = 0, 69× Selectivity Gain)',
+      noteParent: 'Warburg pH 6.4 surges MED1+ERα to +11.5 mV while expanded tumor vacuoles trap 93% of cationic Abemaciclib (engagement collapses to 22%).',
+      noteRedesign: 'Neutral CDK4/6 exit-vector redesigns (Q = 0) pay ZERO affinity penalty on CDK4/CDK6, escape vacuoles 14×, and restore 85% MED1 target engagement!',
+      parent:   { mode: 'base',    pka1: 8.8, pka2: 6.0, clogp: 4.8, ph: 6.4, lyso: 4.0, psi: 11.5 },
+      redesign: { mode: 'neutral', pka1: 5.5, pka2: 4.5, clogp: 4.3, ph: 6.4, lyso: 4.0, psi: 11.5 },
+    },
+    dyrk1a_tki: {
+      label: 'Study 4 (Wave 4): Gotink 6× TKI Sponge & DYRK1A pH 6.4',
+      wave: 'Study 4 (Wave 4) · Warburg DYRK1A 13-His (+7.5 mV) & 6× Lysosomes',
+      parentName: 'Imatinib / Cirtuvivint (pKa 8.1, 98% Lysosome Trapped)',
+      redesignName: 'Imatinib_M7_CyclicUrea / Cirtuvivint_33diF (True Q = 0)',
+      noteParent: 'Gotink 6× lysosomal biogenesis traps 98% of basic TKIs (15× IC50 shift), while Warburg pH 6.4 flips DYRK1A +8.8 mV to repel basic Cirtuvivint.',
+      noteRedesign: 'Zero buried salt-bridge cliff across all 6 kinase families: true Q = 0 (at pH 4.6) cyclic-urea & 2-arylpyridine leads BEAT parents on ABL1/CLK1 while escaping lysosomes!',
+      parent:   { mode: 'base',    pka1: 8.1, pka2: 6.0, clogp: 4.3, ph: 6.4, lyso: 6.0, psi: 7.5 },
+      redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.8, ph: 6.4, lyso: 6.0, psi: 7.5 },
+    },
+    amiodarone_channel: {
+      label: 'Study 5 (Wave 5): Amiodarone Lung Trap & HCN4 Pacemaker',
+      wave: 'Study 5 (Wave 5) · Pulmonary Macrophage 4× Phospholipidosis & HCN4 (+8.5 mV)',
+      parentName: 'Amiodarone (pKa 8.7, 13,146× Trap, t50 15.4 d)',
+      redesignName: 'Amiodarone_M5_CF3 (pKa 4.9, 201× Cut, t50 0.5 d)',
+      noteParent: 'Lipophilic basic Amiodarone (cLogP 7.6, pKa 8.7) accumulates 13,146× inside pulmonary macrophages, causing fatal phospholipidosis & multi-month washout.',
+      noteRedesign: 'M5 N-CH2CF3 drops pKa to 4.9—cutting lysosomal trapping 201× (t50: 15.4 → 0.52 d) while boosting access to cationic SA-node HCN4 (+8.5 mV) by 1.52×!',
+      parent:   { mode: 'base', pka1: 8.7, pka2: 6.0, clogp: 7.6, ph: 7.4, lyso: 4.0, psi: 8.5 },
+      redesign: { mode: 'base', pka1: 4.9, pka2: 4.0, clogp: 7.4, ph: 7.4, lyso: 4.0, psi: 8.5 },
+    },
     hcq_mtx: {
-      label: 'Wave 6: HCQ 700 L/kg vs 3F-Morph3One',
-      wave: 'Wave 6 · Autoimmune / Retinal RPE',
+      label: 'Study 6A (Wave 6): HCQ 700 L/kg vs 3F-Morph3One',
+      wave: 'Study 6 (Wave 6) · Autoimmune / Retinal RPE Diprotic Lysosomal Trap',
       parentName: 'Hydroxychloroquine (Q = +1.88, Vd 700 L/kg!)',
       redesignName: '(S)-HCQ_M7_3F_Morph3One (Q = +0.05, 11,376× Cut!)',
       noteParent: 'Two basic nitrogens (pKa 9.7 & 8.3) trigger QUADRATIC 353,465× lysosomal trapping in 4× retinal RPE lysosomes (t50 > 120 d → bull\'s-eye retinopathy).',
@@ -16,8 +67,8 @@
       redesign: { mode: 'base',   pka1: 6.1, pka2: 4.5, clogp: 3.9, ph: 7.4, lyso: 4.0, psi: 5.1 },
     },
     mtx_speckle: {
-      label: 'Wave 6: MTX-Glu1 → MTX-Glu5 Speckle Lock',
-      wave: 'Wave 6 · RA Synoviocyte SRRM2 Nuclear Speckle',
+      label: 'Study 6B (Wave 6): MTX-Glu1 → MTX-Glu5 Speckle Lock',
+      wave: 'Study 6 (Wave 6) · RA Synoviocyte SRRM2 (+14 mV) Nuclear Speckle Mirror',
       parentName: 'Methotrexate Glu1 (Q = −2, 11% Speckle)',
       redesignName: 'Intracellular MTX-Glu5 (Q = −6, 62% Speckle Lock!)',
       noteParent: 'Circulating Methotrexate (Q = −2) enters via RFC1 with 0% lysosomal trapping and modest nuclear retention.',
@@ -25,99 +76,99 @@
       parent:   { mode: 'acid',       pka1: 4.0, pka2: 4.5, clogp: 0.3,  ph: 7.4, lyso: 1.5, psi: 14.0 },
       redesign: { mode: 'polyacid_6', pka1: 3.4, pka2: 4.5, clogp: -2.3, ph: 7.4, lyso: 1.5, psi: 14.0 },
     },
-    ssri_synapse: {
-      label: 'Wave 1: SSRI Onset Lag & Haloperidol Escape',
-      wave: 'Wave 1 · Presynaptic SYN1 (+7.2 mV) & Acidic SVs',
-      parentName: 'Fluoxetine / Haloperidol (pKa 9.5, 3-Wk Lag)',
-      redesignName: 'Citalopram_M7_Morph / (4S)-3,3-diF-Pip (pKa 6.5)',
-      noteParent: 'Strong bases (pKa ~9.5) pile up inside acidic synaptic vesicles & aged neuronal lysosomes while being repelled by +7.2 mV presynaptic SYN1 — driving 21-day SSRI lag.',
-      noteRedesign: 'Goldilocks pKa 6.5 preserves buried SERT Asp98 / D2R Asp114 salt bridges while slashing vesicle trapping 3–8× and cutting onset/washout lag ~3×!',
-      parent:   { mode: 'base', pka1: 9.5, pka2: 7.0, clogp: 4.1, ph: 7.4, lyso: 2.5, psi: 7.2 },
-      redesign: { mode: 'base', pka1: 6.5, pka2: 5.0, clogp: 3.4, ph: 7.4, lyso: 2.5, psi: 7.2 },
-    },
-    cardiac_gdmt: {
-      label: 'Wave 2: Failing Heart RyR2 (−8 mV) Carvedilol',
-      wave: 'Wave 2 · Heart Failure RyR2 6pS Condensate Shock',
-      parentName: 'Carvedilol (pKa 7.9, +54% HF RyR2 Surge)',
-      redesignName: '(S)-Carvedilol_M7_Morph (pKa 6.6, Buffered!)',
-      noteParent: 'Heart-failure CaMKII/PKA 6pS phosphorylation plunges RyR2 potential −9.2 mV (to −8.0 mV), pulling excess cationic Carvedilol into acidic sinks.',
-      noteRedesign: 'Goldilocks (S)-Carvedilol_M7_Morph (pKa 6.6) preserves β1-AR Asp138 binding (2.5× Ki) while cutting HF RyR2 shock from +31% down to +5.8%.',
-      parent:   { mode: 'base', pka1: 7.9, pka2: 6.0, clogp: 4.2, ph: 7.2, lyso: 2.0, psi: -8.0 },
-      redesign: { mode: 'base', pka1: 6.6, pka2: 5.0, clogp: 3.6, ph: 7.2, lyso: 2.0, psi: -8.0 },
-    },
-    med1_oncology: {
-      label: 'Wave 3: ER+ Breast MED1 (+11.5 mV) & Abemaciclib',
-      wave: 'Wave 3 · Warburg Acidic Tumor + 93% Vacuole Trap',
-      parentName: 'Abemaciclib (pKa 8.8, 93% Vacuole Trapped!)',
-      redesignName: 'Abemaciclib_33diF_Pip / M7_Morph (Q = 0, 69× Gain)',
-      noteParent: 'Warburg pH 6.4 surges MED1+ERα to +11.5 mV while expanded tumor vacuoles trap 93% of cationic Abemaciclib (engagement collapses to 22%).',
-      noteRedesign: 'Neutral CDK4/6 exit-vector redesigns (Q = 0) pay ZERO affinity penalty on CDK4/CDK6, escape vacuoles 14×, and restore 85% MED1 target engagement!',
-      parent:   { mode: 'base',    pka1: 8.8, pka2: 6.0, clogp: 4.8, ph: 6.4, lyso: 4.0, psi: 11.5 },
-      redesign: { mode: 'neutral', pka1: 5.5, pka2: 4.5, clogp: 4.3, ph: 6.4, lyso: 4.0, psi: 11.5 },
-    },
-    dyrk1a_tki: {
-      label: 'Wave 4: Gotink 6× TKI Sponge & DYRK1A pH 6.4',
-      wave: 'Wave 4 · Warburg DYRK1A (+7.5 mV) & 6× Lysosomes',
-      parentName: 'Imatinib / Cirtuvivint (pKa 8.1, 98% Trapped)',
-      redesignName: 'Imatinib_M7_CyclicUrea / Cirtuvivint_33diF (Q = 0)',
-      noteParent: 'Gotink 6× lysosomal biogenesis traps 98% of basic TKIs (15× IC50 shift), while Warburg pH 6.4 flips DYRK1A +8.8 mV to repel basic Cirtuvivint.',
-      noteRedesign: 'Zero buried salt-bridge cliff across all 6 kinase families: true Q = 0 (at pH 4.6) cyclic-urea & 2-arylpyridine leads BEAT parents on ABL1/CLK1 while escaping lysosomes!',
-      parent:   { mode: 'base',    pka1: 8.1, pka2: 6.0, clogp: 4.3, ph: 6.4, lyso: 6.0, psi: 7.5 },
-      redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.8, ph: 6.4, lyso: 6.0, psi: 7.5 },
-    },
-    amiodarone_channel: {
-      label: 'Wave 5: Amiodarone Lung Trap & HCN4 Pacemaker',
-      wave: 'Wave 5 · Pulmonary Macrophage 4× Phospholipidosis',
-      parentName: 'Amiodarone (pKa 8.7, 13,146× Trap, t50 15.4 d)',
-      redesignName: 'Amiodarone_M5_CF3 (pKa 4.9, 201× Cut, t50 0.5 d)',
-      noteParent: 'Lipophilic basic Amiodarone (cLogP 7.6, pKa 8.7) accumulates 13,146× inside pulmonary macrophages, causing fatal phospholipidosis & multi-month washout.',
-      noteRedesign: 'M5 N-CH2CF3 drops pKa to 4.9—cutting lysosomal trapping 201× (t50: 15.4 → 0.52 d) while boosting access to cationic SA-node HCN4 (+8.5 mV) by 1.52×!',
-      parent:   { mode: 'base', pka1: 8.7, pka2: 6.0, clogp: 7.6, ph: 7.4, lyso: 4.0, psi: 8.5 },
-      redesign: { mode: 'base', pka1: 4.9, pka2: 4.0, clogp: 7.4, ph: 7.4, lyso: 4.0, psi: 8.5 },
-    },
     scn8a_nav16_pore: {
       label: 'Study 7: SCN8A Nav1.6 Cationic vs Neutral ASMs',
-      wave: 'Study 7 · Epileptic AIS & Nav1.6 Pore Blockade',
-      parentName: 'Flecainide / Ranolazine (Q = +1/+2, AIS Drift)',
-      redesignName: 'CBZ-Epoxide / Relutrigine (Q = 0, MPO 4.8–5.3)',
+      wave: 'Study 7 · Epileptic AIS (−6.1 mV) & Nav1.6 Central-Cavity Blockade',
+      parentName: 'Flecainide / Ranolazine (Q = +1/+2, AIS Drift & Vesicle Sink)',
+      redesignName: 'CBZ-Epoxide / Relutrigine (Q = 0, MPO 4.8–5.3, −49.6% Cavity H2O)',
       noteParent: 'Cationic pore blockers (Flecainide pKa 9.3) experience lysosomal trapping and +43% AIS phosphorylation drift alongside steric sensitivity in mutant Nav1.6 cavities.',
-      noteRedesign: 'Neutral CNS-optimized SCN8A leads (Carbamazepine, CBZ-10,11-Epoxide, Relutrigine, Eleclazine) ignore AIS electrostatic flips and sustain >80% Nav1.6 pore engagement (-49.6% cavity H2O in live 10 ns Holo-MD!).',
+      noteRedesign: 'Neutral CNS-optimized SCN8A leads (Carbamazepine, CBZ-10,11-Epoxide, Relutrigine, Eleclazine) ignore AIS electrostatic flips and sustain >80% Nav1.6 pore engagement in −300 mV Holo-MD!',
       parent:   { mode: 'base',    pka1: 9.3, pka2: 6.0, clogp: 3.4, ph: 7.4, lyso: 3.0, psi: -6.1 },
       redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.2, ph: 7.4, lyso: 3.0, psi: -6.1 },
     },
     nlrp3_cmod: {
-      label: 'Studies 8–9: NLRP3 (+7 mV) vs cGAS (−11 mV) Mirror',
-      wave: 'Studies 8 & 9 · Innate Immune 18 mV Donnan Inversion',
-      parentName: 'Hydroxychloroquine (Q = +1.9, Excluded 0.87× in NLRP3)',
+      label: 'Study 8: NLRP3 (+7 mV) Anionic c-Mod Fluidization',
+      wave: 'Study 8 · Polybasic NLRP3–ASC–NEK7 (+7.0 mV) vs Cationic HCQ Exclusion',
+      parentName: 'Hydroxychloroquine (Q = +1.88, Excluded 0.87× in NLRP3)',
       redesignName: 'Cromolyn / MCC950 Anionic c-Mod (Q = −1..−2, 1.93× & 484× Fluidizer!)',
-      noteParent: 'Polybasic NLRP3–FISNA–NEK7 (+7.0 mV Donnan) electrostatically repels cationic Hydroxychloroquine while lysosomal trapping sequesters it away from cytosol (whereas −11.0 mV cGAS–dsDNA enriches HCQ 2.19×!).',
+      noteParent: 'Polybasic NLRP3–FISNA–NEK7 (+7.0 mV Donnan) electrostatically repels cationic Hydroxychloroquine while lysosomal trapping sequesters it away from cytosol.',
       noteRedesign: 'Anionic c-Mods (MCC950 Q = −1, Atorvastatin Q = −1, Cromolyn Q = −2) evade lysosomal trapping (0%) and selectively enter +7.0 mV NLRP3 condensates to fluidize them 162–484×!',
       parent:   { mode: 'dibase', pka1: 9.7, pka2: 8.3, clogp: 3.8, ph: 7.4, lyso: 3.0, psi: 7.0 },
       redesign: { mode: 'acid',   pka1: 3.8, pka2: 4.5, clogp: 2.6, ph: 7.4, lyso: 3.0, psi: 7.0 },
     },
+    cgas_sting_savi: {
+      label: 'Study 9: cGAS–dsDNA (−11 mV) & SAVI Phase-Steering',
+      wave: 'Study 9 · Polyanionic cGAS–dsDNA (−11.0 mV) 18 mV Mirror vs NLRP3',
+      parentName: 'Hydroxychloroquine (Q = +1.88, 2.19× cGAS Entry — But Retinal Trap!)',
+      redesignName: 'Goldilocks Monocationic cGAS/STING Lead (pKa 6.8 — Enters −11 mV cGAS, Escapes Lysosomes!)',
+      noteParent: 'Polyanionic cGAS–dsDNA (−11.0 mV) electrostatically enriches cationic HCQ 2.19× (8.49× mirror vs NLRP3!), explaining SLE efficacy—yet diprotic pKa 9.7/8.3 locks >95% inside retinal lysosomes.',
+      noteRedesign: 'Moderating basicity to a single Goldilocks pKa 6.8 amine slashes lysosomal depot trapping >1,000× while preserving Donnan attraction into −11.0 mV cGAS–dsDNA condensates!',
+      parent:   { mode: 'dibase', pka1: 9.7, pka2: 8.3, clogp: 3.8, ph: 7.4, lyso: 3.0, psi: -11.0 },
+      redesign: { mode: 'base',   pka1: 6.8, pka2: 4.5, clogp: 3.3, ph: 7.4, lyso: 3.0, psi: -11.0 },
+    },
+    tau_tdp43_cmod: {
+      label: 'Study 10: Tau+RNA (−8.8 mV) & TDP-43 Orthogonal c-Mods',
+      wave: 'Study 10 · Anionic Tau+RNA Coacervate (−8.8 mV) vs Aged Neuronal Lysosomes',
+      parentName: 'Strong Basic Phenothiazine Probe (pKa 9.2, Aged Lysosome Sink)',
+      redesignName: 'Moderated Cationic Tau+RNA Softener (pKa 6.7, Kp = 1.35, −14.5% Density Cut!)',
+      noteParent: 'Strongly basic cationic CNS probes pile up in aged neuronal lysosomes (3× expanded in AD/FTLD), starving cytosolic Tau+RNA coacervates and prolonging washout.',
+      noteRedesign: 'Moderated monocationic phenothiazine c-Mods (pKa ~6.7) evade lysosomal sequestration while partitioning into −330e Tau+RNA droplets (Kp = 1.35 vs neutral EGCG 0.91) to soften Tau −14.5%!',
+      parent:   { mode: 'base', pka1: 9.2, pka2: 6.0, clogp: 3.8, ph: 7.4, lyso: 3.0, psi: -8.8 },
+      redesign: { mode: 'base', pka1: 6.7, pka2: 4.5, clogp: 3.1, ph: 7.4, lyso: 3.0, psi: -8.8 },
+    },
     npm1c_sponge: {
-      label: 'Study 11: NPM1c+ AML C-Body Sponge & IMAT_MOD1',
-      wave: 'Studies 11 & 18 · Acidic Nuclear C-Body (−9.5 mV) Escape',
+      label: 'Study 11: NPM1c+ AML C-Body (−9.5 mV) & IMAT_MOD1',
+      wave: 'Study 11 · Leukemic Acidic Nuclear C-Body (−9.5 mV) Drug-Sponge Escape',
       parentName: 'Imatinib / Revumenib (Basic Piperazine, C-Body & Vacuole Trapped)',
-      redesignName: 'IMAT_MOD1 Neutral Morpholine (Q = 0, 2.4–3.8× Sponge Escape!)',
+      redesignName: 'IMAT_MOD1 Neutral Morpholine (Q = 0, 2.4× C-Body Sponge Escape!)',
       noteParent: 'Unfolded NPM1c+ W288fs pentamers (−97.5e) form dense nuclear C-bodies that team up with leukemic lysosomes to trap basic piperazine/amine oncology drugs (Imatinib Kp_scaf = 2.03, Venetoclax 1.42, Revumenib 1.22).',
       noteRedesign: 'Swapping the solvent-exposed piperazine exit vector to neutral morpholine (IMAT_MOD1, Q = 0) eliminates both lysosomal trapping and C-body sequestration (Kp_scaf → 0.84, r flips +0.85 → −0.45)!',
       parent:   { mode: 'dibase',  pka1: 8.1, pka2: 7.2, clogp: 3.5, ph: 7.2, lyso: 3.5, psi: -9.5 },
       redesign: { mode: 'neutral', pka1: 4.5, pka2: 4.0, clogp: 3.2, ph: 7.2, lyso: 3.5, psi: -9.5 },
     },
+    flc_ar_polyq: {
+      label: 'Study 12: PRKAR1A/FLC cAMP & AR-PolyQ EPI-001',
+      wave: 'Study 12 · Oncofusion cAMP Pole & AR-NTD/MED1 (+8.5 mV) Condensate',
+      parentName: 'Basic ATP-Cleft PKA Inhibitor H-89 (pKa 8.9, Vacuole-Sunk & Zero Core Window)',
+      redesignName: 'Flanking-Aromatic NTD / J-Domain Lead (EPI-001 Class, Q = 0, Kp = 1.00!)',
+      noteParent: 'Basic kinase blockers like H-89 suffer tumor lysosomal trapping and zero catalytic-core selectivity in 4WB7 DNAJB1–PRKACA FLC (p = 0.960), while LBD antagonist Enzalutamide is depleted from AR+MED1 (Kp = 0.88).',
+      noteRedesign: 'Neutral NTD aromatic-sticker c-Mods (EPI-001, Q = 0, Kp = 1.00, r = +0.717) and J-domain allosteric leads bypass vacuole sinks completely to engage cationic AR-PolyQ/MED1 (+8.5 mV) and FLC targets cleanly!',
+      parent:   { mode: 'base',    pka1: 8.9, pka2: 6.0, clogp: 4.1, ph: 7.0, lyso: 3.0, psi: 8.5 },
+      redesign: { mode: 'neutral', pka1: 4.5, pka2: 4.0, clogp: 3.3, ph: 7.0, lyso: 3.0, psi: 8.5 },
+    },
+    bioelectric_battery: {
+      label: 'Study 13: Bioelectric Membrane Battery (−8.1 mV PKA Flip)',
+      wave: 'Study 13 · Inner-Leaflet AKAP5/CaV1.2 6pS (−8.05 mV) Donnan Battery',
+      parentName: 'Unbuffered Cationic Channel Blocker (pKa 8.9, +50% Dyad Surge & Sink)',
+      redesignName: 'Electrostatic-Buffered Modulator (pKa 6.5 — Immune to ±11 mV Battery Flips!)',
+      noteParent: 'Membrane-wetted condensates polarize POPC bilayers up to ±43 mV (85.8 mV PME swing); PKA CaV1.2 6pS flips AKAP5 from +1.95 to −8.05 mV, causing unbuffered basic drugs to surge and trap in acidic sinks.',
+      noteRedesign: 'Goldilocks pKa 6.5 / electrostatic-shunt leads stay largely neutral in cytosol, resisting sudden inner-leaflet Donnan polarity swings while slashing organelle depot hysteresis >15×!',
+      parent:   { mode: 'base', pka1: 8.9, pka2: 6.0, clogp: 4.0, ph: 7.2, lyso: 2.0, psi: -8.05 },
+      redesign: { mode: 'base', pka1: 6.5, pka2: 4.5, clogp: 3.4, ph: 7.2, lyso: 2.0, psi: -8.05 },
+    },
+    larp1_mato_omm: {
+      label: 'Study 14: LARP1 5\'TOP MATOs (−6.5 mV) & DRP1 Stalk',
+      wave: 'Study 14 · Outer-Mitochondrial-Membrane LARP1+5\'TOP MATO Corona (−6.5 mV)',
+      parentName: 'Basic Mitochondrial Amine Probe (pKa 8.8, Lysosome-Sunk)',
+      redesignName: 'Neutral MATO-Permeable / DRP1 Interface Lead (Rapamycin Class Q = 0, Kp ≈ 1.03)',
+      noteParent: '5\'TOP mRNA (−30e) nucleates LARP1 MATOs (2.08× switch) at AMPK MFF-2pS OMM contact sites; strongly basic probes get hijacked by acidic lysosomes instead of reaching OMM fission interfaces.',
+      noteRedesign: 'Neutral macrocyclic/interface leads (Rapamycin Kp ≈ 1.03; DRP1 G362D Interface-2 vs A395D Interface-3 stabilizers, Q = 0) traverse semi-dilute MATO coronas freely with 0% lysosomal sink loss!',
+      parent:   { mode: 'base',    pka1: 8.8, pka2: 6.0, clogp: 3.7, ph: 7.4, lyso: 2.5, psi: -6.5 },
+      redesign: { mode: 'neutral', pka1: 4.5, pka2: 4.0, clogp: 3.6, ph: 7.4, lyso: 2.5, psi: -6.5 },
+    },
     channelome_pka: {
-      label: 'Studies 15 & 17: Channelome PKA & Suzetrigine (Q=0)',
-      wave: 'Studies 15 & 17 · CFTR 9pS (−4.8 mV) & Nav1.8 Anti-Trapping',
+      label: 'Study 15: Channelome PKA & Suzetrigine / Ivacaftor (Q=0)',
+      wave: 'Study 15 · CFTR 9pS (−4.85 mV), Nav1.6 4pS & Nav1.8 Anti-Trapping Benchmark',
       parentName: 'Basic Channel Blocker (pKa 8.6, Lysosome-Sunk & Donnan-Shifted)',
-      redesignName: 'Suzetrigine / VX-548 & Ivacaftor (Neutral Q = 0, Zero Sink Loss!)',
-      noteParent: 'Basic amine channel blockers suffer heavy lysosomal trapping and dramatic local concentration swings whenever PKA phosphorylation flips channel IDRs (e.g. CFTR R-domain +1.4 → −4.8 mV) or ictal acidosis hits pH 6.4.',
-      noteRedesign: 'Neutral clinical modulators like Suzetrigine (VX-548, FDA 2025) and Ivacaftor maintain Kp ≈ 0.95–0.99 across cytosolic IDRs with 0% acidic organelle loss, delivering clean transmembrane VSD/gating engagement.',
-      parent:   { mode: 'base',    pka1: 8.6, pka2: 6.0, clogp: 4.2, ph: 7.4, lyso: 2.5, psi: -4.8 },
-      redesign: { mode: 'neutral', pka1: 4.2, pka2: 4.0, clogp: 4.1, ph: 7.4, lyso: 2.5, psi: -4.8 },
+      redesignName: 'Suzetrigine / VX-548 & Ivacaftor (Neutral Q = 0, Kp 0.95–0.99, Zero Sink Loss!)',
+      noteParent: 'Basic amine channel blockers suffer heavy lysosomal trapping and local concentration swings whenever PKA phosphorylation flips channel IDRs (CFTR R-domain +1.36 → −4.85 mV; SCN8A 4pS 2.76× surge).',
+      noteRedesign: 'Neutral clinical modulators Suzetrigine (VX-548, FDA 2025) and Ivacaftor maintain Kp = 0.95–0.99 across cytosolic channel IDRs with 0% acidic organelle loss, delivering clean VSD/gate engagement.',
+      parent:   { mode: 'base',    pka1: 8.6, pka2: 6.0, clogp: 4.2, ph: 7.4, lyso: 2.5, psi: -4.85 },
+      redesign: { mode: 'neutral', pka1: 4.2, pka2: 4.0, clogp: 4.1, ph: 7.4, lyso: 2.5, psi: -4.85 },
     },
     anesthetic_synapse: {
       label: 'Study 16: Synaptic Anesthetics (SYN1 +5 mV vs PSD)',
-      wave: 'Study 16 · Presynaptic SYN1 (+5.0 mV) vs Excitatory PSD',
+      wave: 'Study 16 · Presynaptic SYN1 (+5.03 mV) vs Excitatory PSD / Inhibitory Gephyrin',
       parentName: 'Lidocaine (+1e Cation, Donnan-Excluded from +5 mV SYN1 Core)',
       redesignName: 'Propofol (Q = 0, λ = 0.86) — Melts Excitatory PSD / Boosts Inhibitory!',
       noteParent: 'Cationic local anesthetics like Lidocaine (pKa 7.9, +1e) get trapped in acidic synaptic vesicles and electrostatically repelled from the +5.03 mV presynaptic Synapsin-1 core into an interfacial ring.',
@@ -125,13 +176,33 @@
       parent:   { mode: 'base',    pka1: 7.9, pka2: 5.0, clogp: 2.4, ph: 7.4, lyso: 2.2, psi: 5.03 },
       redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.8, ph: 7.4, lyso: 2.2, psi: 5.03 },
     },
+    kcnh1_ph_oglcnac: {
+      label: 'Study 17: KCNH1 p.V643M Ictal pH 6.4 & Thiamet-G (Q=0)',
+      wave: 'Study 17 · Cortical Ictal Acidosis (pH 6.4) & Kv10.1 C-Tail O-GlcNAc Shield',
+      parentName: 'Basic Potassium-Channel Probe at Ictal pH 6.4 (pKa 8.7, Acidosis-Trapped)',
+      redesignName: 'Neutral O-GlcNAc / PAS–CNBHD Rescue Lead (Thiamet-G Class Q = 0, >11× CUL7 Cut!)',
+      noteParent: 'During photic/ictal cortical acidosis (pH 6.4), Met643–His579+ sulfur-imidazolium clamping locks Kv10.1 Asp642–Arg57 at 96.1% while basic amines drain into vesicles and CUL7 invades the C-tail (Kp = 46.1×).',
+      noteRedesign: 'Neutral polar O-GlcNAc / PAS–CNBHD modulators (Thiamet-G class, Q = 0) remain 100% invariant across pH 7.8 ↔ 6.4 with 0% vesicle trapping, shielding the C-tail condensate >11× against CUL7 E3 trapping!',
+      parent:   { mode: 'base',    pka1: 8.7, pka2: 6.0, clogp: 3.5, ph: 6.4, lyso: 2.5, psi: 4.2 },
+      redesign: { mode: 'neutral', pka1: 4.8, pka2: 4.0, clogp: 2.6, ph: 6.4, lyso: 2.5, psi: 4.2 },
+    },
+    spine_camp_imat: {
+      label: 'Study 18: 80 nm Spine Firewall & 3.82× IMAT_MOD1 Escape',
+      wave: 'Study 18 · 208 mg/mL CLK2/SRPK2 Acidic Speckle (−8.5 mV) & Spine cAMP Moat',
+      parentName: 'Imatinib (+2e Piperazine, 3.61× Trapped in CLK2/SRPK2 Speckles & Lysosomes)',
+      redesignName: 'IMAT_MOD1_MORPH (Neutral Morpholine Exit Vector, Q = 0 — 3.82× Escape!)',
+      noteParent: 'Dicationic/basic piperazine Imatinib gets trapped 3.61× inside dense 208 mg/mL acidic CLK2/SRPK2 nuclear speckles (−8.5 mV) and tumor lysosomes, starving cytosolic BCR-ABL1.',
+      noteRedesign: 'Explicit-water 2HYY ABL1 & 5L2S CDK6 MD confirms the piperazine ring exits into solvent: neutral morpholine substitution (IMAT_MOD1_MORPH, Q = 0) achieves a 3.82× speckle escape (Kp: 3.61 → 0.945) with 0% lysosomal loss!',
+      parent:   { mode: 'dibase',  pka1: 8.1, pka2: 7.0, clogp: 3.8, ph: 7.2, lyso: 3.5, psi: -8.5 },
+      redesign: { mode: 'neutral', pka1: 4.5, pka2: 4.0, clogp: 3.4, ph: 7.2, lyso: 3.5, psi: -8.5 },
+    },
     fus_g3bp1_als: {
-      label: 'Study 19: FUS (+9.6 mV) vs G3BP1 SG (−7.6 mV) & Lipoamide',
+      label: 'Study 19: FUS (+9.6 mV) vs G3BP1 SG (−7.3 mV) & Lipoamide',
       wave: 'Study 19 · ALS6 FUS (+9.56 mV) & G3BP1+RNA Stress Granules (−7.30 mV)',
       parentName: 'Mitoxantrone (+2e Cation, +1.85 kJ/mol FUS Donnan Barrier & Lysosome Sink)',
       redesignName: 'Lipoamide (Q = 0, λ = 0.74 — Donnan-Immune, −24.2%* SG Dissolver!)',
       noteParent: 'Dicationic Mitoxantrone (pKa 8.3/8.1, +2e) suffers quadratic acidic-organelle sequestration plus +1.85 kJ/mol electrostatic repulsion from +9.56 mV FUS condensates, parking in a 1.22× interfacial corona (Kp_core = 0.787).',
-      noteRedesign: 'Neutral amphiphilic Lipoamide (Q = 0, λ = 0.74) experiences 0% lysosomal trapping and zero Donnan penalty across both +9.5 mV FUS and −7.3 mV G3BP1+RNA (Kp = 1.03–1.08), progressively dissolving stress granules (−24.2%*, p = 0.0145*)!',
+      noteRedesign: 'Neutral amphiphilic Lipoamide (Q = 0, λ = 0.74) experiences 0% lysosomal trapping and zero Donnan penalty across both +9.56 mV FUS and −7.30 mV G3BP1+RNA (Kp = 1.03–1.08), progressively dissolving stress granules (−24.2%*, p = 0.0145*)!',
       parent:   { mode: 'dibase',  pka1: 8.3, pka2: 8.1, clogp: 1.8, ph: 7.4, lyso: 3.0, psi: 9.56 },
       redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 2.1, ph: 7.4, lyso: 3.0, psi: 9.56 },
     },
@@ -196,7 +267,7 @@
 
   window.initCockpitSimulator = function () {
     const urlPreset = new URLSearchParams(window.location.search).get('preset');
-    let activeKey = PRESETS[urlPreset] ? urlPreset : 'hcq_mtx';
+    let activeKey = PRESETS[urlPreset] ? urlPreset : 'ssri_synapse';
     let showingRedesign = false;
     let state = { ...PRESETS[activeKey].parent };
 
@@ -217,11 +288,11 @@
       cvKin: document.getElementById('cv-kinetics'),
     };
 
-    // Build preset buttons
+    // Build preset buttons in strict Study 1 -> Study 19 order
     const presetBadge = document.getElementById('cockpit-preset-badge');
-    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Study Presets (Parent vs. Redesign)`;
+    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Presets Across All 19 Studies (Parent vs. Redesign)`;
     els.presetBar.innerHTML = Object.entries(PRESETS).map(([k, pr]) =>
-      `<button class="preset-btn ${k === activeKey ? 'active' : ''}" data-preset="${k}">${pr.label}</button>`
+      `<button class="preset-btn ${k === activeKey ? 'active' : ''}" data-preset="${k}" title="${pr.wave}">${pr.label}</button>`
     ).join('');
 
     els.presetBar.querySelectorAll('.preset-btn').forEach(btn => {
@@ -310,7 +381,10 @@
 
       els.btnToggle.textContent = showingRedesign ? '← Switch to Parent Drug' : 'Compare Redesign ⇄';
       els.banner.className = 'callout ' + (showingRedesign ? 'c-emerald' : 'c-rose');
-      els.banner.innerHTML = `<div class="callout-title">${showingRedesign ? '✓ ' + pr.redesignName : '⚠ ' + pr.parentName}</div><div>${showingRedesign ? pr.noteRedesign : pr.noteParent}</div>`;
+      els.banner.innerHTML =
+        `<div style="font-size:0.73rem;font-weight:700;color:#94a3b8;font-family:var(--font-mono);margin-bottom:0.18rem;">${pr.wave}</div>` +
+        `<div class="callout-title">${showingRedesign ? '✓ ' + pr.redesignName : '⚠ ' + pr.parentName}</div>` +
+        `<div>${showingRedesign ? pr.noteRedesign : pr.noteParent}</div>`;
 
       lastMetrics = calcPhysics(state);
       baseMetrics = calcPhysics(pr.parent);

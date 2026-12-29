@@ -1,7 +1,7 @@
 {
   "slug": "wave05_channelome_arrhythmia",
   "order": 5,
-  "wave_badge": "Wave 5 · Arrhythmia, Epilepsy & CFTR",
+  "wave_badge": "Study 5 (Wave 5) · Arrhythmia, Epilepsy & CFTR",
   "accent": "violet",
   "title": "Cardiac Arrhythmia, Epilepsy & CFTR Phospho-Gated Channelome Condensates (SCN5A, hERG, HCN4, SCN2A/8A, CFTR)",
   "subtitle": "Amiodarone, Dronedarone, Flecainide, Ivabradine, Dofetilide, Amlodipine vs Nifedipine, Neutral AEDs, Trikafta/Lumacaftor",
@@ -12,7 +12,7 @@
   "cockpit_preset": "amiodarone_channel",
   "related_study": {
     "title": "Expanded SCN8A (Nav1.6) All-Atom Channelopathy & 35-Drug Precision Companion",
-    "note": "Wave 5's SCN2A/SCN8A epilepsy AIS findings are now directly extended with 620 ns of all-atom explicit-membrane Nav1.6 MD across 10 patient genotypes, 3,367 Vina dockings (35 drugs), 4 1080p MD movies, and live -300 mV Holo-MD drug rescue!",
+    "note": "Study 5 (Wave 5)'s SCN2A/SCN8A epilepsy AIS findings are now directly extended with 620 ns of all-atom explicit-membrane Nav1.6 MD across 10 patient genotypes, 3,367 Vina dockings (35 drugs), 4 1080p MD movies, and live -300 mV Holo-MD drug rescue!",
     "href": "../../scn8a-atlas.html",
     "button_label": "Open Dedicated SCN8A Mutations & 35-Drug Atlas ↗",
     "secondary_href": "../study07_scn8a_nav16_channelopathy/index.html",

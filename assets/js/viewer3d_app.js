@@ -1,6 +1,6 @@
 /* ============================================================================
-   Unified 30-PDB 3Dmol.js WebGL Studio
-   Automatically consumes window.ATLAS_DATA.pdbs (including future Computer #2 studies)
+   Unified 3Dmol.js WebGL Studio (All Studies 1–19 + Plug-and-Play Extensions)
+   Automatically consumes window.ATLAS_DATA.pdbs in strict Study order
    ============================================================================ */
 
 (function () {
@@ -24,17 +24,21 @@
     const badge = document.getElementById('v3d-count-badge');
     if (badge) badge.textContent = `${D.pdbs.length} Crystal-Aligned Multi-Ligand Complexes`;
 
-    // Build wave filter options dynamically
+    // Build study filter options strictly in Study 1 -> Study N order
     const waveMap = new Map();
     for (const p of D.pdbs) {
       waveMap.set(p.study_slug, (waveMap.get(p.study_slug) || 0) + 1);
     }
-    const studyTitles = {};
-    for (const s of D.studies) studyTitles[s.slug] = s.wave_badge;
+    const orderedEntries = [];
+    for (const s of D.studies) {
+      if (waveMap.has(s.slug)) {
+        orderedEntries.push([s.slug, s.wave_badge, waveMap.get(s.slug)]);
+      }
+    }
 
     elFilter.innerHTML = `<option value="all">All Studies (${D.pdbs.length} Complexes)</option>` +
-      Array.from(waveMap.entries()).map(([slug, cnt]) =>
-        `<option value="${slug}" ${slug === reqWave ? 'selected' : ''}>${studyTitles[slug] || slug} (${cnt})</option>`
+      orderedEntries.map(([slug, label, cnt]) =>
+        `<option value="${slug}" ${slug === reqWave ? 'selected' : ''}>${label} (${cnt})</option>`
       ).join('');
 
     let viewer = null;

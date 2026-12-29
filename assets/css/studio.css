@@ -181,6 +181,7 @@ code {
 .badge-amber { background: rgba(245, 158, 11, 0.15); color: #fcd34d; border-color: rgba(245, 158, 11, 0.34); }
 .badge-violet { background: rgba(167, 139, 250, 0.15); color: #c4b5fd; border-color: rgba(167, 139, 250, 0.34); }
 .badge-rose { background: rgba(251, 113, 133, 0.15); color: #fda4af; border-color: rgba(251, 113, 133, 0.34); }
+.badge-teal { background: rgba(45, 212, 191, 0.14); color: #5eead4; border-color: rgba(45, 212, 191, 0.34); }
 
 .btn-row { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 1.1rem; }
 .btn {
@@ -237,6 +238,7 @@ code {
 .kpi-card.k-amber { border-top-color: var(--amber); }
 .kpi-card.k-violet { border-top-color: var(--violet); }
 .kpi-card.k-rose { border-top-color: var(--rose); }
+.kpi-card.k-teal { border-top-color: var(--teal); }
 .kpi-value {
   font-size: 1.52rem;
   font-weight: 800;

@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2026-12-29T16:00:53+00:00",
+  "generated_at": "2026-12-29T16:19:05+00:00",
   "file_count": 687,
-  "total_bytes": 373304376,
+  "total_bytes": 373304467,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -611,8 +611,8 @@
     },
     {
       "path": "studies/study09_cgas_sting_savi/study.json",
-      "bytes": 7732,
-      "sha256": "65a9fd14e9c7cba628036264857de0933b43b69fe158a5bc5660b54d02e27f5c"
+      "bytes": 7737,
+      "sha256": "6ffc98de096bb38d3dc81ae42337788fc8ea69ea7f336573ccab8ba61f028ce4"
     },
     {
       "path": "studies/study09_cgas_sting_savi/videos/01_cGAS_dsDNA_Ruler_18mV_Inversion_and_4KSY_SAVI_1080p.mp4",
@@ -761,8 +761,8 @@
     },
     {
       "path": "studies/study10_tau_tdp43_aging/study.json",
-      "bytes": 8070,
-      "sha256": "ec1a627ae25744a02a1fe6c0418e7b5e4b5804cb3b67071739a5ffc1b1a53621"
+      "bytes": 8072,
+      "sha256": "7264cd77dc75010ce48d5e878cfcd4a48f058bfc156931ec8f70be8bbd63d125"
     },
     {
       "path": "studies/study10_tau_tdp43_aging/videos/01_Tau_TDP43_Aging_and_5O3L_7PY2_Amyloid_AllAtom_1080p.mp4",
@@ -1111,8 +1111,8 @@
     },
     {
       "path": "studies/study12_prkar1a_flc_ar_polyq/study.json",
-      "bytes": 8780,
-      "sha256": "3f10ba5f61326d02e549617149ffc5f18e872b035e8a6f9fdffa2be6ff236f4f"
+      "bytes": 8779,
+      "sha256": "3adcb10a25baf35bdd7dfaa83fe998813776852ba65edb0533de61ed193d9247"
     },
     {
       "path": "studies/study12_prkar1a_flc_ar_polyq/videos/01_PRKAR1A_FLC_4WB7_Oncofusion_and_AR_PolyQ_Ladder_1080p.mp4",
@@ -1216,8 +1216,8 @@
     },
     {
       "path": "studies/study13_bioelectric_batteries/study.json",
-      "bytes": 8087,
-      "sha256": "568d41f4e0d367cc701413483cab1710f3826d63f7d9d20a57ce5a7e3f88df78"
+      "bytes": 8094,
+      "sha256": "175a85ff3fdef846546e339957b30b4c763fb2a2f671dadb219347390a92e5b2"
     },
     {
       "path": "studies/study13_bioelectric_batteries/videos/01_176kAtom_Bioelectric_Condensate_Battery_Polarization_1080p.mp4",
@@ -1356,8 +1356,8 @@
     },
     {
       "path": "studies/study14_larp1_mato_omm/study.json",
-      "bytes": 7618,
-      "sha256": "85e196f5a7d2302ebf462e31b188be0f342a81823835116b620bb4b0cb2d058d"
+      "bytes": 7621,
+      "sha256": "a1b699cc0bfe9ee42bc5265cc296890f194f77b11727a743048ac632cd573d81"
     },
     {
       "path": "studies/study14_larp1_mato_omm/videos/01_LARP1_OMM_MATO_Switch_and_5V4R_4BEJ_DRP1_MD_1080p.mp4",
@@ -1801,8 +1801,8 @@
     },
     {
       "path": "studies/study17_kcnh1_v643m_epilepsy/study.json",
-      "bytes": 9660,
-      "sha256": "2bd1b396a62c0b13f2538ace8ab09736ceb37be795a82817b0e65f98891aa648"
+      "bytes": 9662,
+      "sha256": "b0bf585312d7e03e82e26587a886770829b56e0cf980df29a25554775e2021aa"
     },
     {
       "path": "studies/study17_kcnh1_v643m_epilepsy/videos/01_KCNH1_Alkalosis_Hyperventilation_Trigger_33s_1080p.mp4",
@@ -1901,8 +1901,8 @@
     },
     {
       "path": "studies/study18_simp2_signaling_atlas/study.json",
-      "bytes": 8387,
-      "sha256": "69968d2177b7a3f89ca584d5e1e6abbda025f5a6aaa9daf5b449d3a4eea5a983"
+      "bytes": 8390,
+      "sha256": "9fd82b5d02737df46e5e4db19aa2d1d2667739d9e6f4ab05c5a14de4ffe1895e"
     },
     {
       "path": "studies/study18_simp2_signaling_atlas/videos/01_SimP2_80nm_cAMP_Firewall_and_120atm_Anesthetic_Reversal_1080p.mp4",
@@ -2411,8 +2411,8 @@
     },
     {
       "path": "studies/wave01_synaptic_neuropsych/study.json",
-      "bytes": 7714,
-      "sha256": "e063ff3772efa0eeea84a91132db711f890b5a603c1695e3730428f1e7bf3c28"
+      "bytes": 7724,
+      "sha256": "c14343483cb511144ba093bc1dc3173bfd0b62c74b12b8b4611e468c95ae794b"
     },
     {
       "path": "studies/wave02_cardiovascular_statins/data/calvados2_wave2_18slabs_block_sem.csv",
@@ -2656,8 +2656,8 @@
     },
     {
       "path": "studies/wave02_cardiovascular_statins/study.json",
-      "bytes": 6780,
-      "sha256": "cb0b23c483d9c28f0c08b3c4cb56a85c561cc10c43d5c3acecd8a6e42bb608b9"
+      "bytes": 6790,
+      "sha256": "9ae33507f565b31e22684a2bb82d291bb3ad56aa97820c971b35afefe3e57863"
     },
     {
       "path": "studies/wave03_nuclear_receptor_oncology/data/ar_polyq_and_arv7_resistance_pkpd.csv",
@@ -2861,8 +2861,8 @@
     },
     {
       "path": "studies/wave03_nuclear_receptor_oncology/study.json",
-      "bytes": 6621,
-      "sha256": "d3afcd5e2015f23df2a6d8133f8f105494fe1be61c50cdd67e1c8fb6b5e2b562"
+      "bytes": 6631,
+      "sha256": "e7a091d977e88422f02a3c2c86d21f71f5f67497b9452d3a24f9e6c358057a79"
     },
     {
       "path": "studies/wave04_tki_cmgc_kinases/data/calvados2_wave4_md_coupled_drug_partitioning.csv",
@@ -3056,8 +3056,8 @@
     },
     {
       "path": "studies/wave04_tki_cmgc_kinases/study.json",
-      "bytes": 6659,
-      "sha256": "1ef1681dec875b82d16e08f18cd4e540704998cf054845c22a5bfe39bccdfe78"
+      "bytes": 6669,
+      "sha256": "e4c8697d37889dd7578413760b9e2c2eb3a64a65d7ad2a4c15fd211615c16a56"
     },
     {
       "path": "studies/wave05_channelome_arrhythmia/data/antiarrhythmic_phospholipidosis_hysteresis_pkpd.csv",
@@ -3176,8 +3176,8 @@
     },
     {
       "path": "studies/wave05_channelome_arrhythmia/study.json",
-      "bytes": 6981,
-      "sha256": "0e2fb1973c09e984cd8d30eb0b1afdee7ec98863e850d3e1642e3028fa50259e"
+      "bytes": 7001,
+      "sha256": "c19b2dc615a35234a9f544f2dc1e23623c12e5fd4fdae83e176f9cad9f147e6d"
     },
     {
       "path": "studies/wave06_airway_autoimmune/data/airway_autoimmune_cross_species_idr_grammar.csv",
@@ -3436,8 +3436,8 @@
     },
     {
       "path": "studies/wave06_airway_autoimmune/study.json",
-      "bytes": 7364,
-      "sha256": "40d4bb93c69b65df4ad88c2c1819a1b37b46653681faba4dd4e2f89995b3f91c"
+      "bytes": 7374,
+      "sha256": "272af7b829eced1e8cbd86ba3d40933c27b54fe44ab66ddc79f7dc7f880935a1"
     }
   ]
 }

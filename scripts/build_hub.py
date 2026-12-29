@@ -135,13 +135,13 @@ def render_study_page(study: Dict[str, Any]) -> str:
     """Generate a self-contained dark-navy educational walkthrough HTML page in studies/<slug>/index.html."""
     esc = html.escape
     accent = study.get("accent", "sky")
-    badge_cls = f"badge-{accent}" if accent in ("sky", "emerald", "amber", "violet", "rose") else "badge-sky"
+    badge_cls = f"badge-{accent}" if accent in ("sky", "emerald", "amber", "violet", "rose", "teal") else "badge-sky"
 
     # KPI cards
     kpi_html = []
     for k in study.get("kpis", []):
         kc = k.get("color", "sky")
-        kcls = f"k-{kc}" if kc in ("emerald", "amber", "violet", "rose") else ""
+        kcls = f"k-{kc}" if kc in ("emerald", "amber", "violet", "rose", "teal") else ""
         kpi_html.append(f"""
           <div class="kpi-card {kcls}">
             <div class="kpi-value">{esc(str(k.get('value', '')))}</div>
@@ -360,7 +360,7 @@ def render_study_page(study: Dict[str, Any]) -> str:
       </div>
       <div class="btn-row">
         <a class="btn btn-primary" href="../../cockpit.html?preset={preset}">Simulate This Mechanism in Interactive Cockpit →</a>
-        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures ({len(study['figures'])})</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300–350 DPI Figures ({len(study['figures'])})</a>
         {f'<a class="btn" href="#videos-section">Watch 3D MD Movies ({len(study["videos"])})</a>' if study.get('videos') else ''}
         <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
       </div>
@@ -425,7 +425,7 @@ def render_study_page(study: Dict[str, Any]) -> str:
 
     <div class="section-head" id="figures-section">
       <div>
-        <h2>4. High-Resolution 300-DPI Scientific Figures ({len(study['figures'])} Plates)</h2>
+        <h2>4. High-Resolution 300–350 DPI Scientific Figures ({len(study['figures'])} Plates)</h2>
         <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
       </div>
     </div>
@@ -604,17 +604,24 @@ def main() -> None:
 
     studies.sort(key=lambda s: (s.get("order", 999), s["slug"]))
 
-    # Also add Capstone master figure to gallery
+    # Rebuild all_figures and all_pdbs strictly in Study 1 -> Study N order
+    all_figures = []
+    all_pdbs = []
+    for st in studies:
+        all_figures.extend(st["figures"])
+        all_pdbs.extend(st["pdbs"])
+
+    # Also add Capstone master figure at the top of gallery
     cap_fig = STUDIES_DIR / "capstone/figures/fig_cap01_6wave_universal_laws.png"
     if cap_fig.exists():
         all_figures.insert(0, {
             "filename": cap_fig.name,
             "path": "studies/capstone/figures/fig_cap01_6wave_universal_laws.png",
-            "title": "Capstone Master Synthesis — 5 Universal Laws Across Waves 1–6",
-            "caption": "Cross-program synthesis plate uniting Lombardo Vd,ss across 6/6 waves, 110-slab Donnan dipole landscape (25.1/32.0 mV), 5-class 3D pocket taxonomy, and rodent translation traps.",
+            "title": "Capstone Master Synthesis — 5 Universal Laws Across Baseline Studies 1–6 (Waves 1–6)",
+            "caption": "Cross-program synthesis plate uniting Lombardo Vd,ss across 6/6 baseline waves (Studies 1–6), 110-slab Donnan dipole landscape (25.1/32.0 mV), 5-class 3D pocket taxonomy, and rodent translation traps.",
             "size_str": human_size(cap_fig.stat().st_size),
             "study_slug": "capstone",
-            "study_badge": "Capstone · All 6 Waves",
+            "study_badge": "Capstone · Studies 1–6 (Waves 1–6)",
         })
 
     # Render dedicated HTML page for every study

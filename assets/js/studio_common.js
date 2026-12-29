@@ -80,7 +80,7 @@
         applyZoom();
         img.src = src;
         document.getElementById('lb-title').textContent = title || 'High-Resolution Figure';
-        document.getElementById('lb-sub').textContent = sub || 'Wheel-zoom or open full 300-DPI PNG';
+        document.getElementById('lb-sub').textContent = sub || 'Wheel-zoom or open full 300–350 DPI PNG';
         document.getElementById('lb-open-raw').href = src;
         div.classList.add('open');
       };
@@ -178,7 +178,7 @@
             <a href="${p}simulations.html">Simulators &amp; Cinema</a> ·
             <a href="${p}cockpit.html">Phase-Steering Cockpit</a> ·
             <a href="${p}viewer3d.html">3D Molecular Studio</a> ·
-            <a href="${p}gallery.html">300-DPI Gallery</a> ·
+            <a href="${p}gallery.html">300–350 DPI Gallery</a> ·
             <a href="${p}data-explorer.html">Data Explorer</a> ·
             <a href="${p}MANIFEST_SHA256.json" target="_blank">SHA-256 Manifest</a> ·
             <a href="${p}ADD_NEW_STUDY_GUIDE.md" target="_blank">Add Study From Another Computer</a>
