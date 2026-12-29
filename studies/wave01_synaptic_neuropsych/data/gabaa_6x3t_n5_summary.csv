@@ -1,0 +1,11 @@
+compound_id,Class,Q_pH74,pKa_basic,cLogP,Kp_Acidic_SV,Kp_SYN1_WT,Kp_GPHN_Inhib,TMD_Vina_mean,TMD_Vina_sd,TMD_Vina_95CI,TMD_M286_T262_A,TMD_N265_A,BZD_Vina_mean,BZD_Vina_sd,BZD_Vina_95CI,BZD_H102_A,BZD_F77_A,ddG_TMD_minus_BZD,Pocket_Preference
+Propofol,IV_Anesthetic_Neutral,0,,3.64,3.02,1.72,0.69,-6.813,0.023,0.028,4.16,4.25,-7.66,0.017,0.022,3.68,3.89,0.847,ECD_BZD (alpha1+/gamma2-)
+Etomidate,IV_Anesthetic_Neutral,0,4.2,2.67,3.89,1.63,0.75,-7.076,0.021,0.027,4.21,4.74,-7.631,0.13,0.162,3.7,3.79,0.556,ECD_BZD (alpha1+/gamma2-)
+Propofol_4F,Neutral_Analog,0,,3.78,3.45,1.88,0.72,-7.27,0.016,0.02,4.05,4.35,-7.493,0.015,0.019,6.16,3.74,0.223,Dual_Balanced
+Propofol_NMe2_Cat,Cationic_Control,1,9.2,2.28,94.5,0.58,1.24,-5.387,0.156,0.193,3.91,3.64,-7.592,0.044,0.054,5.36,3.91,2.205,ECD_BZD (alpha1+/gamma2-)
+Midazolam_L0,Benzodiazepine_ECD,0,6.2,4.32,68.53,3.59,1.14,-7.409,0.003,0.004,3.61,9.4,-9.508,0.014,0.017,3.23,3.39,2.1,ECD_BZD (alpha1+/gamma2-)
+Diazepam,Benzodiazepine_ECD,0,,3.15,4.1,2.45,0.96,-5.707,0.018,0.023,3.59,9.32,-7.431,0.128,0.159,3.67,3.59,1.725,ECD_BZD (alpha1+/gamma2-)
+Flumazenil,Benzodiazepine_ECD,0,,1.77,1.85,1.12,0.88,-5.932,0.033,0.041,4.49,5.25,-8.808,0.029,0.037,3.17,4.1,2.876,ECD_BZD (alpha1+/gamma2-)
+S_Ketamine_Lplus,Cationic_Dissociative,1,7.5,1.87,58.4,0.82,1.01,-7.059,0.007,0.008,4.38,4.42,-7.508,0.011,0.014,3.24,3.41,0.449,Dual_Balanced
+S_Ketamine_L0,Neutral_Microstate,0,7.5,2.9,3.2,1.41,0.85,-7.142,0.021,0.026,3.69,3.6,-7.878,0.007,0.009,3.33,3.51,0.736,ECD_BZD (alpha1+/gamma2-)
+Lidocaine_Lplus,Cationic_Control,1,7.9,1.17,62.79,0.62,1.15,-6.273,0.018,0.022,3.91,3.81,-7.6,0.012,0.015,3.62,3.75,1.327,ECD_BZD (alpha1+/gamma2-)

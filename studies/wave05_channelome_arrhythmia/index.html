@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wave 5 · Arrhythmia, Epilepsy &amp; CFTR — Cardiac Arrhythmia, Epilepsy &amp; CFTR Phospho-Gated Channelome Condensates (SCN5A, hERG, HCN4, SCN2A/8A, CFTR)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to 6-Wave Atlas Hub</a> · <span>Wave 5 · Arrhythmia, Epilepsy &amp; CFTR</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-violet">Wave 5 · Arrhythmia, Epilepsy &amp; CFTR</span>
+        <span class="badge badge-emerald">Completed (Core + 18-Slab MD; 3D Cryo-EM Audit Ready Next)</span>
+        <span class="badge badge-sky">60M+ arrhythmia/HF + 50M epilepsy + 105K CF patients globally</span>
+        <span class="badge badge-violet">Completed 2026-12-25</span>
+      </div>
+      <h1>Cardiac Arrhythmia, Epilepsy &amp; CFTR Phospho-Gated Channelome Condensates (SCN5A, hERG, HCN4, SCN2A/8A, CFTR)</h1>
+      <p class="lead">Why cardiac antiarrhythmics accumulate 4–1,000× more than antiseizure NaV blockers (and cause Amiodarone pulmonary phospholipidosis), why neutral epilepsy drugs ignore AIS phosphorylation flips, and how primate SCN5A &amp; Mouse CFTR create hidden preclinical gaps.</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: Amiodarone, Dronedarone, Flecainide, Ivabradine, Dofetilide, Amlodipine vs Nifedipine, Neutral AEDs, Trikafta/Lumacaftor</span>
+        <span class="study-meta-pill">Origin: Primary Linux Workstation (Core Ultra 7 155H)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=amiodarone_channel">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (4)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-violet">
+            <div class="kpi-value">21.5× / 1,000×</div>
+            <div class="kpi-label">Channelome Vd,ss Split</div>
+            <div class="kpi-sub">Amlodipine/Nifedipine (21.5×); Amiodarone/Fosphenytoin</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">201× Cut</div>
+            <div class="kpi-label">Amiodarone Safety Ladder</div>
+            <div class="kpi-sub">M5_CF3 cuts 4× lung trap (t50: 15.4 → 0.52 d)</div>
+          </div>
+          <div class="kpi-card ">
+            <div class="kpi-value">19.3 / 25.6 mV</div>
+            <div class="kpi-label">Channelome MD Dipole</div>
+            <div class="kpi-sub">HCN4 pH 6.4 (+8.48) vs CFTR PKA 8pS (-10.79 mV)</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">-10.79 mV</div>
+            <div class="kpi-label">SCN2A AIS Sign Flip</div>
+            <div class="kpi-sub">WT (+4.73) → 8pS (-6.06 mV); neutral AEDs invariant!</div>
+          </div>
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">108.7×</div>
+            <div class="kpi-label">HCN4 Acidosis Surge</div>
+            <div class="kpi-sub">Ivabradine_M5_CF3 beats parent 1.64× inside slab</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>Both cardiac Class I antiarrhythmics (Flecainide, Amiodarone) and epilepsy drugs (Carbamazepine, Lamotrigine, Lacosamide) block voltage-gated sodium channels, yet Amiodarone takes months to wash out and triggers fatal pulmonary phospholipidosis (Vd,ss = 60 L/kg) while neutral antiseizure drugs act cleanly (0.58 L/kg). In cystic fibrosis, why did anionic Lumacaftor struggle compared to neutral Tezacaftor/Ivacaftor in Trikafta?</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Across 47 Lombardo channel-active drugs, cardiac antiarrhythmics (2.90 L/kg) show 4.08× higher human Vd,ss than antiseizure channel blockers (0.71 L/kg, p = 0.00011), crowned by the 21.5× in-human Amlodipine (Q=+1, 17.0 L/kg) vs Nifedipine (Q=0, 0.79 L/kg, HIGHER cLogP!) matched DHP pair and a 1,000× Amiodarone (60.0) vs Fosphenytoin (0.06) span. Exact de Duve / Trapp–Horobin modeling slashes Amiodarone&#x27;s 4× pulmonary phospholipidosis 201× (M5_CF3, t50 15.4 -&gt; 0.52 d) and Ivabradine 133× (boosting SA-node engagement 24% -&gt; 85%). Explicit 18-slab CALVADOS-2 MD (198 ns) resolved a 19.27 mV core (25.56 mV peak) channelome dipole: epilepsy AIS SCN2A (+4.73 mV) flips -10.79 mV to -6.06 mV on 8pS phosphorylation (neutral AEDs remain 0.92–1.00× invariant vs +43% Flecainide surge!), SA-node HCN4 surges 108.7× under acidosis (where Ivabradine_M5_CF3 beats parent 1.64×!), and CFTR PKA 8pS fluidizes -47.8% (-10.79 mV), favoring neutral Tezacaftor/LUMA_MOD1 1.35–1.40× over anionic Lumacaftor/Elexacaftor.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Amiodarone (pKa 8.7, 13,146× lung trap, t50 = 15.4 d)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Amiodarone_M7_Polar (22×), 3,3-diF-Pip (56×) &amp; M5_CF3 (201×)</h3>
+            <p style="margin-bottom:0;">pKa-graded phospholipidosis escape ladder drops t50 from 15.4 d to 0.52 d while also cutting cationic hERG Tyr652 cation-π liability.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Flecainide (pKa 9.3, +43% AIS/HF phosphorylation drift)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Flecainide_55diF_Pip (true β-5,5-diF, pKa 5.8, 34× cut)</h3>
+            <p style="margin-bottom:0;">Slashes lysosomal trapping 34.2×, lifts 3×-lysosome AIS engagement from 35.8% to 74.4%, and makes partitioning phosphorylation-invariant (0.96×).</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Ivabradine (pKa 8.5, repelled by +13.7e HCN4) &amp; Lumacaftor (Q=-1)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Ivabradine_M5_CF3 (133× cut) &amp; Lumacaftor_MOD1_Amide (Q=0)</h3>
+            <p style="margin-bottom:0;">Ivabradine_M5_CF3 escapes lysosomes 133× and beats parent 1.64× in acidic SA-node HCN4; neutral LUMA_MOD1 &amp; Tezacaftor gain 1.35–1.40× over anions in PKA-activated CFTR 8pS.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Two Major Species Gaps: (1) Primate-specific SCN5A di-His (H558-H559) vs Dog/Mouse/Rat H558-R559—in explicit MD, Human AFR variant p.H558R (-2.19 mV) phenocopies Mouse Scn5a WT (-2.09 mV) within 0.10 mV! (2) Mouse Cftr R-domain completely loses Histidines (0.00% vs Human 1.49%, 4.9× blunted acidosis) and over-condenses 7.6× with 3.16× weaker potential (-1.41 vs -4.45 mV).</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>SCN5A p.H558R (rs1805124, 29.43% AFR vs 9.47% EAS) — reverts primate di-His to rodent H-R; p.A572D (3.76% FIN, +1 to CaMKII pS571)</li>
+<li>KCNH2/hERG p.K897T (35.32% NFE vs 6.03% AFR, neo-Akt pT897) &amp; p.R1047L (7.03% FIN Torsades risk, 39.6× single-seed Kp drop)</li>
+<li>CFTR p.R668C (1.00% NFE between His667 &amp; pS670) &amp; HCN4 p.P883R (1.46% NFE)</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">All 4 core modules and 18/18 CALVADOS-2 slabs (198 ns, 486 MD-coupled pairs) are 100% complete and zero-NaN audited. Wave 5 is the ideal next target for a downstream 3D cryo-EM docking audit (NaV1.5 6UZ3, hERG 7CN1, HCN4 7NP4, NaV1.2 6J8E, CFTR 8EIQ) and n = 3 independent-seed replication of KCNH2 R1047L and SCN5A variants.</p>
+    </div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (4 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig00_channelome_redesigns_2d.png", "Fig00 Channelome Redesigns 2D", "ACS-1996 2D grid of antiarrhythmic, pacemaker, and CFTR redesigns (including visually verified true \u03b2-5,5-difluoropiperidine Flecainide).")'>
+              <img src="figures/fig00_channelome_redesigns_2d.png" alt="Fig00 Channelome Redesigns 2D" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig00 Channelome Redesigns 2D</strong>
+              <span>ACS-1996 2D grid of antiarrhythmic, pacemaker, and CFTR redesigns (including visually verified true β-5,5-difluoropiperidine Flecainide).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig01_lombardo_channelome_and_pkpd.png", "Fig01 Lombardo Channelome And Pkpd", "Lombardo channelome Vd,ss (n=47, 4.08\u00d7 AAD>AED, 21.5\u00d7 Amlodipine/Nifedipine), Amiodarone 201\u00d7 phospholipidosis ladder, and neutral epilepsy AED escape.")'>
+              <img src="figures/fig01_lombardo_channelome_and_pkpd.png" alt="Fig01 Lombardo Channelome And Pkpd" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig01 Lombardo Channelome And Pkpd</strong>
+              <span>Lombardo channelome Vd,ss (n=47, 4.08× AAD&gt;AED, 21.5× Amlodipine/Nifedipine), Amiodarone 201× phospholipidosis ladder, and neutral epilepsy AED escape.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig02_channelome_phospho_and_species.png", "Fig02 Channelome Phospho And Species", "41.4e phospho-gated channelome electrostatic mirror (HCN4 vs SCN2A flip vs SCN5A/CFTR) and 7-vertebrate primate-SCN5A / 0%-His Mouse-CFTR gaps.")'>
+              <img src="figures/fig02_channelome_phospho_and_species.png" alt="Fig02 Channelome Phospho And Species" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig02 Channelome Phospho And Species</strong>
+              <span>41.4e phospho-gated channelome electrostatic mirror (HCN4 vs SCN2A flip vs SCN5A/CFTR) and 7-vertebrate primate-SCN5A / 0%-His Mouse-CFTR gaps.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig03_calvados2_wave5_channelome_slabs.png", "Fig03 Calvados2 Wave5 Channelome Slabs", "Explicit 18-slab CALVADOS-2 density profiles, 19.3/25.6 mV channelome Donnan dipole, SCN2A AIS sign flip, HCN4 109\u00d7 acidosis surge, and CFTR PKA 8pS fluidization.")'>
+              <img src="figures/fig03_calvados2_wave5_channelome_slabs.png" alt="Fig03 Calvados2 Wave5 Channelome Slabs" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig03 Calvados2 Wave5 Channelome Slabs</strong>
+              <span>Explicit 18-slab CALVADOS-2 density profiles, 19.3/25.6 mV channelome Donnan dipole, SCN2A AIS sign flip, HCN4 109× acidosis surge, and CFTR PKA 8pS fluidization.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="callout c-amber" style="margin-top:1.8rem;">
+        <div class="callout-title">3D Cryo-EM Docking Audit Ready Next</div>
+        <p style="margin:0;">All 4 core biophysical modules and 18/18 explicit OpenMM CALVADOS-2 slabs are complete and published here. Drop any future 3D cryo-EM complex PDBs into <code>pdbs/</code> and re-run <code>python3 scripts/build_hub.py</code> to activate the 3D Molecular Studio for this study automatically.</p>
+      </div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (1)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>WAVE5 CHANNELOME PHOSPHO LLPS REPORT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">WAVE5_CHANNELOME_PHOSPHO_LLPS_REPORT.md</span></td>
+            <td>15 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/WAVE5_CHANNELOME_PHOSPHO_LLPS_REPORT.md", "WAVE5 CHANNELOME PHOSPHO LLPS REPORT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/WAVE5_CHANNELOME_PHOSPHO_LLPS_REPORT.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (6)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_channelome_idr_grammar.py" download style="color:#bae6fd;">01_channelome_idr_grammar.py</a> <a class="study-meta-pill" href="scripts/02_channelome_partitioning_and_redesigns.py" download style="color:#bae6fd;">02_channelome_partitioning_and_redesigns.py</a> <a class="study-meta-pill" href="scripts/03_channelome_pkpd_models.py" download style="color:#bae6fd;">03_channelome_pkpd_models.py</a> <a class="study-meta-pill" href="scripts/04_calvados2_channelome_slab_md.py" download style="color:#bae6fd;">04_calvados2_channelome_slab_md.py</a> <a class="study-meta-pill" href="scripts/05_render_wave5_figures.py" download style="color:#bae6fd;">05_render_wave5_figures.py</a> <a class="study-meta-pill" href="scripts/06_wave5_post_calvados_synthesis.py" download style="color:#bae6fd;">06_wave5_post_calvados_synthesis.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (10 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>antiarrhythmic_phospholipidosis_hysteresis_pkpd.csv</code></td>
+            <td>105</td>
+            <td>11 KB</td>
+            <td><a class="btn btn-sm" href="data/antiarrhythmic_phospholipidosis_hysteresis_pkpd.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave5_md_coupled_drug_partitioning.csv</code></td>
+            <td>486</td>
+            <td>50 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave5_md_coupled_drug_partitioning.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave5_summary.csv</code></td>
+            <td>18</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave5_summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>channelome_cross_species_idr_grammar.csv</code></td>
+            <td>42</td>
+            <td>7 KB</td>
+            <td><a class="btn btn-sm" href="data/channelome_cross_species_idr_grammar.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>channelome_drug_partitioning_and_redesigns.csv</code></td>
+            <td>42</td>
+            <td>14 KB</td>
+            <td><a class="btn btn-sm" href="data/channelome_drug_partitioning_and_redesigns.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>channelome_human_variants_idr_biophysics.csv</code></td>
+            <td>35</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/channelome_human_variants_idr_biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>channelome_redesign_pair_deltas.csv</code></td>
+            <td>14</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/channelome_redesign_pair_deltas.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>epilepsy_ais_and_cftr_pka_pkpd.csv</code></td>
+            <td>70</td>
+            <td>7 KB</td>
+            <td><a class="btn btn-sm" href="data/epilepsy_ais_and_cftr_pka_pkpd.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>lombardo_channelome_cohort_audit.csv</code></td>
+            <td>47</td>
+            <td>6 KB</td>
+            <td><a class="btn btn-sm" href="data/lombardo_channelome_cohort_audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>module5B_summary.json</code></td>
+            <td>JSON</td>
+            <td>691 B</td>
+            <td><a class="btn btn-sm" href="data/module5B_summary.json" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

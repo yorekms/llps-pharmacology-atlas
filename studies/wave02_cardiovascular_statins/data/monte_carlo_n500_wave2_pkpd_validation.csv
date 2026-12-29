@@ -1,0 +1,19 @@
+Model,Comparison,Metric,n_MC,GroupA_median,GroupA_95PI,GroupB_median,GroupB_95PI,Effect_Ratio_or_Delta_median,Cohens_d,MannWhitney_p,Pct_Draws_Concordant
+GDMT_Human_WT,Candesartan+Carvedilol vs Atenolol,Dyad_Protection_Score_pct,500,70.94,"[59.76, 83.12]",5.8,"[2.92, 11.06]","+65.1 pp [+56.8, +72.3]",14.29,5.856242913498941e-165,100.0
+GDMT_Human_WT,Valsartan+Carvedilol vs Atenolol,Dyad_Protection_Score_pct,500,62.54,"[46.92, 76.59]",5.8,"[2.92, 11.06]","+57.0 pp [+43.0, +65.8]",9.93,5.856242913498941e-165,100.0
+LIFE_Trial_Human_WT,EXP3174 vs Atenolol,Dyad_Protection_Score_pct,500,49.98,"[39.82, 56.93]",5.8,"[2.92, 11.06]","+43.9 pp [+35.9, +48.3]",12.85,5.856242913498941e-165,100.0
+GDMT_HF_Acidosis,Candesartan+Carvedilol vs Atenolol (pH 6.4),Dyad_Protection_Score_pct,500,63.54,"[52.63, 75.50]",3.67,"[1.79, 7.46]","+59.8 pp [+50.4, +68.2]",14.02,5.856242913498941e-165,100.0
+Species_Gap_GDMT,Valsartan+Carvedilol: Human_WT vs Mouse_AKAP150,Dyad_Protection_Score_pct,500,62.54,"[46.92, 76.59]",51.31,"[34.22, 66.72]","+11.4 pp [+8.4, +13.5]",1.41,8.460290952106958e-78,100.0
+Pharmacogenetics_AFR,Valsartan+Carvedilol: Human_WT vs AFR_AKAP5_E314K,Dyad_Protection_Score_pct,500,62.54,"[46.92, 76.59]",55.48,"[38.97, 69.87]","+7.1 pp [+5.5, +8.4]",0.91,3.129849758048277e-39,100.0
+Statin_Muscle_Burden,Atorvastatin vs Atorvastatin_M4_Fsp3,Predicted_Muscle_Burden,500,8.19,"[4.19, 16.31]",2.29,"[1.19, 4.34]","3.60x [1.47x, 9.74x]",2.5,8.59618861389274e-163,100.0
+Statin_Safety_Margin,Atorvastatin_M4_Fsp3 vs Atorvastatin,Predicted_Safety_Margin_Index,500,4.45,"[2.02, 10.36]",1.46,"[0.66, 3.63]","3.02x [0.89x, 9.27x]",1.93,2.2505481651512194e-140,95.6
+Statin_Muscle_Burden,Atorvastatin vs Atorvastatin_M4_Polar,Predicted_Muscle_Burden,500,7.76,"[3.74, 16.52]",0.48,"[0.25, 0.95]","15.99x [5.73x, 43.57x]",3.58,5.856242913498941e-165,100.0
+Statin_Safety_Margin,Atorvastatin_M4_Polar vs Atorvastatin,Predicted_Safety_Margin_Index,500,20.09,"[9.15, 47.65]",1.6,"[0.64, 3.59]","12.23x [3.99x, 42.31x]",2.94,5.856242913498941e-165,100.0
+Statin_Muscle_Burden,Atorvastatin vs Rosuvastatin,Predicted_Muscle_Burden,500,7.76,"[4.06, 15.10]",0.14,"[0.07, 0.27]","55.37x [23.33x, 137.55x]",3.85,5.856242913498941e-165,100.0
+Statin_Safety_Margin,Rosuvastatin vs Atorvastatin,Predicted_Safety_Margin_Index,500,128.48,"[57.19, 329.98]",1.56,"[0.69, 3.68]","85.67x [24.57x, 260.09x]",2.88,5.856242913498941e-165,100.0
+Statin_Muscle_Burden,Atorvastatin vs Pravastatin,Predicted_Muscle_Burden,500,8.18,"[4.10, 16.06]",0.03,"[0.01, 0.06]","298.88x [110.48x, 854.42x]",3.89,5.856242913498941e-165,100.0
+Statin_Safety_Margin,Pravastatin vs Atorvastatin,Predicted_Safety_Margin_Index,500,84.55,"[36.52, 183.91]",1.47,"[0.64, 3.62]","55.09x [17.47x, 186.02x]",3.14,5.856242913498941e-165,100.0
+Statin_Muscle_Burden,Fluvastatin vs Fluvastatin_M4_Fsp3,Predicted_Muscle_Burden,500,2.87,"[1.28, 5.54]",0.86,"[0.46, 1.64]","3.31x [1.28x, 8.20x]",2.68,5.607513846448105e-159,99.6
+Statin_Safety_Margin,Fluvastatin_M4_Fsp3 vs Fluvastatin,Predicted_Safety_Margin_Index,500,3.56,"[1.67, 7.60]",1.26,"[0.60, 3.11]","2.90x [0.83x, 8.35x]",2.02,3.051980761891002e-136,95.0
+Statin_Muscle_Burden,Pitavastatin vs Pitavastatin_M4_Fsp3,Predicted_Muscle_Burden,500,2.07,"[1.06, 4.01]",0.68,"[0.33, 1.27]","3.11x [1.12x, 8.62x]",2.51,7.722743430877028e-158,98.4
+Statin_Safety_Margin,Pitavastatin_M4_Fsp3 vs Pitavastatin,Predicted_Safety_Margin_Index,500,16.99,"[7.55, 42.52]",7.4,"[3.23, 16.02]","2.33x [0.77x, 8.77x]",1.62,2.026904769082103e-121,91.8

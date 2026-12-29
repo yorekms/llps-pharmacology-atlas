@@ -1,0 +1,34 @@
+{
+  "slug": "study07_example_template",
+  "order": 7,
+  "wave_badge": "Study 7 · Template",
+  "accent": "sky",
+  "title": "Short Clinical & Biophysical Title of Your New Study",
+  "subtitle": "Key Protein Condensates, Target Drugs, Redesigns & Translational Focus",
+  "patient_scale": "e.g., 50M+ patients globally",
+  "status": "Completed",
+  "completed_date": "2026-12-30",
+  "origin_machine": "Secondary Workstation / Cluster",
+  "cockpit_preset": "hcq_mtx",
+  "summary_one_liner": "One-sentence plain-English headline explaining the biological mystery this simulation solves.",
+  "clinical_puzzle": "Explain in plain English what real clinical problem patients or physicians observe (e.g., delayed drug onset, tissue toxicity, resistance, or failed mouse-to-human translation).",
+  "physics_breakthrough": "Explain how condensate electrostatics, lysosomal pH trapping, phosphorylation switches, or 3D binding-pocket geometry solved the puzzle.",
+  "kpis": [
+    { "value": "18 Slabs", "label": "CALVADOS-2 MD", "sub": "198 ns explicit coarse-grained MD", "color": "sky" },
+    { "value": "p < 0.001", "label": "Clinical Validation", "sub": "Empirical human correlation", "color": "emerald" },
+    { "value": "10x", "label": "Redesign Gain", "sub": "Phase-Steering selectivity improvement", "color": "amber" }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Parent FDA Drug (pKa / Q)",
+      "redesign": "Phase-Steered Lead",
+      "mechanism": "Short description of the structural modification and quantitative gain."
+    }
+  ],
+  "rodent_trap": "Summarize any Human vs. Mouse/Rat IDR divergence discovered (or write 'Conserved across vertebrates' if none).",
+  "gnomad_variants": [
+    "Gene p.X123Y (rsID, ancestry AF%) — functional condensate impact"
+  ],
+  "epistemic_note": "Distinguish replicated large-amplitude switches (n >= 3) from provisional single-seed (n = 1) observations.",
+  "figure_captions": {}
+}

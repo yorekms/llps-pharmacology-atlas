@@ -1,0 +1,61 @@
+{
+  "slug": "wave01_synaptic_neuropsych",
+  "order": 1,
+  "wave_badge": "Wave 1 · Neuropsychiatry & Anesthesia",
+  "accent": "sky",
+  "title": "Synaptic Condensates, SSRI Onset Lag, Antipsychotic Hysteresis & Dopamine D1R/D2R/SERT Phase-Steering",
+  "subtitle": "SYN1, DLG4/PSD-95, SYNGAP1, GPHN, DRD1/DRD5 · Fluoxetine, Sertraline, Citalopram, Haloperidol, Propofol, Ketamine, Tavapadon",
+  "patient_scale": "300M+ psychotropic patients + 300M+ surgeries/yr",
+  "status": "Completed (n = 3 Verified)",
+  "completed_date": "2026-12-22",
+  "origin_machine": "Primary Linux Workstation (Core Ultra 7 155H)",
+  "cockpit_preset": "ssri_synapse",
+  "summary_one_liner": "Why SSRIs take 3–6 weeks to work, why antipsychotics linger for weeks in aged brains, why neutral Propofol acts in seconds while cationic Ketamine trails off, and how intermediate-pKa redesigns escape acidic synaptic vesicles.",
+  "clinical_puzzle": "Clinicians have puzzled for 40 years over why SSRIs (Fluoxetine, Sertraline) occupy >80% of SERT transporters within hours yet take 3–6 weeks to relieve depression, why antipsychotics cause prolonged washout hysteresis in older adults, and why Dr. Richard Mailman's non-catechol D1R agonists (Tavapadon / PF-06412562) resist age-dependent potency loss compared to classic cationic catechol agonists like 2MDHX.",
+  "physics_breakthrough": "Across 1,097 FDA IV drugs, acidic-organelle/condensate partitioning beats lipophilicity (rho = 0.503 vs 0.305, p = 1.64e-71; CNS cohort rho = 0.413 vs cLogP NS p = 0.388). Explicit OpenMM CALVADOS-2 MD (63 slabs = 693 ns, verified at true n = 3 independent seeds!) uncovered an intrinsic +14.96 mV across-synapse Donnan dipole between cationic presynaptic SYN1 (+7.24 mV) and hyper-anionic inhibitory GPHN 6pS (-7.72 mV, p = 2.99e-6). Basic amines (pKa 8.5–10) pile up inside acidic synaptic vesicles and lysosomes, creating multi-week loading/washout depots—while 3D AutoDock Vina audits on SERT (5I6X), D2R (6LUQ), D1R (7X2D/7JV5), and GABAA (6X3T) revealed a Goldilocks pKa 6.5–6.8 window that preserves buried Asp98/Asp114 salt bridges while slashing vesicle trapping 3–8x.",
+  "kpis": [
+    { "value": "63 Slabs (693 ns)", "label": "CALVADOS-2 n=3 MD", "sub": "20 primary + 43 independent-seed replicates", "color": "sky" },
+    { "value": "14.96 mV", "label": "Synapse Donnan Dipole", "sub": "SYN1 +7.24 vs GPHN 6pS -7.72 mV (p=3.0e-6)", "color": "emerald" },
+    { "value": "21.5 → 7.5 d", "label": "SSRI Onset Lag Cut", "sub": "Fluoxetine M5/M7 depot hysteresis reduction", "color": "amber" },
+    { "value": "16.7×", "label": "Tavapadon SV Escape", "sub": "Mailman Gen-3 neutral vs 2MDHX (aged +35 pp)", "color": "violet" },
+    { "value": "5 PDBs", "label": "3D Receptor Complexes", "sub": "SERT 5I6X, D2R 6LUQ, D1R 7X2D/7JV5, GABAA 6X3T", "color": "rose" }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Citalopram / SSRIs (pKa ~9.6, Q = +1)",
+      "redesign": "Citalopram_M7_Morph (pKa 6.5, CNS MPO 4.90)",
+      "mechanism": "Locks linear SERT 5I6X Asp98 salt bridge (2.82 Å, 175.3°, Vina -10.14 kcal/mol) while cutting acidic SV trapping 3.41× (avoiding Paroxetine_M5_CF3's 6.16 Å steric ejection)."
+    },
+    {
+      "parent": "Haloperidol (pKa 8.7, aged 2× washout lag)",
+      "redesign": "(4S)-Haloperidol_33diF_Pip (pKa 5.7) & 3F-Pip (pKa 7.2)",
+      "mechanism": "Endocyclic fluorination bypasses exocyclic steric clash: (4S)-3,3-diF locks D2R 6LUQ crystal Mode 1 in 5/5 seeds (Asp114 2.90 Å, 8.36× SV escape, 2.35× faster aged washout) vs 0/5 for (4R) (Fisher p = 0.0079)."
+    },
+    {
+      "parent": "2MDHX (Cationic Gen-2 D1R, 56.4% aged retention)",
+      "redesign": "Tavapadon (FDA Sep 2026) & PF-06412562 (Neutral Q = 0)",
+      "mechanism": "16.7× less acidic vesicle trapping & 33.9× higher PDE4D spine-hub access; retains 86–92% free synaptic drug under 2.5× aged neuronal lysosomal expansion (500/500 MC draws)."
+    }
+  ],
+  "rodent_trap": "Mouse Gphn WT displays a 2.26× weaker negative Donnan potential than Human GPHN (n = 3 confirmed: -1.21 vs -2.74 mV, p = 0.0308); Human SYN1 p.T567A (4.74% AFR) reverts the -1 residue of CaMKII Site 2 (RQTSV) back to ancestral Mouse/Rat RQASI; and 20.5% (9/44, Fisher OR = 4.44, p = 0.0015) of Human-vs-Rat DRD1 sequence differences cluster inside ECL2, the non-catechol extended binding pocket.",
+  "gnomad_variants": [
+    "DRD1 p.S259Y (rs74414188, 4.59% ASJ, AC=3,861) — directly deletes verified ICL3 phosphoserine pS259 at the Gs/β-arrestin switch",
+    "SYN1 p.T567A (4.74% AFR) & p.H433Y (1.37% ASJ) — CaMKII Site-2 motif reversion & aromatic Tyr swap in phospho-cluster",
+    "SYNGAP1 p.I1115T (2.54% EAS) — sits at +1 to verified pS1114; +4pST flips core potential to -3.62 mV (n = 3 p = 0.0013)",
+    "DLG4 p.H270R (0.69% ASJ, ENST00000485100) & GPHN p.N280S (1.10% AMR, C3/C4 cassette) — splice-isoform-restricted IDR hits invisible to AlphaMissense"
+  ],
+  "epistemic_note": "True n = 3 independent-seed CALVADOS-2 verification (63 slabs = 693 ns) confirmed 6/13 large electrostatic/phospho/paralog switches (p <= 0.031, |d| = 3.96–30.75: Across-Synapse Dipole, SYNGAP1 4pST flip, GPHN 6pS, Mailman DRD1 +6pST, DRD5 vs DRD1, Mouse GPHN) and transparently refuted 6/13 single-seed point-mutation log10(Kp) shifts (p = 0.38–0.92)—establishing the program-wide n = 3 epistemic standard.",
+  "figure_captions": {
+    "fig00_synaptic_drug_redesigns_2d.png": "ACS-1996 2D medicinal chemistry grid comparing parent SSRIs, antipsychotics & anesthetics against Phase-Steering M5/M7 and endocyclic difluoropiperidine redesigns.",
+    "fig01_lombardo_cns_donnan_and_hysteresis.png": "Empirical Lombardo human Vd,ss validation (n=1,097 All-FDA & n=37 CNS, Imipramine -> N-oxide 6.3× drop), 56-day SSRI/antipsychotic loading hysteresis, and acute Propofol vs Ketamine kinetics.",
+    "fig02_cross_species_and_gnomad_synaptic_idrs.png": "7-vertebrate synaptic IDR charge conservation (SYN1, DLG4, SYNGAP1, GPHN) and AlphaMissense-blind human gnomAD/splice-isoform variants.",
+    "fig03_calvados2_synaptic_slabs.png": "Explicit OpenMM CALVADOS-2 20-slab phase profiles, across-synapse spatial Donnan voltage dipole psi(z), and condensate stability ranking.",
+    "fig04_docking_pareto_frontier_sert_d2r.png": "3D AutoDock Vina Pareto frontier on human SERT (5I6X) and D2R (6LUQ) separating Goldilocks pKa 6.5–6.8 winners from sterically ejected M5_CF3 analogs.",
+    "fig05_pareto_winners_2d_grid.png": "2D structure gallery of top SERT and D2R Pareto-optimal redesigns including enantioselective (4S)-Haloperidol_33diF_Pip.",
+    "fig06_statistical_power_validation.png": "10,000× Lombardo bootstraps, n=500 Monte Carlo PK/PD concordance (100%), n=5 Vina independent-seed tests (15/15 pass), and CALVADOS-2 power triage.",
+    "fig07_gabaa_6x3t_anesthetic_docking.png": "Dual-pocket human GABAA (6X3T) anesthetic docking audit (100 Vina runs): Propofol TMD hydrophobic lock (1.00 Å crystal RMSD) vs Midazolam/Diazepam ECD site.",
+    "fig08_calvados2_n3_independent_seeds.png": "True n=3 independent-seed CALVADOS-2 verification across 63 slabs (693 ns) separating 6 confirmed Donnan/phospho switches from 6 refuted single-seed noise shifts.",
+    "fig_d1r_01_mailman_condensate_aging_docking.png": "Mailman / UVA Dopamine D1R workup: 100% Gen-1/2 vs Gen-3 charge split, aged 2.5× lysosomal retention, dual cryo-EM (7X2D vs 7JV5) induced-fit crash, and Human-vs-Rat ECL2.",
+    "fig_d1r_02_mailman_ligands_2d.png": "PubChem-verified 2D panel of 16 Mailman D1R catechol and non-catechol clinical ligands (Tavapadon, PF-06412562, 2MDHX, Dihydrexidine)."
+  }
+}

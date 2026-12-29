@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>300-DPI Figures Gallery (Pan &amp; Zoom) — LLPS Pharmacology Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="assets/js/hub_data.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <section class="hero" style="padding:1.55rem 1.8rem;">
+      <div class="badge-row">
+        <span class="badge badge-sky">Publication 300-DPI Plates</span>
+        <span class="badge badge-emerald" id="gal-count-badge">42 Visually Audited Figures</span>
+        <span class="badge badge-amber">Click Any Plate for Pan &amp; Wheel-Zoom</span>
+      </div>
+      <h1>High-Resolution Figures Gallery Across All Studies</h1>
+      <p class="lead" style="margin-bottom:0;">
+        Every ACS-1996 2D chemical structure grid, Lombardo human V<sub>d,ss</sub> validation plot, cross-species IDR map, explicit OpenMM CALVADOS-2 slab plate,
+        3D AutoDock Vina Pareto frontier, and n = 3 statistical power audit—searchable and zoomable in one place.
+      </p>
+    </section>
+
+    <div class="filter-bar" style="margin-top:1.3rem;">
+      <select id="gal-wave" class="input-ctrl"></select>
+      <input id="gal-search" class="input-ctrl" type="search" placeholder="Search captions or filenames (e.g., Montelukast, DYRK1A, Pareto, n=3)..." style="flex:1;min-width:260px;" />
+      <span id="gal-shown" style="font-size:0.82rem;color:#94a3b8;font-family:var(--font-mono);"></span>
+    </div>
+
+    <section class="grid-2" id="gal-grid"></section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('gallery', '');
+      AtlasUI.initLightbox();
+      AtlasUI.initFooter('');
+
+      const D = window.ATLAS_DATA;
+      if (!D) return;
+      document.getElementById('gal-count-badge').textContent = `${D.figures.length} Visually Audited Figures`;
+
+      const sel = document.getElementById('gal-wave');
+      const search = document.getElementById('gal-search');
+      const grid = document.getElementById('gal-grid');
+      const shown = document.getElementById('gal-shown');
+
+      const opts = [['all', `All Studies (${D.figures.length})`], ['capstone', 'Capstone Master Plate']];
+      for (const s of D.studies) opts.push([s.slug, `${s.wave_badge} (${s.figures.length})`]);
+      sel.innerHTML = opts.map(([v, l]) => `<option value="${v}">${l}</option>`).join('');
+
+      function render() {
+        const wf = sel.value;
+        const q = search.value.trim().toLowerCase();
+        const items = D.figures.filter(f => {
+          if (wf !== 'all' && f.study_slug !== wf) return false;
+          if (q && !(f.title.toLowerCase().includes(q) || f.caption.toLowerCase().includes(q) || f.filename.toLowerCase().includes(q))) return false;
+          return true;
+        });
+        shown.textContent = `Showing ${items.length} of ${D.figures.length} figures`;
+        grid.innerHTML = items.map(f => {
+          const studyLink = f.study_slug === 'capstone' ? 'index.html' : `studies/${f.study_slug}/index.html`;
+          return `
+            <article class="figure-card">
+              <div class="figure-well" onclick='AtlasUI.openLightbox(${JSON.stringify(f.path)}, ${JSON.stringify(f.title)}, ${JSON.stringify(f.caption)})'>
+                <img src="${f.path}" alt="${f.title}" loading="lazy" />
+              </div>
+              <div class="figure-caption">
+                <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                  <span class="badge badge-sky">${f.study_badge}</span>
+                  <a href="${studyLink}" style="font-size:0.76rem;">Open Study →</a>
+                </div>
+                <strong>${f.title}</strong>
+                <span>${f.caption}</span>
+              </div>
+            </article>`;
+        }).join('');
+      }
+
+      sel.onchange = render;
+      search.oninput = render;
+      render();
+    });
+  </script>
+</body>
+</html>

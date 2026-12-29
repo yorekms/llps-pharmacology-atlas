@@ -1,0 +1,10 @@
+Parent,Modified,Q_eff_change,Kp_Acidic_SV_fold_reduction,Kp_PSD_fold_reduction,Kp_SYN1_fold_change,CNS_MPO_change,VDss_pred_fold_reduction
+Fluoxetine,Fluoxetine_M5_CF3,1.00 -> 0.01,7.81,1.45,3.6,3.26 -> 2.78,1.52
+Fluoxetine,Fluoxetine_M6_FAzet,1.00 -> 0.20,1.9,1.55,2.41,3.26 -> 3.07,1.47
+Sertraline,Sertraline_M5_CF3,0.99 -> 0.01,7.81,1.44,3.57,2.55 -> 2.80,1.51
+Paroxetine,Paroxetine_M5_CF3,1.00 -> 0.02,7.44,1.53,3.36,4.71 -> 3.60,1.55
+Citalopram,Citalopram_M7_Morph,0.99 -> 0.11,3.41,1.91,1.99,4.61 -> 4.90,1.61
+Amitriptyline,Amitriptyline_M5_CF3,0.99 -> 0.01,8.72,1.56,3.12,3.63 -> 3.00,1.56
+Imipramine,Imipramine_N_oxide,0.99 -> 0.00,23.69,1.94,2.23,3.86 -> 3.93,1.69
+Haloperidol,Haloperidol_33diF_Pip,0.95 -> 0.02,8.36,1.77,2.48,4.10 -> 3.63,1.61
+Amiodarone,Amiodarone_M7_Morph,0.95 -> 0.11,4.46,2.24,1.54,2.65 -> 3.00,1.68

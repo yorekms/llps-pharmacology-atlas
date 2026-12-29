@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wave 1 · Neuropsychiatry &amp; Anesthesia — Synaptic Condensates, SSRI Onset Lag, Antipsychotic Hysteresis &amp; Dopamine D1R/D2R/SERT Phase-Steering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to 6-Wave Atlas Hub</a> · <span>Wave 1 · Neuropsychiatry &amp; Anesthesia</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-sky">Wave 1 · Neuropsychiatry &amp; Anesthesia</span>
+        <span class="badge badge-emerald">Completed (n = 3 Verified)</span>
+        <span class="badge badge-sky">300M+ psychotropic patients + 300M+ surgeries/yr</span>
+        <span class="badge badge-violet">Completed 2026-12-22</span>
+      </div>
+      <h1>Synaptic Condensates, SSRI Onset Lag, Antipsychotic Hysteresis &amp; Dopamine D1R/D2R/SERT Phase-Steering</h1>
+      <p class="lead">Why SSRIs take 3–6 weeks to work, why antipsychotics linger for weeks in aged brains, why neutral Propofol acts in seconds while cationic Ketamine trails off, and how intermediate-pKa redesigns escape acidic synaptic vesicles.</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: SYN1, DLG4/PSD-95, SYNGAP1, GPHN, DRD1/DRD5 · Fluoxetine, Sertraline, Citalopram, Haloperidol, Propofol, Ketamine, Tavapadon</span>
+        <span class="study-meta-pill">Origin: Primary Linux Workstation (Core Ultra 7 155H)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=ssri_synapse">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (11)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card ">
+            <div class="kpi-value">63 Slabs (693 ns)</div>
+            <div class="kpi-label">CALVADOS-2 n=3 MD</div>
+            <div class="kpi-sub">20 primary + 43 independent-seed replicates</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">14.96 mV</div>
+            <div class="kpi-label">Synapse Donnan Dipole</div>
+            <div class="kpi-sub">SYN1 +7.24 vs GPHN 6pS -7.72 mV (p=3.0e-6)</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">21.5 → 7.5 d</div>
+            <div class="kpi-label">SSRI Onset Lag Cut</div>
+            <div class="kpi-sub">Fluoxetine M5/M7 depot hysteresis reduction</div>
+          </div>
+          <div class="kpi-card k-violet">
+            <div class="kpi-value">16.7×</div>
+            <div class="kpi-label">Tavapadon SV Escape</div>
+            <div class="kpi-sub">Mailman Gen-3 neutral vs 2MDHX (aged +35 pp)</div>
+          </div>
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">5 PDBs</div>
+            <div class="kpi-label">3D Receptor Complexes</div>
+            <div class="kpi-sub">SERT 5I6X, D2R 6LUQ, D1R 7X2D/7JV5, GABAA 6X3T</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>Clinicians have puzzled for 40 years over why SSRIs (Fluoxetine, Sertraline) occupy &gt;80% of SERT transporters within hours yet take 3–6 weeks to relieve depression, why antipsychotics cause prolonged washout hysteresis in older adults, and why Dr. Richard Mailman&#x27;s non-catechol D1R agonists (Tavapadon / PF-06412562) resist age-dependent potency loss compared to classic cationic catechol agonists like 2MDHX.</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Across 1,097 FDA IV drugs, acidic-organelle/condensate partitioning beats lipophilicity (rho = 0.503 vs 0.305, p = 1.64e-71; CNS cohort rho = 0.413 vs cLogP NS p = 0.388). Explicit OpenMM CALVADOS-2 MD (63 slabs = 693 ns, verified at true n = 3 independent seeds!) uncovered an intrinsic +14.96 mV across-synapse Donnan dipole between cationic presynaptic SYN1 (+7.24 mV) and hyper-anionic inhibitory GPHN 6pS (-7.72 mV, p = 2.99e-6). Basic amines (pKa 8.5–10) pile up inside acidic synaptic vesicles and lysosomes, creating multi-week loading/washout depots—while 3D AutoDock Vina audits on SERT (5I6X), D2R (6LUQ), D1R (7X2D/7JV5), and GABAA (6X3T) revealed a Goldilocks pKa 6.5–6.8 window that preserves buried Asp98/Asp114 salt bridges while slashing vesicle trapping 3–8x.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Citalopram / SSRIs (pKa ~9.6, Q = +1)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Citalopram_M7_Morph (pKa 6.5, CNS MPO 4.90)</h3>
+            <p style="margin-bottom:0;">Locks linear SERT 5I6X Asp98 salt bridge (2.82 Å, 175.3°, Vina -10.14 kcal/mol) while cutting acidic SV trapping 3.41× (avoiding Paroxetine_M5_CF3&#x27;s 6.16 Å steric ejection).</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Haloperidol (pKa 8.7, aged 2× washout lag)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">(4S)-Haloperidol_33diF_Pip (pKa 5.7) &amp; 3F-Pip (pKa 7.2)</h3>
+            <p style="margin-bottom:0;">Endocyclic fluorination bypasses exocyclic steric clash: (4S)-3,3-diF locks D2R 6LUQ crystal Mode 1 in 5/5 seeds (Asp114 2.90 Å, 8.36× SV escape, 2.35× faster aged washout) vs 0/5 for (4R) (Fisher p = 0.0079).</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">2MDHX (Cationic Gen-2 D1R, 56.4% aged retention)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Tavapadon (FDA Sep 2026) &amp; PF-06412562 (Neutral Q = 0)</h3>
+            <p style="margin-bottom:0;">16.7× less acidic vesicle trapping &amp; 33.9× higher PDE4D spine-hub access; retains 86–92% free synaptic drug under 2.5× aged neuronal lysosomal expansion (500/500 MC draws).</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Mouse Gphn WT displays a 2.26× weaker negative Donnan potential than Human GPHN (n = 3 confirmed: -1.21 vs -2.74 mV, p = 0.0308); Human SYN1 p.T567A (4.74% AFR) reverts the -1 residue of CaMKII Site 2 (RQTSV) back to ancestral Mouse/Rat RQASI; and 20.5% (9/44, Fisher OR = 4.44, p = 0.0015) of Human-vs-Rat DRD1 sequence differences cluster inside ECL2, the non-catechol extended binding pocket.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>DRD1 p.S259Y (rs74414188, 4.59% ASJ, AC=3,861) — directly deletes verified ICL3 phosphoserine pS259 at the Gs/β-arrestin switch</li>
+<li>SYN1 p.T567A (4.74% AFR) &amp; p.H433Y (1.37% ASJ) — CaMKII Site-2 motif reversion &amp; aromatic Tyr swap in phospho-cluster</li>
+<li>SYNGAP1 p.I1115T (2.54% EAS) — sits at +1 to verified pS1114; +4pST flips core potential to -3.62 mV (n = 3 p = 0.0013)</li>
+<li>DLG4 p.H270R (0.69% ASJ, ENST00000485100) &amp; GPHN p.N280S (1.10% AMR, C3/C4 cassette) — splice-isoform-restricted IDR hits invisible to AlphaMissense</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">True n = 3 independent-seed CALVADOS-2 verification (63 slabs = 693 ns) confirmed 6/13 large electrostatic/phospho/paralog switches (p &lt;= 0.031, |d| = 3.96–30.75: Across-Synapse Dipole, SYNGAP1 4pST flip, GPHN 6pS, Mailman DRD1 +6pST, DRD5 vs DRD1, Mouse GPHN) and transparently refuted 6/13 single-seed point-mutation log10(Kp) shifts (p = 0.38–0.92)—establishing the program-wide n = 3 epistemic standard.</p>
+    </div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (11 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig00_synaptic_drug_redesigns_2d.png", "Fig00 Synaptic Drug Redesigns 2D", "ACS-1996 2D medicinal chemistry grid comparing parent SSRIs, antipsychotics & anesthetics against Phase-Steering M5/M7 and endocyclic difluoropiperidine redesigns.")'>
+              <img src="figures/fig00_synaptic_drug_redesigns_2d.png" alt="Fig00 Synaptic Drug Redesigns 2D" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig00 Synaptic Drug Redesigns 2D</strong>
+              <span>ACS-1996 2D medicinal chemistry grid comparing parent SSRIs, antipsychotics &amp; anesthetics against Phase-Steering M5/M7 and endocyclic difluoropiperidine redesigns.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig01_lombardo_cns_donnan_and_hysteresis.png", "Fig01 Lombardo Cns Donnan And Hysteresis", "Empirical Lombardo human Vd,ss validation (n=1,097 All-FDA & n=37 CNS, Imipramine -> N-oxide 6.3\u00d7 drop), 56-day SSRI/antipsychotic loading hysteresis, and acute Propofol vs Ketamine kinetics.")'>
+              <img src="figures/fig01_lombardo_cns_donnan_and_hysteresis.png" alt="Fig01 Lombardo Cns Donnan And Hysteresis" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig01 Lombardo Cns Donnan And Hysteresis</strong>
+              <span>Empirical Lombardo human Vd,ss validation (n=1,097 All-FDA &amp; n=37 CNS, Imipramine -&gt; N-oxide 6.3× drop), 56-day SSRI/antipsychotic loading hysteresis, and acute Propofol vs Ketamine kinetics.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig02_cross_species_and_gnomad_synaptic_idrs.png", "Fig02 Cross Species And Gnomad Synaptic Idrs", "7-vertebrate synaptic IDR charge conservation (SYN1, DLG4, SYNGAP1, GPHN) and AlphaMissense-blind human gnomAD/splice-isoform variants.")'>
+              <img src="figures/fig02_cross_species_and_gnomad_synaptic_idrs.png" alt="Fig02 Cross Species And Gnomad Synaptic Idrs" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig02 Cross Species And Gnomad Synaptic Idrs</strong>
+              <span>7-vertebrate synaptic IDR charge conservation (SYN1, DLG4, SYNGAP1, GPHN) and AlphaMissense-blind human gnomAD/splice-isoform variants.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig03_calvados2_synaptic_slabs.png", "Fig03 Calvados2 Synaptic Slabs", "Explicit OpenMM CALVADOS-2 20-slab phase profiles, across-synapse spatial Donnan voltage dipole psi(z), and condensate stability ranking.")'>
+              <img src="figures/fig03_calvados2_synaptic_slabs.png" alt="Fig03 Calvados2 Synaptic Slabs" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig03 Calvados2 Synaptic Slabs</strong>
+              <span>Explicit OpenMM CALVADOS-2 20-slab phase profiles, across-synapse spatial Donnan voltage dipole psi(z), and condensate stability ranking.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig04_docking_pareto_frontier_sert_d2r.png", "Fig04 Docking Pareto Frontier Sert D2R", "3D AutoDock Vina Pareto frontier on human SERT (5I6X) and D2R (6LUQ) separating Goldilocks pKa 6.5\u20136.8 winners from sterically ejected M5_CF3 analogs.")'>
+              <img src="figures/fig04_docking_pareto_frontier_sert_d2r.png" alt="Fig04 Docking Pareto Frontier Sert D2R" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig04 Docking Pareto Frontier Sert D2R</strong>
+              <span>3D AutoDock Vina Pareto frontier on human SERT (5I6X) and D2R (6LUQ) separating Goldilocks pKa 6.5–6.8 winners from sterically ejected M5_CF3 analogs.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig05_pareto_winners_2d_grid.png", "Fig05 Pareto Winners 2D Grid", "2D structure gallery of top SERT and D2R Pareto-optimal redesigns including enantioselective (4S)-Haloperidol_33diF_Pip.")'>
+              <img src="figures/fig05_pareto_winners_2d_grid.png" alt="Fig05 Pareto Winners 2D Grid" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig05 Pareto Winners 2D Grid</strong>
+              <span>2D structure gallery of top SERT and D2R Pareto-optimal redesigns including enantioselective (4S)-Haloperidol_33diF_Pip.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig06_statistical_power_validation.png", "Fig06 Statistical Power Validation", "10,000\u00d7 Lombardo bootstraps, n=500 Monte Carlo PK/PD concordance (100%), n=5 Vina independent-seed tests (15/15 pass), and CALVADOS-2 power triage.")'>
+              <img src="figures/fig06_statistical_power_validation.png" alt="Fig06 Statistical Power Validation" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig06 Statistical Power Validation</strong>
+              <span>10,000× Lombardo bootstraps, n=500 Monte Carlo PK/PD concordance (100%), n=5 Vina independent-seed tests (15/15 pass), and CALVADOS-2 power triage.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig07_gabaa_6x3t_anesthetic_docking.png", "Fig07 Gabaa 6X3T Anesthetic Docking", "Dual-pocket human GABAA (6X3T) anesthetic docking audit (100 Vina runs): Propofol TMD hydrophobic lock (1.00 \u00c5 crystal RMSD) vs Midazolam/Diazepam ECD site.")'>
+              <img src="figures/fig07_gabaa_6x3t_anesthetic_docking.png" alt="Fig07 Gabaa 6X3T Anesthetic Docking" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig07 Gabaa 6X3T Anesthetic Docking</strong>
+              <span>Dual-pocket human GABAA (6X3T) anesthetic docking audit (100 Vina runs): Propofol TMD hydrophobic lock (1.00 Å crystal RMSD) vs Midazolam/Diazepam ECD site.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig08_calvados2_n3_independent_seeds.png", "Fig08 Calvados2 N3 Independent Seeds", "True n=3 independent-seed CALVADOS-2 verification across 63 slabs (693 ns) separating 6 confirmed Donnan/phospho switches from 6 refuted single-seed noise shifts.")'>
+              <img src="figures/fig08_calvados2_n3_independent_seeds.png" alt="Fig08 Calvados2 N3 Independent Seeds" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig08 Calvados2 N3 Independent Seeds</strong>
+              <span>True n=3 independent-seed CALVADOS-2 verification across 63 slabs (693 ns) separating 6 confirmed Donnan/phospho switches from 6 refuted single-seed noise shifts.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig_d1r_01_mailman_condensate_aging_docking.png", "Fig D1R 01 Mailman Condensate Aging Docking", "Mailman / UVA Dopamine D1R workup: 100% Gen-1/2 vs Gen-3 charge split, aged 2.5\u00d7 lysosomal retention, dual cryo-EM (7X2D vs 7JV5) induced-fit crash, and Human-vs-Rat ECL2.")'>
+              <img src="figures/fig_d1r_01_mailman_condensate_aging_docking.png" alt="Fig D1R 01 Mailman Condensate Aging Docking" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig D1R 01 Mailman Condensate Aging Docking</strong>
+              <span>Mailman / UVA Dopamine D1R workup: 100% Gen-1/2 vs Gen-3 charge split, aged 2.5× lysosomal retention, dual cryo-EM (7X2D vs 7JV5) induced-fit crash, and Human-vs-Rat ECL2.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig_d1r_02_mailman_ligands_2d.png", "Fig D1R 02 Mailman Ligands 2D", "PubChem-verified 2D panel of 16 Mailman D1R catechol and non-catechol clinical ligands (Tavapadon, PF-06412562, 2MDHX, Dihydrexidine).")'>
+              <img src="figures/fig_d1r_02_mailman_ligands_2d.png" alt="Fig D1R 02 Mailman Ligands 2D" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig D1R 02 Mailman Ligands 2D</strong>
+              <span>PubChem-verified 2D panel of 16 Mailman D1R catechol and non-catechol clinical ligands (Tavapadon, PF-06412562, 2MDHX, Dihydrexidine).</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (5 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=wave01_synaptic_neuropsych">Open All 5 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 369 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave01_synaptic_neuropsych__d1r_7jv5_mailman_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>D1R 7JV5 (MAILMAN)</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">SK0: Crystal: Crystal Reference (SK0)</span> <span class="study-meta-pill" style="border-color:#38bdf8">SKF: SKF 81297 Lplus Redocked</span> <span class="study-meta-pill" style="border-color:#10b981">MDX: 2MDHX Lplus BetaArr</span> <span class="study-meta-pill" style="border-color:#a78bfa">DHX: Dihydrexidine Lplus</span> <span class="study-meta-pill" style="border-color:#fb7185">ECO: Ecopipam Lplus Antag</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/d1r_7jv5_mailman_complex.pdb" download>Download d1r_7jv5_mailman_complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 369 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave01_synaptic_neuropsych__d1r_7x2d_mailman_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>D1R 7X2D (MAILMAN)</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">86W: Crystal: Crystal Reference (86W)</span> <span class="study-meta-pill" style="border-color:#38bdf8">TAV: Tavapadon L0 Mode2 0.55A RMSD</span> <span class="study-meta-pill" style="border-color:#10b981">PF4: PF 06412562 L0 LsPD</span> <span class="study-meta-pill" style="border-color:#a78bfa">PF2: PF 06256142 L0 Aging</span> <span class="study-meta-pill" style="border-color:#fb7185">MDX: 2MDHX Lplus BetaArr</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/d1r_7x2d_mailman_complex.pdb" download>Download d1r_7x2d_mailman_complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 552 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave01_synaptic_neuropsych__d2r_6luq_pareto_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>D2R 6LUQ</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">GMJ: Crystal: Crystal Reference (GMJ)</span> <span class="study-meta-pill" style="border-color:#38bdf8">HLP: Haloperidol Lplus Mode2 1.50A RMSD</span> <span class="study-meta-pill" style="border-color:#10b981">H3F: Haloperidol 3F Pip cis Lplus Mode1</span> <span class="study-meta-pill" style="border-color:#a78bfa">HM7: Haloperidol M7 2ArMorph S Lplus Mo</span> <span class="study-meta-pill" style="border-color:#fb7185">HD5: Haloperidol 33diF Pip S Lplus Mode</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/d2r_6luq_pareto_complex.pdb" download>Download d2r_6luq_pareto_complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 449 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave01_synaptic_neuropsych__gabaa_6x3t_anesthetic_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>GABAA 6X3T ANESTHETIC</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">PFL: Crystal: Cryo-EM Propofol (PDB 6X3</span> <span class="study-meta-pill" style="border-color:#38bdf8">PRF: Propofol Redocked Mode1</span> <span class="study-meta-pill" style="border-color:#10b981">ETO: Etomidate Neutral TMD</span> <span class="study-meta-pill" style="border-color:#a78bfa">P4F: Propofol 4F Neutral Analog</span> <span class="study-meta-pill" style="border-color:#fb7185">KET: S Ketamine Lplus Cationic</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/gabaa_6x3t_anesthetic_complex.pdb" download>Download gabaa_6x3t_anesthetic_complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 694 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave01_synaptic_neuropsych__sert_5i6x_pareto_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>SERT 5I6X</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">8PR: Crystal: Crystal Reference (8PR)</span> <span class="study-meta-pill" style="border-color:#38bdf8">PRX: Paroxetine Lplus Mode1 0.47A RMSD</span> <span class="study-meta-pill" style="border-color:#10b981">CM7: Citalopram M7 Morph Lplus Mode1 As</span> <span class="study-meta-pill" style="border-color:#a78bfa">CM6: Citalopram M6 FAzet Lplus Mode1 As</span> <span class="study-meta-pill" style="border-color:#fb7185">PM5: Paroxetine M5 CF3 Lplus Mode1 Asp6</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/sert_5i6x_pareto_complex.pdb" download>Download sert_5i6x_pareto_complex.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (6)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>GABAA 6X3T ANESTHETIC DOCKING ADDENDUM</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">GABAA_6X3T_ANESTHETIC_DOCKING_ADDENDUM.md</span></td>
+            <td>6 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/GABAA_6X3T_ANESTHETIC_DOCKING_ADDENDUM.md", "GABAA 6X3T ANESTHETIC DOCKING ADDENDUM")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/GABAA_6X3T_ANESTHETIC_DOCKING_ADDENDUM.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>MAILMAN UVA D1R COLLABORATION BRIEF</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">MAILMAN_UVA_D1R_COLLABORATION_BRIEF.md</span></td>
+            <td>12 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/MAILMAN_UVA_D1R_COLLABORATION_BRIEF.md", "MAILMAN UVA D1R COLLABORATION BRIEF")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/MAILMAN_UVA_D1R_COLLABORATION_BRIEF.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>STATISTICAL POWER AUDIT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">STATISTICAL_POWER_AUDIT.md</span></td>
+            <td>21 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/STATISTICAL_POWER_AUDIT.md", "STATISTICAL POWER AUDIT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/STATISTICAL_POWER_AUDIT.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>UVA FALSIFIABLE WETLAB BENCH PROTOCOL</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">UVA_FALSIFIABLE_WETLAB_BENCH_PROTOCOL.md</span></td>
+            <td>19 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/UVA_FALSIFIABLE_WETLAB_BENCH_PROTOCOL.md", "UVA FALSIFIABLE WETLAB BENCH PROTOCOL")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/UVA_FALSIFIABLE_WETLAB_BENCH_PROTOCOL.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>WAVE1 3D DOCKING PARETO AUDIT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">WAVE1_3D_DOCKING_PARETO_AUDIT.md</span></td>
+            <td>16 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/WAVE1_3D_DOCKING_PARETO_AUDIT.md", "WAVE1 3D DOCKING PARETO AUDIT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/WAVE1_3D_DOCKING_PARETO_AUDIT.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>WAVE1 SYNAPTIC CONDENSATES REPORT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">WAVE1_SYNAPTIC_CONDENSATES_REPORT.md</span></td>
+            <td>14 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/WAVE1_SYNAPTIC_CONDENSATES_REPORT.md", "WAVE1 SYNAPTIC CONDENSATES REPORT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/WAVE1_SYNAPTIC_CONDENSATES_REPORT.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (9)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_synaptic_idr_grammar_and_species.py" download style="color:#bae6fd;">01_synaptic_idr_grammar_and_species.py</a> <a class="study-meta-pill" href="scripts/02_synaptic_drug_partitioning_and_redesigns.py" download style="color:#bae6fd;">02_synaptic_drug_partitioning_and_redesigns.py</a> <a class="study-meta-pill" href="scripts/03_synaptic_pkpd_hysteresis_model.py" download style="color:#bae6fd;">03_synaptic_pkpd_hysteresis_model.py</a> <a class="study-meta-pill" href="scripts/04_calvados2_synaptic_slab_md.py" download style="color:#bae6fd;">04_calvados2_synaptic_slab_md.py</a> <a class="study-meta-pill" href="scripts/05_render_wave1_figures.py" download style="color:#bae6fd;">05_render_wave1_figures.py</a> <a class="study-meta-pill" href="scripts/06_wave1_post_calvados_synthesis.py" download style="color:#bae6fd;">06_wave1_post_calvados_synthesis.py</a> <a class="study-meta-pill" href="scripts/07_prepare_docking_ligands.py" download style="color:#bae6fd;">07_prepare_docking_ligands.py</a> <a class="study-meta-pill" href="scripts/08_analyze_docking_pareto_frontier.py" download style="color:#bae6fd;">08_analyze_docking_pareto_frontier.py</a> <a class="study-meta-pill" href="scripts/09_gabaa_6x3t_anesthetic_docking.py" download style="color:#bae6fd;">09_gabaa_6x3t_anesthetic_docking.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (38 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>bootstrap_and_exact_tests_summary.json</code></td>
+            <td>JSON</td>
+            <td>7 KB</td>
+            <td><a class="btn btn-sm" href="data/bootstrap_and_exact_tests_summary.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_md_coupled_drug_partitioning.csv</code></td>
+            <td>240</td>
+            <td>21 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_md_coupled_drug_partitioning.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_n3_independent_seed_contrasts.csv</code></td>
+            <td>13</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_n3_independent_seed_contrasts.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_n3_per_seed.csv</code></td>
+            <td>63</td>
+            <td>10 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_n3_per_seed.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_n3_status.json</code></td>
+            <td>JSON</td>
+            <td>327 B</td>
+            <td><a class="btn btn-sm" href="data/calvados2_n3_status.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_n3_summary_mean_sd_ci.csv</code></td>
+            <td>23</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_n3_summary_mean_sd_ci.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave1_20slabs_block_sem.csv</code></td>
+            <td>20</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave1_20slabs_block_sem.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave1_block_contrasts.csv</code></td>
+            <td>10</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave1_block_contrasts.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave1_summary.csv</code></td>
+            <td>20</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave1_summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d1r_7jv5_docking_contacts.csv</code></td>
+            <td>20</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/d1r_7jv5_docking_contacts.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d1r_7x2d_docking_contacts.csv</code></td>
+            <td>20</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/d1r_7x2d_docking_contacts.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d1r_aging_cognitive_pkpd_sweep.csv</code></td>
+            <td>336</td>
+            <td>29 KB</td>
+            <td><a class="btn btn-sm" href="data/d1r_aging_cognitive_pkpd_sweep.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d1r_aging_potency_shift_summary.csv</code></td>
+            <td>6</td>
+            <td>377 B</td>
+            <td><a class="btn btn-sm" href="data/d1r_aging_potency_shift_summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d1r_mailman_2d_grid_input.csv</code></td>
+            <td>24</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/d1r_mailman_2d_grid_input.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d1r_mailman_condensate_partitioning.csv</code></td>
+            <td>16</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/d1r_mailman_condensate_partitioning.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d1r_mailman_master_dual_docking.csv</code></td>
+            <td>16</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/d1r_mailman_master_dual_docking.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>d2r_6luq_microstate_docking.csv</code></td>
+            <td>24</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/d2r_6luq_microstate_docking.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>drd1_ctail_idr_biophysics.csv</code></td>
+            <td>16</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/drd1_ctail_idr_biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>drd1_gnomad_v4_missense_all.csv</code></td>
+            <td>427</td>
+            <td>69 KB</td>
+            <td><a class="btn btn-sm" href="data/drd1_gnomad_v4_missense_all.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>drd1_human_vs_rat_exact_diffs.csv</code></td>
+            <td>44</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/drd1_human_vs_rat_exact_diffs.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>gabaa_6x3t_n5_hypothesis_tests.csv</code></td>
+            <td>10</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/gabaa_6x3t_n5_hypothesis_tests.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>gabaa_6x3t_n5_per_seed.csv</code></td>
+            <td>100</td>
+            <td>7 KB</td>
+            <td><a class="btn btn-sm" href="data/gabaa_6x3t_n5_per_seed.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>gabaa_6x3t_n5_summary.csv</code></td>
+            <td>10</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/gabaa_6x3t_n5_summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>lombardo_cns_subset_audit.csv</code></td>
+            <td>37</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/lombardo_cns_subset_audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>monte_carlo_n500_pkpd_validation.csv</code></td>
+            <td>8</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/monte_carlo_n500_pkpd_validation.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>pareto_2d_grid_input.csv</code></td>
+            <td>24</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/pareto_2d_grid_input.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>sert_5i6x_microstate_docking.csv</code></td>
+            <td>39</td>
+            <td>6 KB</td>
+            <td><a class="btn btn-sm" href="data/sert_5i6x_microstate_docking.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>synaptic_anesthetic_bolus_kinetics.csv</code></td>
+            <td>5</td>
+            <td>553 B</td>
+            <td><a class="btn btn-sm" href="data/synaptic_anesthetic_bolus_kinetics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>synaptic_cross_species_idr_grammar.csv</code></td>
+            <td>26</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/synaptic_cross_species_idr_grammar.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>synaptic_drug_partitioning_and_redesigns.csv</code></td>
+            <td>30</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/synaptic_drug_partitioning_and_redesigns.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>synaptic_human_variants_idr_biophysics.csv</code></td>
+            <td>29</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/synaptic_human_variants_idr_biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>synaptic_pkpd_chronic_hysteresis.csv</code></td>
+            <td>19</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/synaptic_pkpd_chronic_hysteresis.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>synaptic_pkpd_variant_sensitivity.csv</code></td>
+            <td>16</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/synaptic_pkpd_variant_sensitivity.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>synaptic_redesign_pair_deltas.csv</code></td>
+            <td>9</td>
+            <td>831 B</td>
+            <td><a class="btn btn-sm" href="data/synaptic_redesign_pair_deltas.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>vina_n5_all_per_seed.csv</code></td>
+            <td>185</td>
+            <td>14 KB</td>
+            <td><a class="btn btn-sm" href="data/vina_n5_all_per_seed.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>vina_n5_hypothesis_tests.csv</code></td>
+            <td>15</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/vina_n5_hypothesis_tests.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>vina_n5_summary_stats.csv</code></td>
+            <td>37</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/vina_n5_summary_stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>wave1_docking_pareto_master.csv</code></td>
+            <td>32</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/wave1_docking_pareto_master.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

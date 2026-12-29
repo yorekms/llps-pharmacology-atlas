@@ -1,0 +1,62 @@
+{
+  "lombardo_airway_bootstrap": {
+    "cohort": "Lombardo_Airway_Autoimmune_n54",
+    "n": 54,
+    "n_boot": 10000,
+    "rho_log10_Kp_Acid": 0.678,
+    "rho_Kp_95CI": [
+      0.4768,
+      0.8181
+    ],
+    "p_Kp_Acid": 1.778207452653804e-08,
+    "rho_cLogP": 0.3688,
+    "rho_cLogP_95CI": [
+      0.1158,
+      0.5847
+    ],
+    "p_cLogP": 0.006068371634051741,
+    "delta_rho_Kp_minus_cLogP": 0.3092,
+    "delta_rho_95CI": [
+      0.1201,
+      0.5039
+    ],
+    "p_bootstrap_Kp_beats_cLogP": 0.0016,
+    "charge_stratification": {
+      "n_cation": 17,
+      "median_cation_L_kg": 4.3,
+      "n_neutral": 21,
+      "median_neutral_L_kg": 1.24,
+      "n_anion": 16,
+      "median_anion_L_kg": 0.19,
+      "kruskal_3group_H": 32.56,
+      "kruskal_3group_p": 8.490701653847267e-08,
+      "kruskal_4class_H": 33.85,
+      "kruskal_4class_p": 2.130235587348951e-07,
+      "cation_over_anion_fold": 22.63,
+      "cation_over_anion_95CI": [
+        8.81,
+        93.33
+      ],
+      "mannwhitney_cation_vs_anion_p": 2.7596486559469297e-06,
+      "neutral_over_anion_fold": 6.53,
+      "neutral_over_anion_95CI": [
+        3.13,
+        12.0
+      ],
+      "mannwhitney_neutral_vs_anion_p": 1.629811410780259e-05,
+      "cation_over_neutral_fold": 3.47,
+      "cation_over_neutral_95CI": [
+        1.48,
+        13.59
+      ],
+      "mannwhitney_cation_vs_neutral_p": 0.0013050806339140065
+    },
+    "landmark_ratios": {
+      "HCQ_over_Indomethacin": 7000.0,
+      "HCQ_over_Methotrexate": 1627.9,
+      "HCQ_over_Sulfasalazine": 6363.6,
+      "Azelastine_over_Carebastine": 36.59,
+      "Diphenhydramine_over_Carebastine": 15.85
+    }
+  }
+}

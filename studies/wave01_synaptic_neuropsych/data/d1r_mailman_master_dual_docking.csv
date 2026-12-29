@@ -1,0 +1,17 @@
+Drug,Generation,Pharmacology,Signaling_Bias,Q_pH74,CNS_MPO,Kp_Acidic_SV,Kp_SYN1_WT,Kp_PSD_Excit,Kp_PDE4D_SpineHub,Chronic_Washout_Aged2x_d,Vina_7X2D_kcal,Asp103_7X2D_A,Ser198_7X2D_A,ECL2_7X2D_A,Vina_7JV5_kcal,Asp103_7JV5_A,SerTriad_OH_7JV5_A,ECL2_7JV5_A,ddG_7X2D_minus_7JV5,State_Preference
+Dopamine,Gen1_Endogenous,Full_Agonist,Balanced_cAMP+Arr,1,4.7,30.1,0.25,1.99,0.27,8.0,-5.57,3.08,2.79,7.13,-5.78,3.15,,8.65,0.21,Dual_Pocket_Balanced
+Dihydrexidine,Gen2_Cationic_Catechol,Full_Agonist,Full_cAMP+Arr,1,4.67,103.12,0.65,6.71,0.77,12.75,-6.18,2.89,10.97,3.18,-9.58,2.9,,3.46,3.4,7JV5_Catechol_Canonical
+2_Methyldihydrexidine,Gen2_Cationic_Catechol,Full_Agonist,BetaArr_SuperAgonist,1,4.67,113.9,0.71,7.2,0.81,13.5,-6.51,2.87,9.99,4.59,-9.97,2.93,,3.51,3.46,7JV5_Catechol_Canonical
+Dinapsoline,Gen2_Cationic_Catechol,Full_Agonist,Full_cAMP+Arr,1,4.72,90.33,0.58,6.08,0.72,12.0,-7.9,3.0,8.76,3.8,-9.03,2.82,,5.36,1.13,7JV5_Catechol_Canonical
+Doxanthrine,Gen2_Cationic_Catechol,Full_Agonist,Full_cAMP+Arr,1,4.77,82.65,0.54,5.67,0.7,11.5,-6.61,5.41,10.54,4.57,-9.07,3.18,,3.74,2.46,7JV5_Catechol_Canonical
+CY_208_243,Gen2_Cationic_NonCat,Partial_Agonist,cAMP_Preferring,1,3.97,251.93,1.41,16.82,1.82,22.75,-5.62,2.6,5.35,6.48,-10.42,3.45,,5.3,4.8,7JV5_Catechol_Canonical
+SKF_81297,Gen2_Cationic_Catechol,Full_Agonist,Full_cAMP+Arr,1,4.7,116.59,0.72,7.29,0.83,13.75,-6.31,6.65,9.52,4.17,-8.03,4.12,,3.39,1.72,7JV5_Catechol_Canonical
+SKF_83959,Gen2_Cationic_Catechol,Partial_Agonist,Gq_Partial_LowArr,1,4.63,149.7,0.92,8.45,0.96,15.75,-5.94,2.95,8.32,4.3,-7.69,3.57,,4.39,1.75,7JV5_Catechol_Canonical
+Fenoldopam,Gen2_Cationic_Catechol,Full_Agonist,Full_cAMP+Arr,1,4.5,96.61,0.61,6.38,0.75,12.5,-6.32,3.24,8.04,4.23,-8.04,4.12,,3.24,1.72,7JV5_Catechol_Canonical
+SCH_23390,Gen1_Cationic_Antagonist,Antagonist,Antagonist,1,4.15,151.58,1.0,8.42,0.95,16.0,-6.29,6.91,8.32,4.57,-7.41,4.0,,5.78,1.12,7JV5_Catechol_Canonical
+Ecopipam,Gen2_Cationic_Antagonist,Antagonist,Antagonist,1,3.84,167.74,1.11,8.98,1.03,17.0,-4.52,6.79,12.06,3.12,-8.23,4.0,,3.76,3.71,7JV5_Catechol_Canonical
+Tavapadon,Gen3_Neutral_NonCat,Partial_Agonist,Gprot_Biased_LowArr,0,4.55,6.84,2.48,7.87,5.68,6.75,-9.69,3.36,5.33,5.44,-9.92,3.66,,3.81,0.23,Dual_Pocket_Balanced
+PF_06412562,Gen3_Neutral_NonCat,Partial_Agonist,Gprot_Biased_LowArr,0,4.27,13.66,4.01,17.92,12.04,7.5,-9.46,3.31,3.88,5.71,-10.04,5.52,,4.29,0.58,7JV5_Catechol_Canonical
+PF_06256142,Gen3_Neutral_NonCat,Partial_Agonist,Gprot_Biased_ZeroArr,0,4.03,31.02,7.29,44.82,27.49,9.25,-9.76,3.28,5.26,5.27,-9.95,3.86,,2.83,0.19,Dual_Pocket_Balanced
+PW0464,Gen3_Neutral_NonCat,Partial_Agonist,Gprot_Biased_LowArr,0,4.98,5.73,2.11,6.92,5.13,6.75,-8.98,3.16,4.16,5.33,-9.5,4.46,,3.95,0.52,7JV5_Catechol_Canonical
+Mevidalen,Gen3_Neutral_PAM,Allosteric_PAM,D1_PAM,0,2.98,6.5,2.68,5.48,3.88,6.75,-5.93,2.55,7.27,5.16,-9.82,3.61,,3.33,3.89,7JV5_Catechol_Canonical

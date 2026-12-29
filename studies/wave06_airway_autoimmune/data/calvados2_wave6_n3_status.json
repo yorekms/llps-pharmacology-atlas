@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-12-28T01:42:08",
+  "status": "completed",
+  "runner_pid": 1229049,
+  "suite": "all-contrasts",
+  "completed_slabs": 36,
+  "total_slabs": 36,
+  "priority_done": 18,
+  "priority_total": 18,
+  "waiting_for_active_pids": [],
+  "last_completed": "ALL_COMPLETE"
+}

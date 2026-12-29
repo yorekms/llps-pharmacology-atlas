@@ -1,0 +1,138 @@
+{
+  "lombardo_cv_bootstrap": {
+    "cohort": "Lombardo_CV_Statin_n38",
+    "n": 38,
+    "n_boot": 10000,
+    "rho_log10_Kp_Acid": 0.713,
+    "rho_Kp_95CI": [
+      0.5081,
+      0.8423
+    ],
+    "p_Kp_Acid": 5.093510901398427e-07,
+    "rho_cLogP": 0.07,
+    "rho_cLogP_95CI": [
+      -0.2623,
+      0.408
+    ],
+    "p_cLogP": 0.6763826975054376,
+    "delta_rho_Kp_minus_cLogP": 0.643,
+    "delta_rho_95CI": [
+      0.2862,
+      0.963
+    ],
+    "p_bootstrap_Kp_beats_cLogP": 0.0002,
+    "arb_vs_bb_mirror": {
+      "n_arb": 6,
+      "n_bb": 16,
+      "median_VDss_BB": 1.8,
+      "median_VDss_ARB": 0.295,
+      "VDss_BB_over_ARB_fold": 6.1,
+      "VDss_fold_95CI": [
+        0.54,
+        16.15
+      ],
+      "mannwhitney_VDss_one_sided_p": 0.01004031892347469,
+      "mannwhitney_VDss_two_sided_p": 0.02008063784694938,
+      "median_log10_Kp_Arg_ARB": 1.771,
+      "median_log10_Kp_Arg_BB": -0.522,
+      "ArgHub_ARB_over_BB_fold": 196.1,
+      "ArgHub_fold_95CI": [
+        58.5,
+        756.8
+      ],
+      "mannwhitney_ArgHub_one_sided_p": 0.00023025323886780607,
+      "mannwhitney_ArgHub_two_sided_p": 0.00046050647773561215
+    },
+    "charge_and_class_kruskal": {
+      "n_anions": 14,
+      "n_neutrals": 4,
+      "n_cations": 20,
+      "median_anions_VDss": 0.4,
+      "median_neutrals_VDss": 0.915,
+      "median_cations_VDss": 2.75,
+      "cation_over_anion_fold": 6.88,
+      "cation_over_anion_95CI": [
+        2.36,
+        11.82
+      ],
+      "kruskal_charge_H": 17.28,
+      "kruskal_charge_p": 0.00017682957567447368,
+      "mannwhitney_cation_vs_anion_p": 8.829891694211585e-05,
+      "kruskal_cv_class_H": 9.29,
+      "kruskal_cv_class_p": 0.025628317535018326
+    }
+  },
+  "statin_and_gnomad_exact": {
+    "statin_clinical_myopathy": {
+      "all_6_clinical_statins_spearman_rho": 0.6571,
+      "all_6_clinical_statins_p": 0.1561749271137024,
+      "open_acid_5_aromatic_axis_spearman_rho": 1.0,
+      "open_acid_5_aromatic_axis_p": 1.4042654220543602e-24,
+      "open_acid_5_Kp_Muscle_Sink_spearman_rho": 1.0,
+      "open_acid_5_Kp_Muscle_Sink_p": 1.4042654220543602e-24,
+      "note": "Exact rank-1.0 concordance across all 5 open-acid clinical statins (Atorvastatin > Fluvastatin > Pitavastatin > Rosuvastatin > Pravastatin); Simvastatin_Lactone (Q=0, 0 arom rings) separates cleanly onto the neutral hydrophobic membrane/SR axis."
+    },
+    "gnomad_cardiac_ancestry_burden": [
+      {
+        "Gene": "AKAP5",
+        "rsID": "rs61740636",
+        "Protein_Change": "p.R188Q",
+        "Max_Ancestry": "AFR",
+        "Max_AF_pct": 10.269,
+        "Min_Ancestry": "ASJ",
+        "Min_AF_pct": 0.0034,
+        "Ancestry_Disparity_Fold": 3020.3,
+        "HW_Carriers_per_100k_MaxAnc": 19483,
+        "HW_Homozygotes_per_100k_MaxAnc": 1054.5
+      },
+      {
+        "Gene": "AKAP5",
+        "rsID": "rs34433837",
+        "Protein_Change": "p.E314K",
+        "Max_Ancestry": "AFR",
+        "Max_AF_pct": 2.729,
+        "Min_Ancestry": "EAS",
+        "Min_AF_pct": 0.0,
+        "Ancestry_Disparity_Fold": "Inf (absent in min ancestry)",
+        "HW_Carriers_per_100k_MaxAnc": 5384,
+        "HW_Homozygotes_per_100k_MaxAnc": 74.5
+      },
+      {
+        "Gene": "AKAP5",
+        "rsID": "rs138067674",
+        "Protein_Change": "p.G291R",
+        "Max_Ancestry": "EAS",
+        "Max_AF_pct": 1.165,
+        "Min_Ancestry": "NFE",
+        "Min_AF_pct": 0.0,
+        "Ancestry_Disparity_Fold": "Inf (absent in min ancestry)",
+        "HW_Carriers_per_100k_MaxAnc": 2316,
+        "HW_Homozygotes_per_100k_MaxAnc": 13.6
+      },
+      {
+        "Gene": "CACNA1C",
+        "rsID": "rs185788586",
+        "Protein_Change": "p.R1924S",
+        "Max_Ancestry": "AMR",
+        "Max_AF_pct": 5.688,
+        "Min_Ancestry": "EAS",
+        "Min_AF_pct": 0.0,
+        "Ancestry_Disparity_Fold": "Inf (absent in min ancestry)",
+        "HW_Carriers_per_100k_MaxAnc": 11052,
+        "HW_Homozygotes_per_100k_MaxAnc": 323.5
+      },
+      {
+        "Gene": "CACNA1C",
+        "rsID": "rs111298509",
+        "Protein_Change": "p.G1795R",
+        "Max_Ancestry": "AFR",
+        "Max_AF_pct": 5.298,
+        "Min_Ancestry": "EAS",
+        "Min_AF_pct": 0.0,
+        "Ancestry_Disparity_Fold": "Inf (absent in min ancestry)",
+        "HW_Carriers_per_100k_MaxAnc": 10315,
+        "HW_Homozygotes_per_100k_MaxAnc": 280.7
+      }
+    ]
+  }
+}

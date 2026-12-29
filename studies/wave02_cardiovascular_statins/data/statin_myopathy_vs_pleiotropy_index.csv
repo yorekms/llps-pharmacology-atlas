@@ -1,0 +1,11 @@
+Statin,Role,Q_pH74,AromRings,cLogP,TPSA,Fsp3,HMGCR_IC50_nM,Hepatic_OATP_Selectivity,Kp_Muscle_Sink,Kp_Vascular_PDE4D_Pleiotropy,Predicted_Muscle_Burden,Predicted_Safety_Margin_Index,Clinical_Myopathy_Tier,Published_Myalgia_Rank
+Atorvastatin,Parent (4-Ring Lipophilic),-1.0,4,6.31,111.8,0.273,8.2,5.5,42.89,50.56,7.798,1.56,HIGH-MOD (Lipophilic 4-ring),0.82
+Fluvastatin,Parent (3-Ring Lipophilic),-1.0,3,4.63,82.7,0.292,27.6,6.0,17.05,19.82,2.842,1.28,MODERATE (Lipophilic 3-ring),0.55
+Atorvastatin_M4_Fsp3,Redesign (M4 Fsp3 Trim),-1.0,3,6.12,111.8,0.455,10.0,8.5,19.15,24.93,2.253,4.44,REDESIGN (M4 Cyclohexyl),
+Pitavastatin,Parent (3-Ring Lipophilic),-1.0,3,4.52,90.7,0.28,6.8,7.5,15.58,18.95,2.077,7.08,MOD-LOW (3-ring),0.48
+Fluvastatin_M4_Fsp3,Redesign (M4 Fsp3 Trim),-1.0,2,4.82,82.7,0.542,32.0,9.5,8.14,10.57,0.857,3.65,REDESIGN (M4 Cyclohexyl),
+Pitavastatin_M4_Fsp3,Redesign (M4 Fsp3 Trim),-1.0,2,4.71,90.7,0.52,8.5,11.0,7.5,10.11,0.682,17.25,REDESIGN (M4 Cyclohexyl),
+Atorvastatin_M4_Polar,Redesign (M4 +Sulfonamide),-1.0,3,4.77,171.9,0.455,10.5,16.0,7.62,15.95,0.476,20.0,REDESIGN (M4 + Sulfonamide),
+Simvastatin_Lactone,Parent Prodrug (Q=0),0.0,0,4.59,72.8,0.76,11.2,3.0,1.04,1.19,0.347,25.76,HIGH (Prodrug lactone),1.0
+Rosuvastatin,Parent (2-Ring Polar),-1.0,2,2.4,140.9,0.409,5.4,18.0,2.6,5.45,0.144,128.21,LOW-MOD (Polar sulfonamide),0.42
+Pravastatin,Parent (0-Ring Hydrophilic),-1.0,0,2.44,124.3,0.739,44.1,25.0,0.7,1.51,0.028,80.98,LOWEST (Hydrophilic 0-ring),0.25

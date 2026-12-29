@@ -1,0 +1,25 @@
+ID,SMILES,Label
+Citalopram,CN(C)CCC[C@@]1(c2ccc(F)cc2)OCc2cc(C#N)ccc21,"SERT Parent (pKa 9.6)
+ddG_SB=+0.00 | Asp=4.60A | Esc=1.0x | MPO=4.61"
+Citalopram_M6_FAzet,N#Cc1ccc2c(c1)CO[C@@]2(CCCN1CC(F)C1)c1ccc(F)cc1,"SERT M6 3-F-Azet (pKa 6.8)
+ddG_SB=+0.51 | Asp=3.07A | Esc=2.1x | MPO=4.46"
+Citalopram_M7_Morph,N#Cc1ccc2c(c1)CO[C@@]2(CCCN1CCOCC1)c1ccc(F)cc1,"SERT WINNER: M7 Morph (pKa 6.5)
+ddG_SB=+0.75 | Asp=2.82A | Esc=3.4x | MPO=4.90"
+Citalopram_M5_CF3,CN(CCC[C@@]1(c2ccc(F)cc2)OCc2cc(C#N)ccc21)CC(F)(F)F,"SERT M5 Cliff (pKa 5.5)
+ddG_SB=+2.43 | Asp=7.26A | Esc=8.7x | MPO=3.71"
+Paroxetine,Fc1ccc([C@@H]2CCNC[C@H]2COc2ccc3c(c2)OCO3)cc1,"SERT 5I6X Native (pKa 9.9)
+ddG_SB=+0.00 | Asp=3.36A | Esc=1.0x | MPO=4.71"
+Paroxetine_M5_CF3,Fc1ccc([C@@H]2CCN(CC(F)(F)F)C[C@H]2COc2ccc3c(c2)OCO3)cc1,"SERT Disallowed M5 (Asp 6.16A)
+ddG_SB=+3.00 | Asp=6.16A | Esc=6.9x | MPO=3.38"
+Fluoxetine_M7_Morph,FC(F)(F)c1ccc(O[C@@H](CCN2CCOCC2)c2ccccc2)cc1,"SERT Fluox M7 Morph (pKa 6.5)
+ddG_SB=+0.89 | Asp=4.81A | Esc=3.0x | MPO=3.27"
+Sertraline_M6_FAzet,FC1CN([C@H]2CC[C@@H](c3ccc(Cl)c(Cl)c3)c3ccccc32)C1,"SERT Sertr M6 3-F-Azet (pKa 6.8)
+ddG_SB=+0.02 | Asp=5.64A | Esc=1.9x | MPO=3.00"
+Haloperidol,O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1,"D2R 6LUQ Native (pKa 8.7)
+ddG_SB=+0.00 | Asp=3.93A | Esc=1.0x | MPO=4.10"
+Haloperidol_3F_Pip_trans,O=C(CCCN1CC[C@](O)(c2ccc(Cl)cc2)[C@@H](F)C1)c1ccc(F)cc1,"D2R WINNER: 3-F-Pip (pKa 7.2)
+ddG_SB=-0.59 | Asp=2.93A | Esc=1.5x | MPO=3.90"
+Haloperidol_M7_2ArMorph_S,O=C(CCCN1CCO[C@@H](c2ccc(Cl)cc2)C1)c1ccc(F)cc1,"D2R WINNER: (2S)-Morph (pKa 6.5)
+ddG_SB=+1.26 | Asp=3.10A | Esc=3.0x | MPO=3.71"
+Haloperidol_33diF_Pip_S,O=C(CCCN1CC[C@](O)(c2ccc(Cl)cc2)C(F)(F)C1)c1ccc(F)cc1,"D2R WINNER: (4S)-3,3-diF (pKa 5.7)
+ddG_SB=+0.97 | Asp=2.90A | Esc=8.4x | MPO=3.63"

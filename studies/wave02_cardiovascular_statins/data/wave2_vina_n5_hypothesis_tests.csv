@@ -1,0 +1,20 @@
+Target,Hypothesis,Compound_A,Compound_B,n_seeds,A_mean_sd,B_mean_sd,Delta_A_minus_B_kcal,Pred_Ki_Fold_A_over_B,Welch_p,MannWhitney_p,Cohens_d
+HMGCR_1HWK,HMGCR: Atorvastatin_M4_Fsp3 vs Atorvastatin (cyclohexyl vs anilide),Atorvastatin_M4_Fsp3,Atorvastatin,5,-8.91 +/- 0.13,-9.00 +/- 0.01,0.093,1.16,0.1812009376317041,0.6904761904761905,1.02
+HMGCR_1HWK,HMGCR: Atorvastatin_M4_Polar vs Atorvastatin (cyclohexyl+sulfonamide),Atorvastatin_M4_Polar,Atorvastatin,5,-7.86 +/- 0.10,-9.00 +/- 0.01,1.138,6.35,1.1582733352207011e-05,0.007936507936507936,16.61
+HMGCR_1HWK,HMGCR: Atorvastatin_M4_Pyridine vs Atorvastatin (compact polar),Atorvastatin_M4_Pyridine,Atorvastatin,5,-8.76 +/- 0.05,-9.00 +/- 0.01,0.236,1.47,0.0004106847637485695,0.007936507936507936,6.58
+HMGCR_1HWK,HMGCR: Fluvastatin_M4_Fsp3 vs Fluvastatin,Fluvastatin_M4_Fsp3,Fluvastatin,5,-8.13 +/- 0.00,-8.65 +/- 0.01,0.52,2.33,8.559984977572377e-11,0.0119252335930176,66.44
+HMGCR_1HWK,HMGCR: Pitavastatin_M4_Fsp3 vs Pitavastatin,Pitavastatin_M4_Fsp3,Pitavastatin,5,-8.35 +/- 0.05,-8.32 +/- 0.03,-0.034,0.95,0.21558782987407638,0.30952380952380953,-0.87
+HMGCR_1HWK,HMGCR: Active Simvastatin_Acid vs Inactive Simvastatin_Lactone,Simvastatin_Acid,Simvastatin_Lactone,5,-7.08 +/- 0.27,-7.85 +/- 0.07,0.776,3.53,0.0022723968401270637,0.007936507936507936,3.95
+HMGCR_1HWK,HMGCR: Rosuvastatin vs Pravastatin (clinical potency gap),Rosuvastatin,Pravastatin,5,-8.37 +/- 0.07,-7.14 +/- 0.07,-1.223,0.14,3.1075195358197324e-09,0.007936507936507936,-17.57
+BETA1AR_7BVQ,beta1-AR: Carvedilol_M5_CF3 vs Carvedilol_S (Asp138 pKa/steric cliff),Carvedilol_M5_CF3,Carvedilol_S,5,-7.46 +/- 0.10,-10.27 +/- 0.05,2.81,95.72,1.1534478161662408e-09,0.007936507936507936,35.59
+BETA1AR_7BVQ,beta1-AR: Carvedilol_M6_BetaF_Sec vs Carvedilol_M5_CF3 (Goldilocks sec-amine rescue),Carvedilol_M6_BetaF_Sec,Carvedilol_M5_CF3,5,-9.40 +/- 0.04,-7.46 +/- 0.10,-1.941,0.04,1.1352416539246437e-07,0.007936507936507936,-26.26
+BETA1AR_7BVQ,beta1-AR: Carvedilol_M7_Morph vs Carvedilol_M5_CF3 (Goldilocks morpholine rescue),Carvedilol_M7_Morph,Carvedilol_M5_CF3,5,-9.70 +/- 0.04,-7.46 +/- 0.10,-2.245,0.03,4.0741946132479934e-08,0.007936507936507936,-30.16
+BETA1AR_7BVQ,beta1-AR: Carvedilol_M6_2FEt vs Carvedilol_M5_CF3 (mono-F vs CF3),Carvedilol_M6_2FEt,Carvedilol_M5_CF3,5,-9.45 +/- 0.04,-7.46 +/- 0.10,-1.992,0.04,4.60073782499609e-08,0.007936507936507936,-26.4
+BETA1AR_7BVQ,beta1-AR: Carvedilol_M6_BetaF_Sec vs Carvedilol_S (pareto delta),Carvedilol_M6_BetaF_Sec,Carvedilol_S,5,-9.40 +/- 0.04,-10.27 +/- 0.05,0.869,4.1,1.0664972548831168e-08,0.007936507936507936,18.82
+BETA1AR_7BVQ,beta1-AR: Carvedilol_M7_Morph vs Carvedilol_S (pareto delta),Carvedilol_M7_Morph,Carvedilol_S,5,-9.70 +/- 0.04,-10.27 +/- 0.05,0.565,2.5,1.7917410006785806e-07,0.007936507936507936,12.02
+BETA1AR_7BVQ,beta1-AR: Metoprolol_M7_Morph vs Metoprolol_S,Metoprolol_M7_Morph,Metoprolol_S,5,-6.41 +/- 0.01,-7.19 +/- 0.08,0.777,3.53,1.5764383900726116e-05,0.007936507936507936,13.67
+AT1R_4YAY,AT1R: Candesartan_M3_NonMet (meta-COOH) vs Candesartan,Candesartan_M3_NonMet,Candesartan,5,-9.42 +/- 0.03,-9.94 +/- 0.04,0.52,2.33,1.7839051510108485e-08,0.0119252335930176,14.51
+AT1R_4YAY,AT1R: Candesartan_M3_OrthoCOOH vs Candesartan_M3_NonMet (ortho vs meta),Candesartan_M3_OrthoCOOH,Candesartan_M3_NonMet,5,-9.05 +/- 0.02,-9.42 +/- 0.03,0.369,1.82,1.1102168093721026e-07,0.007936507936507936,12.65
+AT1R_4YAY,AT1R: Irbesartan_M3_NonMet (meta-COOH) vs Irbesartan,Irbesartan_M3_NonMet,Irbesartan,5,-9.71 +/- 0.08,-10.66 +/- 0.29,0.948,4.66,0.0012276191537929414,0.007936507936507936,4.48
+AT1R_4YAY,AT1R: Irbesartan_M3_OrthoCOOH vs Irbesartan_M3_NonMet (ortho vs meta),Irbesartan_M3_OrthoCOOH,Irbesartan_M3_NonMet,5,-9.68 +/- 0.09,-9.71 +/- 0.08,0.035,1.06,0.5226670268550696,0.6904761904761905,0.42
+AT1R_4YAY,AT1R: EXP3174 (CYP2C9 dianion) vs Losartan (prodrug),EXP3174_Losartan_Metab,Losartan,5,-9.80 +/- 0.06,-9.20 +/- 0.40,-0.593,0.38,0.0278736421562483,0.007936507936507936,-2.08

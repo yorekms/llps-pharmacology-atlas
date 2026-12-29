@@ -1,0 +1,25 @@
+target,compound_id,microstate,full_id,net_charge,vina_m1_kcal,strain_vac_m1_kcal,strain_aq80_kcal,d_N_Asp_m1_A,d_H_Asp_m1_A,angle_NHO_m1_deg,contact_m1,cryst_mode_idx,cryst_mode_vina_kcal,cryst_mode_d_N_Asp_A,cryst_mode_d_H_Asp_A,cryst_mode_angle_NHO_deg,cryst_mode_orient,cryst_mode_elec15_kcal,best_sb_mode_idx,best_sb_vina_kcal,best_sb_d_N_Asp_A,elec_m1_eps15_kcal
+D2R,Haloperidol,Lplus,Haloperidol__Lplus,1,-9.72,13.06,5.5,3.69,3.69,81.4,Loose_Electrostatic_Contact,2,-9.35,3.93,4.8,29.8,"CRYSTAL-LIKE (dF=1.54A,dCl=0.91A)",-5.15,1,-9.72,3.69,-5.36
+D2R,Haloperidol_3F_Pip_cis,Lplus,Haloperidol_3F_Pip_cis__Lplus,1,-10.45,13.95,3.32,2.97,1.96,162.1,Canonical_Salt_Bridge,1,-10.45,2.97,1.96,162.1,"CRYSTAL-LIKE (dF=0.38A,dCl=0.90A)",-6.57,1,-10.45,2.97,-6.57
+D2R,Haloperidol_3F_Pip_trans,Lplus,Haloperidol_3F_Pip_trans__Lplus,1,-10.49,21.56,4.43,2.93,1.89,174.7,Canonical_Salt_Bridge,1,-10.49,2.93,1.89,174.7,"CRYSTAL-LIKE (dF=0.38A,dCl=1.16A)",-6.66,1,-10.49,2.93,-6.66
+D2R,Haloperidol_M6_3Ar3F_Azet,Lplus,Haloperidol_M6_3Ar3F_Azet__Lplus,1,-9.62,0.02,9.93,3.29,2.89,103.1,Canonical_Salt_Bridge,5,-8.65,4.39,5.24,32.0,"CRYSTAL-LIKE (dF=2.96A,dCl=1.73A)",-4.42,1,-9.62,3.29,-6.24
+D2R,Haloperidol_M7_Morph,Lplus,Haloperidol_M7_Morph__Lplus,1,-9.33,4.27,8.64,3.63,3.72,77.2,Loose_Electrostatic_Contact,3,-9.2,3.89,4.58,44.1,"CRYSTAL-LIKE (dF=1.21A,dCl=1.41A)",-5.12,1,-9.33,3.63,-5.48
+D2R,Haloperidol_M7_2ArMorph_R,Lplus,Haloperidol_M7_2ArMorph_R__Lplus,1,-9.31,26.59,14.08,4.32,5.19,30.2,Loose_Electrostatic_Contact,1,-9.31,4.32,5.19,30.2,"CRYSTAL-LIKE (dF=2.50A,dCl=2.14A)",-4.39,5,-8.3,3.19,-4.39
+D2R,Haloperidol_M7_2ArMorph_S,Lplus,Haloperidol_M7_2ArMorph_S__Lplus,1,-10.11,11.99,5.05,3.0,2.0,159.6,Canonical_Salt_Bridge,2,-9.41,3.1,2.12,156.5,"CRYSTAL-LIKE (dF=2.95A,dCl=2.03A)",-5.89,1,-10.11,3.0,-6.81
+D2R,Haloperidol_33diF_Pip_R,Lplus,Haloperidol_33diF_Pip_R__Lplus,1,-10.01,13.99,9.82,3.24,3.23,81.3,Canonical_Salt_Bridge,5,-9.24,4.09,4.28,72.5,"CRYSTAL-LIKE (dF=2.64A,dCl=2.28A)",-4.77,1,-10.01,3.24,-5.97
+D2R,Haloperidol_33diF_Pip_S,Lplus,Haloperidol_33diF_Pip_S__Lplus,1,-10.77,18.76,4.44,2.9,1.89,164.3,Canonical_Salt_Bridge,1,-10.77,2.9,1.89,164.3,"CRYSTAL-LIKE (dF=0.61A,dCl=0.98A)",-6.68,1,-10.77,2.9,-6.68
+D2R,Clozapine,Lplus,Clozapine__Lplus,1,-7.19,0.0,10.39,9.31,8.49,140.1,Displaced_Away_From_Asp,1,-7.19,9.31,8.49,140.1,NA,-2.18,1,-7.19,9.31,-2.18
+D2R,Risperidone,Lplus,Risperidone__Lplus,1,-9.75,9.54,5.2,2.93,2.03,142.4,Canonical_Salt_Bridge,1,-9.75,2.93,2.03,142.4,NA,-6.05,1,-9.75,2.93,-6.05
+D2R,Chlorpromazine,Lplus,Chlorpromazine__Lplus,1,-6.94,8.53,4.14,3.09,2.08,164.7,Canonical_Salt_Bridge,1,-6.94,3.09,2.08,164.7,NA,-6.27,1,-6.94,3.09,-6.27
+D2R,Haloperidol,L0,Haloperidol__L0,0,-9.56,2.81,5.54,3.79,,,Neutral_No_Donor_LonePair_Near_Asp,1,-9.56,3.79,,,"CRYSTAL-LIKE (dF=1.19A,dCl=1.41A)",0.0,1,-9.56,3.79,0.0
+D2R,Haloperidol_3F_Pip_cis,L0,Haloperidol_3F_Pip_cis__L0,0,-9.49,9.74,8.06,4.46,,,Neutral_No_Donor_LonePair_Near_Asp,2,-9.38,4.01,,,"CRYSTAL-LIKE (dF=0.88A,dCl=2.18A)",0.0,1,-9.49,4.46,0.0
+D2R,Haloperidol_3F_Pip_trans,L0,Haloperidol_3F_Pip_trans__L0,0,-9.9,6.16,5.31,3.89,,,Neutral_No_Donor_LonePair_Near_Asp,2,-9.55,3.92,,,"CRYSTAL-LIKE (dF=0.65A,dCl=0.80A)",0.0,1,-9.9,3.89,0.0
+D2R,Haloperidol_M6_3Ar3F_Azet,L0,Haloperidol_M6_3Ar3F_Azet__L0,0,-9.69,1.43,6.79,3.57,,,Neutral_No_Donor_LonePair_Near_Asp,6,-8.99,4.33,,,"CRYSTAL-LIKE (dF=3.59A,dCl=1.92A)",0.0,1,-9.69,3.57,0.0
+D2R,Haloperidol_M7_Morph,L0,Haloperidol_M7_Morph__L0,0,-9.68,10.54,13.84,3.43,,,Neutral_No_Donor_LonePair_Near_Asp,4,-9.48,3.9,,,"CRYSTAL-LIKE (dF=0.73A,dCl=0.95A)",0.0,1,-9.68,3.43,0.0
+D2R,Haloperidol_M7_2ArMorph_R,L0,Haloperidol_M7_2ArMorph_R__L0,0,-9.96,5.99,8.22,3.33,,,Neutral_No_Donor_LonePair_Near_Asp,2,-9.5,3.3,,,"CRYSTAL-LIKE (dF=0.74A,dCl=1.21A)",0.0,1,-9.96,3.33,0.0
+D2R,Haloperidol_M7_2ArMorph_S,L0,Haloperidol_M7_2ArMorph_S__L0,0,-9.81,0.0,2.42,4.07,,,Neutral_No_Donor_LonePair_Near_Asp,1,-9.81,4.07,,,"CRYSTAL-LIKE (dF=0.71A,dCl=0.95A)",0.0,1,-9.81,4.07,0.0
+D2R,Haloperidol_33diF_Pip_R,L0,Haloperidol_33diF_Pip_R__L0,0,-10.07,4.91,4.81,3.58,,,Neutral_No_Donor_LonePair_Near_Asp,5,-9.4,3.55,,,"CRYSTAL-LIKE (dF=1.96A,dCl=2.83A)",0.0,1,-10.07,3.58,0.0
+D2R,Haloperidol_33diF_Pip_S,L0,Haloperidol_33diF_Pip_S__L0,0,-10.23,3.84,5.05,3.77,,,Neutral_No_Donor_LonePair_Near_Asp,1,-10.23,3.77,,,"CRYSTAL-LIKE (dF=0.79A,dCl=1.53A)",0.0,1,-10.23,3.77,0.0
+D2R,Clozapine,L0,Clozapine__L0,0,-7.85,1.22,0.0,4.12,,,Neutral_No_Donor_LonePair_Near_Asp,1,-7.85,4.12,,,NA,0.0,1,-7.85,4.12,0.0
+D2R,Risperidone,L0,Risperidone__L0,0,-11.52,1.39,2.22,3.67,,,Neutral_No_Donor_LonePair_Near_Asp,1,-11.52,3.67,,,NA,0.0,1,-11.52,3.67,0.0
+D2R,Chlorpromazine,L0,Chlorpromazine__L0,0,-6.54,1.46,2.04,3.71,,,Neutral_No_Donor_LonePair_Near_Asp,1,-6.54,3.71,,,NA,0.0,1,-6.54,3.71,0.0

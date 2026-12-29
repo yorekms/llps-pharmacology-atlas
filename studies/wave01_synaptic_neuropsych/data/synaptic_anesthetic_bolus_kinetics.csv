@@ -1,0 +1,6 @@
+Drug,Q_eff_pH74,Kp_SYN1_WT,Kp_GPHN_Inhib,Kp_Acidic_SV,t_peak_depth_min,peak_anesthetic_depth,t_recovery_25pct_min,peak_SYN1_nM,peak_GPHN_nM,peak_Acidic_SV_nM,acidic_reservoir_frac_at_2h
+Propofol,0.0,1.72,0.69,3.02,12.0,0.738,232.0,5026.9,1949.9,4439.4,0.752
+Etomidate,0.0,1.63,0.75,3.89,18.0,0.609,336.0,1772.7,787.9,2454.1,0.998
+Ketamine,0.557,0.82,1.01,58.4,16.0,0.703,290.0,2935.0,3447.6,63494.7,1.0
+Midazolam,0.059,3.59,1.14,68.53,19.0,0.783,360.0,1135.7,354.6,6511.7,0.995
+Lidocaine,0.76,0.62,1.15,62.79,15.0,0.551,117.0,3859.3,6751.1,107058.3,1.0

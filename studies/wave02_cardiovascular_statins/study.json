@@ -1,0 +1,55 @@
+{
+  "slug": "wave02_cardiovascular_statins",
+  "order": 2,
+  "wave_badge": "Wave 2 · Cardiovascular & Statins",
+  "accent": "emerald",
+  "title": "Cardiovascular Blockbusters: The ARB vs. β-Blocker Electrostatic Mirror, Cardiac Dyad GDMT & Statin Myopathy",
+  "subtitle": "AKAP5/AKAP79, PDE4D, CACNA1C/CaV1.2, RYR2, HMGCR · Candesartan, Losartan→EXP3174, Carvedilol, Metoprolol, Atorvastatin, Pravastatin",
+  "patient_scale": "500M+ hypertension, heart failure & hyperlipidemia patients globally",
+  "status": "Completed (Docking + Power + SOP)",
+  "completed_date": "2026-12-20",
+  "origin_machine": "Primary Linux Workstation (Core Ultra 7 155H)",
+  "cockpit_preset": "cardiac_gdmt",
+  "summary_one_liner": "Why ARBs and β-blockers synergize at opposite poles of the cardiac dyad condensate, why lipophilic statins cause 61× more skeletal muscle trapping than Pravastatin, and why Mouse AKAP150 fails to model human heart failure.",
+  "clinical_puzzle": "Over 500 million patients take ARBs (anionic), β-blockers (cationic), and statins daily. Guideline-directed heart-failure therapy (GDMT) pairs an ARB with Carvedilol—dramatically outperforming Atenolol—while lipophilic statins trigger painful skeletal myopathy despite targeting liver HMGCR. Meanwhile, preclinical mouse heart-failure models routinely mispredict human clinical responses.",
+  "physics_breakthrough": "Across 38 Lombardo cardiovascular drugs, log10(Kp_Acid) predicts human Vd,ss at rho = 0.713 (p = 5.1e-7) while cLogP completely fails (rho = 0.070, p = 0.68; paired delta-rho = +0.643, p = 0.0002). Explicit 18-slab CALVADOS-2 MD (198 ns) resolved a 14.22 mV core (22.04 mV peak) cardiac dyad Donnan dipole: cationic PDE4D (+6.27 mV) selectively enriches anionic ARBs (Candesartan 48.5×, CYP2C9 metabolite EXP3174 2.27× > Losartan), whereas anionic AKAP5 (-4.39 mV) and hyperphosphorylated failing-heart RYR2 6pS (-7.95 mV, -9.19 mV collapse!) pull cationic Carvedilol (+54% surge)—explaining 62–71% dual-niche GDMT coverage vs 5.6% for hydrophilic Atenolol. On HMGCR (1HWK), β1-AR (7BVQ), and AT1R (4YAY XFEL) (260 n=5 Vina runs, all <= 1.01 Å crystal RMSD), compact Atorvastatin_M4_Pyridine (3.05× muscle cut) and Goldilocks (S)-Carvedilol_M7_Morph (2.5× Ki, cutting HF RyR2 shock +31% -> +5.8%) define the 3D Pareto frontier.",
+  "kpis": [
+    { "value": "ρ = 0.713", "label": "CV Lombardo Vd,ss", "sub": "p = 5.1e-7 vs cLogP NS (ρ = 0.070, p = 0.68)", "color": "emerald" },
+    { "value": "14.2 / 22.0 mV", "label": "Cardiac Dyad Dipole", "sub": "PDE4D (+6.27) vs Failing RyR2 6pS (-7.95 mV)", "color": "sky" },
+    { "value": "61.3×", "label": "Statin Muscle Sink", "sub": "Atorvastatin (42.9×) vs Pravastatin (0.70×)", "color": "amber" },
+    { "value": "13.3×", "label": "Mouse AKAP150 Gap", "sub": "Mouse AKAP150 (-47.4e) collapses dyad vs Human", "color": "rose" },
+    { "value": "3 PDBs (260 runs)", "label": "3D Docking Pareto", "sub": "HMGCR 1HWK, β1-AR 7BVQ, AT1R 4YAY (≤1.01 Å)", "color": "violet" }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Atorvastatin (Muscle-sink 42.9×, clinical myopathy)",
+      "redesign": "Atorvastatin_M4_Fsp3 & Atorvastatin_M4_Pyridine",
+      "mechanism": "Preserves 5/5 HMGCR 1HWK catalytic lock (-8.91 / -8.77 vs -9.00 kcal/mol, NS p = 0.181), halves aqueous strain (13.5 -> 7.2), and cuts skeletal-muscle hydrophobic/condensate sink 2.2–3.1×."
+    },
+    {
+      "parent": "Carvedilol (pKa 7.9, +54% HF RyR2 shock)",
+      "redesign": "(S)-Carvedilol_M7_Morph (pKa 6.6) & M6_BetaF_Sec (pKa 6.7)",
+      "mechanism": "Rescues Carvedilol_M5_CF3's +2.81 kcal/mol β1-AR Asp138 cliff (-2.25 kcal/mol recovery, p = 4.1e-8) while buffering failing-heart RyR2 sequestration (+31.2% -> +5.8%)."
+    },
+    {
+      "parent": "Losartan (Q = -1, PDE4D Kp moderate)",
+      "redesign": "EXP3174 (Q = -2) & Candesartan_M3_NonMet (meta-COOH)",
+      "mechanism": "In-human CYP2C9 activation to EXP3174 delivers a dual win: -0.59 kcal/mol tighter AT1R 4YAY affinity (p = 0.028) + 2.27× higher PDE4D hub enrichment; meta-COOH Candesartan beats ortho-COOH (-0.37 kcal/mol, 5/5 Arg167 clamp)."
+    }
+  ],
+  "rodent_trap": "Triple Rodent-to-Human Cardiac Mismatch: (1) Mouse/Rat AKAP150 (+318 aa, -47.4e) carries ~4× more negative charge than Human/Dog AKAP79 (-12.1e), collapsing heterotypic AKAP+PDE4D coacervation 13.3× (201.5× -> 15.2×) and slamming core potential to -5.08 mV (cutting ARB partitioning 2.0–2.4×); (2) Mouse Cacna1c flips opposite polarity (-0.40 vs Human +1.55 mV); (3) Mouse Hmgcr condenses 5.9× weaker than Human HMGCR.",
+  "gnomad_variants": [
+    "AKAP5 p.R188Q (10.27% AFR), p.E314K (2.71% AFR, +2e rigidifying coacervate & +10.4 mV peak flip), & p.G291R (1.20% EAS, 7.4× AKAP5 ejection)",
+    "CACNA1C p.R1972S / R1924S (5.69% AMR, hyper-compacting C-tail) & p.G1841R / G1795R (5.30% AFR, -1 to His1842, +5.47 mV under ischemia)"
+  ],
+  "epistemic_note": "10,000× Lombardo bootstraps (delta-rho = +0.643, p = 0.0002), 500/500 Monte Carlo GDMT concordance, 5-block CALVADOS-2 triage (15/16 contrasts block-significant p < 0.05), and 260 n = 5 Vina runs are complete; single-seed gnomAD variant point mutations are earmarked for dedicated n = 3 seed replication (note: external Wave 2 n = 3 script hit a flat-dict unpack bug and requires rerun).",
+  "figure_captions": {
+    "fig00_cv_arb_bb_statin_redesigns_2d.png": "ACS-1996 2D grid of clinical ARBs, β-blockers, statins, and Wave 2 Phase-Steering M3/M4/M5 redesigns.",
+    "fig01_lombardo_cv_mirror_and_statin_myopathy.png": "Empirical Lombardo CV cohort (n=38, rho=0.713 vs cLogP NS), ARB vs β-blocker mirror split, GDMT cardiac dyad complementarity, and 61× statin muscle-sink ladder.",
+    "fig02_cv_cross_species_and_gnomad_dyad.png": "Human/Dog/Pig AKAP79 vs Mouse/Rat AKAP150 (-47.4e) divergence and ancestry-stratified AFR/AMR/EAS gnomAD cardiac dyad IDR variants.",
+    "fig03_calvados2_wave2_cardiac_slabs.png": "Explicit 18-slab CALVADOS-2 density profiles, 14.2/22.0 mV cardiac dyad Donnan dipole, HF RyR2 6pS collapse, ischemia rigidification, and triple Mouse mismatch.",
+    "fig04_wave2_3d_docking_pareto_frontier.png": "3D AutoDock Vina n=5 Pareto frontier across HMGCR (1HWK), β1-AR (7BVQ), and AT1R (4YAY XFEL) with matched-state aqueous MMFF94s strain.",
+    "fig05_wave2_pareto_winners_2d_grid.png": "2D gallery of 3D-validated cardiovascular Pareto winners (Atorvastatin_M4_Pyridine, Carvedilol_M7_Morph/M6_BetaF_Sec, Candesartan_M3_NonMet, EXP3174).",
+    "fig06_wave2_statistical_power_validation.png": "10,000× bootstrap CIs, open-acid statin clinical myopathy correlation (rho=1.000), n=500 MC GDMT validation, and 18-slab 5-block MD power triage."
+  }
+}

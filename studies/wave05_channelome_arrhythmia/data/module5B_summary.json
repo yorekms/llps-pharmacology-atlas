@@ -1,0 +1,23 @@
+{
+  "lombardo_channelome_n": 47,
+  "antiarrhythmic_n": 25,
+  "antiseizure_n": 11,
+  "spearman_log10_Kp_Acid_vs_VDss": {
+    "rho": 0.576,
+    "p": 2.267873680778336e-05
+  },
+  "spearman_cLogP_vs_VDss": {
+    "rho": 0.3491,
+    "p": 0.016167808807197658
+  },
+  "antiarrhythmic_median_VDss": 2.9,
+  "antiseizure_median_VDss": 0.71,
+  "antiarrhythmic_over_antiseizure_fold": 4.08,
+  "antiarrhythmic_vs_antiseizure_mw_p": 0.00011032284490497063,
+  "cation_median_VDss": 2.5,
+  "neutral_anion_median_VDss": 0.8,
+  "cation_over_neutral_anion_fold": 3.12,
+  "cation_vs_neutral_anion_mw_p": 0.00139494364110725,
+  "amlodipine_vs_nifedipine_fold": 21.52,
+  "amiodarone_vs_fosphenytoin_fold": 1000.0
+}

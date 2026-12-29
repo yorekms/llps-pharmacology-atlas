@@ -1,0 +1,280 @@
+{
+  "lombardo_bootstrap": {
+    "all_fda": {
+      "cohort": "Lombardo_All_FDA",
+      "n": 1097,
+      "n_boot": 10000,
+      "rho_log10_Kp_Acid": 0.5033,
+      "rho_Kp_95CI": [
+        0.4522,
+        0.5524
+      ],
+      "p_Kp_Acid": 1.6407635087521236e-71,
+      "rho_cLogP": 0.3046,
+      "rho_cLogP_95CI": [
+        0.2472,
+        0.3611
+      ],
+      "p_cLogP": 5.487621122314922e-25,
+      "delta_rho_Kp_minus_cLogP": 0.1987,
+      "delta_rho_95CI": [
+        0.1367,
+        0.2621
+      ],
+      "p_bootstrap_Kp_beats_cLogP": 0.0001
+    },
+    "cns_subset": {
+      "cohort": "Lombardo_CNS_Psychotropic_Anesthetic",
+      "n": 37,
+      "n_boot": 10000,
+      "rho_log10_Kp_Acid": 0.4132,
+      "rho_Kp_95CI": [
+        0.1049,
+        0.6694
+      ],
+      "p_Kp_Acid": 0.011023860385725276,
+      "rho_cLogP": 0.1462,
+      "rho_cLogP_95CI": [
+        -0.2096,
+        0.4624
+      ],
+      "p_cLogP": 0.38780715679923133,
+      "delta_rho_Kp_minus_cLogP": 0.267,
+      "delta_rho_95CI": [
+        -0.1823,
+        0.7162
+      ],
+      "p_bootstrap_Kp_beats_cLogP": 0.2452
+    },
+    "charge_stratified_tests": {
+      "n_anions": 237,
+      "n_neutrals": 397,
+      "n_cations": 463,
+      "median_anions": 0.22,
+      "median_neutrals": 0.94,
+      "median_cations": 2.39,
+      "cation_over_anion_fold": 10.86,
+      "cation_over_anion_95CI": [
+        8.7,
+        12.73
+      ],
+      "kruskal_wallis_H": 353.32,
+      "kruskal_wallis_p": 1.894525210879293e-77,
+      "mannwhitney_cation_vs_anion_p": 5.763849327679015e-64,
+      "mannwhitney_cation_vs_neutral_p": 1.2894124766006985e-21,
+      "mannwhitney_neutral_vs_anion_p": 8.95452743877172e-42
+    }
+  },
+  "genetics_and_d1r_exact": {
+    "drd1_ecl2_human_vs_rat_fisher": {
+      "ecl2_diffs": 9,
+      "ecl2_len": 31,
+      "ecl2_rate_pct": 29.03,
+      "non_ecl2_diffs": 35,
+      "non_ecl2_len": 415,
+      "non_ecl2_rate_pct": 8.43,
+      "odds_ratio": 4.44,
+      "fisher_exact_p": 0.0015203493753141507
+    },
+    "drd1_gnomad_wilson_95CI": [
+      {
+        "rsid": "rs74414188",
+        "hgvsp": "p.S259Y",
+        "region": "ICL3(Gs_Loop)",
+        "ac_global": 3861,
+        "an_global": 1614136,
+        "af_global_pct": 0.2392,
+        "max_ancestry": "ASJ",
+        "ac_ancestry": 1358,
+        "an_ancestry": 29608,
+        "af_ancestry_pct": 4.587,
+        "wilson_95CI_pct": [
+          4.354,
+          4.831
+        ]
+      },
+      {
+        "rsid": "rs144813919",
+        "hgvsp": "p.A353V",
+        "region": "C-tail_IDR(352-446)",
+        "ac_global": 542,
+        "an_global": 1614008,
+        "af_global_pct": 0.0336,
+        "max_ancestry": "MID",
+        "ac_ancestry": 16,
+        "an_ancestry": 6062,
+        "af_ancestry_pct": 0.264,
+        "wilson_95CI_pct": [
+          0.163,
+          0.428
+        ]
+      },
+      {
+        "rsid": "rs146816422",
+        "hgvsp": "p.G11R",
+        "region": "N-term",
+        "ac_global": 480,
+        "an_global": 1614108,
+        "af_global_pct": 0.0297,
+        "max_ancestry": "AFR",
+        "ac_ancestry": 294,
+        "an_ancestry": 75034,
+        "af_ancestry_pct": 0.392,
+        "wilson_95CI_pct": [
+          0.35,
+          0.439
+        ]
+      },
+      {
+        "rsid": "rs200037245",
+        "hgvsp": "p.P250S",
+        "region": "ICL3(Gs_Loop)",
+        "ac_global": 127,
+        "an_global": 1614102,
+        "af_global_pct": 0.0079,
+        "max_ancestry": "SAS",
+        "ac_ancestry": 122,
+        "an_ancestry": 91078,
+        "af_ancestry_pct": 0.134,
+        "wilson_95CI_pct": [
+          0.112,
+          0.16
+        ]
+      },
+      {
+        "rsid": "rs775956849",
+        "hgvsp": "p.T446A",
+        "region": "C-tail_IDR(352-446)",
+        "ac_global": 89,
+        "an_global": 1570730,
+        "af_global_pct": 0.0057,
+        "max_ancestry": "FIN",
+        "ac_ancestry": 6,
+        "an_ancestry": 61784,
+        "af_ancestry_pct": 0.01,
+        "wilson_95CI_pct": [
+          0.004,
+          0.021
+        ]
+      },
+      {
+        "rsid": "rs201076076",
+        "hgvsp": "p.A369V",
+        "region": "C-tail_IDR(352-446)",
+        "ac_global": 88,
+        "an_global": 1614086,
+        "af_global_pct": 0.0055,
+        "max_ancestry": "SAS",
+        "ac_ancestry": 24,
+        "an_ancestry": 91076,
+        "af_ancestry_pct": 0.026,
+        "wilson_95CI_pct": [
+          0.018,
+          0.039
+        ]
+      },
+      {
+        "rsid": "rs367761486",
+        "hgvsp": "p.V75I",
+        "region": "TM1-TM2/ECL1",
+        "ac_global": 79,
+        "an_global": 1613956,
+        "af_global_pct": 0.0049,
+        "max_ancestry": "MID",
+        "ac_ancestry": 3,
+        "an_ancestry": 6084,
+        "af_ancestry_pct": 0.049,
+        "wilson_95CI_pct": [
+          0.017,
+          0.145
+        ]
+      },
+      {
+        "rsid": "rs773841109",
+        "hgvsp": "p.I217V",
+        "region": "ICL3(Gs_Loop)",
+        "ac_global": 77,
+        "an_global": 1614080,
+        "af_global_pct": 0.0048,
+        "max_ancestry": "NFE",
+        "ac_ancestry": 75,
+        "an_ancestry": 1180040,
+        "af_ancestry_pct": 0.006,
+        "wilson_95CI_pct": [
+          0.005,
+          0.008
+        ]
+      },
+      {
+        "rsid": "rs753120440",
+        "hgvsp": "p.H393R",
+        "region": "C-tail_IDR(352-446)",
+        "ac_global": 71,
+        "an_global": 1614070,
+        "af_global_pct": 0.0044,
+        "max_ancestry": "SAS",
+        "ac_ancestry": 65,
+        "an_ancestry": 91092,
+        "af_ancestry_pct": 0.071,
+        "wilson_95CI_pct": [
+          0.056,
+          0.091
+        ]
+      },
+      {
+        "rsid": "rs572625837",
+        "hgvsp": "p.R23H",
+        "region": "N-term",
+        "ac_global": 59,
+        "an_global": 1614164,
+        "af_global_pct": 0.0037,
+        "max_ancestry": "SAS",
+        "ac_ancestry": 22,
+        "an_ancestry": 91080,
+        "af_ancestry_pct": 0.024,
+        "wilson_95CI_pct": [
+          0.016,
+          0.037
+        ]
+      }
+    ],
+    "mailman_16_d1r_charge_split_mannwhitney": {
+      "Kp_Acidic_SV": {
+        "n_cationic": 11,
+        "n_neutral": 5,
+        "median_cationic": 113.9,
+        "median_neutral": 6.84,
+        "fold_ratio_cat_over_neu": 16.65,
+        "mannwhitney_U": 54.0,
+        "mannwhitney_p": 0.0009157509157509158
+      },
+      "Kp_SYN1_WT": {
+        "n_cationic": 11,
+        "n_neutral": 5,
+        "median_cationic": 0.71,
+        "median_neutral": 2.68,
+        "fold_ratio_cat_over_neu": 0.26,
+        "mannwhitney_U": 0.0,
+        "mannwhitney_p": 0.0004578754578754579
+      },
+      "Kp_PDE4D_SpineHub": {
+        "n_cationic": 11,
+        "n_neutral": 5,
+        "median_cationic": 0.81,
+        "median_neutral": 5.68,
+        "fold_ratio_cat_over_neu": 0.14,
+        "mannwhitney_U": 0.0,
+        "mannwhitney_p": 0.0004578754578754579
+      },
+      "Chronic_Washout_Aged2x_d": {
+        "n_cationic": 11,
+        "n_neutral": 5,
+        "median_cationic": 13.5,
+        "median_neutral": 6.75,
+        "fold_ratio_cat_over_neu": 2.0,
+        "mannwhitney_U": 54.0,
+        "mannwhitney_p": 0.0031348505814530626
+      }
+    }
+  }
+}

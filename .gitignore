@@ -1,0 +1,13 @@
+# Keep GitHub repo fast, clean, and GitHub-Pages friendly
+.venv/
+__pycache__/
+*.pyc
+*.npy
+*.npz
+*.dcd
+*.xtc
+*.trr
+*.log
+vina_n5_cache/
+.DS_Store
+Thumbs.db

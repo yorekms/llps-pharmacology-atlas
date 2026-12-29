@@ -1,0 +1,28 @@
+Wave,Gene,Variant,Enriched_Ancestry,Peak_AF,Mechanistic_Motif,Epistemic_Status
+1,SYN1,p.T567A,AFR,4.74%,Reverts -1 of CaMKII Site 2 S568 (RQTSV->RQASI),Single-seed MD null at n=3 (p=0.401); enzymatic CaMKII motif hit
+1,SYN1,p.H433Y,ASJ,1.37%,Swaps pH-gated His for Tyr sticker in S427-S438 cluster,n=3 pH 6.4 suggestive trend (order p=0.065); basal Kp null
+1,SYNGAP1,p.I1115T,EAS,2.54%,+1 to verified pS1114; +4pST flips PSD psi to -3.62 mV,4pST switch confirmed n=3 (p=0.0013); basal point shift null
+1,DRD1,p.S259Y,ASJ,4.59%,Deletes verified ICL3 phosphoserine pS259 (pLI=0.9998),Direct PTM deletion (Mailman D1R Gs/beta-arrestin switch)
+2,AKAP5,p.R188Q,AFR,10.27%,-1e Arg loss in AKAP79 brush,n=1 MD compaction (241 mg/mL); pending n=3 verification
+2,AKAP5,p.E314K,AFR,2.73%,+2e charge-reversal in AKAP79 brush,n=1 rigid coacervate (order 0.913) & +10.4 mV peak flip (n=3 priority)
+2,AKAP5,p.G291R,EAS,1.17%,+1e Arg insertion in AKAP79 brush,n=1 7.4x selective AKAP5 ejection (block p<0.05; n=3 priority)
+2,CACNA1C,p.G1841R,AFR,5.30%,+1e Arg at -1 to His1842 ischemia sensor,n=1 pH 6.4 +5.47 mV Donnan surge (block p<0.01)
+2,CACNA1C,p.R1972S,AMR,5.69%,-1e Arg loss near PKA S1928 site,n=1 hyper-compaction 265.8 mg/mL (n=3 priority)
+3,AR,19Q vs 24Q PolyQ,AFR vs EAS,Common,Ancestry-stratified pos-58 PolyQ repeat length,Tier-1 U-shaped phase curve: 19Q AFR surges MED1 17.3x vs 23Q/24Q
+3,AR,p.G216R,SAS,1.25%,+1e Arg in AR-NTD,n=1 9.2x condensation surge (needs n=3 replication)
+3,MED1,p.S1240G,AFR,2.80%,Phospho-motif Ser deletion in MED1 C-IDR,n=1 2x Kp increase (needs n=3 replication)
+3,MED1,p.S1167F,ASJ,0.57%,Aromatic Phe sticker in MED1 C-IDR,n=1 core-shell bimodal split (needs n=3 replication)
+4,ABL1,p.S972L,ASJ,5.39%,Hydrophobic Leu sticker in ABL1 C-IDR,n=1 16x Kp surge (+10.47 mV; needs n=3 replication)
+4,CLK1,p.N99D,AFR,1.57%,-1e Asp directly -1 to His100 in CLK1 N-IDR,n=1 7.77x SRPK1 ejection & -9.33 mV peak flip (needs n=3)
+4,SRPK1,p.R375G,EAS,1.16%,-1e Arg loss directly -1 to His376,n=1 opposite lock 999x vs CLK1 N99D (needs n=3)
+4,EGFR,p.S1162N,AFR,1.23%,-1 to His1163 in EGFR C-tail,n=1 2.81x Kp lift (needs n=3)
+5,SCN5A,p.H558R,AFR / Global,29.4% / 23.1%,Reverts primate H558-H559 back to Mouse/Dog H558-R559,Tier-1 evolutionary match: -2.19 mV vs Mouse -2.09 mV
+5,SCN5A,p.A572D,FIN,3.76%,-1e Asp at +1 to CaMKII pS571,Electrostatic phosphomimetic next to arrhythmia switch
+5,KCNH2,p.K897T,NFE,35.30%,Creates neo-Akt/PKA phosphosite pT897 (-1e -> -3e),Tier-1 phospho-inversion (-1.38 mV vs WT +0.96 mV)
+5,KCNH2,p.R1047L,FIN,7.03%,Torsades risk allele (-1e Arg -> Leu),n=1 39.6x Kp drop to 25.2x (needs n=3)
+6,MAVS,p.S409F,AFR,37.47%,Aromatic Phe sticker +1 to verified pS408 (asthma/SLE GWAS),Tier-2 n=1 provisional (block p=0.124 -> Priority n=3)
+6,MAVS,p.Q198K,MID / Global,20.29% / 15.35%,+1e Lys near His196 (clinical SLE modifier),Sequence +1e electrostatic shift
+6,NR3C1,p.N363S,NFE,3.34%,Classic steroid-hypersensitivity allele in GR AF-1,Tier-2 n=1 provisional (block p=0.080 -> Priority n=3)
+6,NR3C1,p.R23K,NFE,2.82%,Classic ER22/23EK steroid-resistance allele,Arg->Lys sticker weakening in GR AF-1
+6,LCP2,p.S410C,NFE,1.89%,Directly deletes verified phosphosite pS410,Direct PTM deletion; Tier-2 n=1 MD (block p=0.176 -> Priority n=3)
+6,SRRM2,p.R682C,SAS,1.49%,-1e Arg loss in SRRM2 RS repeat,Tier-2 n=1 likely null (block p=0.860 -> Priority n=3)

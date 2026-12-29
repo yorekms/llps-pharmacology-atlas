@@ -1,0 +1,29 @@
+Regime,Combination,Combined_PDE4D_Occ,Combined_AKAP5_Occ,Combined_Dyad_Score
+Human_WT_AKAP79,GDMT: Valsartan + Carvedilol,0.8,0.408,62.4
+Human_WT_AKAP79,GDMT: Candesartan + Carvedilol,0.93,0.44,70.9
+Human_WT_AKAP79,GDMT: EXP3174 + Metoprolol,0.847,0.184,54.9
+Human_WT_AKAP79,LIFE Trial: Losartan/EXP3174 vs Atenolol (Delta),0.814,-0.016,44.0
+AFR_AKAP5_R188Q_10.3pct,GDMT: Valsartan + Carvedilol,0.765,0.383,59.3
+AFR_AKAP5_R188Q_10.3pct,GDMT: Candesartan + Carvedilol,0.916,0.407,68.7
+AFR_AKAP5_R188Q_10.3pct,GDMT: EXP3174 + Metoprolol,0.823,0.159,52.4
+AFR_AKAP5_R188Q_10.3pct,LIFE Trial: Losartan/EXP3174 vs Atenolol (Delta),0.794,-0.031,42.3
+AFR_AKAP5_E314K_2.7pct,GDMT: Valsartan + Carvedilol,0.739,0.318,55.0
+AFR_AKAP5_E314K_2.7pct,GDMT: Candesartan + Carvedilol,0.904,0.356,65.8
+AFR_AKAP5_E314K_2.7pct,GDMT: EXP3174 + Metoprolol,0.806,0.151,51.1
+AFR_AKAP5_E314K_2.7pct,LIFE Trial: Losartan/EXP3174 vs Atenolol (Delta),0.779,0.016,43.6
+EAS_AKAP5_G291R_1.2pct,GDMT: Valsartan + Carvedilol,0.817,0.417,63.7
+EAS_AKAP5_G291R_1.2pct,GDMT: Candesartan + Carvedilol,0.938,0.456,72.1
+EAS_AKAP5_G291R_1.2pct,GDMT: EXP3174 + Metoprolol,0.858,0.201,56.2
+EAS_AKAP5_G291R_1.2pct,LIFE Trial: Losartan/EXP3174 vs Atenolol (Delta),0.822,0.001,45.3
+AMR_CACNA1C_R1924S_5.7pct,GDMT: Valsartan + Carvedilol,0.731,0.363,56.6
+AMR_CACNA1C_R1924S_5.7pct,GDMT: Candesartan + Carvedilol,0.899,0.388,66.9
+AMR_CACNA1C_R1924S_5.7pct,GDMT: EXP3174 + Metoprolol,0.791,0.151,50.3
+AMR_CACNA1C_R1924S_5.7pct,LIFE Trial: Losartan/EXP3174 vs Atenolol (Delta),0.76,-0.023,40.8
+HeartFailure_Acidosis_pH64,GDMT: Valsartan + Carvedilol,0.711,0.304,52.8
+HeartFailure_Acidosis_pH64,GDMT: Candesartan + Carvedilol,0.894,0.318,63.5
+HeartFailure_Acidosis_pH64,GDMT: EXP3174 + Metoprolol,0.803,0.108,49.0
+HeartFailure_Acidosis_pH64,LIFE Trial: Losartan/EXP3174 vs Atenolol (Delta),0.787,-0.036,41.7
+Mouse_AKAP150_745aa,GDMT: Valsartan + Carvedilol,0.684,0.288,50.6
+Mouse_AKAP150_745aa,GDMT: Candesartan + Carvedilol,0.875,0.331,63.0
+Mouse_AKAP150_745aa,GDMT: EXP3174 + Metoprolol,0.751,0.145,47.9
+Mouse_AKAP150_745aa,LIFE Trial: Losartan/EXP3174 vs Atenolol (Delta),0.723,0.032,41.2

@@ -1,0 +1,39 @@
+Target,Hypothesis,Compound_A,Compound_B,n_seeds,A_mean_sd,B_mean_sd,Delta_A_minus_B_kcal,Pred_Ki_Fold_A_over_B,Welch_p,MannWhitney_p,Cohens_d
+ABL1_2HYY,ABL1 2HYY: Imatinib_M7_Morph (L0) vs Imatinib (L+),Imatinib_M7_Morph,Imatinib,5,-12.30 +/- 0.03,-12.44 +/- 0.03,0.141,1.26,0.0001624553065758418,0.0119252335930176,4.22
+ABL1_2HYY,ABL1 2HYY: Imatinib_M7_CyclicUrea (Q=0 HBD) vs Imatinib (L+),Imatinib_M7_CyclicUrea,Imatinib,5,-13.15 +/- 0.04,-12.44 +/- 0.03,-0.707,0.32,4.434044337167664e-09,0.0119252335930176,-19.09
+ABL1_2HYY,ABL1 2HYY: Imatinib_M7_Morph3One (Q=0) vs Imatinib (L+),Imatinib_M7_Morph3One,Imatinib,5,-12.33 +/- 0.52,-12.44 +/- 0.03,0.109,1.19,0.660692185547563,0.14123816388881966,0.3
+ABL1_2HYY,ABL1 2HYY: Imatinib_M7_Piperazinone (L0) vs Imatinib (L+),Imatinib_M7_Piperazinone,Imatinib,5,-12.38 +/- 0.02,-12.44 +/- 0.03,0.056,1.09,0.013041904399051063,0.0119252335930176,2.15
+ABL1_2HYY,ABL1 2HYY: Imatinib_M6_2FEt_Pip (L0) vs Imatinib (L+),Imatinib_M6_2FEt_Pip,Imatinib,5,-12.10 +/- 0.03,-12.44 +/- 0.03,0.344,1.75,1.177310166922479e-07,0.0119252335930176,11.08
+ABL1_2HYY,ABL1 2HYY: Imatinib_M6_33diF_Pip (L0) vs Imatinib (L+),Imatinib_M6_33diF_Pip,Imatinib,5,-12.90 +/- 0.02,-12.44 +/- 0.03,-0.461,0.47,1.2599213657451888e-08,0.0119252335930176,-16.18
+ABL1_2HYY,ABL1 2HYY: Ponatinib_M7_Morph (L0) vs Ponatinib (L+),Ponatinib_M7_Morph,Ponatinib,5,-12.91 +/- 0.01,-12.80 +/- 0.72,-0.107,0.84,0.7559650250568849,0.15079365079365079,-0.21
+ABL1_2HYY,ABL1 2HYY: Ponatinib_M7_Morph3One (Q=0) vs Ponatinib (L+),Ponatinib_M7_Morph3One,Ponatinib,5,-12.69 +/- 0.02,-12.80 +/- 0.72,0.105,1.19,0.7608184597227017,0.15079365079365079,0.21
+ABL1_3CS9,ABL1 3CS9: Imatinib_M7_Morph (L0) vs Imatinib (L+),Imatinib_M7_Morph,Imatinib,5,-11.95 +/- 0.39,-12.38 +/- 0.01,0.423,1.99,0.07373136974716647,0.0119252335930176,1.52
+ABL1_3CS9,ABL1 3CS9: Imatinib_M7_CyclicUrea (Q=0) vs Imatinib (L+),Imatinib_M7_CyclicUrea,Imatinib,5,-12.78 +/- 0.01,-12.38 +/- 0.01,-0.408,0.52,1.1499298459663093e-09,0.0119252335930176,-37.76
+EGFR_6JXT,EGFR 6JXT (WT): Osimertinib_M7_Morph (L0) vs Osimertinib (L+),Osimertinib_M7_Morph,Osimertinib,5,-8.65 +/- 0.11,-8.74 +/- 0.05,0.085,1.15,0.17565950172123815,0.09523809523809523,0.98
+EGFR_6JXT,EGFR 6JXT (WT): Osimertinib_M5_CF3 (L0) vs Osimertinib (L+),Osimertinib_M5_CF3,Osimertinib,5,-8.92 +/- 0.25,-8.74 +/- 0.05,-0.186,0.74,0.1763644665010556,0.6904761904761905,-1.02
+EGFR_6JXT,EGFR 6JXT (WT): Osimertinib_M6_FAzet (L0) vs Osimertinib (L+),Osimertinib_M6_FAzet,Osimertinib,5,-8.97 +/- 0.05,-8.74 +/- 0.05,-0.232,0.69,8.816706263523252e-05,0.007936507936507936,-4.65
+EGFR_6JXT,EGFR 6JXT (WT): Osimertinib_M7_MethoxyEt (Q=0) vs Osimertinib (L+),Osimertinib_M7_MethoxyEt,Osimertinib,5,-8.47 +/- 0.08,-8.74 +/- 0.05,0.267,1.54,0.0003340358604271263,0.007936507936507936,4.05
+EGFR_6LUD,EGFR 6LUD (L858R/T790M/C797S): Osimertinib_M7_Morph (L0) vs Osimertinib (L+),Osimertinib_M7_Morph,Osimertinib,5,-8.42 +/- 0.05,-8.45 +/- 0.06,0.037,1.06,0.32354455834342893,0.30952380952380953,0.67
+EGFR_6LUD,EGFR 6LUD (L858R/T790M/C797S): Osimertinib_M5_CF3 (L0) vs Osimertinib (L+),Osimertinib_M5_CF3,Osimertinib,5,-8.43 +/- 0.23,-8.45 +/- 0.06,0.023,1.04,0.8426802545971039,0.8412698412698413,0.13
+EGFR_6LUD,EGFR 6LUD (L858R/T790M/C797S): Osimertinib_M6_FAzet (L0) vs Osimertinib (L+),Osimertinib_M6_FAzet,Osimertinib,5,-8.68 +/- 0.03,-8.45 +/- 0.06,-0.226,0.69,0.00022849852321442854,0.007936507936507936,-4.82
+EGFR_6LUD,EGFR 6LUD (L858R/T790M/C797S): Osimertinib_M7_MethoxyEt (Q=0) vs Osimertinib (L+),Osimertinib_M7_MethoxyEt,Osimertinib,5,-8.12 +/- 0.04,-8.45 +/- 0.06,0.336,1.73,1.569693043785269e-05,0.007936507936507936,6.93
+EGFR_4WKQ,EGFR 4WKQ (WT): Erlotinib (Q=0) vs Gefitinib (L0) matched pair,Erlotinib,Gefitinib,5,-7.61 +/- 0.10,-8.11 +/- 0.16,0.501,2.26,0.0007154321988584141,0.007936507936507936,3.78
+EGFR_4WKQ,EGFR 4WKQ (WT): Afatinib_M7_Morph (L0) vs Afatinib (L+),Afatinib_M7_Morph,Afatinib,5,-8.31 +/- 0.08,-8.09 +/- 0.06,-0.218,0.7,0.001905173122639487,0.007936507936507936,-2.96
+VEGFR2_4AGD,VEGFR2 4AGD: Sunitinib_M7_Morph (L0) vs Sunitinib (L+),Sunitinib_M7_Morph,Sunitinib,5,-10.78 +/- 0.02,-9.05 +/- 0.88,-1.731,0.06,0.011842819814102174,0.007936507936507936,-2.77
+VEGFR2_4AGD,VEGFR2 4AGD: Sunitinib_M6_FAzet (L0) vs Sunitinib (L+),Sunitinib_M6_FAzet,Sunitinib,5,-10.38 +/- 0.13,-9.05 +/- 0.88,-1.329,0.12,0.02736476464545087,0.007936507936507936,-2.11
+VEGFR2_4AGD,VEGFR2 4AGD: Sunitinib_M7_MethoxyEt (Q=0) vs Sunitinib (L+),Sunitinib_M7_MethoxyEt,Sunitinib,5,-9.66 +/- 0.08,-9.05 +/- 0.88,-0.604,0.37,0.20124300671823311,0.6904761904761905,-0.96
+ALK_2XP2,ALK 2XP2: Crizotinib_M5_CF3 (L0) vs Crizotinib (L+),Crizotinib_M5_CF3,Crizotinib,5,-9.03 +/- 0.09,-8.97 +/- 0.04,-0.056,0.91,0.23712546401309686,0.15079365079365079,-0.84
+ALK_2XP2,ALK 2XP2: Crizotinib_M7_THP (Q=0) vs Crizotinib (L+),Crizotinib_M7_THP,Crizotinib,5,-8.96 +/- 0.09,-8.97 +/- 0.04,0.008,1.01,0.8613613731383986,0.5296192990034517,0.12
+ALK_2XP2,ALK 2XP2: Crizotinib_M7_NAc (Q=0) vs Crizotinib (L+),Crizotinib_M7_NAc,Crizotinib,5,-9.35 +/- 0.00,-8.97 +/- 0.04,-0.381,0.54,2.1979980410569787e-05,0.0119252335930176,-13.72
+ALK_2XP2,ALK 2XP2: Crizotinib_M6_33diF_Pip (L0) vs Crizotinib (L+),Crizotinib_M6_33diF_Pip,Crizotinib,5,-9.28 +/- 0.07,-8.97 +/- 0.04,-0.303,0.61,8.84679711962547e-05,0.007936507936507936,-5.49
+DYRK1A_3ANR,DYRK1A 3ANR: Cirtuvivint_M7_Morph (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_Morph,Cirtuvivint_SM08502,5,-10.29 +/- 0.04,-10.47 +/- 0.02,0.183,1.35,0.00013849509679371154,0.0119252335930176,6.14
+DYRK1A_3ANR,DYRK1A 3ANR: Cirtuvivint_M7_4OHPip (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_4OHPip,Cirtuvivint_SM08502,5,-10.09 +/- 0.01,-10.47 +/- 0.02,0.383,1.86,7.834832126709366e-08,0.011667312343319386,32.02
+DYRK1A_3ANR,DYRK1A 3ANR: Cirtuvivint_M7_33diF_Pip (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_33diF_Pip,Cirtuvivint_SM08502,5,-10.56 +/- 0.01,-10.47 +/- 0.02,-0.082,0.88,2.692341767539702e-05,0.0119252335930176,-5.6
+DYRK1A_6S14,DYRK1A 6S14: Cirtuvivint_M7_Morph (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_Morph,Cirtuvivint_SM08502,5,-10.01 +/- 0.01,-9.62 +/- 0.15,-0.391,0.53,0.004328228736715014,0.007936507936507936,-3.65
+DYRK1A_6S14,DYRK1A 6S14: Cirtuvivint_M7_4OHPip (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_4OHPip,Cirtuvivint_SM08502,5,-9.90 +/- 0.01,-9.62 +/- 0.15,-0.283,0.63,0.013674635238260862,0.015970696353780123,-2.64
+CLK1_6ZLN,CLK1 6ZLN: Cirtuvivint_M7_Morph (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_Morph,Cirtuvivint_SM08502,5,-11.21 +/- 0.06,-11.41 +/- 0.03,0.201,1.38,0.0007300312250188087,0.007936507936507936,4.02
+CLK1_6ZLN,CLK1 6ZLN: Cirtuvivint_M7_4OHPip (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_4OHPip,Cirtuvivint_SM08502,5,-11.79 +/- 0.02,-11.41 +/- 0.03,-0.374,0.54,3.1269606630110757e-07,0.007936507936507936,-14.38
+CLK1_6ZLN,CLK1 6ZLN: Cirtuvivint_M7_33diF_Pip (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_33diF_Pip,Cirtuvivint_SM08502,5,-12.53 +/- 0.04,-11.41 +/- 0.03,-1.115,0.16,2.006483856399146e-10,0.007936507936507936,-29.4
+CLK2_6FYL,CLK2 6FYL: Cirtuvivint_M7_Morph (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_Morph,Cirtuvivint_SM08502,5,-10.32 +/- 0.02,-10.61 +/- 0.30,0.287,1.59,0.10131553907120089,0.6904761904761905,1.34
+CLK2_6FYL,CLK2 6FYL: Cirtuvivint_M7_4OHPip (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_4OHPip,Cirtuvivint_SM08502,5,-10.84 +/- 0.25,-10.61 +/- 0.30,-0.232,0.69,0.22501339897096315,0.05555555555555555,-0.83
+CLK2_6FYL,CLK2 6FYL: Cirtuvivint_M7_33diF_Pip (Q=0) vs Cirtuvivint (L+),Cirtuvivint_M7_33diF_Pip,Cirtuvivint_SM08502,5,-10.69 +/- 0.21,-10.61 +/- 0.30,-0.086,0.87,0.6185825305436496,1.0,-0.33

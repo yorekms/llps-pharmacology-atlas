@@ -1,0 +1,12 @@
+Ref_Drug,Comp_Drug,Q_change,Lyso_Trap_Reduction_A_over_B,MED1_Hub_Gain_B_over_A,ARV7_MED1_Gain_B_over_A,MED1_to_Lyso_Selectivity_Gain,QED_change,PAINS_Comp
+Tamoxifen,Tamoxifen_M5_CF3,+1 -> +0,3.01,2.68,2.09,7.9,0.45 -> 0.34,Clean
+4OH_Tamoxifen,4OH_Tamoxifen_M5_CF3,+1 -> +0,3.01,2.68,2.09,8.16,0.50 -> 0.37,Clean
+Raloxifene,Raloxifene_33diF_Pip,+1 -> +0,3.41,2.25,1.79,7.83,0.32 -> 0.28,Clean
+Elacestrant,Elacestrant_M5_CF3,+1 -> +0,3.23,2.42,1.91,8.0,0.37 -> 0.31,Clean
+Bazedoxifene,Fulvestrant,+1 -> +0,16.03,0.64,0.42,10.21,0.33 -> 0.17,Clean
+Abemaciclib,Abemaciclib_M7_Morph,+2 -> +0,13.72,4.05,2.61,62.0,0.38 -> 0.43,Clean
+Abemaciclib,Palbociclib,+2 -> +1,10.63,0.64,0.51,7.5,0.38 -> 0.57,Clean
+Palbociclib,Palbociclib_M5_CF3,+1 -> +0,2.75,3.01,2.33,8.4,0.57 -> 0.47,Clean
+Enzalutamide,Enzalutamide_M4_cMod,+0 -> -1,4.09,1.79,1.45,7.28,0.55 -> 0.45,Clean
+Apalutamide,Apalutamide_M4_cMod,+0 -> -1,4.16,1.72,1.4,7.2,0.54 -> 0.45,Clean
+Enzalutamide,EPI_7386_Masofaniten,+0 -> +0,0.49,2.01,2.08,0.99,0.55 -> 0.37,Clean

@@ -1,0 +1,7 @@
+Drug,Q,Kp_Acidic_SV,Aged_vs_Young_FreeDrug_Pct,Opt_Dose_Young_nmol_kg,Opt_Dose_Aged_nmol_kg,Aged_Dose_Shift_Fold
+2_Methyldihydrexidine,1,113.9,56.4,146.59,257.4,1.76
+Dihydrexidine,1,103.12,57.5,83.48,146.59,1.76
+CY_208_243,1,251.93,49.5,83.48,146.59,1.76
+PF_06256142,0,31.02,78.6,35.88,47.54,1.32
+PF_06412562,0,13.66,86.1,27.07,27.07,1.0
+Tavapadon,0,6.84,91.5,20.43,27.07,1.33

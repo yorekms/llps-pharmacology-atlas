@@ -1,0 +1,16 @@
+Claim,Metric,n_each,A_mean_sd,B_mean_sd,Delta_A_minus_B,Welch_p,MannWhitney_p,Cohens_d
+SERT: Citalopram_M7_Morph beats Citalopram_M5_CF3 (dG_app_SB),dG_app_SB_prim_kcal,5,-8.62 +/- 0.37,-7.10 +/- 0.11,-1.513,0.00042630552539278617,0.007936507936507936,-5.55
+SERT: Citalopram_M6_FAzet beats Citalopram_M5_CF3 (dG_app_SB),dG_app_SB_prim_kcal,5,-9.04 +/- 0.03,-7.10 +/- 0.11,-1.935,8.824900267794359e-07,0.007936507936507936,-23.89
+SERT: Citalopram_M7_Morph tighter Asp98 than M5_CF3 (d_Asp),d_Asp_prim_A,5,3.15 +/- 0.76,7.26 +/- 0.07,-4.11,0.0002442987084859953,0.011159425282914755,-7.63
+SERT: Paroxetine_M5_CF3 ejected from Asp98 vs Parent (d_Asp),d_Asp_prim_A,5,6.14 +/- 0.02,3.35 +/- 0.02,2.798,4.738558494343731e-16,0.0119252335930176,148.5
+SERT: Fluoxetine_M7_Morph beats Fluoxetine_M5_CF3 (dG_app_SB),dG_app_SB_prim_kcal,5,-8.28 +/- 0.03,-6.59 +/- 0.08,-1.689,1.1557983976852161e-07,0.007936507936507936,-27.3
+D2R: (4S) beats (4R)-Haloperidol_33diF_Pip enantioselectivity,dG_app_SB_prim_kcal,5,-8.39 +/- 0.01,-6.97 +/- 0.30,-1.42,0.00045215088423014186,0.007936507936507936,-6.65
+D2R: Haloperidol_3F_Pip_trans beats Parent crystal-mode (dG_SB),dG_app_SB_prim_kcal,5,-9.90 +/- 0.01,-9.14 +/- 0.18,-0.766,0.0006287227659231247,0.0119252335930176,-6.06
+D2R: (4S)-Haloperidol_33diF_Pip tighter Asp114 than (4R),d_Asp_prim_A,5,2.92 +/- 0.02,4.01 +/- 0.18,-1.09,0.0001473697199944357,0.0119252335930176,-8.62
+D1R: 2MDHX crashes in 7X2D vs 7JV5 catechol pocket,vina_prim_kcal,5,-6.44 +/- 0.16,-9.98 +/- 0.01,3.541,9.064482726113639e-07,0.0119252335930176,31.09
+D1R: Dihydrexidine crashes in 7X2D vs 7JV5 catechol pocket,vina_prim_kcal,5,-6.21 +/- 0.03,-9.57 +/- 0.01,3.354,1.2826502194591645e-12,0.007936507936507936,157.66
+D1R: CY 208-243 crashes in 7X2D vs 7JV5 catechol pocket,vina_prim_kcal,5,-5.61 +/- 0.01,-10.42 +/- 0.01,4.802,1.0820221667777611e-14,0.007936507936507936,419.23
+D1R: Ecopipam crashes in 7X2D vs 7JV5 catechol pocket,vina_prim_kcal,5,-5.16 +/- 0.01,-8.27 +/- 0.01,3.116,1.3049558351244848e-18,0.011667312343319386,262.49
+D1R: Tavapadon beats 2MDHX in 7X2D non-catechol pocket,vina_prim_kcal,5,-9.71 +/- 0.01,-6.44 +/- 0.16,-3.27,1.3598781667404985e-06,0.007936507936507936,-28.78
+D1R: PF-06256142 beats 2MDHX in 7X2D non-catechol pocket,vina_prim_kcal,5,-9.72 +/- 0.02,-6.44 +/- 0.16,-3.283,1.0928926447391749e-06,0.007936507936507936,-28.74
+D1R: PF-06412562 beats 2MDHX in 7X2D non-catechol pocket,vina_prim_kcal,5,-9.49 +/- 0.01,-6.44 +/- 0.16,-3.048,1.6504252960545976e-06,0.007936507936507936,-26.76

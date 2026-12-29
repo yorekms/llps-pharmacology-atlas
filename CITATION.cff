@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Pragmatic LLPS & IDR Pharmacology Atlas: Six-Wave Biomolecular Condensate Simulation & Phase-Steering Research Hub"
+message: "If you use these datasets, 3D docking complexes, CALVADOS-2 trajectories, or interactive simulators, please cite this repository."
+type: dataset
+authors:
+  - family-names: Yorek
+    given-names: Matthew S.
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+url: "https://yorekms.github.io/llps-pharmacology-atlas/"
+repository-code: "https://github.com/yorekms/llps-pharmacology-atlas"
+keywords:
+  - biomolecular condensates
+  - liquid-liquid phase separation
+  - intrinsically disordered regions
+  - CALVADOS-2
+  - Donnan potential
+  - lysosomal trapping
+  - drug design
+  - pharmacology

@@ -1,0 +1,11 @@
+Claim,n_each,A_mean_sd,B_mean_sd,Delta_A_minus_B,Welch_p,MannWhitney_p,Cohens_d
+GABA_A TMD: Propofol prefers TMD vs BZD ECD pocket,5,-6.81 +/- 0.02,-7.66 +/- 0.02,0.847,1.3909422272321654e-11,0.007936507936507936,41.69
+GABA_A TMD: Etomidate beats S-Ketamine (L+) in TMD pocket,5,-7.08 +/- 0.02,-7.06 +/- 0.01,-0.017,0.1540203261187989,0.24915263858192682,-1.07
+GABA_A TMD: Propofol beats cationic Propofol_NMe2_Cat,5,-6.81 +/- 0.02,-5.39 +/- 0.16,-1.426,2.507005497830542e-05,0.007936507936507936,-12.82
+GABA_A TMD: Propofol_4F retains/improves TMD binding vs Propofol,5,-7.27 +/- 0.02,-6.81 +/- 0.02,-0.457,2.32578095628046e-09,0.007936507936507936,-23.25
+GABA_A TMD: Neutral S-Ketamine (L0) beats Cationic (L+) in TMD,5,-7.14 +/- 0.02,-7.06 +/- 0.01,-0.083,0.00048590509718778117,0.007936507936507936,-5.31
+GABA_A ECD: Midazolam strongly prefers ECD BZD vs TMD,5,-9.51 +/- 0.01,-7.41 +/- 0.00,-2.1,9.34754670712096e-11,0.0119252335930176,-208.37
+GABA_A ECD: Diazepam strongly prefers ECD BZD vs TMD,5,-7.43 +/- 0.13,-5.71 +/- 0.02,-1.725,5.2461855843138436e-06,0.007936507936507936,-18.8
+GABA_A ECD: Flumazenil strongly prefers ECD BZD vs TMD,5,-8.81 +/- 0.03,-5.93 +/- 0.03,-2.876,7.154497677921584e-15,0.007936507936507936,-92.6
+GABA_A ECD: Midazolam beats Propofol in BZD ECD pocket,5,-9.51 +/- 0.01,-7.66 +/- 0.02,-1.848,3.016248125943351e-15,0.007936507936507936,-117.42
+GABA_A ECD: Midazolam beats Lidocaine (L+) in BZD ECD pocket,5,-9.51 +/- 0.01,-7.60 +/- 0.01,-1.908,2.983706780689029e-16,0.007936507936507936,-147.94

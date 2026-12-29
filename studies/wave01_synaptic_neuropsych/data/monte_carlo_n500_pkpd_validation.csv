@@ -1,0 +1,9 @@
+Model,Comparison,Metric,n_MC,GroupA_median,GroupA_95PI,GroupB_median,GroupB_95PI,Effect_Ratio_or_Delta_median,Cohens_d,MannWhitney_p,Pct_Draws_Favors_Redesign
+Wave1_Chronic_Young,Fluoxetine vs Fluoxetine_M5_CF3,Washout_80pct_Acidic_days,500,19.5,"[14.24, 27.26]",14.0,"[10.24, 20.00]","1.37x [1.17x, 1.75x]",1.78,5.666783732210327e-109,100.0
+Wave1_Chronic_Young,Citalopram vs Citalopram_M7_Morph,Washout_80pct_Acidic_days,500,13.0,"[9.00, 18.50]",9.5,"[6.50, 12.50]","1.39x [1.19x, 1.70x]",1.91,2.4543806089173773e-117,100.0
+Wave1_Chronic_Young,Haloperidol vs Haloperidol_33diF_Pip,Washout_80pct_Acidic_days,500,13.0,"[9.00, 19.26]",7.5,"[5.50, 10.00]","1.74x [1.36x, 2.37x]",2.73,4.164614815605105e-156,100.0
+Wave1_Chronic_Aged2x,Haloperidol vs Haloperidol_33diF_Pip,Washout_80pct_Acidic_days,500,19.5,"[12.24, 30.50]",8.0,"[6.00, 11.00]","2.35x [1.73x, 3.34x]",3.17,1.2586320290751759e-164,100.0
+Mailman_Aging_2.5x,2_Methyldihydrexidine (Q=+1) vs PF_06256142 (Q=0),Aged_vs_Young_FreeDrug_Retention_Pct,500,56.6,"[50.8%, 65.1%]",79.1,"[71.1%, 86.3%]","+22.0 pp [+19.9, +23.6]",5.76,6.886367579083697e-165,100.0
+Mailman_Aging_2.5x,2_Methyldihydrexidine (Q=+1) vs PF_06412562 (Q=0),Aged_vs_Young_FreeDrug_Retention_Pct,500,56.6,"[50.8%, 65.1%]",86.5,"[79.9%, 91.9%]","+29.6 pp [+26.8, +30.9]",8.58,5.856242913498941e-165,100.0
+Mailman_Aging_2.5x,2_Methyldihydrexidine (Q=+1) vs Tavapadon (Q=0),Aged_vs_Young_FreeDrug_Retention_Pct,500,56.6,"[50.8%, 65.1%]",91.8,"[87.0%, 95.3%]","+35.2 pp [+30.2, +36.7]",11.39,5.856242913498941e-165,100.0
+Mailman_Aging_2.5x,CY_208_243 (Q=+1) vs Tavapadon (Q=0),Aged_vs_Young_FreeDrug_Retention_Pct,500,49.6,"[46.0%, 55.7%]",91.8,"[87.0%, 95.3%]","+42.0 pp [+39.6, +42.7]",17.74,5.856242913498941e-165,100.0

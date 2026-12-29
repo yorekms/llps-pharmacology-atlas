@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Molecular Studio (30 Crystal-Aligned Complexes) — LLPS Pharmacology Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/3dmol@2.4.2/build/3Dmol-min.js" defer></script>
+  <script src="assets/js/hub_data.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+  <script src="assets/js/viewer3d_app.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <section class="hero" style="padding:1.55rem 1.8rem;">
+      <div class="badge-row">
+        <span class="badge badge-sky">3Dmol.js WebGL Studio</span>
+        <span class="badge badge-emerald" id="v3d-count-badge">30 Crystal-Aligned Multi-Ligand Complexes</span>
+        <span class="badge badge-amber">Waves 1, 2, 3, 4 &amp; 6 · pH 7.4 Protonated Receptors</span>
+      </div>
+      <h1>Unified 3D Receptor–Ligand Docking Studio</h1>
+      <p class="lead" style="margin-bottom:0;">
+        Inspect every crystal-aligned receptor complex across the entire program directly in WebGL. Toggle individual crystal reference ligands (gold) and
+        superposed Phase-Steering redesign poses on or off, inspect pocket surfaces, or download any protonated <code>.pdb</code> file.
+      </p>
+    </section>
+
+    <section class="viewer-layout" style="margin-top:1.25rem;">
+      <aside class="viewer-sidebar">
+        <div class="kpi-label" style="margin-bottom:0.4rem;">1. Filter by Study / Wave</div>
+        <select id="v3d-wave-filter" class="input-ctrl" style="width:100%;margin-bottom:0.75rem;"></select>
+        <input id="v3d-search" class="input-ctrl" type="search" placeholder="Search receptor (e.g., SERT, ABL1, TLR8)..." style="width:100%;margin-bottom:0.75rem;" />
+        <div class="kpi-label" style="margin-bottom:0.4rem;">2. Select Receptor Complex</div>
+        <div id="v3d-struct-list"></div>
+      </aside>
+
+      <div class="card" style="padding:1rem;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;flex-wrap:wrap;margin-bottom:0.7rem;">
+          <div>
+            <strong id="v3d-active-title" style="font-size:1.02rem;color:#f8fafc;">Loading 3D Studio...</strong>
+            <div id="v3d-active-sub" style="font-size:0.78rem;color:#94a3b8;font-family:var(--font-mono);"></div>
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+            <button class="btn btn-sm" id="btn-v3d-zoom">Zoom Pocket</button>
+            <button class="btn btn-sm" id="btn-v3d-surf">Toggle Surface</button>
+            <button class="btn btn-sm" id="btn-v3d-spin">Spin</button>
+            <a class="btn btn-sm btn-primary" id="btn-v3d-dl" download>Download .pdb</a>
+            <a class="btn btn-sm" id="btn-v3d-study">Open Study →</a>
+          </div>
+        </div>
+
+        <div id="v3d-canvas" class="viewer-canvas"></div>
+
+        <div style="margin-top:0.85rem;">
+          <div class="kpi-label" style="margin-bottom:0.45rem;">Superposed Ligand Layers (Click to Show / Hide)</div>
+          <div id="v3d-ligands" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0.45rem;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('viewer3d', '');
+      AtlasUI.initFooter('');
+      if (window.initViewer3DStudio) window.initViewer3DStudio();
+    });
+  </script>
+</body>
+</html>

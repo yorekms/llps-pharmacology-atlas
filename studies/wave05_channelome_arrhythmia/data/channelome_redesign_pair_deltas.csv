@@ -1,0 +1,15 @@
+Ref_Drug,Comp_Drug,Q74_change,Q50_change,Lyso_Trap_Reduction_A_over_B,HCN4_Hub_Gain_B_over_A,HCN4_to_Lyso_Selectivity_Gain,CFTR_PKA_Gain_B_over_A,QED_change,PAINS_Comp
+Amiodarone,Amiodarone_M7_Morph,+0.95 -> +0.09,+1.00 -> +0.96,1.27,1.19,1.51,0.48,0.17 -> 0.21,Clean
+Amiodarone,Amiodarone_33diF_Pip,+0.95 -> +0.02,+1.00 -> +0.80,1.21,1.65,2.0,0.61,0.17 -> 0.17,Clean
+Amiodarone,Amiodarone_M5_CF3,+0.95 -> +0.00,+1.00 -> +0.44,1.88,1.71,3.21,0.63,0.17 -> 0.15,Clean
+Amiodarone,Amiodarone_M7_Polar,+0.95 -> +0.09,+1.00 -> +0.96,1.57,0.93,1.47,0.38,0.17 -> 0.24,Clean
+Dronedarone,Dronedarone_M5_CF3,+0.99 -> +0.00,+1.00 -> +0.44,2.17,1.48,3.22,0.53,0.13 -> 0.15,Clean
+Flecainide,Flecainide_M7_Morph,+0.99 -> +0.20,+1.00 -> +0.98,1.29,1.09,1.41,0.48,0.67 -> 0.67,Clean
+Flecainide,Flecainide_55diF_Pip,+0.99 -> +0.03,+1.00 -> +0.86,1.14,1.63,1.85,0.59,0.67 -> 0.62,Clean
+Propafenone,Propafenone_M7_Morph,+0.97 -> +0.11,+1.00 -> +0.97,1.18,1.28,1.51,0.51,0.49 -> 0.69,Clean
+Dofetilide,Dofetilide_M5_CF3,+0.97 -> +0.00,+1.00 -> +0.39,1.88,1.87,3.52,0.67,0.55 -> 0.46,Clean
+Ranolazine,Ranolazine_33diF,+0.39 -> +0.01,+0.99 -> +0.61,1.48,1.34,1.98,0.9,0.64 -> 0.60,Clean
+Ivabradine,Ivabradine_M5_CF3,+0.93 -> +0.00,+1.00 -> +0.44,1.75,1.83,3.21,0.69,0.53 -> 0.43,Clean
+Amlodipine,Nifedipine,+0.94 -> +0.00,+1.00 -> +0.00,3.86,1.46,5.63,0.56,0.50 -> 0.51,Clean
+Lumacaftor,Lumacaftor_MOD1_Amide,-1.00 -> +0.00,-0.76 -> +0.00,0.42,0.55,0.23,1.58,0.58 -> 0.61,Clean
+Lumacaftor,Tezacaftor,-1.00 -> +0.00,-0.76 -> +0.00,0.49,0.46,0.23,1.24,0.58 -> 0.36,Clean

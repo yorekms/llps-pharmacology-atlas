@@ -1,0 +1,65 @@
+Regime,Drug,Q_pH74,LBD_Intact,AR_Activity_Gain,Kp_AR_NTD_eff,Kp_ARV7_MED1_eff,C_AR_Hub_uM,Transcriptional_Suppression_pct,Regime_Note
+Human_AR_23Q_WT_HSPC,Enzalutamide,0.0,1.0,1.0,3.88,4.74,4.221,76.2,Canonical 23Q hormone-sensitive PCa
+Human_AR_23Q_WT_HSPC,Enzalutamide_M4_cMod,-1.0,1.0,1.0,1.63,6.86,6.342,83.9,Canonical 23Q hormone-sensitive PCa
+Human_AR_23Q_WT_HSPC,Apalutamide,0.0,1.0,1.0,3.28,4.09,3.71,71.8,Canonical 23Q hormone-sensitive PCa
+Human_AR_23Q_WT_HSPC,Apalutamide_M4_cMod,-1.0,1.0,1.0,1.35,5.72,5.389,80.3,Canonical 23Q hormone-sensitive PCa
+Human_AR_23Q_WT_HSPC,Darolutamide,0.0,1.0,1.0,4.51,5.8,4.954,79.6,Canonical 23Q hormone-sensitive PCa
+Human_AR_23Q_WT_HSPC,Bicalutamide,0.0,1.0,1.0,2.7,3.33,3.09,46.0,Canonical 23Q hormone-sensitive PCa
+Human_AR_23Q_WT_HSPC,EPI_001_Ralaniten,0.0,1.0,1.0,2.69,3.51,3.238,61.0,Canonical 23Q hormone-sensitive PCa
+Human_AR_23Q_WT_HSPC,EPI_7386_Masofaniten,0.0,1.0,1.0,7.6,9.86,7.586,91.4,Canonical 23Q hormone-sensitive PCa
+Human_AR_19Q_AFR_Aggr,Enzalutamide,0.0,1.0,1.35,3.88,4.74,4.152,70.0,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_19Q_AFR_Aggr,Enzalutamide_M4_cMod,-1.0,1.0,1.35,1.6,7.12,6.381,79.3,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_19Q_AFR_Aggr,Apalutamide,0.0,1.0,1.35,3.28,4.09,3.659,65.0,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_19Q_AFR_Aggr,Apalutamide_M4_cMod,-1.0,1.0,1.35,1.32,5.94,5.451,75.1,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_19Q_AFR_Aggr,Darolutamide,0.0,1.0,1.35,4.51,5.8,4.855,73.9,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_19Q_AFR_Aggr,Bicalutamide,0.0,1.0,1.35,2.7,3.33,3.057,38.4,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_19Q_AFR_Aggr,EPI_001_Ralaniten,0.0,1.0,1.35,2.69,3.51,3.201,53.4,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_19Q_AFR_Aggr,EPI_7386_Masofaniten,0.0,1.0,1.35,7.6,9.86,7.336,88.4,Shorter 19Q AFR allele: +35% transactivation gain & higher PCa risk
+Human_AR_24Q_EAS_Modal,Enzalutamide,0.0,1.0,0.92,3.88,4.74,4.235,77.7,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_24Q_EAS_Modal,Enzalutamide_M4_cMod,-1.0,1.0,0.92,1.63,6.86,6.377,85.1,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_24Q_EAS_Modal,Apalutamide,0.0,1.0,0.92,3.28,4.09,3.72,73.5,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_24Q_EAS_Modal,Apalutamide_M4_cMod,-1.0,1.0,0.92,1.35,5.72,5.413,81.7,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_24Q_EAS_Modal,Darolutamide,0.0,1.0,0.92,4.51,5.8,4.975,81.0,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_24Q_EAS_Modal,Bicalutamide,0.0,1.0,0.92,2.7,3.33,3.097,48.1,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_24Q_EAS_Modal,EPI_001_Ralaniten,0.0,1.0,0.92,2.69,3.51,3.246,63.0,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_24Q_EAS_Modal,EPI_7386_Masofaniten,0.0,1.0,0.92,7.6,9.86,7.638,92.1,Longer 24Q EAS modal allele: lower basal transactivation
+Human_AR_46Q_SBMA_ClinVar,Enzalutamide,0.0,1.0,0.55,3.88,4.74,3.837,84.1,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_46Q_SBMA_ClinVar,Enzalutamide_M4_cMod,-1.0,1.0,0.55,1.69,6.86,5.456,89.2,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_46Q_SBMA_ClinVar,Apalutamide,0.0,1.0,0.55,3.28,4.09,3.422,81.0,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_46Q_SBMA_ClinVar,Apalutamide_M4_cMod,-1.0,1.0,0.55,1.4,5.72,4.754,86.9,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_46Q_SBMA_ClinVar,Darolutamide,0.0,1.0,0.55,4.51,5.8,4.412,86.3,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_46Q_SBMA_ClinVar,Bicalutamide,0.0,1.0,0.55,2.7,3.33,2.902,59.3,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_46Q_SBMA_ClinVar,EPI_001_Ralaniten,0.0,1.0,0.55,2.69,3.51,3.028,72.7,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_46Q_SBMA_ClinVar,EPI_7386_Masofaniten,0.0,1.0,0.55,7.6,9.86,6.298,94.1,Expanded 46Q SBMA: hyper-condensed / hardened toxic PolyQ inclusions
+Human_AR_G216R_SAS,Enzalutamide,0.0,1.0,1.15,3.88,4.74,4.125,73.1,1.25% SAS triple-Arg patch alters NTD electrostatics
+Human_AR_G216R_SAS,Enzalutamide_M4_cMod,-1.0,1.0,1.15,1.72,7.12,6.311,81.9,1.25% SAS triple-Arg patch alters NTD electrostatics
+Human_AR_G216R_SAS,Apalutamide,0.0,1.0,1.15,3.28,4.09,3.639,68.5,1.25% SAS triple-Arg patch alters NTD electrostatics
+Human_AR_G216R_SAS,Apalutamide_M4_cMod,-1.0,1.0,1.15,1.43,5.94,5.402,78.2,1.25% SAS triple-Arg patch alters NTD electrostatics
+Human_AR_G216R_SAS,Darolutamide,0.0,1.0,1.15,4.51,5.8,4.816,76.7,1.25% SAS triple-Arg patch alters NTD electrostatics
+Human_AR_G216R_SAS,Bicalutamide,0.0,1.0,1.15,2.7,3.33,3.044,42.2,1.25% SAS triple-Arg patch alters NTD electrostatics
+Human_AR_G216R_SAS,EPI_001_Ralaniten,0.0,1.0,1.15,2.69,3.51,3.187,57.2,1.25% SAS triple-Arg patch alters NTD electrostatics
+Human_AR_G216R_SAS,EPI_7386_Masofaniten,0.0,1.0,1.15,7.6,9.86,7.241,89.8,1.25% SAS triple-Arg patch alters NTD electrostatics
+CRPC_AR_TAU5_Ack1_6pY,Enzalutamide,0.0,0.8,1.65,3.88,4.74,3.957,59.8,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_TAU5_Ack1_6pY,Enzalutamide_M4_cMod,-1.0,0.8,1.65,1.21,6.86,5.722,72.1,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_TAU5_Ack1_6pY,Apalutamide,0.0,0.8,1.65,3.28,4.09,3.513,54.5,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_TAU5_Ack1_6pY,Apalutamide_M4_cMod,-1.0,0.8,1.65,1.0,5.72,4.949,67.4,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_TAU5_Ack1_6pY,Darolutamide,0.0,0.8,1.65,4.51,5.8,4.579,64.2,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_TAU5_Ack1_6pY,Bicalutamide,0.0,0.8,1.65,2.7,3.33,2.962,28.4,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_TAU5_Ack1_6pY,EPI_001_Ralaniten,0.0,0.8,1.65,2.69,3.51,3.095,47.5,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_TAU5_Ack1_6pY,EPI_7386_Masofaniten,0.0,0.8,1.65,7.6,9.86,6.676,85.0,CRPC Ack1/Src +6pY makes AR-TAU5 hyper-anionic (-22.8e)
+CRPC_AR_V7_LBD_Deleted,Enzalutamide,0.0,0.0,1.9,3.88,4.74,3.896,13.4,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+CRPC_AR_V7_LBD_Deleted,Enzalutamide_M4_cMod,-1.0,0.0,1.9,2.04,7.97,6.262,68.4,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+CRPC_AR_V7_LBD_Deleted,Apalutamide,0.0,0.0,1.9,3.28,4.09,3.467,11.2,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+CRPC_AR_V7_LBD_Deleted,Apalutamide_M4_cMod,-1.0,0.0,1.9,1.69,6.64,5.462,63.5,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+CRPC_AR_V7_LBD_Deleted,Darolutamide,0.0,0.0,1.9,4.51,5.8,4.494,16.0,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+CRPC_AR_V7_LBD_Deleted,Bicalutamide,0.0,0.0,1.9,2.7,3.33,2.932,0.0,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+CRPC_AR_V7_LBD_Deleted,EPI_001_Ralaniten,0.0,0.0,1.9,2.69,3.51,3.061,43.8,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+CRPC_AR_V7_LBD_Deleted,EPI_7386_Masofaniten,0.0,0.0,1.9,7.6,9.86,6.482,82.7,LBD deleted (0% LBD pocket!) + +4e CE3 tail driving constitutive MED1 hub
+Mouse_Ar_Preclinical_WT,Enzalutamide,0.0,1.0,0.78,3.88,4.74,4.292,80.7,No pos-58 PolyQ + 36% less negative NTD charge vs Human
+Mouse_Ar_Preclinical_WT,Enzalutamide_M4_cMod,-1.0,1.0,0.78,1.86,6.61,6.295,87.4,No pos-58 PolyQ + 36% less negative NTD charge vs Human
+Mouse_Ar_Preclinical_WT,Apalutamide,0.0,1.0,0.78,3.28,4.09,3.763,76.8,No pos-58 PolyQ + 36% less negative NTD charge vs Human
+Mouse_Ar_Preclinical_WT,Apalutamide_M4_cMod,-1.0,1.0,0.78,1.54,5.51,5.319,84.4,No pos-58 PolyQ + 36% less negative NTD charge vs Human
+Mouse_Ar_Preclinical_WT,Darolutamide,0.0,1.0,0.78,4.51,5.8,5.058,83.6,No pos-58 PolyQ + 36% less negative NTD charge vs Human
+Mouse_Ar_Preclinical_WT,Bicalutamide,0.0,1.0,0.78,2.7,3.33,3.124,52.5,No pos-58 PolyQ + 36% less negative NTD charge vs Human
+Mouse_Ar_Preclinical_WT,EPI_001_Ralaniten,0.0,1.0,0.78,2.69,3.51,3.276,67.0,No pos-58 PolyQ + 36% less negative NTD charge vs Human
+Mouse_Ar_Preclinical_WT,EPI_7386_Masofaniten,0.0,1.0,0.78,7.6,9.86,7.854,93.4,No pos-58 PolyQ + 36% less negative NTD charge vs Human

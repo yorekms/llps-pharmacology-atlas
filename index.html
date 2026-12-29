@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pragmatic LLPS &amp; IDR Pharmacology Atlas — Matthew S. Yorek, M.S.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="assets/js/hub_data.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-emerald">All 6 / 6 Pragmatic Waves Complete</span>
+        <span class="badge badge-sky">189 Explicit CALVADOS-2 Slabs (2,079 ns)</span>
+        <span class="badge badge-violet">30 Interactive 3D Receptor Complexes</span>
+        <span class="badge badge-amber">282 SHA-256 Verified Open Files</span>
+      </div>
+      <h1>Biomolecular Condensates, Electrostatic Drug Partitioning &amp; Phase-Steering Pharmacology Across Six Clinical Worlds</h1>
+      <p class="lead">
+        Classical pharmacology treats a human cell like a well-mixed beaker of neutral water. Living cells are actually packed with
+        electrically charged biomolecular condensates (spanning <strong>&minus;18 mV to +14 mV</strong>) and acidic organelles (<strong>pH 4.6&ndash;5.5</strong>)
+        that trap, repel, or concentrate everyday medicines by <strong>10&times; to 350,000&times;</strong>. This open atlas puts all six completed studies—spanning
+        <strong>&gt;1 billion patients</strong> across psychiatry, cardiology, oncology, arrhythmias, epilepsy, asthma, and autoimmunity—out in the open with
+        interactive physics simulators, 3D docking studios, downloadable CSVs, and wet-lab falsification protocols.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="cockpit.html">Launch Interactive Phase-Steering Cockpit →</a>
+        <a class="btn btn-emerald" href="viewer3d.html">Explore 30 3D Receptor Complexes (WebGL)</a>
+        <a class="btn" href="gallery.html">Browse 42 High-Res Figures</a>
+        <a class="btn" href="data-explorer.html">Interactive Charts &amp; Data Explorer</a>
+        <button class="btn" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Read Capstone Synthesis</button>
+      </div>
+    </section>
+
+    <!-- LIVE KPI STRIP -->
+    <section class="kpi-grid" id="home-kpis"></section>
+
+    <!-- EDUCATIONAL VISUAL EXPLAINER (3 INTUITIONS IN 60 SECONDS) -->
+    <div class="section-head">
+      <div>
+        <h2>Where We Are Coming From: Three Visual Intuitions in 60 Seconds</h2>
+        <p>Plain-English diagrams explaining why drug charge (pK<sub>a</sub>) and intrinsically disordered region (IDR) electrostatics govern real patient outcomes.</p>
+      </div>
+      <a class="btn btn-sm btn-primary" href="cockpit.html">Try Live Sliders &amp; Phone-Calculator Proofs →</a>
+    </div>
+
+    <div class="grid-3">
+      <!-- Intuition 1: Lysosomal pH Sponge -->
+      <article class="card">
+        <span class="badge badge-rose">Intuition 1 · Acidic Organelle Trap</span>
+        <h3>Why Basic Drugs Get Stuck in Acidic Lysosomes</h3>
+        <svg viewBox="0 0 360 175" style="width:100%;height:auto;background:#050a14;border:1px solid #223250;border-radius:10px;margin:0.4rem 0 0.7rem;">
+          <rect x="12" y="22" width="142" height="130" rx="10" fill="#0f172a" stroke="#334a73" stroke-width="1.3"/>
+          <text x="83" y="42" fill="#94a3b8" font-size="10.2" font-weight="700" text-anchor="middle">CYTOSOL (pH 7.4)</text>
+          <circle cx="83" cy="78" r="12" fill="#38bdf8" opacity="0.92"/>
+          <text x="83" y="82" fill="#070d19" font-size="10" font-weight="800" text-anchor="middle">B⁰</text>
+          <text x="83" y="114" fill="#bae6fd" font-size="9.4" text-anchor="middle">Neutral form diffuses</text>
+          <text x="83" y="128" fill="#bae6fd" font-size="9.4" text-anchor="middle">freely across membrane</text>
+          <path d="M 156 84 L 208 84" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5,3"/>
+          <polygon points="208,79 218,84 208,89" fill="#38bdf8"/>
+          <text x="278" y="20" fill="#fda4af" font-size="10.2" font-weight="800" text-anchor="middle">LYSOSOME (pH 4.8)</text>
+          <circle cx="278" cy="86" r="50" fill="rgba(251,113,133,0.14)" stroke="#fb7185" stroke-width="2"/>
+          <circle cx="261" cy="74" r="10.5" fill="#fb7185"/><text x="261" y="78" fill="#fff" font-size="8.5" font-weight="800" text-anchor="middle">BH⁺</text>
+          <circle cx="294" cy="70" r="10.5" fill="#fb7185"/><text x="294" y="74" fill="#fff" font-size="8.5" font-weight="800" text-anchor="middle">BH⁺</text>
+          <circle cx="265" cy="102" r="11" fill="#f43f5e"/><text x="265" y="106" fill="#fff" font-size="8" font-weight="800" text-anchor="middle">BH₂²⁺</text>
+          <circle cx="296" cy="99" r="10.5" fill="#fb7185"/><text x="296" y="103" fill="#fff" font-size="8.5" font-weight="800" text-anchor="middle">BH⁺</text>
+          <text x="278" y="158" fill="#fecdd3" font-size="9.4" font-weight="700" text-anchor="middle">400× (mono) / 353,000× (di)!</text>
+        </svg>
+        <p style="margin-bottom:0;">
+          Protonation inside pH 4.8 lysosomes/synaptic vesicles locks basic amines inside. That single equation drives
+          <strong>SSRI 3–6 wk onset lag</strong>, <strong>Abemaciclib/TKI vacuolization resistance</strong>,
+          <strong>Amiodarone lung toxicity</strong>, and <strong>Hydroxychloroquine's 700 L/kg retinopathy</strong>.
+        </p>
+      </article>
+
+      <!-- Intuition 2: Cellular Condensate Voltage Ladder -->
+      <article class="card">
+        <span class="badge badge-sky">Intuition 2 · 32 mV Condensate Dipole</span>
+        <h3>Membraneless Droplets Carry Real Donnan Voltage</h3>
+        <svg viewBox="0 0 360 175" style="width:100%;height:auto;background:#050a14;border:1px solid #223250;border-radius:10px;margin:0.4rem 0 0.7rem;">
+          <defs>
+            <linearGradient id="dipGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="50%" stop-color="#475569"/>
+              <stop offset="100%" stop-color="#10b981"/>
+            </linearGradient>
+          </defs>
+          <text x="18" y="24" fill="#7dd3fc" font-size="10.2" font-weight="800">ANIONIC (−18 mV peak)</text>
+          <text x="18" y="39" fill="#94a3b8" font-size="8.6">LAT 6pY · NPM1 · CFTR 8pS</text>
+          <text x="342" y="24" fill="#6ee7b7" font-size="10.2" font-weight="800" text-anchor="end">CATIONIC (+14 mV peak)</text>
+          <text x="342" y="39" fill="#94a3b8" font-size="8.6" text-anchor="end">SRRM2 · MED1 · PDE4D</text>
+          <text x="180" y="61" fill="#cbd5e1" font-size="9.5" font-weight="700" text-anchor="middle">0 mV (Neutral)</text>
+          <rect x="20" y="72" width="320" height="16" rx="8" fill="url(#dipGrad)"/>
+          <line x1="180" y1="66" x2="180" y2="96" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="3,2"/>
+          <rect x="20" y="112" width="146" height="44" rx="8" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="1"/>
+          <text x="93" y="130" fill="#bae6fd" font-size="9.5" font-weight="700" text-anchor="middle">Pulls Cations (+)</text>
+          <text x="93" y="146" fill="#94a3b8" font-size="8.6" text-anchor="middle">Carvedilol · HCQ · Azelastine</text>
+          <rect x="194" y="112" width="146" height="44" rx="8" fill="rgba(16,185,129,0.12)" stroke="#10b981" stroke-width="1"/>
+          <text x="267" y="130" fill="#a7f3d0" font-size="9.5" font-weight="700" text-anchor="middle">Pulls Anions (−)</text>
+          <text x="267" y="146" fill="#94a3b8" font-size="8.6" text-anchor="middle">MTX-Glu5 · ARBs · Cromolyn</text>
+        </svg>
+        <p style="margin-bottom:0;">
+          Across <strong>189 explicit OpenMM CALVADOS-2 slabs</strong>, Arg-rich hubs (`SRRM2`, `MED1`, `PDE4D`, `SYN1`) hold positive
+          voltage while phospho-activated hubs (`LAT 6pY`, `NPM1`, `CFTR 8pS`, `NR3C1 8pS`) plunge negative—and <strong>acidosis or kinase
+          phosphorylation can flip a droplet's sign on demand</strong>!
+        </p>
+      </article>
+
+      <!-- Intuition 3: 3D Pocket Rule -->
+      <article class="card">
+        <span class="badge badge-emerald">Intuition 3 · 3D Pocket Rulebook</span>
+        <h3>Goldilocks pK<sub>a</sub> vs. True Zero-Basicity (Q = 0)</h3>
+        <svg viewBox="0 0 360 155" style="width:100%;height:auto;background:#050a14;border:1px solid #223250;border-radius:10px;margin:0.4rem 0 0.7rem;">
+          <rect x="14" y="14" width="158" height="126" rx="10" fill="rgba(245,158,11,0.09)" stroke="#f59e0b" stroke-width="1.3"/>
+          <text x="93" y="33" fill="#fcd34d" font-size="10" font-weight="800" text-anchor="middle">BURIED ASP/GLU POCKET</text>
+          <text x="93" y="48" fill="#94a3b8" font-size="8.5" text-anchor="middle">SERT · D2R · β1-AR · ERα</text>
+          <rect x="28" y="60" width="130" height="24" rx="6" fill="#0f172a" stroke="#f59e0b"/>
+          <text x="93" y="76" fill="#fde68a" font-size="9.5" font-weight="700" text-anchor="middle">Goldilocks pKa 6.5–6.8</text>
+          <text x="93" y="104" fill="#cbd5e1" font-size="8.6" text-anchor="middle">Keeps 2.8 Å Asp salt bridge</text>
+          <text x="93" y="118" fill="#cbd5e1" font-size="8.6" text-anchor="middle">Avoids +2.8 kcal/mol M5 cliff</text>
+          <text x="93" y="132" fill="#6ee7b7" font-size="8.6" font-weight="700" text-anchor="middle">Cuts trapping 3–8×</text>
+
+          <rect x="188" y="14" width="158" height="126" rx="10" fill="rgba(16,185,129,0.10)" stroke="#10b981" stroke-width="1.3"/>
+          <text x="267" y="33" fill="#6ee7b7" font-size="10" font-weight="800" text-anchor="middle">SOLVENT-EXIT / KINASE</text>
+          <text x="267" y="48" fill="#94a3b8" font-size="8.5" text-anchor="middle">6 Kinases · CDK4/6 · TLR8 · cGAS</text>
+          <rect x="202" y="60" width="130" height="24" rx="6" fill="#0f172a" stroke="#10b981"/>
+          <text x="267" y="76" fill="#a7f3d0" font-size="9.5" font-weight="700" text-anchor="middle">True Q = 0 (at pH 4.6!)</text>
+          <text x="267" y="104" fill="#cbd5e1" font-size="8.6" text-anchor="middle">Cyclic urea / Morpholin-3-one</text>
+          <text x="267" y="118" fill="#cbd5e1" font-size="8.6" text-anchor="middle">Zero affinity loss (beats parent!)</text>
+          <text x="267" y="132" fill="#6ee7b7" font-size="8.6" font-weight="700" text-anchor="middle">Cuts trapping 14–11,376×</text>
+        </svg>
+        <p style="margin-bottom:0;">
+          Auditing <strong>2,295 n = 5 AutoDock Vina runs across 46 crystal/cryo-EM structures</strong> proved you cannot strip basicity blindly:
+          pocket geometry cleanly separates buried-Asp receptors from zero-penalty solvent-exit &amp; zwitterionic targets.
+        </p>
+      </article>
+    </div>
+
+    <!-- SIX COMPLETED STUDIES + MULTI-COMPUTER DROP-IN CARD -->
+    <div class="section-head" id="studies">
+      <div>
+        <h2>The Six Completed Studies (Plus Plug-and-Play Registry for Additional Simulations)</h2>
+        <p>Each study has its own dedicated educational walkthrough page, interactive simulator preset, 300-DPI figures, 3D complexes, CSV datasets, and reproducible scripts.</p>
+      </div>
+      <a class="btn btn-sm" href="ADD_NEW_STUDY_GUIDE.md" target="_blank">+ How to Add Simulations From Another Computer</a>
+    </div>
+
+    <section class="grid-2" id="studies-grid"></section>
+
+    <!-- CAPSTONE UNIVERSAL LAWS SYNTHESIS VISUAL -->
+    <div class="section-head">
+      <div>
+        <h2>Capstone Master Synthesis: Five Universal Laws Across Waves 1–6</h2>
+        <p>Click the synthesis plate to inspect at 300-DPI zoom, or open the complete Capstone synthesis report inline.</p>
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <button class="btn btn-sm btn-primary" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Read Full Capstone Synthesis</button>
+        <a class="btn btn-sm" href="data-explorer.html">Open Interactive Cross-Wave Plots →</a>
+      </div>
+    </div>
+
+    <div class="grid-2" style="align-items:start;">
+      <article class="figure-card">
+        <div class="figure-well" onclick="AtlasUI.openLightbox('studies/capstone/figures/fig_cap01_6wave_universal_laws.png', 'Capstone 6-Wave Universal Laws', 'Lombardo 6/6 validation, 110-slab Donnan ladder, 5-class 3D pocket taxonomy, and rodent translation traps')">
+          <img src="studies/capstone/figures/fig_cap01_6wave_universal_laws.png" alt="Capstone 6-Wave Universal Laws" loading="lazy" />
+        </div>
+        <div class="figure-caption">
+          <strong>Master Program Plate (Click to Pan &amp; Zoom)</strong>
+          <span>Unites empirical human V<sub>d,ss</sub> across 1,097 FDA drugs, the 25.1/32.0 mV explicit MD proteome dipole, 2,295 n = 5 Vina docking runs, and 11 rodent-to-human IDR translation traps.</span>
+        </div>
+      </article>
+
+      <div class="card">
+        <span class="badge badge-violet">Connected Open Research Hubs</span>
+        <h3>Part of the Broader Condensate Pharmacology Program</h3>
+        <p>This standalone 6-wave atlas directly extends Matthew S. Yorek's foundational studies hosted on GitHub Pages:</p>
+        <ul>
+          <li><strong><a href="https://yorekms.github.io/condensate-pharmacology/pde4-spine-signalosome.html" target="_blank" rel="noopener">Postsynaptic PDE4D / AKAP5 / PKA Signalosome &amp; 80 nm Spine Firewall</a></strong> — 1:1 channeling, Acrodysostosis-2, and interactive all-atom cockpit.</li>
+          <li><strong><a href="https://yorekms.github.io/condensate-pharmacology/tlr4-myddosome/" target="_blank" rel="noopener">TLR4–TIRAP–TRAM–MyD88 Polymer Physics &amp; Neonatal Sepsis Myddosome</a></strong> — Receptor-free signaling, Packet 1 vs Packet 2 bifurcation, and 1.0 &mu;s CALVADOS-2 MD.</li>
+          <li><strong><a href="https://yorekms.github.io/trpm8-osmo-cold/" target="_blank" rel="noopener">TRPM8 Osmosensation &amp; Cold-Metabolic Relaxation Oscillator</a></strong> — 480 ns n=3 explicit-water MD and interactive 5-ODE simulator.</li>
+          <li><strong><a href="https://yorekms.github.io/condensate-pharmacology/preprints.html" target="_blank" rel="noopener">Paper 1 (IDR &amp; LLPS Cell Atlas v3.1) &amp; Paper 2 (Phase-Partitioned Pharmacological Strategy)</a></strong> — Foundational 93,793-protein atlas &amp; 61-drug redesign framework.</li>
+        </ul>
+        <div class="callout c-emerald" style="margin-top:0.95rem;margin-bottom:0;">
+          <div class="callout-title">Adding More Simulations From Another Computer?</div>
+          <p style="margin:0;font-size:0.84rem;">Drop any new study folder into <code>studies/&lt;new_slug&gt;/</code> using <code>studies/_template/study.json</code> and run <code>python3 scripts/build_hub.py</code>. The main hub, 3D viewer, gallery, and SHA-256 manifest update automatically!</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('');
+
+      const D = window.ATLAS_DATA;
+      if (!D) return;
+
+      // Render KPIs
+      const kpis = [
+        { val: `${D.kpis.registered_studies} Studies`, lbl: 'Completed Therapeutic Waves', sub: '>1B global patient scope (Waves 1–6)', cls: '' },
+        { val: `${D.kpis.total_completed_slabs_with_n3} Slabs`, lbl: 'Explicit CALVADOS-2 MD', sub: `${D.kpis.total_md_ns_with_n3.toLocaleString()} ns (110 primary + 79 n=3)`, cls: 'k-emerald' },
+        { val: '6 / 6 Waves', lbl: 'Beat cLogP in Human Vd,ss', sub: '1,097 All-FDA drugs (ρ=0.503, p=1.6e-71)', cls: 'k-amber' },
+        { val: '32.02 mV', lbl: 'Peak Condensate Dipole', sub: '25.13 mV core (+11.5 to −13.6 mV)', cls: 'k-violet' },
+        { val: `${D.kpis.total_pdbs} PDBs`, lbl: '3D Crystal Complexes', sub: `${D.kpis.docking_n5_runs_total.toLocaleString()} n=5 Vina runs (46 crystals)`, cls: 'k-rose' },
+        { val: `${D.kpis.total_figures} Plates`, lbl: '300-DPI Audited Figures', sub: '11 rodent traps · 27 gnomAD v4 variants', cls: '' },
+      ];
+      document.getElementById('home-kpis').innerHTML = kpis.map(k => `
+        <div class="kpi-card ${k.cls}">
+          <div class="kpi-value">${k.val}</div>
+          <div class="kpi-label">${k.lbl}</div>
+          <div class="kpi-sub">${k.sub}</div>
+        </div>
+      `).join('');
+
+      // Render Study Cards
+      const grid = document.getElementById('studies-grid');
+      const cardsHtml = D.studies.map(st => {
+        const ac = st.accent || 'sky';
+        const badgeCls = ['sky','emerald','amber','violet','rose'].includes(ac) ? `badge-${ac}` : 'badge-sky';
+        const pdbBtn = st.pdbs.length
+          ? `<a class="btn btn-sm" href="viewer3d.html?wave=${st.slug}">3D Viewer (${st.pdbs.length})</a>`
+          : '';
+        return `
+          <article class="study-card accent-${ac}">
+            <div>
+              <div class="badge-row" style="justify-content:space-between;margin-bottom:0.55rem;">
+                <span class="badge ${badgeCls}">${st.wave_badge}</span>
+                <span class="badge badge-emerald">${st.status}</span>
+              </div>
+              <h3 style="margin:0 0 0.4rem;font-size:1.12rem;color:#f8fafc;">${st.title}</h3>
+              <p style="margin:0 0 0.7rem;font-size:0.88rem;color:#cbd5e1;">${st.summary_one_liner}</p>
+              <div class="study-meta-strip">
+                <span class="study-meta-pill">${st.patient_scale}</span>
+                <span class="study-meta-pill">${st.figures.length} Figures</span>
+                <span class="study-meta-pill">${st.data.length} Tables</span>
+                <span class="study-meta-pill">${st.pdbs.length} 3D PDBs</span>
+                <span class="study-meta-pill">${st.reports.length} Reports/SOPs</span>
+              </div>
+            </div>
+            <div class="btn-row" style="margin-top:0.5rem;">
+              <a class="btn btn-sm btn-primary" href="studies/${st.slug}/index.html">Open Study Walkthrough →</a>
+              <a class="btn btn-sm" href="cockpit.html?preset=${st.cockpit_preset || 'hcq_mtx'}">Simulate Live</a>
+              ${pdbBtn}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      const dropInCard = `
+        <article class="study-card" style="border-style:dashed;border-left:4px dashed #38bdf8;background:rgba(15,23,42,0.55);">
+          <div>
+            <div class="badge-row" style="margin-bottom:0.55rem;">
+              <span class="badge badge-sky">Plug-and-Play Multi-Computer Slot</span>
+              <span class="badge badge-amber">Ready for Study 7+</span>
+            </div>
+            <h3 style="margin:0 0 0.4rem;font-size:1.12rem;color:#f8fafc;">Add Simulations From Your Other Computer</h3>
+            <p style="margin:0 0 0.7rem;font-size:0.88rem;color:#cbd5e1;">
+              Copy <code>studies/_template/</code> to <code>studies/study07_your_topic/</code>, drop in your PNG figures, CSV tables, optional 3D PDBs, and Markdown reports, then run <code>python3 scripts/build_hub.py</code>. This hub, the 3D Studio, the Figures Gallery, and <code>MANIFEST_SHA256.json</code> update automatically.
+            </p>
+          </div>
+          <div class="btn-row" style="margin-top:0.5rem;">
+            <button class="btn btn-sm btn-primary" onclick="AtlasUI.openReport('ADD_NEW_STUDY_GUIDE.md', 'How to Add Simulations From Another Computer')">Read 30-Second Guide</button>
+            <a class="btn btn-sm" href="studies/_template/study.json" target="_blank">Inspect Template JSON</a>
+          </div>
+        </article>
+      `;
+      grid.innerHTML = cardsHtml + dropInCard;
+    });
+  </script>
+</body>
+</html>

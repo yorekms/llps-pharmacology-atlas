@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wave 2 · Cardiovascular &amp; Statins — Cardiovascular Blockbusters: The ARB vs. β-Blocker Electrostatic Mirror, Cardiac Dyad GDMT &amp; Statin Myopathy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to 6-Wave Atlas Hub</a> · <span>Wave 2 · Cardiovascular &amp; Statins</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-emerald">Wave 2 · Cardiovascular &amp; Statins</span>
+        <span class="badge badge-emerald">Completed (Docking + Power + SOP)</span>
+        <span class="badge badge-sky">500M+ hypertension, heart failure &amp; hyperlipidemia patients globally</span>
+        <span class="badge badge-violet">Completed 2026-12-20</span>
+      </div>
+      <h1>Cardiovascular Blockbusters: The ARB vs. β-Blocker Electrostatic Mirror, Cardiac Dyad GDMT &amp; Statin Myopathy</h1>
+      <p class="lead">Why ARBs and β-blockers synergize at opposite poles of the cardiac dyad condensate, why lipophilic statins cause 61× more skeletal muscle trapping than Pravastatin, and why Mouse AKAP150 fails to model human heart failure.</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: AKAP5/AKAP79, PDE4D, CACNA1C/CaV1.2, RYR2, HMGCR · Candesartan, Losartan→EXP3174, Carvedilol, Metoprolol, Atorvastatin, Pravastatin</span>
+        <span class="study-meta-pill">Origin: Primary Linux Workstation (Core Ultra 7 155H)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=cardiac_gdmt">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (7)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">ρ = 0.713</div>
+            <div class="kpi-label">CV Lombardo Vd,ss</div>
+            <div class="kpi-sub">p = 5.1e-7 vs cLogP NS (ρ = 0.070, p = 0.68)</div>
+          </div>
+          <div class="kpi-card ">
+            <div class="kpi-value">14.2 / 22.0 mV</div>
+            <div class="kpi-label">Cardiac Dyad Dipole</div>
+            <div class="kpi-sub">PDE4D (+6.27) vs Failing RyR2 6pS (-7.95 mV)</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">61.3×</div>
+            <div class="kpi-label">Statin Muscle Sink</div>
+            <div class="kpi-sub">Atorvastatin (42.9×) vs Pravastatin (0.70×)</div>
+          </div>
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">13.3×</div>
+            <div class="kpi-label">Mouse AKAP150 Gap</div>
+            <div class="kpi-sub">Mouse AKAP150 (-47.4e) collapses dyad vs Human</div>
+          </div>
+          <div class="kpi-card k-violet">
+            <div class="kpi-value">3 PDBs (260 runs)</div>
+            <div class="kpi-label">3D Docking Pareto</div>
+            <div class="kpi-sub">HMGCR 1HWK, β1-AR 7BVQ, AT1R 4YAY (≤1.01 Å)</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>Over 500 million patients take ARBs (anionic), β-blockers (cationic), and statins daily. Guideline-directed heart-failure therapy (GDMT) pairs an ARB with Carvedilol—dramatically outperforming Atenolol—while lipophilic statins trigger painful skeletal myopathy despite targeting liver HMGCR. Meanwhile, preclinical mouse heart-failure models routinely mispredict human clinical responses.</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Across 38 Lombardo cardiovascular drugs, log10(Kp_Acid) predicts human Vd,ss at rho = 0.713 (p = 5.1e-7) while cLogP completely fails (rho = 0.070, p = 0.68; paired delta-rho = +0.643, p = 0.0002). Explicit 18-slab CALVADOS-2 MD (198 ns) resolved a 14.22 mV core (22.04 mV peak) cardiac dyad Donnan dipole: cationic PDE4D (+6.27 mV) selectively enriches anionic ARBs (Candesartan 48.5×, CYP2C9 metabolite EXP3174 2.27× &gt; Losartan), whereas anionic AKAP5 (-4.39 mV) and hyperphosphorylated failing-heart RYR2 6pS (-7.95 mV, -9.19 mV collapse!) pull cationic Carvedilol (+54% surge)—explaining 62–71% dual-niche GDMT coverage vs 5.6% for hydrophilic Atenolol. On HMGCR (1HWK), β1-AR (7BVQ), and AT1R (4YAY XFEL) (260 n=5 Vina runs, all &lt;= 1.01 Å crystal RMSD), compact Atorvastatin_M4_Pyridine (3.05× muscle cut) and Goldilocks (S)-Carvedilol_M7_Morph (2.5× Ki, cutting HF RyR2 shock +31% -&gt; +5.8%) define the 3D Pareto frontier.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Atorvastatin (Muscle-sink 42.9×, clinical myopathy)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Atorvastatin_M4_Fsp3 &amp; Atorvastatin_M4_Pyridine</h3>
+            <p style="margin-bottom:0;">Preserves 5/5 HMGCR 1HWK catalytic lock (-8.91 / -8.77 vs -9.00 kcal/mol, NS p = 0.181), halves aqueous strain (13.5 -&gt; 7.2), and cuts skeletal-muscle hydrophobic/condensate sink 2.2–3.1×.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Carvedilol (pKa 7.9, +54% HF RyR2 shock)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">(S)-Carvedilol_M7_Morph (pKa 6.6) &amp; M6_BetaF_Sec (pKa 6.7)</h3>
+            <p style="margin-bottom:0;">Rescues Carvedilol_M5_CF3&#x27;s +2.81 kcal/mol β1-AR Asp138 cliff (-2.25 kcal/mol recovery, p = 4.1e-8) while buffering failing-heart RyR2 sequestration (+31.2% -&gt; +5.8%).</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Losartan (Q = -1, PDE4D Kp moderate)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">EXP3174 (Q = -2) &amp; Candesartan_M3_NonMet (meta-COOH)</h3>
+            <p style="margin-bottom:0;">In-human CYP2C9 activation to EXP3174 delivers a dual win: -0.59 kcal/mol tighter AT1R 4YAY affinity (p = 0.028) + 2.27× higher PDE4D hub enrichment; meta-COOH Candesartan beats ortho-COOH (-0.37 kcal/mol, 5/5 Arg167 clamp).</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Triple Rodent-to-Human Cardiac Mismatch: (1) Mouse/Rat AKAP150 (+318 aa, -47.4e) carries ~4× more negative charge than Human/Dog AKAP79 (-12.1e), collapsing heterotypic AKAP+PDE4D coacervation 13.3× (201.5× -&gt; 15.2×) and slamming core potential to -5.08 mV (cutting ARB partitioning 2.0–2.4×); (2) Mouse Cacna1c flips opposite polarity (-0.40 vs Human +1.55 mV); (3) Mouse Hmgcr condenses 5.9× weaker than Human HMGCR.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>AKAP5 p.R188Q (10.27% AFR), p.E314K (2.71% AFR, +2e rigidifying coacervate &amp; +10.4 mV peak flip), &amp; p.G291R (1.20% EAS, 7.4× AKAP5 ejection)</li>
+<li>CACNA1C p.R1972S / R1924S (5.69% AMR, hyper-compacting C-tail) &amp; p.G1841R / G1795R (5.30% AFR, -1 to His1842, +5.47 mV under ischemia)</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">10,000× Lombardo bootstraps (delta-rho = +0.643, p = 0.0002), 500/500 Monte Carlo GDMT concordance, 5-block CALVADOS-2 triage (15/16 contrasts block-significant p &lt; 0.05), and 260 n = 5 Vina runs are complete; single-seed gnomAD variant point mutations are earmarked for dedicated n = 3 seed replication (note: external Wave 2 n = 3 script hit a flat-dict unpack bug and requires rerun).</p>
+    </div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (7 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig00_cv_arb_bb_statin_redesigns_2d.png", "Fig00 Cv Arb Bb Statin Redesigns 2D", "ACS-1996 2D grid of clinical ARBs, \u03b2-blockers, statins, and Wave 2 Phase-Steering M3/M4/M5 redesigns.")'>
+              <img src="figures/fig00_cv_arb_bb_statin_redesigns_2d.png" alt="Fig00 Cv Arb Bb Statin Redesigns 2D" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig00 Cv Arb Bb Statin Redesigns 2D</strong>
+              <span>ACS-1996 2D grid of clinical ARBs, β-blockers, statins, and Wave 2 Phase-Steering M3/M4/M5 redesigns.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig01_lombardo_cv_mirror_and_statin_myopathy.png", "Fig01 Lombardo Cv Mirror And Statin Myopathy", "Empirical Lombardo CV cohort (n=38, rho=0.713 vs cLogP NS), ARB vs \u03b2-blocker mirror split, GDMT cardiac dyad complementarity, and 61\u00d7 statin muscle-sink ladder.")'>
+              <img src="figures/fig01_lombardo_cv_mirror_and_statin_myopathy.png" alt="Fig01 Lombardo Cv Mirror And Statin Myopathy" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig01 Lombardo Cv Mirror And Statin Myopathy</strong>
+              <span>Empirical Lombardo CV cohort (n=38, rho=0.713 vs cLogP NS), ARB vs β-blocker mirror split, GDMT cardiac dyad complementarity, and 61× statin muscle-sink ladder.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig02_cv_cross_species_and_gnomad_dyad.png", "Fig02 Cv Cross Species And Gnomad Dyad", "Human/Dog/Pig AKAP79 vs Mouse/Rat AKAP150 (-47.4e) divergence and ancestry-stratified AFR/AMR/EAS gnomAD cardiac dyad IDR variants.")'>
+              <img src="figures/fig02_cv_cross_species_and_gnomad_dyad.png" alt="Fig02 Cv Cross Species And Gnomad Dyad" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig02 Cv Cross Species And Gnomad Dyad</strong>
+              <span>Human/Dog/Pig AKAP79 vs Mouse/Rat AKAP150 (-47.4e) divergence and ancestry-stratified AFR/AMR/EAS gnomAD cardiac dyad IDR variants.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig03_calvados2_wave2_cardiac_slabs.png", "Fig03 Calvados2 Wave2 Cardiac Slabs", "Explicit 18-slab CALVADOS-2 density profiles, 14.2/22.0 mV cardiac dyad Donnan dipole, HF RyR2 6pS collapse, ischemia rigidification, and triple Mouse mismatch.")'>
+              <img src="figures/fig03_calvados2_wave2_cardiac_slabs.png" alt="Fig03 Calvados2 Wave2 Cardiac Slabs" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig03 Calvados2 Wave2 Cardiac Slabs</strong>
+              <span>Explicit 18-slab CALVADOS-2 density profiles, 14.2/22.0 mV cardiac dyad Donnan dipole, HF RyR2 6pS collapse, ischemia rigidification, and triple Mouse mismatch.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig04_wave2_3d_docking_pareto_frontier.png", "Fig04 Wave2 3D Docking Pareto Frontier", "3D AutoDock Vina n=5 Pareto frontier across HMGCR (1HWK), \u03b21-AR (7BVQ), and AT1R (4YAY XFEL) with matched-state aqueous MMFF94s strain.")'>
+              <img src="figures/fig04_wave2_3d_docking_pareto_frontier.png" alt="Fig04 Wave2 3D Docking Pareto Frontier" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig04 Wave2 3D Docking Pareto Frontier</strong>
+              <span>3D AutoDock Vina n=5 Pareto frontier across HMGCR (1HWK), β1-AR (7BVQ), and AT1R (4YAY XFEL) with matched-state aqueous MMFF94s strain.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig05_wave2_pareto_winners_2d_grid.png", "Fig05 Wave2 Pareto Winners 2D Grid", "2D gallery of 3D-validated cardiovascular Pareto winners (Atorvastatin_M4_Pyridine, Carvedilol_M7_Morph/M6_BetaF_Sec, Candesartan_M3_NonMet, EXP3174).")'>
+              <img src="figures/fig05_wave2_pareto_winners_2d_grid.png" alt="Fig05 Wave2 Pareto Winners 2D Grid" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig05 Wave2 Pareto Winners 2D Grid</strong>
+              <span>2D gallery of 3D-validated cardiovascular Pareto winners (Atorvastatin_M4_Pyridine, Carvedilol_M7_Morph/M6_BetaF_Sec, Candesartan_M3_NonMet, EXP3174).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig06_wave2_statistical_power_validation.png", "Fig06 Wave2 Statistical Power Validation", "10,000\u00d7 bootstrap CIs, open-acid statin clinical myopathy correlation (rho=1.000), n=500 MC GDMT validation, and 18-slab 5-block MD power triage.")'>
+              <img src="figures/fig06_wave2_statistical_power_validation.png" alt="Fig06 Wave2 Statistical Power Validation" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig06 Wave2 Statistical Power Validation</strong>
+              <span>10,000× bootstrap CIs, open-acid statin clinical myopathy correlation (rho=1.000), n=500 MC GDMT validation, and 18-slab 5-block MD power triage.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (3 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=wave02_cardiovascular_statins">Open All 3 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 199 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave02_cardiovascular_statins__at1r_4yay_arb_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>AT1R 4YAY ARB</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">ZD7: Crystal: X-ray XFEL ZD7155 (PDB 4Y</span> <span class="study-meta-pill" style="border-color:#38bdf8">ZDR: ZD7155 Redocked M1</span> <span class="study-meta-pill" style="border-color:#10b981">CND: Candesartan Parent</span> <span class="study-meta-pill" style="border-color:#a78bfa">CM3: Candesartan M3 NonMet</span> <span class="study-meta-pill" style="border-color:#fb7185">CMO: Candesartan M3 OrthoCOOH</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/at1r_4yay_arb_complex.pdb" download>Download at1r_4yay_arb_complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 192 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave02_cardiovascular_statins__beta1ar_7bvq_betablocker_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>BETA1AR 7BVQ BETABLOCKER</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">CAU: Crystal: X-ray (2S)-Carazolol (PDB</span> <span class="study-meta-pill" style="border-color:#38bdf8">CRV: Carvedilol S Lplus</span> <span class="study-meta-pill" style="border-color:#10b981">M6F: Carvedilol M6 BetaF Sec Lplus</span> <span class="study-meta-pill" style="border-color:#a78bfa">M7M: Carvedilol M7 Morph Lplus</span> <span class="study-meta-pill" style="border-color:#fb7185">M5C: Carvedilol M5 CF3 L0</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/beta1ar_7bvq_betablocker_complex.pdb" download>Download beta1ar_7bvq_betablocker_complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 486 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave02_cardiovascular_statins__hmgcr_1hwk_statin_complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>HMGCR 1HWK STATIN</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">117: Crystal: X-ray Atorvastatin (PDB 1</span> <span class="study-meta-pill" style="border-color:#38bdf8">ATR: Atorvastatin Redocked M1</span> <span class="study-meta-pill" style="border-color:#10b981">MF4: Atorvastatin M4 Fsp3</span> <span class="study-meta-pill" style="border-color:#a78bfa">MPL: Atorvastatin M4 Polar</span> <span class="study-meta-pill" style="border-color:#fb7185">ROS: Rosuvastatin Benchmark</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/hmgcr_1hwk_statin_complex.pdb" download>Download hmgcr_1hwk_statin_complex.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (4)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>WAVE2 3D DOCKING PARETO AUDIT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">WAVE2_3D_DOCKING_PARETO_AUDIT.md</span></td>
+            <td>18 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/WAVE2_3D_DOCKING_PARETO_AUDIT.md", "WAVE2 3D DOCKING PARETO AUDIT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/WAVE2_3D_DOCKING_PARETO_AUDIT.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>WAVE2 CARDIAC DYAD STATIN WETLAB SOP</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">WAVE2_CARDIAC_DYAD_STATIN_WETLAB_SOP.md</span></td>
+            <td>26 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/WAVE2_CARDIAC_DYAD_STATIN_WETLAB_SOP.md", "WAVE2 CARDIAC DYAD STATIN WETLAB SOP")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/WAVE2_CARDIAC_DYAD_STATIN_WETLAB_SOP.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>WAVE2 CV ARB BB STATIN REPORT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">WAVE2_CV_ARB_BB_STATIN_REPORT.md</span></td>
+            <td>19 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/WAVE2_CV_ARB_BB_STATIN_REPORT.md", "WAVE2 CV ARB BB STATIN REPORT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/WAVE2_CV_ARB_BB_STATIN_REPORT.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>WAVE2 STATISTICAL POWER AUDIT</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">WAVE2_STATISTICAL_POWER_AUDIT.md</span></td>
+            <td>18 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/WAVE2_STATISTICAL_POWER_AUDIT.md", "WAVE2 STATISTICAL POWER AUDIT")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/WAVE2_STATISTICAL_POWER_AUDIT.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (13)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_cv_idr_grammar_and_species.py" download style="color:#bae6fd;">01_cv_idr_grammar_and_species.py</a> <a class="study-meta-pill" href="scripts/02_cv_arb_bb_statin_partitioning_and_redesigns.py" download style="color:#bae6fd;">02_cv_arb_bb_statin_partitioning_and_redesigns.py</a> <a class="study-meta-pill" href="scripts/03_cardiac_dyad_and_myopathy_pkpd.py" download style="color:#bae6fd;">03_cardiac_dyad_and_myopathy_pkpd.py</a> <a class="study-meta-pill" href="scripts/04_calvados2_cv_slab_md.py" download style="color:#bae6fd;">04_calvados2_cv_slab_md.py</a> <a class="study-meta-pill" href="scripts/05_render_wave2_figures.py" download style="color:#bae6fd;">05_render_wave2_figures.py</a> <a class="study-meta-pill" href="scripts/06_wave2_post_calvados_synthesis.py" download style="color:#bae6fd;">06_wave2_post_calvados_synthesis.py</a> <a class="study-meta-pill" href="scripts/07a_extract_wave2_receptors.py" download style="color:#bae6fd;">07a_extract_wave2_receptors.py</a> <a class="study-meta-pill" href="scripts/07b_prepare_wave2_ligands_and_landmarks.py" download style="color:#bae6fd;">07b_prepare_wave2_ligands_and_landmarks.py</a> <a class="study-meta-pill" href="scripts/08_run_wave2_vina_n5_pareto_audit.py" download style="color:#bae6fd;">08_run_wave2_vina_n5_pareto_audit.py</a> <a class="study-meta-pill" href="scripts/08b_render_wave2_docking_figures.py" download style="color:#bae6fd;">08b_render_wave2_docking_figures.py</a> <a class="study-meta-pill" href="scripts/09a_wave2_statistical_power_and_block_triage.py" download style="color:#bae6fd;">09a_wave2_statistical_power_and_block_triage.py</a> <a class="study-meta-pill" href="scripts/09b_run_wave2_calvados2_n3_replicates.py" download style="color:#bae6fd;">09b_run_wave2_calvados2_n3_replicates.py</a> <a class="study-meta-pill" href="scripts/09c_render_wave2_power_figure.py" download style="color:#bae6fd;">09c_render_wave2_power_figure.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (21 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>calvados2_wave2_18slabs_block_sem.csv</code></td>
+            <td>18</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_18slabs_block_sem.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave2_block_contrasts.csv</code></td>
+            <td>16</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_block_contrasts.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave2_md_coupled_drug_partitioning.csv</code></td>
+            <td>306</td>
+            <td>28 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_md_coupled_drug_partitioning.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave2_n3_independent_seed_contrasts.csv</code></td>
+            <td>17</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_n3_independent_seed_contrasts.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave2_n3_per_seed.csv</code></td>
+            <td>18</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_n3_per_seed.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave2_n3_status.json</code></td>
+            <td>JSON</td>
+            <td>267 B</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_n3_status.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave2_n3_summary_mean_sd_ci.csv</code></td>
+            <td>18</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_n3_summary_mean_sd_ci.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>calvados2_wave2_summary.csv</code></td>
+            <td>18</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/calvados2_wave2_summary.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>cardiac_dyad_dual_niche_pkpd.csv</code></td>
+            <td>105</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/cardiac_dyad_dual_niche_pkpd.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>cardiac_dyad_gdmt_synergy.csv</code></td>
+            <td>28</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/cardiac_dyad_gdmt_synergy.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>cv_cross_species_idr_grammar.csv</code></td>
+            <td>28</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/cv_cross_species_idr_grammar.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>cv_drug_partitioning_and_redesigns.csv</code></td>
+            <td>27</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/cv_drug_partitioning_and_redesigns.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>cv_human_variants_idr_biophysics.csv</code></td>
+            <td>21</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/cv_human_variants_idr_biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>cv_redesign_pair_deltas.csv</code></td>
+            <td>10</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/cv_redesign_pair_deltas.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>lombardo_cv_statin_cohort_audit.csv</code></td>
+            <td>38</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/lombardo_cv_statin_cohort_audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>monte_carlo_n500_wave2_pkpd_validation.csv</code></td>
+            <td>18</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/monte_carlo_n500_wave2_pkpd_validation.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>statin_myopathy_vs_pleiotropy_index.csv</code></td>
+            <td>10</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/statin_myopathy_vs_pleiotropy_index.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>wave2_bootstrap_and_exact_tests_summary.json</code></td>
+            <td>JSON</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/wave2_bootstrap_and_exact_tests_summary.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>wave2_docking_pareto_master.csv</code></td>
+            <td>38</td>
+            <td>17 KB</td>
+            <td><a class="btn btn-sm" href="data/wave2_docking_pareto_master.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>wave2_vina_n5_hypothesis_tests.csv</code></td>
+            <td>19</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/wave2_vina_n5_hypothesis_tests.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>wave2_vina_n5_per_seed.csv</code></td>
+            <td>260</td>
+            <td>33 KB</td>
+            <td><a class="btn btn-sm" href="data/wave2_vina_n5_per_seed.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

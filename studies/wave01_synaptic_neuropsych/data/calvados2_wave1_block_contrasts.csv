@@ -1,0 +1,11 @@
+Contrast,Condition_A,Condition_B,Metric,n_blocks_each,n_seeds_current,Mean_A,SEM_A,Mean_B,SEM_B,Welch_t_block,Welch_p_block,Cohens_d_block,Independent_Seed_Status
+Across_Synapse_Dipole,S1_SYN1_Human_WT_pH74,S3_GPHN_Human_Phospho_6pS_pH74,psi_core,5,1,6.753,0.422,-7.476,0.431,23.61,1.1108061058672203e-08,14.93,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+SYN1_H433Y_Basal_LLPS,S1_SYN1_Human_H433Y_ASJ_pH74,S1_SYN1_Human_WT_pH74,log10_Kp,5,1,0.981,0.239,0.595,0.114,1.46,0.19807649272337693,0.92,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+SYN1_H433Y_pH64_Inversion,S1_SYN1_Human_WT_pH64_Acidosis,S1_SYN1_Human_H433Y_ASJ_pH64,c_dense,5,1,103.645,11.684,78.84,4.94,1.96,0.10380463101763235,1.24,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+SYN1_T567A_2pS_vs_WT_3pS,S1_SYN1_Human_CaMKII_3pS_pH74,S1_SYN1_Human_T567A_2pS_pH74,log10_Kp,5,1,1.245,0.123,1.037,0.2,0.89,0.4062599599342169,0.56,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+SYNGAP1_I1115T_PSD_Drop,S2_PSD_DLG4_SYNGAP1_Human_WT,S2_PSD_DLG4_SYNGAP1_I1115T_EAS,log10_Kp,5,1,2.02,0.309,1.375,0.071,2.03,0.10524652654417124,1.29,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+SYNGAP1_I1115T_4pST_PsiFlip,S2_PSD_DLG4_SYNGAP1_Human_WT,S2_PSD_DLG4_SYNGAP1_I1115T_4pST,psi_core,5,1,0.554,0.13,-3.505,0.453,8.62,0.000495201775721495,5.45,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+DLG4_Iso_H270R_Collapse,S2_PSD_DLG4_Iso_WT_plus_SYNGAP1,S2_PSD_DLG4_Iso_H270R_ASJ_SYNGAP1,log10_Kp,5,1,1.464,0.152,0.852,0.158,2.79,0.02351889087454697,1.77,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+GPHN_C3C4_N280S_Drop,S3_GPHN_C3C4_Iso_WT_pH74,S3_GPHN_C3C4_N280S_AMR_pH74,log10_Kp,5,1,1.022,0.118,0.639,0.037,3.09,0.028885690672244793,1.96,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+Mouse_vs_Human_GPHN_Donnan,S3_GPHN_Human_WT_pH74,S3_GPHN_Mouse_WT_pH74,psi_core,5,1,-2.889,0.294,-0.646,0.111,-7.15,0.000760701342699287,-4.52,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner
+Mouse_vs_Human_PSD_Kp,S2_PSD_DLG4_SYNGAP1_Human_WT,S2_PSD_DLG4_SYNGAP1_Mouse_WT,log10_Kp,5,1,2.02,0.309,1.591,0.094,1.33,0.2444139194181662,0.84,Block-level SEMs only (n=1 seed); queued in n=3 independent-seed runner

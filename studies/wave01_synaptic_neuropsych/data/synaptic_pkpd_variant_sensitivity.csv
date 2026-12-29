@@ -1,0 +1,17 @@
+Drug,Microenvironment_State,t_80_target_occ_days,t_80_condensate_equil_days,onset_lag_gap_days,cond_equil_frac_day14,cond_equil_frac_day56,washout_80pct_cond_days,washout_occ_persist_days,brain_to_plasma_d56,occ_d56
+Fluoxetine,Baseline WT Synaptic Niche,2.75,21.5,18.75,0.579,0.996,21.75,32.75,12.08,0.923
+Fluoxetine,DLG4 p.H270R / Sticky PSD (+1e/+35% PSD),2.75,24.0,21.25,0.519,0.992,24.25,35.5,16.16,0.923
+Fluoxetine,Acidotic/Aging Lysosomal Expansion (2x phi_acid),3.25,25.75,22.5,0.479,0.987,26.25,41.5,29.29,0.923
+Fluoxetine,SYN1 p.H433Y Sticky Presynaptic Shift,2.75,22.5,19.75,0.551,0.995,22.75,34.0,13.84,0.923
+Fluoxetine_M5_CF3,Baseline WT Synaptic Niche,1.5,7.5,6.0,0.976,1.0,7.5,10.75,2.01,0.889
+Fluoxetine_M5_CF3,DLG4 p.H270R / Sticky PSD (+1e/+35% PSD),1.5,8.0,6.5,0.969,1.0,8.0,11.0,2.58,0.889
+Fluoxetine_M5_CF3,Acidotic/Aging Lysosomal Expansion (2x phi_acid),1.5,8.25,6.75,0.966,1.0,8.25,11.5,4.28,0.889
+Fluoxetine_M5_CF3,SYN1 p.H433Y Sticky Presynaptic Shift,1.5,7.75,6.25,0.974,1.0,7.75,10.75,2.25,0.889
+Haloperidol,Baseline WT Synaptic Niche,1.25,14.25,13.0,0.798,0.999,14.25,11.25,12.03,0.806
+Haloperidol,DLG4 p.H270R / Sticky PSD (+1e/+35% PSD),1.25,17.0,15.75,0.724,0.996,17.25,14.5,16.11,0.806
+Haloperidol,Acidotic/Aging Lysosomal Expansion (2x phi_acid),1.5,19.25,17.75,0.674,0.992,19.5,21.5,29.25,0.806
+Haloperidol,SYN1 p.H433Y Sticky Presynaptic Shift,1.25,15.5,14.25,0.765,0.998,15.5,12.75,13.78,0.806
+Haloperidol_33diF_Pip,Baseline WT Synaptic Niche,1.0,4.75,3.75,0.998,1.0,4.75,3.25,1.81,0.735
+Haloperidol_33diF_Pip,DLG4 p.H270R / Sticky PSD (+1e/+35% PSD),1.0,5.5,4.5,0.994,1.0,5.5,3.25,2.34,0.735
+Haloperidol_33diF_Pip,Acidotic/Aging Lysosomal Expansion (2x phi_acid),1.25,5.75,4.5,0.992,1.0,5.75,4.0,3.92,0.735
+Haloperidol_33diF_Pip,SYN1 p.H433Y Sticky Presynaptic Shift,1.0,5.0,4.0,0.996,1.0,5.0,3.25,2.04,0.735

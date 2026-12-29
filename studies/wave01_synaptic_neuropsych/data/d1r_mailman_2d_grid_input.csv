@@ -1,0 +1,25 @@
+ID,SMILES,Label
+Dopamine,NCCc1ccc(O)c(O)c1,"Dopamine (Endogenous, Q=+1)
+SV=30.1x | Hub=0.3x | 7X2D=-5.6 | 7JV5=-5.8"
+Dihydrexidine,Oc1cc2c(cc1O)[C@H]1c3ccccc3CN[C@@H]1CC2,"Dihydrexidine (Mailman, Q=+1)
+SV=103.1x | Hub=0.8x | 7X2D=-6.2 | 7JV5=-9.6"
+2_Methyldihydrexidine,Cc1ccc2c(c1)[C@H]1c3cc(O)c(O)cc3CC[C@@H]1NC2,"2MDHX (Arr Super-Ag, Q=+1)
+SV=113.9x | Hub=0.8x | 7X2D=-6.5 | 7JV5=-10.0"
+Dinapsoline,Oc1ccc2c(c1O)Cc1cccc3c1[C@H]2CNC3,"Dinapsoline (Full Ag, Q=+1)
+SV=90.3x | Hub=0.7x | 7X2D=-7.9 | 7JV5=-9.0"
+CY_208_243,CN1Cc2ccccc2[C@@H]2c3cccc4[nH]cc(c34)C[C@H]21,"CY 208-243 (T-Maze, Q=+1)
+SV=251.9x | Hub=1.8x | 7X2D=-5.6 | 7JV5=-10.4"
+SKF_81297,Oc1cc2c(c(Cl)c1O)CCNC[C@@H]2c1ccccc1,"SKF-81297 (7JV5 Ref, Q=+1)
+SV=116.6x | Hub=0.8x | 7X2D=-6.3 | 7JV5=-8.0"
+SCH_23390,CN1CCc2cc(Cl)c(O)cc2[C@H](c2ccccc2)C1,"SCH 23390 (1984 Antag, Q=+1)
+SV=151.6x | Hub=0.9x | 7X2D=-6.3 | 7JV5=-7.4"
+Ecopipam,CN1CCc2cc(Cl)c(O)cc2[C@H]2c3ccccc3CC[C@@H]21,"Ecopipam (SCH 39166, Q=+1)
+SV=167.7x | Hub=1.0x | 7X2D=-4.5 | 7JV5=-8.2"
+Tavapadon,Cc1cc(Oc2ncccc2C(F)(F)F)ccc1-c1c(C)c(=O)[nH]c(=O)n1C,"Tavapadon / Juvmo (FDA 2026, Q=0)
+SV=6.8x | Hub=5.7x | 7X2D=-9.7 | 7JV5=-9.9"
+PF_06412562,Cc1cc(Oc2nccc3[nH]ncc23)ccc1-c1c(C)ncnc1C,"PF-06412562 (LsPD Trial, Q=0)
+SV=13.7x | Hub=12.0x | 7X2D=-9.5 | 7JV5=-10.0"
+PF_06256142,Cc1cc(Oc2nccc3occc23)ccc1-c1c(C)ncc2nccn12,"PF-06256142 (Aging Winner, Q=0)
+SV=31.0x | Hub=27.5x | 7X2D=-9.8 | 7JV5=-9.9"
+Mevidalen,C[C@H]1c2cccc(CCC(C)(C)O)c2C[C@H](CO)N1C(=O)Cc1c(Cl)cccc1Cl,"Mevidalen (D1 PAM, Q=0)
+SV=6.5x | Hub=3.9x | 7X2D=-5.9 | 7JV5=-9.8"

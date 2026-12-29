@@ -1,0 +1,17 @@
+Model,Comparison,Metric,n_MC,GroupA_median,GroupA_95CI,GroupB_median,GroupB_95CI,Effect_Type,Effect_median,Effect_95CI,Cohens_d,MannWhitney_p,Pct_Draws_Concordant
+HCQ_Retinal_RPE_4x,HCQ vs HCQ_M5_3F_Quin,K_lyso_HH,500,357937.55,"[1.01e+05, 9.85e+05]",64.851,"[11.4, 378]",Fold_Ratio_A_over_B,5279.751,"[1.19e+03, 2.73e+04]",11.08,5.856242913498941e-165,100.0
+HCQ_Retinal_RPE_4x,HCQ vs HCQ_M5_3F_Quin,Kp_Lyso_Total,500,1533375.957,"[4.38e+05, 4.48e+06]",368.253,"[59.4, 2.43e+03]",Fold_Ratio_A_over_B,3840.079,"[836, 2.08e+04]",10.47,5.856242913498941e-165,100.0
+HCQ_Retinal_RPE_4x,HCQ vs HCQ_M7_3F_Morph,K_lyso_HH,500,357937.55,"[1.01e+05, 9.85e+05]",2287.88,"[353, 1.26e+04]",Fold_Ratio_A_over_B,151.488,"[32.8, 635]",6.75,5.856242913498941e-165,100.0
+HCQ_Retinal_RPE_4x,HCQ_M5_CF3 (1-arm) vs HCQ_M5_3F_Quin (2-arm),K_lyso_HH,500,5925.331,"[946, 3.9e+04]",64.851,"[11.4, 378]",Fold_Ratio_A_over_B,88.799,"[11, 822]",4.65,1.0864017682111877e-164,100.0
+HCQ_Retinal_RPE_4x,HCQ vs HCQ_M5_3F_Quin,Washout_t50_days,500,120.0,"[120, 120]",0.628,"[0.501, 1.75]",Fold_Ratio_A_over_B,190.559,"[68.6, 240]",22.19,1.3410242896144217e-187,100.0
+MTX_SRRM2_Speckle,MTX_Glu5 vs MTX_Glu1,Frac_SRRM2_Speckle_pct,500,62.688,"[29.1, 91.9]",11.527,"[5.88, 23.5]",Delta_A_minus_B,51.194,"[22.4, 72.6]",3.91,1.3241185128537532e-164,100.0
+MTX_SRRM2_Speckle,MTX_Glu3 vs MTX_Glu1,Frac_SRRM2_Speckle_pct,500,31.208,"[14.3, 64.1]",11.527,"[5.88, 23.5]",Delta_A_minus_B,20.008,"[7.26, 44.3]",2.19,6.8432505531004205e-146,100.0
+MTX_SRRM2_Speckle,PMX_Glu5 vs PMX_Glu1,Frac_SRRM2_Speckle_pct,500,65.428,"[30, 93.1]",12.692,"[6.61, 25.6]",Delta_A_minus_B,51.95,"[22.7, 73.1]",4.07,1.2696961951629633e-164,100.0
+MTX_SRRM2_Speckle,MTX_Glu5: Basal WT vs CLK_11pST SRRM2,Kp_SRRM2_Speckle,500,158.362,"[45.5, 1.05e+03]",80.949,"[25.6, 386]",Fold_Ratio_A_over_B,1.901,"[0.263, 17.9]",0.94,6.216814635386156e-41,74.4
+Montelukast_CNS_Trap,Montelukast vs M6_AirwayPolar,Effective_CNS_Trap,500,73.661,"[39.8, 142]",0.029,"[0.011, 0.0854]",Fold_Ratio_A_over_B,2602.193,"[703, 7.92e+03]",18.21,5.856242913498941e-165,100.0
+Montelukast_CNS_Trap,M6_AirwayPolar vs Montelukast,Airway_to_CNS_SI,500,135.722,"[44.1, 384]",0.169,"[0.08, 0.359]",Fold_Ratio_A_over_B,788.101,"[211, 2.88e+03]",13.82,5.856242913498941e-165,100.0
+Montelukast_CNS_Trap,Montelukast vs M5_PolarPy,Effective_CNS_Trap,500,73.661,"[39.8, 142]",7.311,"[3.52, 14.4]",Fold_Ratio_A_over_B,10.356,"[4.16, 25.4]",6.87,5.856242913498941e-165,100.0
+Montelukast_CNS_Trap,M6_AirwayPolar vs Zafirlukast,Airway_to_CNS_SI,500,135.722,"[44.1, 384]",9.704,"[3.49, 26.7]",Fold_Ratio_A_over_B,13.254,"[2.8, 54.3]",4.79,8.806859227228574e-165,100.0
+Cromolyn_MastCell,Cromolyn_MOD3_Mono vs Cromolyn,Oral_Mast_Delivery,500,12.109,"[7.49, 20]",0.093,"[0.0407, 0.188]",Fold_Ratio_A_over_B,129.309,"[50.1, 348]",14.34,5.856242913498941e-165,100.0
+H1_Charge_Mirror,Azelastine vs Cetirizine,K_lyso_HH,500,381.41,"[218, 705]",1.013,"[1, 1.04]",Fold_Ratio_A_over_B,375.44,"[216, 690]",27.64,5.856242913498941e-165,100.0
+H1_Charge_Mirror,Diphenhydramine vs Fexofenadine,K_lyso_HH,500,383.605,"[216, 706]",1.253,"[1.06, 1.89]",Fold_Ratio_A_over_B,300.986,"[173, 512]",24.04,5.856242913498941e-165,100.0

@@ -1,0 +1,20 @@
+Drug,Label,Class,Q_eff_pH74,Kp_Acidic_SV,Kp_PSD_Excit,Kp_SYN1_WT,t_80_target_occ_days,t_80_condensate_equil_days,onset_lag_gap_days,cond_equil_frac_day14,cond_equil_frac_day56,washout_80pct_cond_days,washout_occ_persist_days,brain_to_plasma_d56,occ_d56
+Fluoxetine,Fluoxetine (Parent Q=+1),SSRI,0.996,194.39,10.35,1.2,2.75,21.5,18.75,0.579,0.996,21.75,32.75,12.08,0.923
+Fluoxetine_M5_CF3,Fluoxetine M5 (N-CH2CF3 Q=0),SSRI_Mod,0.012,24.88,7.15,4.32,1.5,7.5,6.0,0.976,1.0,7.5,10.75,2.01,0.889
+Fluoxetine_M6_FAzet,Fluoxetine M6 (3-F-Azet Q=0),SSRI_Mod,0.201,102.18,6.69,2.89,1.5,11.75,10.25,0.873,1.0,11.75,14.75,6.58,0.902
+Sertraline,Sertraline (Parent Q=+1),SSRI,0.992,247.12,12.26,1.55,0.75,15.5,14.75,0.763,0.998,15.5,22.75,15.31,0.93
+Sertraline_M5_CF3,Sertraline M5 (N-CH2CF3 Q=0),SSRI_Mod,0.012,31.63,8.49,5.54,0.75,5.5,4.75,0.995,1.0,5.5,5.75,2.49,0.889
+Paroxetine,Paroxetine (Parent Q=+1),SSRI,0.997,135.99,8.02,0.81,0.5,11.25,10.75,0.874,1.0,11.25,17.75,8.55,0.951
+Paroxetine_M5_CF3,Paroxetine M5 (N-CH2CF3 Q=0),SSRI_Mod,0.016,18.29,5.25,2.72,0.5,4.5,4.0,0.999,1.0,4.5,5.5,1.51,0.926
+Citalopram,Citalopram (Parent Q=+1),SSRI,0.994,159.07,8.96,0.95,1.0,13.0,12.0,0.833,1.0,13.0,15.5,9.96,0.904
+Citalopram_M7_Morph,Citalopram M7 (Morpholine Q=0),SSRI_Mod,0.112,46.63,4.69,1.89,1.0,7.75,6.75,0.97,1.0,7.75,7.75,3.17,0.882
+Venlafaxine,Venlafaxine (Low-Kp SNRI),SNRI,0.99,74.6,3.74,0.57,0.5,6.5,6.0,0.974,1.0,6.5,5.75,4.77,0.871
+Amitriptyline,Amitriptyline (Parent Q=+1),TCA,0.99,178.38,9.7,1.22,1.0,12.5,11.5,0.845,1.0,12.5,12.0,11.14,0.853
+Amitriptyline_M5_CF3,Amitriptyline M5 (Q=0),TCA_Mod,0.012,20.45,6.22,3.81,0.75,4.5,3.75,0.999,1.0,4.5,3.75,1.7,0.833
+Imipramine,Imipramine (Human MMP Q=+1),TCA,0.99,162.27,9.06,1.11,0.5,11.5,11.0,0.868,1.0,11.5,16.75,10.16,0.935
+Imipramine_N_oxide,Imipramine N-oxide (Human MMP Q=0),TCA_Ctrl,0.0,6.85,4.66,2.48,0.5,3.25,2.75,1.0,1.0,3.25,3.25,0.8,0.87
+Haloperidol,Haloperidol (Parent Q=+1),Antipsychotic,0.952,193.2,10.03,1.14,1.25,14.25,13.0,0.798,0.999,14.25,11.25,12.03,0.806
+Haloperidol_33diF_Pip,"Haloperidol 3,3-diF-Pip (Q=0)",Antipsychotic_Mod,0.02,23.12,5.66,2.83,1.0,4.75,3.75,0.998,1.0,4.75,3.25,1.81,0.735
+Clozapine,Clozapine (pKa 7.5 Atypical),Antipsychotic,0.557,126.44,6.54,1.4,0.75,9.5,8.75,0.918,1.0,9.5,5.5,7.97,0.758
+Amiodarone,Amiodarone (Extreme CAD Q=+1),CAD_Benchmark,0.952,713.19,35.67,3.13,29.5,56.0,26.5,0.058,0.438,56.0,56.0,31.12,0.63
+Amiodarone_M7_Morph,Amiodarone M7 (Morpholine Q=0),CAD_Mod,0.112,159.88,15.94,4.83,6.5,23.5,17.0,0.529,0.993,23.75,22.25,10.24,0.75

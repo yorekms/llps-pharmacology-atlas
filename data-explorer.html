@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Cross-Wave Charts &amp; Data Explorer — LLPS Pharmacology Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js" defer></script>
+  <script src="assets/js/hub_data.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <section class="hero" style="padding:1.55rem 1.8rem;">
+      <div class="badge-row">
+        <span class="badge badge-sky">Live Plotly.js Explorers</span>
+        <span class="badge badge-emerald">1,097 All-FDA IV Drugs · 110 Primary Slabs · 27 gnomAD v4 Variants</span>
+        <span class="badge badge-violet">1-Click CSV Export + SHA-256 Verified</span>
+      </div>
+      <h1>Cross-Wave Interactive Data &amp; Chart Explorer</h1>
+      <p class="lead" style="margin-bottom:0;">
+        Hover over any FDA drug, explicit CALVADOS-2 slab, rodent translation trap, or ancestry-stratified variant across Waves 1–6.
+        Filter any master table below and export directly to CSV.
+      </p>
+    </section>
+
+    <!-- INTERACTIVE PLOTLY CHARTS -->
+    <div class="section-head">
+      <div>
+        <h2>1. Interactive Cross-Program Visualizations (Hover &amp; Zoom)</h2>
+        <p>Powered directly by the repository's immutable CSV datasets.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>A. All 1,097 FDA IV Drugs: Acidic-Condensate Partitioning vs. Empirical Human V<sub>d,ss</sub></h3>
+        <div id="plot-lombardo-all" style="height:400px;"></div>
+      </div>
+      <div class="card">
+        <h3>B. Universal Law 1: Acidic-Phase Partitioning Beats cLogP in 6 / 6 Therapeutic Waves</h3>
+        <div id="plot-6wave-rho" style="height:400px;"></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:1.1rem;">
+      <h3>C. The 25.13 mV Core Human Condensate Donnan Voltage Ladder (All 110 Primary Explicit CALVADOS-2 Slabs)</h3>
+      <div id="plot-110-slabs" style="height:440px;"></div>
+    </div>
+
+    <!-- SEARCHABLE MASTER TABLES -->
+    <div class="section-head">
+      <div>
+        <h2>2. Searchable &amp; Exportable Cross-Wave Master Tables</h2>
+        <p>Select a master synthesis table, filter rows live, or export to CSV.</p>
+      </div>
+      <div style="display:flex;gap:0.5rem;">
+        <button class="btn btn-sm btn-primary" id="btn-export-csv">Export Filtered CSV</button>
+        <a class="btn btn-sm" href="MANIFEST_SHA256.json" target="_blank">Inspect SHA-256 Manifest</a>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <select id="tbl-select" class="input-ctrl">
+        <option value="lombardo_meta">Lombardo 6-Wave Meta-Summary (7 rows)</option>
+        <option value="slabs_110">All 110 Primary CALVADOS-2 Slabs</option>
+        <option value="pocket_taxonomy">5-Class 3D Pocket × Phase-Steering Rulebook</option>
+        <option value="rodent_traps">11 Rodent-to-Human Preclinical IDR Translation Traps</option>
+        <option value="gnomad_variants">27 Ancestry-Stratified gnomAD v4 IDR Variants</option>
+      </select>
+      <input id="tbl-search" class="input-ctrl" type="search" placeholder="Filter table rows..." style="flex:1;min-width:240px;" />
+      <span id="tbl-count" style="font-size:0.82rem;color:#94a3b8;font-family:var(--font-mono);"></span>
+    </div>
+
+    <div class="table-wrap" style="max-height:520px;overflow:auto;">
+      <table class="data-table" id="master-table"></table>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('data', '');
+      AtlasUI.initFooter('');
+
+      const D = window.ATLAS_DATA;
+      if (!D) return;
+
+      const darkLayout = {
+        paper_bgcolor: 'rgba(0,0,0,0)',
+        plot_bgcolor: '#050a14',
+        font: { color: '#cbd5e1', family: 'Inter, sans-serif', size: 11.5 },
+        margin: { l: 55, r: 20, t: 18, b: 52 },
+        xaxis: { gridcolor: '#1e293b', zerolinecolor: '#475569' },
+        yaxis: { gridcolor: '#1e293b', zerolinecolor: '#475569' },
+      };
+
+      function buildPlots() {
+        if (!window.Plotly) { setTimeout(buildPlots, 120); return; }
+
+        // Chart 1: 1,097 Lombardo FDA IV Drugs grouped by charge
+        const groups = [
+          { name: 'Dication (Q ≥ +2)', fn: r => r.Q >= 2, col: '#f43f5e', sz: 9 },
+          { name: 'Cation (Q = +1)',   fn: r => r.Q === 1, col: '#fb7185', sz: 5.5 },
+          { name: 'Neutral (Q = 0)',   fn: r => r.Q === 0, col: '#38bdf8', sz: 5.5 },
+          { name: 'Anion (Q ≤ −1)',    fn: r => r.Q <= -1, col: '#10b981', sz: 5.5 },
+        ];
+        const traces1 = groups.map(g => {
+          const pts = D.lombardo_all_fda.filter(g.fn);
+          return {
+            x: pts.map(p => p.KpAcid),
+            y: pts.map(p => p.logVDss),
+            text: pts.map(p => `${p.Drug}<br>Vd,ss = ${p.VDss} L/kg | Q = ${p.Q}<br>cLogP = ${p.cLogP} | logKp_Acid = ${p.KpAcid}`),
+            hoverinfo: 'text',
+            mode: 'markers',
+            type: 'scatter',
+            name: `${g.name} (${pts.length})`,
+            marker: { color: g.col, size: g.sz, opacity: 0.80 },
+          };
+        });
+        Plotly.newPlot('plot-lombardo-all', traces1, {
+          ...darkLayout,
+          xaxis: { ...darkLayout.xaxis, title: 'Predicted Acidic-Phase log10(Kp_Acid)' },
+          yaxis: { ...darkLayout.yaxis, title: 'Empirical Human log10(Vd,ss [L/kg])' },
+          legend: { orientation: 'h', y: 1.12, font: { size: 10.5 } },
+        }, { responsive: true });
+
+        // Chart 2: 6/6 Waves rho comparison
+        const meta = D.tables.lombardo_meta;
+        const labels = meta.map(r => (r.Cohort_Label || r.Wave_ID || '').replace(' (Lombardo)', ''));
+        const rhoKp = meta.map(r => parseFloat(r.rho_Kp_Acid || 0));
+        const rhoLp = meta.map(r => parseFloat(r.rho_cLogP || 0));
+        Plotly.newPlot('plot-6wave-rho', [
+          { x: labels, y: rhoKp, name: 'log10(Kp_Acid) [Electrostatic]', type: 'bar', marker: { color: '#38bdf8' } },
+          { x: labels, y: rhoLp, name: 'cLogP Alone [Lipophilicity]', type: 'bar', marker: { color: '#64748b' } },
+        ], {
+          ...darkLayout,
+          barmode: 'group',
+          yaxis: { ...darkLayout.yaxis, title: 'Spearman ρ vs. Human Vd,ss', range: [0, 0.85] },
+          legend: { orientation: 'h', y: 1.12 },
+        }, { responsive: true });
+
+        // Chart 3: All 110 Primary CALVADOS-2 Slabs sorted by psi_core
+        const slabs = [...D.tables.slabs_110]
+          .filter(r => !isNaN(parseFloat(r.psi_Donnan_core_mV)))
+          .sort((a, b) => parseFloat(b.psi_Donnan_core_mV) - parseFloat(a.psi_Donnan_core_mV));
+        const waveCols = {
+          '1': '#38bdf8', '2': '#10b981', '3': '#fb7185',
+          '4': '#f59e0b', '5': '#a78bfa', '6': '#2dd4bf',
+        };
+        const waveLabels = [...new Set(slabs.map(s => s.Wave_Label))].sort();
+        const traces3 = waveLabels.map(wl => {
+          const idx = slabs.map((s, i) => s.Wave_Label === wl ? i : -1).filter(i => i >= 0);
+          const wnum = idx.length ? String(slabs[idx[0]].Wave_Num) : '1';
+          return {
+            x: idx.map(i => i + 1),
+            y: idx.map(i => parseFloat(slabs[i].psi_Donnan_core_mV)),
+            text: idx.map(i => `${slabs[i].Wave_Label}<br>${slabs[i].job_tag}<br>ψ_core = ${slabs[i].psi_Donnan_core_mV} mV | c_dense = ${slabs[i].c_dense_mg_mL} mg/mL | Kp = ${slabs[i].Kp_h2}×`),
+            hoverinfo: 'text',
+            type: 'bar',
+            name: wl,
+            marker: { color: waveCols[wnum] || '#38bdf8' },
+          };
+        });
+        Plotly.newPlot('plot-110-slabs', traces3, {
+          ...darkLayout,
+          barmode: 'overlay',
+          xaxis: { ...darkLayout.xaxis, title: '110 Primary Slabs Ranked From Most Cationic (+11.5 mV) to Most Anionic (−13.6 mV)' },
+          yaxis: { ...darkLayout.yaxis, title: 'Explicit MD Core Donnan Potential ψ_core (mV)' },
+          legend: { orientation: 'h', y: 1.10 },
+        }, { responsive: true });
+      }
+
+      // Table Explorer
+      const sel = document.getElementById('tbl-select');
+      const search = document.getElementById('tbl-search');
+      const tbl = document.getElementById('master-table');
+      const cnt = document.getElementById('tbl-count');
+      let currentRows = [], currentCols = [];
+
+      function renderTable() {
+        const key = sel.value;
+        const raw = D.tables[key] || [];
+        const q = search.value.trim().toLowerCase();
+        currentCols = raw.length ? Object.keys(raw[0]) : [];
+        currentRows = raw.filter(r => !q || currentCols.some(c => String(r[c] || '').toLowerCase().includes(q)));
+        cnt.textContent = `${currentRows.length} / ${raw.length} rows`;
+        if (!currentCols.length) { tbl.innerHTML = ''; return; }
+        tbl.innerHTML = `
+          <thead><tr>${currentCols.map(c => `<th>${c}</th>`).join('')}</tr></thead>
+          <tbody>${currentRows.map(r => `<tr>${currentCols.map(c => `<td>${r[c] ?? ''}</td>`).join('')}</tr>`).join('')}</tbody>
+        `;
+      }
+
+      sel.onchange = renderTable;
+      search.oninput = renderTable;
+      document.getElementById('btn-export-csv').onclick = () => {
+        AtlasUI.downloadCSV(`${sel.value}.csv`, currentRows, currentCols);
+      };
+
+      buildPlots();
+      renderTable();
+    });
+  </script>
+</body>
+</html>

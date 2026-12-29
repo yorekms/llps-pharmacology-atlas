@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-12-21T01:18:36",
+  "status": "completed",
+  "suite": "all-contrasts",
+  "include_drd1": true,
+  "completed_slabs": 43,
+  "total_slabs": 43,
+  "priority_underpowered_done": 18,
+  "priority_underpowered_total": 18,
+  "wave2_active_pids": [],
+  "last_completed": "S4_DRD1_Human_Ctail_PKC_GRK4_6pST__rep1"
+}
