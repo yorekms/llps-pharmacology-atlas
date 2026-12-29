@@ -20,6 +20,7 @@
     const elLigs = document.getElementById('v3d-ligands');
     const elDl = document.getElementById('btn-v3d-dl');
     const elStudy = document.getElementById('btn-v3d-study');
+    const elCanvas = document.getElementById('v3d-canvas');
     const badge = document.getElementById('v3d-count-badge');
     if (badge) badge.textContent = `${D.pdbs.length} Crystal-Aligned Multi-Ligand Complexes`;
 
@@ -41,28 +42,72 @@
     let visibleLigs = new Set();
     let showSurface = false;
     let spinning = false;
-    let surfaceObj = null;
+    let loadSeq = 0;
+
+    // Non-blocking loading indicator overlaid inside canvas container
+    const statusPill = document.createElement('div');
+    statusPill.style.cssText =
+      'position:absolute;top:12px;left:12px;z-index:10;padding:5px 11px;border-radius:8px;' +
+      'background:rgba(15,23,42,0.88);border:1px solid #334a73;color:#7dd3fc;' +
+      'font-size:12px;font-weight:700;font-family:var(--font-mono);pointer-events:none;display:none;';
+    elCanvas.appendChild(statusPill);
+
+    function setLoading(msg) {
+      if (msg) {
+        statusPill.textContent = msg;
+        statusPill.style.display = 'block';
+      } else {
+        statusPill.style.display = 'none';
+      }
+    }
 
     function ensureViewer() {
       if (!viewer && window.$3Dmol) {
-        viewer = window.$3Dmol.createViewer(document.getElementById('v3d-canvas'), {
+        viewer = window.$3Dmol.createViewer(elCanvas, {
           backgroundColor: '#060b16',
         });
+        // Keep WebGL viewport crisp on layout/window resizes
+        if (window.ResizeObserver) {
+          const ro = new ResizeObserver(() => {
+            if (viewer) {
+              viewer.resize();
+              viewer.render();
+            }
+          });
+          ro.observe(elCanvas);
+        } else {
+          window.addEventListener('resize', () => {
+            if (viewer) {
+              viewer.resize();
+              viewer.render();
+            }
+          });
+        }
       }
       return viewer;
     }
 
-    function applyStyles() {
+    function getLigandSel(v, lig) {
+      if (!v || !lig) return null;
+      const exact = { hetflag: true, chain: lig.chain, resn: lig.resn };
+      if (v.selectedAtoms(exact).length > 0) return exact;
+      const byResn = { hetflag: true, resn: lig.resn };
+      if (v.selectedAtoms(byResn).length > 0) return byResn;
+      return null;
+    }
+
+    function applyStyles(skipRender) {
       const v = ensureViewer();
       if (!v || !currentPdb) return;
       v.setStyle({}, {});
       // Protein cartoon in sleek dark-studio slate/ice-blue
       v.setStyle({ hetflag: false }, { cartoon: { color: '#64748b', opacity: 0.88 } });
+
       // Highlight binding-site sidechains within 5 Å of crystal/first ligand
-      const refLig = currentPdb.ligands[0];
-      if (refLig) {
+      const refSel = getLigandSel(v, currentPdb.ligands[0]);
+      if (refSel) {
         v.addStyle(
-          { hetflag: false, within: { distance: 5.0, sel: { hetflag: true, chain: refLig.chain, resn: refLig.resn } } },
+          { hetflag: false, within: { distance: 5.0, sel: refSel } },
           { stick: { radius: 0.14, colorscheme: 'Jmol' } }
         );
       }
@@ -71,26 +116,53 @@
       for (const lig of currentPdb.ligands) {
         const key = `${lig.resn}:${lig.chain}:${lig.resi}`;
         if (visibleLigs.has(key)) {
-          v.setStyle(
-            { hetflag: true, chain: lig.chain, resn: lig.resn },
-            { stick: { radius: lig.is_crystal ? 0.24 : 0.20, color: lig.color } }
-          );
+          const lSel = getLigandSel(v, lig);
+          if (lSel) {
+            v.setStyle(
+              lSel,
+              { stick: { radius: lig.is_crystal ? 0.24 : 0.20, color: lig.color } }
+            );
+          }
         }
       }
 
       v.removeAllSurfaces();
-      surfaceObj = null;
-      if (showSurface && refLig) {
-        surfaceObj = v.addSurface(
+      if (showSurface && refSel) {
+        v.addSurface(
           window.$3Dmol.SurfaceType.VDW,
           { opacity: 0.26, color: '#38bdf8' },
-          { hetflag: false, within: { distance: 7.0, sel: { hetflag: true, chain: refLig.chain, resn: refLig.resn } } }
+          { hetflag: false, within: { distance: 7.0, sel: refSel } }
         );
+      }
+      if (!skipRender) v.render();
+    }
+
+    function framePocket(zoomFactor) {
+      const v = ensureViewer();
+      if (!v || !currentPdb) return;
+      v.resize();
+      const refSel = getLigandSel(v, currentPdb.ligands[0]);
+      // Synchronous duration=0 avoids 3Dmol v2.4 animateMotion collision between zoomTo() and zoom()
+      if (refSel) {
+        v.zoomTo(refSel, 0);
+        v.zoom(zoomFactor || 0.78, 0);
+      } else {
+        v.zoomTo({}, 0);
       }
       v.render();
     }
 
+    function frameFullComplex() {
+      const v = ensureViewer();
+      if (!v || !currentPdb) return;
+      v.resize();
+      v.zoomTo({}, 0);
+      v.zoom(0.95, 0);
+      v.render();
+    }
+
     async function loadComplex(pdbObj) {
+      const mySeq = ++loadSeq;
       currentPdb = pdbObj;
       elTitle.textContent = pdbObj.name;
       elSub.textContent = `${pdbObj.study_badge} · ${pdbObj.filename} (${pdbObj.size_str}) · ${pdbObj.ligands.length} ligand layers`;
@@ -110,28 +182,23 @@
 
       const v = ensureViewer();
       if (!v) return;
+      setLoading(`Loading ${pdbObj.name} (${pdbObj.size_str})...`);
       try {
         const resp = await fetch(pdbObj.path);
         if (!resp.ok) throw new Error('HTTP ' + resp.status);
         const pdbText = await resp.text();
+        if (mySeq !== loadSeq) return; // Superseded by a newer selection
+
+        v.spin(false);
         v.clear();
         v.addModel(pdbText, 'pdb');
-        v.resize();
-        applyStyles();
-        const refLig = pdbObj.ligands[0];
-        const doZoom = () => {
-          v.resize();
-          if (refLig) {
-            v.zoomTo({ hetflag: true, chain: refLig.chain, resn: refLig.resn }, 250);
-            v.zoom(0.82, 200);
-          } else {
-            v.zoomTo({}, 250);
-          }
-          v.render();
-        };
-        doZoom();
-        requestAnimationFrame(doZoom);
+        applyStyles(true);
+        framePocket(0.78);
+        if (spinning) v.spin('y');
+        setLoading(null);
       } catch (err) {
+        if (mySeq !== loadSeq) return;
+        setLoading(null);
         elSub.textContent = 'Error loading PDB: ' + err.message;
       }
     }
@@ -155,7 +222,7 @@
         cb.onchange = () => {
           if (cb.checked) visibleLigs.add(cb.dataset.key);
           else visibleLigs.delete(cb.dataset.key);
-          applyStyles();
+          applyStyles(false);
         };
       });
     }
@@ -190,13 +257,10 @@
     };
     elSearch.oninput = renderList;
 
-    document.getElementById('btn-v3d-zoom').onclick = () => {
-      if (!viewer || !currentPdb) return;
-      const refLig = currentPdb.ligands[0];
-      if (refLig) { viewer.zoomTo({ hetflag: true, chain: refLig.chain, resn: refLig.resn }, 500); viewer.zoom(0.75, 300); }
-      else viewer.zoomTo({}, 500);
-    };
-    document.getElementById('btn-v3d-surf').onclick = () => { showSurface = !showSurface; applyStyles(); };
+    document.getElementById('btn-v3d-zoom').onclick = () => framePocket(0.75);
+    const btnFull = document.getElementById('btn-v3d-full');
+    if (btnFull) btnFull.onclick = () => frameFullComplex();
+    document.getElementById('btn-v3d-surf').onclick = () => { showSurface = !showSurface; applyStyles(false); };
     document.getElementById('btn-v3d-spin').onclick = () => {
       spinning = !spinning;
       if (viewer) viewer.spin(spinning ? 'y' : false);
