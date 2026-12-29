@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2026-12-29T13:18:25+00:00",
-  "file_count": 628,
-  "total_bytes": 246299539,
+  "generated_at": "2026-12-29T13:56:18+00:00",
+  "file_count": 638,
+  "total_bytes": 316342336,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -1435,6 +1435,16 @@
       "sha256": "b45192e4593f35e041c83d0e2d37a5dda4fdfd84f54b2d2bc339635904f1ade8"
     },
     {
+      "path": "studies/study16_anesthetics_synaptic_gnomad/apps/synaptic_allatom_3d_studio.html",
+      "bytes": 758335,
+      "sha256": "b18fb09e8b07fc613aef5e4b12ea7536323864aa990d31b5912b216695e29c9a"
+    },
+    {
+      "path": "studies/study16_anesthetics_synaptic_gnomad/apps/synaptic_anesthesia_ei_cockpit.html",
+      "bytes": 295285,
+      "sha256": "964b82a636b01df6ee22edb09f1dfd22f8765fbf2de35ce9bdf7874cc83c6540"
+    },
+    {
       "path": "studies/study16_anesthetics_synaptic_gnomad/data/LIVE_SIM_P20_ANESTHETICS_SUMMARY.csv",
       "bytes": 8027,
       "sha256": "fefc19ff43b7b674ad843b93f8597729100a50c5dff1140cd5d4e765dde04937"
@@ -1561,8 +1571,33 @@
     },
     {
       "path": "studies/study16_anesthetics_synaptic_gnomad/study.json",
-      "bytes": 7965,
-      "sha256": "b388b7f67b6d0f61e3cc76e7afcfd27322f4011d9dda84e5d1ac609738449bb3"
+      "bytes": 9430,
+      "sha256": "2980b6a8cfb0a1a464cf655d3ab641c595c5a79a8dcfcb3ab3ce791aa5310ae5"
+    },
+    {
+      "path": "studies/study16_anesthetics_synaptic_gnomad/videos/01_Synaptic_EI_Anesthetic_Bifurcation_1080p.mp4",
+      "bytes": 4768647,
+      "sha256": "0c75d80cd9c5c27ceb1183a9dea448c848dab7a5518c7e1c0a272c1bd6582e87"
+    },
+    {
+      "path": "studies/study16_anesthetics_synaptic_gnomad/videos/02_AllAtom_1PK8_K269A_and_2FU3_V720G_15ns_MD_1080p.mp4",
+      "bytes": 8427714,
+      "sha256": "a38b097f8195e14f32814f041a2e92ebace6b0788ac0c10f66d11f6c53ba0b1e"
+    },
+    {
+      "path": "studies/study17_kcnh1_v643m_epilepsy/apps/kcnh1_bidirectional_ph_oscillator.html",
+      "bytes": 33070,
+      "sha256": "538fd0f1553b1caab13d57ba459a6e5bfcd3e8a1cbc979fbb20361c091bdc29a"
+    },
+    {
+      "path": "studies/study17_kcnh1_v643m_epilepsy/apps/KCNH1_Family_and_Clinical_Science_Showcase.html",
+      "bytes": 17683627,
+      "sha256": "8ecc8fcac0411f73153fbac65aa6583ee7675664f1baa585eb36a78ad2307151"
+    },
+    {
+      "path": "studies/study17_kcnh1_v643m_epilepsy/apps/KCNH1_V643M_Interactive_3D_Viewer.html",
+      "bytes": 3840859,
+      "sha256": "8885ad187ecec158d727d32ae5bac62c5d7e29b15d889659bfeef83537da89f7"
     },
     {
       "path": "studies/study17_kcnh1_v643m_epilepsy/data/Raw_84_Trajectories_DeepMined_Metrics.csv",
@@ -1686,8 +1721,23 @@
     },
     {
       "path": "studies/study17_kcnh1_v643m_epilepsy/study.json",
-      "bytes": 7832,
-      "sha256": "d6e4300936b28c3f5b775ee86bb035225ee9b497f2f892cfdb5622f1413788d2"
+      "bytes": 9660,
+      "sha256": "2bd1b396a62c0b13f2538ace8ab09736ceb37be795a82817b0e65f98891aa648"
+    },
+    {
+      "path": "studies/study17_kcnh1_v643m_epilepsy/videos/01_KCNH1_Alkalosis_Hyperventilation_Trigger_33s_1080p.mp4",
+      "bytes": 9278810,
+      "sha256": "e97d41cc11574b044ef3d1fc97f4c20876bfec72f3b083ed913901b4f33c4a2f"
+    },
+    {
+      "path": "studies/study17_kcnh1_v643m_epilepsy/videos/02_KCNH1_Acidosis_Ictal_Sulfur_Latch_33s_1080p.mp4",
+      "bytes": 9296912,
+      "sha256": "da14555cd5113238c3196cb4fb23f8386026d30de3da01e5777d42ea9d5f64f7"
+    },
+    {
+      "path": "studies/study17_kcnh1_v643m_epilepsy/videos/03_KCNH1_Bidirectional_pH_Trap_Master_Cut_40s_1080p.mp4",
+      "bytes": 15656245,
+      "sha256": "fbf34d679e88d69142b7984efcb65ae1470b271380eb7ff8f32f01781832cf9a"
     },
     {
       "path": "studies/study18_simp2_signaling_atlas/data/Raw_67Jobs_LIVE_RESULTS_SUMMARY.csv",

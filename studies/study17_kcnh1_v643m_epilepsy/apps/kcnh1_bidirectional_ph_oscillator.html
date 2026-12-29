@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KCNH1 (Kv10.1) p.V643M Bidirectional pH-Gating &amp; Seizure Hysteresis Cockpit</title>
+<style>
+  :root {
+    --bg:#060b16; --panel:#0e172a; --card:#142038; --border:#233554;
+    --text:#e2e8f0; --muted:#94a3b8; --sky:#38bdf8; --emerald:#10b981;
+    --amber:#f59e0b; --rose:#fb7185; --violet:#a78bfa;
+    --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;}
+  header{padding:12px 20px;background:#0a1120;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
+  header h1{font-size:15.5px;font-weight:800;color:#f8fafc;}
+  header .sub{font-size:11.5px;color:var(--muted);margin-top:2px;}
+  .nav-pills{display:flex;gap:8px;flex-wrap:wrap;}
+  .nav-pills a{text-decoration:none;font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:#132038;color:#cbd5e1;transition:.15s;}
+  .nav-pills a:hover{border-color:var(--sky);color:#fff;}
+  .layout{flex:1;display:grid;grid-template-columns:340px 1fr;gap:12px;padding:12px;max-width:1800px;width:100%;margin:0 auto;}
+  aside{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:13px;display:flex;flex-direction:column;gap:11px;}
+  .sec-title{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;color:var(--sky);margin-bottom:4px;}
+  .preset-list{display:flex;flex-direction:column;gap:5px;}
+  .preset-btn{padding:7px 10px;font-size:11.3px;font-weight:700;text-align:left;border-radius:7px;border:1px solid var(--border);background:var(--card);color:#e2e8f0;cursor:pointer;transition:.12s;}
+  .preset-btn:hover{border-color:var(--sky);background:#1a2b48;}
+  .preset-btn.active{border-color:var(--amber);background:rgba(245,158,11,.14);color:#fef3c7;box-shadow:inset 3px 0 0 var(--amber);}
+  .slider-row{display:flex;flex-direction:column;gap:3px;margin-bottom:7px;}
+  .slider-lbl{display:flex;justify-content:space-between;font-size:11.2px;color:#cbd5e1;font-weight:600;}
+  .slider-lbl span.val{color:var(--amber);font-weight:800;font-family:var(--mono);}
+  input[type=range]{width:100%;accent-color:var(--sky);cursor:pointer;}
+  select{width:100%;padding:6px 8px;border-radius:6px;border:1px solid var(--border);background:var(--card);color:#f8fafc;font-size:11.5px;font-weight:600;}
+  .workspace{display:flex;flex-direction:column;gap:12px;min-width:0;}
+  .kpi-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;}
+  .kpi{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:9px 11px;}
+  .kpi .k-lbl{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-weight:700;}
+  .kpi .k-val{font-size:17.5px;font-weight:800;margin-top:3px;font-family:var(--mono);}
+  .kpi .k-sub{font-size:10.2px;color:#94a3b8;margin-top:2px;}
+  .top-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:12px;}
+  .bot-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:12px;}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0;}
+  .card-hdr{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}
+  .card-hdr h2{font-size:13px;font-weight:800;color:#f8fafc;}
+  canvas{width:100%;border-radius:8px;background:#050a14;border:1px solid #1e293b;display:block;}
+  .inspector{background:#091122;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:11.4px;line-height:1.46;color:#cbd5e1;}
+  table.fals{width:100%;border-collapse:collapse;font-size:10.8px;}
+  table.fals th{text-align:left;padding:5px 6px;border-bottom:1px solid var(--border);color:var(--sky);font-weight:800;}
+  table.fals td{padding:5px 6px;border-bottom:1px solid #1a263d;color:#cbd5e1;vertical-align:top;}
+  .btn-act{padding:6px 10px;font-size:11.2px;font-weight:700;border-radius:6px;border:1px solid var(--border);background:var(--card);color:#e2e8f0;cursor:pointer;}
+  .btn-act.active{background:#0284c7;border-color:#38bdf8;color:#fff;}
+  @media(max-width:1180px){.layout,.top-grid,.bot-grid{grid-template-columns:1fr;}.kpi-strip{grid-template-columns:repeat(3,1fr);}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>KCNH1 (Kv10.1) p.V643M Bidirectional pH-Gating, O-GlcNAc Condensate &amp; Seizure Hysteresis Cockpit</h1>
+    <div class="sub">Driven by 840 ns Replicated (n = 3) PAS–CNBHD Titration MD + 140 ns 500k-Atom Cryo-EM Tetramer (8EOW/8EP1) + 24 CALVADOS-2 C-Tail Slabs</div>
+  </div>
+  <div class="nav-pills">
+    <a href="../index.html">&larr; Study 17 Walkthrough</a>
+    <a href="KCNH1_V643M_Interactive_3D_Viewer.html">Open 3D Molecular Explorer &rarr;</a>
+    <a href="KCNH1_Family_and_Clinical_Science_Showcase.html">Family &amp; Clinical Guide &rarr;</a>
+    <a href="../../../index.html">Atlas Hub</a>
+  </div>
+</header>
+
+<div class="layout">
+  <aside>
+    <div>
+      <div class="sec-title">1. Clinical &amp; Epistatic MD Presets</div>
+      <div class="preset-list" id="presetList"></div>
+    </div>
+    <div>
+      <div class="sec-title">2. Genotype &amp; Microenvironment Sliders</div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>Genotype (840 ns MD Panel)</span></div>
+        <select id="sel_geno">
+          <option value="V643M">p.V643M (Pathogenic Sulfur Latch)</option>
+          <option value="WT">WT (Val643 Reference)</option>
+          <option value="V643L">p.V643L (Hydrophobic No-Sulfur Ctrl)</option>
+          <option value="DUAL">V643M + H579F + H601F (Dual Rescue)</option>
+          <option value="H579F">V643M + H579F (Acidic-Pole Rescue)</option>
+          <option value="H601F">V643M + H601F (Alkaline-Pole Ablation)</option>
+          <option value="D642N">V643M + D642N (Salt-Bridge KO — 0% Clamp)</option>
+        </select>
+      </div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>Intraneuronal pH<sub>i</sub> (Ictal 6.4 &rarr; Alkalosis 7.8)</span><span class="val" id="val_ph">7.80</span></div>
+        <input type="range" id="sl_ph" min="6.4" max="7.8" step="0.05" value="7.8">
+      </div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>Ca<sup>2+</sup>/Calmodulin Brake Efficiency</span><span class="val" id="val_cam">59%</span></div>
+        <input type="range" id="sl_cam" min="20" max="100" step="1" value="59">
+      </div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>C-Tail O-GlcNAc (Thiamet-G vs 7&times;Phos)</span><span class="val" id="val_ogl">0.55</span></div>
+        <input type="range" id="sl_ogl" min="0.0" max="1.0" step="0.05" value="0.55">
+      </div>
+      <div class="slider-row">
+        <div class="slider-lbl"><span>Cortical Synaptic Drive (I<sub>stim</sub>)</span><span class="val" id="val_drive">1.25&times;</span></div>
+        <input type="range" id="sl_drive" min="0.6" max="2.0" step="0.05" value="1.25">
+      </div>
+      <div style="display:flex;gap:6px;margin-top:6px;">
+        <button class="btn-act" id="btn_cycle" style="flex:1;">&#9654; Auto-Cycle Breath/Ictal pH</button>
+        <button class="btn-act" id="btn_reset" style="flex:0.7;">Reset</button>
+      </div>
+    </div>
+    <div class="inspector" id="mechBanner"></div>
+  </aside>
+
+  <div class="workspace">
+    <div class="kpi-strip">
+      <div class="kpi"><div class="k-lbl">d(643–His579) MD</div><div class="k-val" id="k_dist" style="color:var(--sky)">4.62 Å</div><div class="k-sub" id="ks_dist">n=3 (1,500 frames)</div></div>
+      <div class="kpi"><div class="k-lbl">Asp642–Arg57 Clamp</div><div class="k-val" id="k_sb" style="color:var(--rose)">88.2%</div><div class="k-sub" id="ks_sb">PAS–CNBHD torque</div></div>
+      <div class="kpi"><div class="k-lbl">Thr698 H-Bond</div><div class="k-val" id="k_hb" style="color:var(--emerald)">97.6%</div><div class="k-sub" id="ks_hb">643=O..HN-Thr698</div></div>
+      <div class="kpi"><div class="k-lbl">Boltzmann &Delta;V<sub>1/2</sub></div><div class="k-val" id="k_vhalf" style="color:var(--amber)">−16.4 mV</div><div class="k-sub" id="ks_vhalf">G–V left-shift</div></div>
+      <div class="kpi"><div class="k-lbl">C-Tail Hydrogel c<sub>dense</sub></div><div class="k-val" id="k_cond" style="color:var(--violet)">166.4 mg/mL</div><div class="k-sub" id="ks_cond">755–989 O-GlcNAc</div></div>
+      <div class="kpi"><div class="k-lbl">Network State</div><div class="k-val" id="k_state" style="color:var(--rose)">RUNAWAY GoF</div><div class="k-sub" id="ks_state">Failed pH brake</div></div>
+    </div>
+
+    <div class="top-grid">
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Live Pocket–Hinge–Clutch Transmission &amp; 8EOW/8EP1 Tetramer Gate Arena</h2>
+          <span style="font-size:11px;color:var(--muted);" id="arenaBadge">pH 7.80 • Hypocapnic Alkalosis</span>
+        </div>
+        <canvas id="cvArena" width="660" height="330"></canvas>
+      </div>
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Empirical 840 ns MD Asp642–Arg57 Clamp Curve (pH 6.4 &harr; 7.8) &amp; Boltzmann G/G<sub>max</sub></h2>
+          <span style="font-size:11px;color:var(--muted);">Exact Table 1 n = 3 Replicate Means</span>
+        </div>
+        <canvas id="cvCurves" width="640" height="330"></canvas>
+      </div>
+    </div>
+
+    <div class="bot-grid">
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Coupled Cortical Pyramidal Excitability &amp; Persistent K<sub>v</sub>10.1 Outward Current Trace</h2>
+          <span style="font-size:11px;color:var(--muted);">Solid Cyan/Rose = Active Genotype • Dashed Slate = WT pH 6.9 Baseline</span>
+        </div>
+        <canvas id="cvTrace" width="760" height="240"></canvas>
+      </div>
+      <div class="card">
+        <div class="card-hdr">
+          <h2>Four Wet-Lab Patch-Clamp &amp; Slice Falsification Sign-Tests</h2>
+          <span style="font-size:10.8px;color:var(--muted);">Verbatim Table 4 Predictions</span>
+        </div>
+        <div style="overflow-y:auto;max-height:240px;">
+          <table class="fals">
+            <thead><tr><th>Assay</th><th>Perturbation</th><th>MD Sign-Test Prediction</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Exp 1: Inside-Out pH<sub>i</sub></strong></td><td>pH<sub>i</sub> 7.4 &rarr; 6.4 (0 Ca<sup>2+</sup>)</td><td><code>V643L</code> unlocks Asp642–Arg57 (97.9% &rarr; 55.8%, p=0.0038), whereas <code>V643M</code> locks at 96.1%; <code>H579F+H601F</code> restores acid relaxation (77.2%).</td></tr>
+              <tr><td><strong>Exp 2: Hypocapnia</strong></td><td>5% &rarr; 2% CO<sub>2</sub> (pH 7.8) &plusmn; CaM</td><td>Deprotonates His601<sup>+</sup>/VSD; impaired V643M CaM brake (ipTM 0.69 &rarr; 0.59) drives runaway alkaline persistent K<sup>+</sup> current.</td></tr>
+              <tr><td><strong>Exp 3: D642N KO</strong></td><td>V643M vs V643M+D642N</td><td>Eliminates Asp642–Arg57 clamp (0.0% across 12/12 runs) while keeping local Met643–His579 contact (3.70–4.35 Å).</td></tr>
+              <tr><td><strong>Exp 4: Thiamet-G</strong></td><td>1 &mu;M Thiamet-G + 10% CO<sub>2</sub></td><td>Stabilizes C-tail (755–989) O-GlcNAc hydrogel at 172–175 mg/mL vs 160.5 mg/mL in 7&times;Phospho and recruits Cul7 E3 (4.07&times;).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Exact empirical 840 ns (7 genotypes x 4 pH x n=3 = 84 trajectories) data from Table1_S7A
+const MD_TABLE = {
+  WT:    { lbl:"WT (Val643)", col:"#38bdf8", camDef:88, pts:[
+    {ph:6.4, d:3.796, sb:94.1, hb:98.8, dwell:6043},
+    {ph:6.9, d:3.845, sb:66.3, hb:98.5, dwell:316},
+    {ph:7.4, d:3.839, sb:76.6, hb:98.7, dwell:372},
+    {ph:7.8, d:3.758, sb:91.8, hb:98.4, dwell:490}
+  ]},
+  V643M: { lbl:"p.V643M (Pathogenic Sulfur)", col:"#fb7185", camDef:59, pts:[
+    {ph:6.4, d:4.519, sb:96.1, hb:98.0, dwell:1357},
+    {ph:6.9, d:4.515, sb:78.1, hb:95.3, dwell:341},
+    {ph:7.4, d:4.139, sb:72.2, hb:96.3, dwell:2628},
+    {ph:7.8, d:4.622, sb:88.2, hb:97.6, dwell:429}
+  ]},
+  V643L: { lbl:"p.V643L (No-Sulfur Hydrophobic Ctrl)", col:"#f59e0b", camDef:80, pts:[
+    {ph:6.4, d:5.171, sb:55.8, hb:99.5, dwell:159},
+    {ph:6.9, d:4.429, sb:73.2, hb:98.4, dwell:221},
+    {ph:7.4, d:4.325, sb:97.9, hb:98.1, dwell:1534},
+    {ph:7.8, d:4.101, sb:95.2, hb:98.7, dwell:838}
+  ]},
+  DUAL:  { lbl:"V643M + H579F + H601F (Dual Rescue)", col:"#10b981", camDef:82, pts:[
+    {ph:6.4, d:4.381, sb:77.2, hb:97.4, dwell:1043},
+    {ph:6.9, d:4.240, sb:67.6, hb:96.3, dwell:2598},
+    {ph:7.4, d:4.358, sb:91.8, hb:97.2, dwell:2681},
+    {ph:7.8, d:4.424, sb:92.1, hb:96.5, dwell:392}
+  ]},
+  H579F: { lbl:"V643M + H579F (Acidic-Pole Rescue)", col:"#2dd4bf", camDef:74, pts:[
+    {ph:6.4, d:4.650, sb:89.4, hb:97.8, dwell:307},
+    {ph:6.9, d:4.421, sb:87.4, hb:95.2, dwell:1382},
+    {ph:7.4, d:4.127, sb:84.5, hb:97.2, dwell:679},
+    {ph:7.8, d:4.487, sb:79.2, hb:95.4, dwell:245}
+  ]},
+  H601F: { lbl:"V643M + H601F (Alkaline-Pole Ablation)", col:"#a78bfa", camDef:76, pts:[
+    {ph:6.4, d:3.794, sb:76.7, hb:97.7, dwell:381},
+    {ph:6.9, d:4.411, sb:87.2, hb:96.8, dwell:2690},
+    {ph:7.4, d:5.022, sb:80.8, hb:97.1, dwell:317},
+    {ph:7.8, d:4.248, sb:88.7, hb:84.6, dwell:475}
+  ]},
+  D642N: { lbl:"V643M + D642N (Salt-Bridge KO)", col:"#94a3b8", camDef:78, pts:[
+    {ph:6.4, d:4.253, sb:0.0, hb:97.9, dwell:0},
+    {ph:6.9, d:4.345, sb:0.0, hb:97.4, dwell:0},
+    {ph:7.4, d:3.699, sb:0.0, hb:95.4, dwell:0},
+    {ph:7.8, d:3.912, sb:0.0, hb:97.0, dwell:0}
+  ]}
+};
+
+const PRESETS = [
+  { name:"1. V643M Hyperventilation Trigger (pH 7.8)", geno:"V643M", ph:7.80, cam:59, ogl:0.45, drive:1.30, note:"<strong>Alkaline Seizure Trigger (pH 7.8):</strong> Hyperventilation strips H⁺ from His601 and VSD Asp258/His270 while V643M impairs Ca²⁺/CaM braking (ipTM 0.69→0.59), left-shifting Kv10.1 activation and destabilizing cortical synchronization." },
+  { name:"2. V643M Ictal Acidosis Sulfur Trap (pH 6.4)", geno:"V643M", ph:6.40, cam:59, ogl:0.35, drive:1.45, note:"<strong>Failed Acidic Seizure Termination (pH 6.4):</strong> Protonated His579-H⁺ engages Met643's thioether sulfur, locking the domain-swapped Asp642–Arg57 clamp at <strong>96.1%</strong> (vs 55.8% in V643L, p = 0.0038) and constricting 8EP1 Y479 pore to 6.27 Å." },
+  { name:"3. WT Resting Neuronal Set-Point (pH 6.9)", geno:"WT", ph:6.90, cam:88, ogl:0.65, drive:1.00, note:"<strong>Healthy WT Set-Point (pH 6.9):</strong> Compact Val643 allows Asp642–Arg57 to breathe dynamically (66.3% occupancy, 21.5% relaxed open >4 Å) with intact Ca²⁺/CaM feedback braking." },
+  { name:"4. V643L Hydrophobic Control (pH 6.4 Unlocks!)", geno:"V643L", ph:6.40, cam:80, ogl:0.60, drive:1.25, note:"<strong>Sulfur Chemistry Proof (p.V643L at pH 6.4):</strong> Leucine has bulk without Methionine's polarizable sulfur: at pH 6.4, His579-H⁺ electrostatically repels Leu643 (5.17 Å) and <em>unlocks</em> Asp642–Arg57 down to 55.8%!" },
+  { name:"5. Dual Histidine Rescue (V643M+H579F+H601F)", geno:"DUAL", ph:6.90, cam:82, ogl:0.70, drive:1.15, note:"<strong>Epistatic Dual-Pole Rescue:</strong> Neutralizing both flanking histidines (H579F + H601F) restores WT-like resting relaxation (67.6% at pH 6.9 vs 66.3% WT) and eliminates the acidic sulfur clamp (77.2% at pH 6.4)." },
+  { name:"6. Asp642Asn Clutch KO (0.0% Clamp)", geno:"D642N", ph:7.40, cam:78, ogl:0.60, drive:1.05, note:"<strong>Mechanical Clutch Proof (V643M+D642N):</strong> Ablating Asp642 drops PAS–CNBHD salt-bridge occupancy to <strong>0.0%</strong> across all 1,500 frames per pH while local Met643–His579 contact persists (3.70 Å), proving Asp642–Arg57 is the torque clutch." },
+  { name:"7. Thiamet-G O-GlcNAc Hydrogel + CO₂ Rescue", geno:"V643M", ph:6.55, cam:75, ogl:1.00, drive:1.10, note:"<strong>Condensate Stabilization Rescue (Study 17B):</strong> Thiamet-G O-GlcNAcylation compacts the disordered C-tail (755–989) hydrogel to <strong>175.1 mg/mL</strong> (vs 160.5 mg/mL in 7×Phospho) and boosts Cul7 E3 client recruitment 4.07× at pH 6.5." }
+];
+
+let state = { geno:"V643M", ph:7.80, cam:59, ogl:0.45, drive:1.30 };
+let autoCycle = false;
+let tick = 0;
+
+function interpMD(geno, ph) {
+  const pts = MD_TABLE[geno].pts;
+  if (ph <= pts[0].ph) return { ...pts[0] };
+  if (ph >= pts[pts.length-1].ph) return { ...pts[pts.length-1] };
+  for (let i=0; i<pts.length-1; i++) {
+    const a = pts[i], b = pts[i+1];
+    if (ph >= a.ph && ph <= b.ph) {
+      const t = (ph - a.ph) / (b.ph - a.ph);
+      return {
+        ph,
+        d: a.d + t*(b.d - a.d),
+        sb: a.sb + t*(b.sb - a.sb),
+        hb: a.hb + t*(b.hb - a.hb),
+        dwell: a.dwell + t*(b.dwell - a.dwell)
+      };
+    }
+  }
+  return { ...pts[1] };
+}
+
+function calcMetrics() {
+  const m = interpMD(state.geno, state.ph);
+  // Empirical C-tail dense phase from Table3_S7B (160.5 mg/mL HyperPhos7x -> 175.1 mg/mL ThiametG O-GlcNAc)
+  const cdense = 160.5 + state.ogl * (174.8 - 160.5) - Math.max(0, state.ph - 7.4)*3.2;
+  // Boltzmann V_1/2 shift relative to WT pH 6.9 (-28 mV baseline):
+  // Alkalosis strips VSD H+ -> hyperpolarizing left-shift; excess Asp642-Arg57 clamp + low CaM brake amplifies GoF
+  const alkShift = -(state.ph - 6.9) * 9.5;
+  const clampTorque = (m.sb - 66.3) * 0.19;
+  const camPenalty = (88 - state.cam) * 0.24;
+  const oglBuffer = (state.ogl - 0.5) * 4.2;
+  const dVhalf = alkShift - clampTorque - camPenalty + oglBuffer;
+  const vHalf = -28.0 + dVhalf;
+  const hazard = Math.max(0, Math.min(100, 32 - dVhalf * 2.6 + (state.drive - 1.0)*35));
+  return { ...m, cdense, dVhalf, vHalf, hazard };
+}
+
+const presetBox = document.getElementById("presetList");
+PRESETS.forEach((p, idx) => {
+  const b = document.createElement("button");
+  b.className = "preset-btn" + (idx===0 ? " active" : "");
+  b.textContent = p.name;
+  b.onclick = () => {
+    document.querySelectorAll(".preset-btn").forEach((el,i)=>el.classList.toggle("active", i===idx));
+    state = { geno:p.geno, ph:p.ph, cam:p.cam, ogl:p.ogl, drive:p.drive };
+    syncControls();
+    document.getElementById("mechBanner").innerHTML = p.note;
+  };
+  presetBox.appendChild(b);
+});
+document.getElementById("mechBanner").innerHTML = PRESETS[0].note;
+
+function syncControls() {
+  document.getElementById("sel_geno").value = state.geno;
+  document.getElementById("sl_ph").value = state.ph;
+  document.getElementById("sl_cam").value = state.cam;
+  document.getElementById("sl_ogl").value = state.ogl;
+  document.getElementById("sl_drive").value = state.drive;
+  updateLabels();
+}
+
+function updateLabels() {
+  document.getElementById("val_ph").textContent = state.ph.toFixed(2);
+  document.getElementById("val_cam").textContent = state.cam + "%";
+  document.getElementById("val_ogl").textContent = Math.round(state.ogl*100) + "% O-GlcNAc";
+  document.getElementById("val_drive").textContent = state.drive.toFixed(2) + "×";
+
+  const m = calcMetrics();
+  document.getElementById("k_dist").textContent = m.d.toFixed(2) + " Å";
+  document.getElementById("k_sb").textContent = m.sb.toFixed(1) + "%";
+  document.getElementById("k_sb").style.color = m.sb > 85 ? "#fb7185" : (m.sb < 10 ? "#94a3b8" : "#10b981");
+  document.getElementById("ks_sb").textContent = `Dwell ~${Math.round(m.dwell)} ps`;
+  document.getElementById("k_hb").textContent = m.hb.toFixed(1) + "%";
+  document.getElementById("k_vhalf").textContent = (m.dVhalf>=0?"+":"") + m.dVhalf.toFixed(1) + " mV";
+  document.getElementById("ks_vhalf").textContent = `V½ = ${m.vHalf.toFixed(1)} mV`;
+  document.getElementById("k_cond").textContent = m.cdense.toFixed(1) + " mg/mL";
+  const stEl = document.getElementById("k_state");
+  if (m.hazard > 68) { stEl.textContent = "ICTAL HYSTERESIS"; stEl.style.color = "#fb7185"; }
+  else if (m.hazard > 45) { stEl.textContent = "ELEVATED GoF"; stEl.style.color = "#f59e0b"; }
+  else { stEl.textContent = " physiological BRAKE"; stEl.textContent = "BALANCED GATE"; stEl.style.color = "#10b981"; }
+
+  const reg = state.ph >= 7.6 ? "Hypocapnic Alkalosis" : (state.ph <= 6.6 ? "Ictal Lactic Acidosis" : "Neuronal Resting Band");
+  document.getElementById("arenaBadge").textContent = `${MD_TABLE[state.geno].lbl} • pH ${state.ph.toFixed(2)} (${reg})`;
+}
+
+document.getElementById("sel_geno").onchange = e => { state.geno = e.target.value; state.cam = MD_TABLE[state.geno].camDef; syncControls(); };
+["sl_ph","sl_cam","sl_ogl","sl_drive"].forEach(id => {
+  document.getElementById(id).oninput = () => {
+    state.ph = parseFloat(document.getElementById("sl_ph").value);
+    state.cam = parseInt(document.getElementById("sl_cam").value, 10);
+    state.ogl = parseFloat(document.getElementById("sl_ogl").value);
+    state.drive = parseFloat(document.getElementById("sl_drive").value);
+    updateLabels();
+  };
+});
+document.getElementById("btn_cycle").onclick = function() {
+  autoCycle = !autoCycle;
+  this.classList.toggle("active", autoCycle);
+  this.innerHTML = autoCycle ? "&#9208; Pause pH Cycle" : "&#9654; Auto-Cycle Breath/Ictal pH";
+};
+document.getElementById("btn_reset").onclick = () => { document.querySelectorAll(".preset-btn")[0].click(); autoCycle=false; document.getElementById("btn_cycle").classList.remove("active"); };
+
+function drawArena(m) {
+  const cv = document.getElementById("cvArena");
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle = "#050a14"; ctx.fillRect(0,0,W,H);
+
+  // Membrane lipid bilayer band
+  ctx.fillStyle = "rgba(56,189,248,0.08)";
+  ctx.fillRect(20, 42, W-40, 44);
+  ctx.strokeStyle = "#1e3a5f"; ctx.lineWidth = 1.5;
+  ctx.strokeRect(20, 42, W-40, 44);
+  ctx.fillStyle = "#64748b"; ctx.font = "bold 10.5px Inter, sans-serif";
+  ctx.fillText("NEURONAL PLASMA MEMBRANE (8EOW / 8EP1 TETRAMER PORE & S4 VSD)", 32, 34);
+
+  // Pore opening width driven by Boltzmann open probability at -35 mV
+  const pOpen = 1 / (1 + Math.exp((-35 - m.vHalf)/8.5));
+  const poreHalf = 10 + pOpen * 22;
+  const cx = 205;
+  // Left & Right S5-S6 pore helices
+  ctx.fillStyle = "#1e293b"; ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.roundRect(cx - poreHalf - 46, 36, 42, 58, 8); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.roundRect(cx + poreHalf + 4, 36, 42, 58, 8); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = "#bae6fd"; ctx.font = "bold 10px Inter, sans-serif"; ctx.textAlign = "center";
+  ctx.fillText("S5–S6", cx - poreHalf - 25, 68);
+  ctx.fillText("S5–S6", cx + poreHalf + 25, 68);
+
+  // Animated K+ ions streaming upward through pore
+  const nIons = Math.round(3 + pOpen * 9);
+  for (let i=0; i<nIons; i++) {
+    const prog = ((tick * (0.012 + pOpen*0.025) + i/nIons) % 1);
+    const iy = 108 - prog * 88;
+    const ix = cx + Math.sin(prog*8 + i)* (poreHalf*0.45);
+    ctx.fillStyle = "#38bdf8";
+    ctx.beginPath(); ctx.arc(ix, iy, 4.2, 0, Math.PI*2); ctx.fill();
+  }
+  ctx.fillStyle = "#7dd3fc"; ctx.font = "11px JetBrains Mono, monospace";
+  ctx.fillText(`P_open(-35mV) = ${(pOpen*100).toFixed(0)}%`, cx, 118);
+
+  // Intracellular C-linker -> CNBHD Pocket -> PAS Cap schematic (Right & Lower Arena)
+  const px = 455, py = 168;
+  // C-tail O-GlcNAc condensate halo
+  const haloR = 62 + state.ogl * 22;
+  const grd = ctx.createRadialGradient(cx, 248, 12, cx, 248, haloR);
+  grd.addColorStop(0, `rgba(167,139,250,${0.14 + state.ogl*0.24})`);
+  grd.addColorStop(1, "rgba(15,23,42,0.02)");
+  ctx.fillStyle = grd;
+  ctx.beginPath(); ctx.arc(cx, 248, haloR, 0, Math.PI*2); ctx.fill();
+  ctx.strokeStyle = "#a78bfa"; ctx.setLineDash([5,4]); ctx.lineWidth = 1.6; ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle = "#ddd6fe"; ctx.font = "bold 10.8px Inter, sans-serif";
+  ctx.fillText(`C-TAIL (755–989) HYDROGEL`, cx, 244);
+  ctx.font = "10.5px JetBrains Mono, monospace";
+  ctx.fillText(`${m.cdense.toFixed(1)} mg/mL · Cul7 ${(0.5 + state.ogl*3.57).toFixed(2)}×`, cx, 260);
+
+  // CNBHD & PAS domain boxes
+  ctx.fillStyle = "rgba(20,32,56,0.95)";
+  ctx.strokeStyle = MD_TABLE[state.geno].col; ctx.lineWidth = 2.2;
+  ctx.beginPath(); ctx.roundRect(340, 116, 285, 188, 12); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = "#f8fafc"; ctx.font = "bold 11.5px Inter, sans-serif"; ctx.textAlign = "left";
+  ctx.fillText("PAS–CNBHD POCKET–HINGE–CLUTCH ZOOM", 354, 136);
+
+  // Residue nodes: Residue 643, His579, His601, Asp642--Arg57
+  const sepPx = Math.min(92, Math.max(36, (m.d - 3.4) * 34 + 42));
+  const n643 = { x: 425, y: 192 };
+  const n579 = { x: 425 + sepPx, y: 175 };
+  const n601 = { x: 425 + sepPx*0.85, y: 224 };
+  const hasSulfur = !["WT","V643L"].includes(state.geno);
+  const his579Prot = 1 / (1 + Math.pow(10, state.ph - 6.6));
+  const his601Prot = 1 / (1 + Math.pow(10, state.ph - 7.3));
+
+  // Sulfur-His579 interaction line
+  ctx.strokeStyle = hasSulfur && his579Prot > 0.45 && state.geno !== "DUAL" && state.geno !== "H579F" ? "#fb7185" : "#475569";
+  ctx.lineWidth = hasSulfur ? 2.6 : 1.4;
+  ctx.beginPath(); ctx.moveTo(n643.x, n643.y); ctx.lineTo(n579.x, n579.y); ctx.stroke();
+
+  ctx.fillStyle = hasSulfur ? "#fb7185" : "#38bdf8";
+  ctx.beginPath(); ctx.arc(n643.x, n643.y, 17, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = "#060b16"; ctx.font = "bold 10px JetBrains Mono, monospace"; ctx.textAlign = "center";
+  ctx.fillText(state.geno==="WT"?"V643":(state.geno==="V643L"?"L643":"M643(S)"), n643.x, n643.y+3);
+
+  ctx.fillStyle = (state.geno==="DUAL"||state.geno==="H579F") ? "#10b981" : (his579Prot>0.5 ? "#f59e0b" : "#64748b");
+  ctx.beginPath(); ctx.arc(n579.x, n579.y, 15, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = "#060b16";
+  ctx.fillText((state.geno==="DUAL"||state.geno==="H579F")?"F579":(his579Prot>0.5?"H579⁺":"H579⁰"), n579.x, n579.y+3);
+
+  ctx.fillStyle = (state.geno==="DUAL"||state.geno==="H601F") ? "#10b981" : (his601Prot>0.4 ? "#38bdf8" : "#fb7185");
+  ctx.beginPath(); ctx.arc(n601.x, n601.y, 14, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = "#060b16";
+  ctx.fillText((state.geno==="DUAL"||state.geno==="H601F")?"F601":(his601Prot>0.4?"H601⁺":"H601⁰"), n601.x, n601.y+3);
+
+  // Domain-swapped Asp642 -- Arg57(PAS) clamp bar at bottom of box
+  const clampW = (m.sb / 100) * 235;
+  ctx.fillStyle = "#0b1324"; ctx.fillRect(360, 266, 235, 16);
+  ctx.fillStyle = m.sb > 85 ? "#fb7185" : "#10b981";
+  ctx.fillRect(360, 266, clampW, 16);
+  ctx.strokeStyle = "#334a73"; ctx.strokeRect(360, 266, 235, 16);
+  ctx.fillStyle = "#e2e8f0"; ctx.font = "10.5px JetBrains Mono, monospace"; ctx.textAlign = "left";
+  ctx.fillText(`Asp642–Arg57(PAS) Clamp: ${m.sb.toFixed(1)}% | d=${m.d.toFixed(2)} Å`, 360, 259);
+}
+
+function drawCurves(m) {
+  const cv = document.getElementById("cvCurves");
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle = "#050a14"; ctx.fillRect(0,0,W,H);
+
+  // Left half: Asp642-Arg57 Clamp (%) vs pH (6.4 -> 7.8) across genotypes
+  const L = { x:46, y:28, w:250, h:258 };
+  ctx.strokeStyle = "#1e293b"; ctx.lineWidth = 1;
+  for (let yv=0; yv<=100; yv+=25) {
+    const py = L.y + L.h - (yv/100)*L.h;
+    ctx.beginPath(); ctx.moveTo(L.x, py); ctx.lineTo(L.x+L.w, py); ctx.stroke();
+    ctx.fillStyle = "#64748b"; ctx.font = "10px JetBrains Mono, monospace"; ctx.textAlign = "right";
+    ctx.fillText(yv+"%", L.x-6, py+3);
+  }
+  [6.4, 6.9, 7.4, 7.8].forEach(phv => {
+    const px = L.x + ((phv-6.4)/1.4)*L.w;
+    ctx.fillStyle = "#94a3b8"; ctx.textAlign = "center";
+    ctx.fillText(phv.toFixed(1), px, L.y+L.h+16);
+  });
+  ctx.fillStyle = "#cbd5e1"; ctx.font = "bold 11px Inter, sans-serif";
+  ctx.fillText("Asp642–Arg57 Clamp vs. pH (840 ns MD)", L.x+L.w/2, 16);
+
+  ["WT","V643L","DUAL","D642N","V643M"].forEach(gk => {
+    if (!MD_TABLE[gk]) return;
+    const g = MD_TABLE[gk];
+    ctx.strokeStyle = g.col;
+    ctx.lineWidth = (gk === state.geno) ? 3.0 : 1.35;
+    ctx.globalAlpha = (gk === state.geno) ? 1.0 : 0.48;
+    ctx.beginPath();
+    g.pts.forEach((pt, i) => {
+      const px = L.x + ((pt.ph-6.4)/1.4)*L.w;
+      const py = L.y + L.h - (pt.sb/100)*L.h;
+      if (i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    });
+    ctx.stroke();
+  });
+  ctx.globalAlpha = 1.0;
+  // Active cursor dot
+  const actX = L.x + ((state.ph-6.4)/1.4)*L.w;
+  const actY = L.y + L.h - (m.sb/100)*L.h;
+  ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(actX, actY, 5.5, 0, Math.PI*2); ctx.fill();
+
+  // Right half: Boltzmann G/Gmax(V) voltage activation curve (-90 to +50 mV)
+  const R = { x:350, y:28, w:265, h:258 };
+  ctx.strokeStyle = "#1e293b";
+  for (let yv=0; yv<=1.0; yv+=0.25) {
+    const py = R.y + R.h - yv*R.h;
+    ctx.beginPath(); ctx.moveTo(R.x, py); ctx.lineTo(R.x+R.w, py); ctx.stroke();
+  }
+  [-80,-40,0,40].forEach(vm => {
+    const px = R.x + ((vm+90)/140)*R.w;
+    ctx.fillStyle = "#94a3b8"; ctx.textAlign = "center";
+    ctx.fillText(vm+"mV", px, R.y+R.h+16);
+  });
+  ctx.fillStyle = "#cbd5e1"; ctx.font = "bold 11px Inter, sans-serif";
+  ctx.fillText("Boltzmann Conductance G/Gmax(V)", R.x+R.w/2, 16);
+
+  // Dashed WT pH 6.9 reference (V1/2 = -28 mV)
+  ctx.strokeStyle = "#64748b"; ctx.setLineDash([5,4]); ctx.lineWidth = 1.8;
+  ctx.beginPath();
+  for (let vm=-90; vm<=50; vm+=2) {
+    const g = 1 / (1 + Math.exp((-28 - vm)/10.5));
+    const px = R.x + ((vm+90)/140)*R.w, py = R.y + R.h - g*R.h;
+    if (vm===-90) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+  }
+  ctx.stroke(); ctx.setLineDash([]);
+
+  // Solid active genotype G/Gmax
+  ctx.strokeStyle = MD_TABLE[state.geno].col; ctx.lineWidth = 2.8;
+  ctx.beginPath();
+  for (let vm=-90; vm<=50; vm+=2) {
+    const g = 1 / (1 + Math.exp((m.vHalf - vm)/10.5));
+    const px = R.x + ((vm+90)/140)*R.w, py = R.y + R.h - g*R.h;
+    if (vm===-90) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+  }
+  ctx.stroke();
+  ctx.fillStyle = "#94a3b8"; ctx.font = "10px JetBrains Mono, monospace"; ctx.textAlign = "left";
+  ctx.fillText("Dashed: WT pH 6.9 | Solid: Active State", R.x+6, R.y+16);
+}
+
+function drawTrace(m) {
+  const cv = document.getElementById("cvTrace");
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height;
+  ctx.clearRect(0,0,W,H);
+  ctx.fillStyle = "#050a14"; ctx.fillRect(0,0,W,H);
+
+  const pad = { l:48, r:18, t:22, b:28 };
+  const pw = W - pad.l - pad.r, ph = H - pad.t - pad.b;
+  ctx.strokeStyle = "#1e293b";
+  [-70, -35, 0, 35].forEach(v => {
+    const py = pad.t + ph - ((v+85)/130)*ph;
+    ctx.beginPath(); ctx.moveTo(pad.l, py); ctx.lineTo(pad.l+pw, py); ctx.stroke();
+    ctx.fillStyle = "#64748b"; ctx.font = "10px JetBrains Mono, monospace"; ctx.textAlign = "right";
+    ctx.fillText(v+"mV", pad.l-6, py+3);
+  });
+
+  // Simulate coupled burst rhythm: paradoxical GoF Kv10.1 hyperpolarizes interneuron inhibition / accelerates Na+ deinactivation -> high-freq paroxysmal bursting when hazard > 55
+  const drawWave = (hazardVal, col, dashed) => {
+    ctx.strokeStyle = col; ctx.lineWidth = dashed ? 1.5 : 2.3;
+    if (dashed) ctx.setLineDash([5,4]); else ctx.setLineDash([]);
+    ctx.beginPath();
+    const freq = 3.0 + (hazardVal/100)*11.5;
+    for (let i=0; i<=360; i++) {
+      const t = i / 360;
+      const phase = (t * freq + (dashed ? 0 : tick*0.004)) % 1.0;
+      let vm = -68 + (hazardVal - 30)*0.08;
+      if (phase < 0.09) vm = -65 + Math.sin((phase/0.09)*Math.PI) * 96;
+      else if (phase < 0.22) vm = -76 + (phase-0.09)*60;
+      const px = pad.l + t*pw;
+      const py = pad.t + ph - ((vm+85)/130)*ph;
+      if (i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    }
+    ctx.stroke(); ctx.setLineDash([]);
+  };
+
+  drawWave(28, "#475569", true);
+  drawWave(m.hazard, MD_TABLE[state.geno].col, false);
+
+  ctx.fillStyle = "#e2e8f0"; ctx.font = "11px JetBrains Mono, monospace"; ctx.textAlign = "left";
+  ctx.fillText(`Active Hazard Index: ${m.hazard.toFixed(0)}/100 | Firing Rate Scale: ${(3 + (m.hazard/100)*11.5).toFixed(1)} Hz`, pad.l+8, pad.t+14);
+}
+
+function loop() {
+  tick++;
+  if (autoCycle) {
+    state.ph = 7.1 + 0.7 * Math.sin(tick * 0.018);
+    document.getElementById("sl_ph").value = state.ph;
+    updateLabels();
+  }
+  const m = calcMetrics();
+  drawArena(m);
+  drawCurves(m);
+  drawTrace(m);
+  requestAnimationFrame(loop);
+}
+
+syncControls();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

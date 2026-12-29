@@ -1,18 +1,18 @@
 {
   "slug": "study17_kcnh1_v643m_epilepsy",
   "order": 17,
-  "wave_badge": "Study 17 · Precision Epilepsy: KCNH1 p.V643M (1.56 μs)",
+  "wave_badge": "Study 17 \u00b7 Precision Epilepsy: KCNH1 p.V643M (1.56 \u03bcs)",
   "accent": "emerald",
   "title": "KCNH1 (Kv10.1) p.V643M Photic & Hyperventilation Epilepsy Atlas: 840 ns Bidirectional pH Sulfur-Latch Proof, Dual-Histidine Epistasis & O-GlcNAc C-Tail Shielding",
-  "subtitle": "Kv10.1 PAS–CNBHD (4LLO, 84 Runs), Full-Length 8EOW/8EP1 Tetramers (140 ns), C-Tail(755–989) + CUL7 · Thiamet-G O-GlcNAc Rescue",
+  "subtitle": "Kv10.1 PAS\u2013CNBHD (4LLO, 84 Runs), Full-Length 8EOW/8EP1 Tetramers (140 ns), C-Tail(755\u2013989) + CUL7 \u00b7 Thiamet-G O-GlcNAc Rescue",
   "patient_scale": "First-in-world private KCNH1 p.V643M patient + Temple-Baraitser / Zimmermann-Laband KCNH1 spectrum",
   "status": "Completed (84 Pocket MD = 840 ns + Tetramers + 720 ns CG)",
   "completed_date": "2026-12-18",
   "origin_machine": "Computer #2 (Rig3 / Patel_Lab Dual-RTX 4060 Swarm)",
   "cockpit_preset": "channelome_pka",
-  "summary_one_liner": "Across 84 explicit-water trajectories (840 ns, 7 genotypes × 4 pH × n = 3), Methionine's thioether sulfur uniquely converts protonated His579+ under pH 6.4 ictal acidosis into a 96.1%-locked Asp642–Arg57 inter-domain clamp (+40.3% vs no-sulfur V643L, p = 0.0038), rescued synergistically by H579F+H601F while Thiamet-G O-GlcNAc shields the C-tail condensate from CUL7 E3 trapping.",
-  "clinical_puzzle": "A pediatric patient carrying a novel, private ('first-in-world') missense mutation in the Kv10.1 potassium channel—KCNH1 p.Val643Met (0 alleles across the entire 630–655 β-strand corridor in gnomAD v4)—suffers seizures specifically triggered by strobe light (photic cortical lactic acidosis) and hyperventilation (respiratory alkalosis). Why does substituting a conservative hydrophobic Valine with Methionine create a pH-sensitive seizure switch, and can metabolic O-GlcNAc modulation protect the disordered C-tail?",
-  "physics_breakthrough": "Two-way 7-Genotype × 4-pH ANOVA across 42,000 explicit-water frames (84 × 10 ns, uniform n = 3 seeds) establishes highly significant genotype control (p = 8.8e-6) and Genotype × pH interaction (p = 0.0235): inserting steric bulk WITHOUT sulfur (synthetic control p.V643L) expels protonated His579+/His601+ at pH 6.4, unlocking the inter-domain Asp642–Arg57 salt-bridge clamp down to 55.8%. Replacing that methylene with Methionine's polarizable thioether sulfur (p.V643M) reverses the acidic response by +40.3% (p = 0.00378), locking Asp642–Arg57 shut at 96.1% (open gate plunges 23× from 27.8% → 1.2%; dwell prolonged 8.5×)! At resting neuronal pH 6.9, single histidine mutants fail (87% clamped), whereas dual H579F+H601F exhibits −29.0% synergistic unlocking epistasis—restoring resting open breathing directly to WT (21.9% vs 21.5% WT) and 17× acidic relaxation, extended across 140 ns full-length 8EOW/8EP1 tetramers! In parallel, 24 × 30 ns CALVADOS-2 C-tail(755–989) runs (0.38% slab/disp convergence!) show Thiamet-G O-GlcNAc capping at Thr796/Ser978 stabilizes dense C-tail condensates (~170 mg/mL) under pH 6.5 CO2 acidosis while slashing pathological CUL7 E3-ligase trapping >11× (Kp: 46.1 → 0.66–4.07).",
+  "summary_one_liner": "Across 84 explicit-water trajectories (840 ns, 7 genotypes \u00d7 4 pH \u00d7 n = 3), Methionine's thioether sulfur uniquely converts protonated His579+ under pH 6.4 ictal acidosis into a 96.1%-locked Asp642\u2013Arg57 inter-domain clamp (+40.3% vs no-sulfur V643L, p = 0.0038), rescued synergistically by H579F+H601F while Thiamet-G O-GlcNAc shields the C-tail condensate from CUL7 E3 trapping.",
+  "clinical_puzzle": "A pediatric patient carrying a novel, private ('first-in-world') missense mutation in the Kv10.1 potassium channel\u2014KCNH1 p.Val643Met (0 alleles across the entire 630\u2013655 \u03b2-strand corridor in gnomAD v4)\u2014suffers seizures specifically triggered by strobe light (photic cortical lactic acidosis) and hyperventilation (respiratory alkalosis). Why does substituting a conservative hydrophobic Valine with Methionine create a pH-sensitive seizure switch, and can metabolic O-GlcNAc modulation protect the disordered C-tail?",
+  "physics_breakthrough": "Two-way 7-Genotype \u00d7 4-pH ANOVA across 42,000 explicit-water frames (84 \u00d7 10 ns, uniform n = 3 seeds) establishes highly significant genotype control (p = 8.8e-6) and Genotype \u00d7 pH interaction (p = 0.0235): inserting steric bulk WITHOUT sulfur (synthetic control p.V643L) expels protonated His579+/His601+ at pH 6.4, unlocking the inter-domain Asp642\u2013Arg57 salt-bridge clamp down to 55.8%. Replacing that methylene with Methionine's polarizable thioether sulfur (p.V643M) reverses the acidic response by +40.3% (p = 0.00378), locking Asp642\u2013Arg57 shut at 96.1% (open gate plunges 23\u00d7 from 27.8% \u2192 1.2%; dwell prolonged 8.5\u00d7)! At resting neuronal pH 6.9, single histidine mutants fail (87% clamped), whereas dual H579F+H601F exhibits \u221229.0% synergistic unlocking epistasis\u2014restoring resting open breathing directly to WT (21.9% vs 21.5% WT) and 17\u00d7 acidic relaxation, extended across 140 ns full-length 8EOW/8EP1 tetramers! In parallel, 24 \u00d7 30 ns CALVADOS-2 C-tail(755\u2013989) runs (0.38% slab/disp convergence!) show Thiamet-G O-GlcNAc capping at Thr796/Ser978 stabilizes dense C-tail condensates (~170 mg/mL) under pH 6.5 CO2 acidosis while slashing pathological CUL7 E3-ligase trapping >11\u00d7 (Kp: 46.1 \u2192 0.66\u20134.07).",
   "kpis": [
     {
       "value": "p = 0.00378",
@@ -22,18 +22,18 @@
     },
     {
       "value": "840 ns (n = 3)",
-      "label": "7 × 4 pH Explicit MD",
+      "label": "7 \u00d7 4 pH Explicit MD",
       "sub": "84 4LLO runs + 140 ns full 8EOW/8EP1 tetramers",
       "color": "sky"
     },
     {
-      "value": "−29.0% Synergy",
+      "value": "\u221229.0% Synergy",
       "label": "Dual H579F+H601F Rescue",
       "sub": "Restores pH 6.9 open breathing to 21.9% (WT 21.5%)",
       "color": "violet"
     },
     {
-      "value": ">11× CUL7 Cut",
+      "value": ">11\u00d7 CUL7 Cut",
       "label": "Thiamet-G O-GlcNAc Cap",
       "sub": "0.38% slab/disp convergence; shields C-tail @ pH 6.5",
       "color": "amber"
@@ -41,30 +41,40 @@
   ],
   "redesign_highlights": [
     {
-      "parent": "Unprotected Acidotic KCNH1 C-Tail Condensate (pH 6.5 CO2, CUL7 E3 Kp = 46.1× Trapped)",
+      "parent": "Unprotected Acidotic KCNH1 C-Tail Condensate (pH 6.5 CO2, CUL7 E3 Kp = 46.1\u00d7 Trapped)",
       "redesign": "Thiamet-G OGA Inhibition (O-GlcNAc Yin-Yang Cap at Thr796 / Ser978)",
-      "mechanism": "Blocks hyper-phosphorylation dilution and prevents acidic E3-ubiquitin ligase CUL7 invasion into the tetrameric C-tail condensate (cutting CUL7 Kp from 46.07 down to 0.66–4.07 with 0.38% thermodynamic convergence)."
+      "mechanism": "Blocks hyper-phosphorylation dilution and prevents acidic E3-ubiquitin ligase CUL7 invasion into the tetrameric C-tail condensate (cutting CUL7 Kp from 46.07 down to 0.66\u20134.07 with 0.38% thermodynamic convergence)."
     },
     {
       "parent": "Generic Pore Blockers in Gain/Loss-of-Gating KCNH1 Encephalopathy",
-      "redesign": "PAS–CNBHD Pocket Histidine-pKa & Proton-Relay Allosteric Modulators",
-      "mechanism": "Dual H579F+H601F epistasis proves small molecules displacing the Met643–His579+/His601+ sulfur–imidazolium relay can selectively unlock acidic over-clamping without ablating basal channel folding."
+      "redesign": "PAS\u2013CNBHD Pocket Histidine-pKa & Proton-Relay Allosteric Modulators",
+      "mechanism": "Dual H579F+H601F epistasis proves small molecules displacing the Met643\u2013His579+/His601+ sulfur\u2013imidazolium relay can selectively unlock acidic over-clamping without ablating basal channel folding."
     }
   ],
-  "rodent_trap": "Critical Clinical vs. Mouse Scope Distinction: While the isolated PAS–CNBHD pocket (4LLO) shares 100% conserved pocket residues between mouse Eag1 and human Kv10.1, a human child carrying p.V643M exhibits photic and hyperventilation-evoked seizures whereas mouse V643M seizure phenotypes have NOT been established in vivo—requiring human iPSC-neuron / patch-clamp falsification (Table 4) before clinical extrapolation.",
+  "rodent_trap": "Critical Clinical vs. Mouse Scope Distinction: While the isolated PAS\u2013CNBHD pocket (4LLO) shares 100% conserved pocket residues between mouse Eag1 and human Kv10.1, a human child carrying p.V643M exhibits photic and hyperventilation-evoked seizures whereas mouse V643M seizure phenotypes have NOT been established in vivo\u2014requiring human iPSC-neuron / patch-clamp falsification (Table 4) before clinical extrapolation.",
   "gnomad_variants": [
-    "KCNH1 p.V643M (NM_172362.3; p.V616M on NM_002238.4) — novel first-in-world private patient variant; 0 gnomAD v4 missense alleles across entire 26-aa β-strand corridor 630–655 (LOEUF = 0.538)",
-    "KCNH1 Flanking Clinical Encephalopathy Loci — PAS p.I113T / p.K199R, C-linker p.R573C, CNBHD p.R693Q / p.A712T (all converge on PAS–CNBHD inter-domain torque)"
+    "KCNH1 p.V643M (NM_172362.3; p.V616M on NM_002238.4) \u2014 novel first-in-world private patient variant; 0 gnomAD v4 missense alleles across entire 26-aa \u03b2-strand corridor 630\u2013655 (LOEUF = 0.538)",
+    "KCNH1 Flanking Clinical Encephalopathy Loci \u2014 PAS p.I113T / p.K199R, C-linker p.R573C, CNBHD p.R693Q / p.A712T (all converge on PAS\u2013CNBHD inter-domain torque)"
   ],
-  "epistemic_note": "Suite S7A comprises 84 independent explicit-water trajectories at uniform n = 3 velocity/solvation seeds across all 28 Genotype × pH cells (df_err = 56; two-way ANOVA + bootstrap 95% CIs), extended by 140 ns full-length 8EOW/8EP1 tetramer MD. Suite S7B comprises 24 × 30 ns CALVADOS-2 trajectories (0.38% slab-vs-dispersed convergence). As emphasized in the clinical warning banner, all structural and O-GlcNAc findings are hypothesis-generating in silico models awaiting wet-lab patch-clamp validation.",
+  "epistemic_note": "Suite S7A comprises 84 independent explicit-water trajectories at uniform n = 3 velocity/solvation seeds across all 28 Genotype \u00d7 pH cells (df_err = 56; two-way ANOVA + bootstrap 95% CIs), extended by 140 ns full-length 8EOW/8EP1 tetramer MD. Suite S7B comprises 24 \u00d7 30 ns CALVADOS-2 trajectories (0.38% slab-vs-dispersed convergence). As emphasized in the clinical warning banner, all structural and O-GlcNAc findings are hypothesis-generating in silico models awaiting wet-lab patch-clamp validation.",
   "figure_captions": {
-    "Fig1_Nature_Visual_Overview_and_3D_Structure.png": "3D structural overview of Kv10.1 (KCNH1) PAS–CNBHD inter-domain gating clutch, Met643–His579/His601 sulfur-imidazolium pocket, and clinical pH regimes.",
-    "Fig2_Nature_AllAtom_MD_and_Epistasis_Atlas.png": "840 ns all-atom explicit-water MD atlas across 7 genotypes: sulfur-specific V643M vs. V643L acidic clamping (p = 0.00378) and −29% dual-histidine rescue epistasis.",
-    "Fig3_Nature_S7B_Distributed_GPU_OGlcNAc_Condensates.png": "720 ns CALVADOS-2 C-tail(755–989) condensate slabs showing 0.38% Thiamet-G O-GlcNAc convergence, ΔTCC monomer collapse, and >11× protection against CUL7 E3 trapping.",
-    "Fig4_Nature_Bidirectional_pH_Titration_840ns.png": "Bidirectional clinical pH titration curves (pH 7.8 alkalosis → 7.4 → 6.9 neuronal resting → 6.4 ictal acidosis) across all 84 trajectories.",
-    "Fig5_Nature_Trajectory_Kinetics_and_Contact_Distributions.png": "42,000-frame Asp642–Arg57 clamp dwell kinetics (8.5× prolongation in V643M at pH 6.4) and heavy-atom contact distributions.",
-    "Fig6_Nature_Allosteric_dRMSF_and_Epistasis_Atlas.png": "Residue-resolved CNBHD allosteric flexibility shifts (ΔRMSF) and 7 × 4 Genotype × pH interaction heatmaps.",
+    "Fig1_Nature_Visual_Overview_and_3D_Structure.png": "3D structural overview of Kv10.1 (KCNH1) PAS\u2013CNBHD inter-domain gating clutch, Met643\u2013His579/His601 sulfur-imidazolium pocket, and clinical pH regimes.",
+    "Fig2_Nature_AllAtom_MD_and_Epistasis_Atlas.png": "840 ns all-atom explicit-water MD atlas across 7 genotypes: sulfur-specific V643M vs. V643L acidic clamping (p = 0.00378) and \u221229% dual-histidine rescue epistasis.",
+    "Fig3_Nature_S7B_Distributed_GPU_OGlcNAc_Condensates.png": "720 ns CALVADOS-2 C-tail(755\u2013989) condensate slabs showing 0.38% Thiamet-G O-GlcNAc convergence, \u0394TCC monomer collapse, and >11\u00d7 protection against CUL7 E3 trapping.",
+    "Fig4_Nature_Bidirectional_pH_Titration_840ns.png": "Bidirectional clinical pH titration curves (pH 7.8 alkalosis \u2192 7.4 \u2192 6.9 neuronal resting \u2192 6.4 ictal acidosis) across all 84 trajectories.",
+    "Fig5_Nature_Trajectory_Kinetics_and_Contact_Distributions.png": "42,000-frame Asp642\u2013Arg57 clamp dwell kinetics (8.5\u00d7 prolongation in V643M at pH 6.4) and heavy-atom contact distributions.",
+    "Fig6_Nature_Allosteric_dRMSF_and_Epistasis_Atlas.png": "Residue-resolved CNBHD allosteric flexibility shifts (\u0394RMSF) and 7 \u00d7 4 Genotype \u00d7 pH interaction heatmaps.",
     "Fig7_Nature_FullLength_8EOW_8EP1_Tetramer_Allostery_140ns.png": "Full-length 4-subunit human KCNH1 cryo-EM tetramer explicit-water MD (8EOW open / 8EP1 closed, 140 ns) comparing WT 4/4, Hom V643M, Patient Het 2:2, and Dual Rescue.",
-    "Fig_Explainer_Pocket_Hinge_Clutch_Transmission.png": "Plain-English mechanical diagram illustrating pocket-to-hinge-to-clutch torque transmission from Met643/His579+ to the Asp642–Arg57 inter-domain gate."
+    "Fig_Explainer_Pocket_Hinge_Clutch_Transmission.png": "Plain-English mechanical diagram illustrating pocket-to-hinge-to-clutch torque transmission from Met643/His579+ to the Asp642\u2013Arg57 inter-domain gate."
+  },
+  "video_captions": {
+    "01_KCNH1_Alkalosis_Hyperventilation_Trigger_33s_1080p.mp4": "33 s 1080p all-atom MD cinema: Hypocapnic hyperventilation alkalosis (pH 7.4 -> 7.8) deprotonates His601+ and VSD H+ sensors, unleashing runaway V643M outward current Gain-of-Function while Ca2+/CaM braking is impaired.",
+    "02_KCNH1_Acidosis_Ictal_Sulfur_Latch_33s_1080p.mp4": "33 s 1080p all-atom MD cinema: During ictal lactic/hypercapnic acidosis (pH 6.4), protonated His579-H+ traps the polarizable Met643 thioether sulfur and hyper-locks the domain-swapped Asp642-Arg57 salt bridge (96.1% vs 55.8% in V643L, p = 0.0038).",
+    "03_KCNH1_Bidirectional_pH_Trap_Master_Cut_40s_1080p.mp4": "40 s 1080p master cut uniting 840 ns bidirectional pH titration (4LLO PAS-CNBHD) and 140 ns ~500,000-atom full-tetramer cryo-EM MD (8EOW/8EP1) across alkaline seizure onset and failed acidic termination."
+  },
+  "app_captions": {
+    "kcnh1_bidirectional_ph_oscillator.html": "Live Bidirectional pH-Gating, O-GlcNAc Hydrogel & Seizure Hysteresis Cockpit: scrub pH 6.4 <-> 7.8 across all 7 replicated 840 ns MD genotypes (WT, V643M, V643L, H579F/H601F rescues, D642N clutch KO) with live Boltzmann G/Gmax and cortical bursting waveforms.",
+    "KCNH1_V643M_Interactive_3D_Viewer.html": "100% offline WebGL 3Dmol.js molecular explorer comparing full-length cryo-EM KCNH1 tetramers (8EOW/8EP1) and the PAS-CNBHD Met643-His579-Asp642-Arg57 sulfur-histidine clutch.",
+    "KCNH1_Family_and_Clinical_Science_Showcase.html": "Self-contained plain-language family guide and multiscale clinical/biophysical dossier for KCNH1 p.V643M."
   }
 }
