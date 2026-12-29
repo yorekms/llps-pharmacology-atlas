@@ -125,6 +125,16 @@
       parent:   { mode: 'base',    pka1: 7.9, pka2: 5.0, clogp: 2.4, ph: 7.4, lyso: 2.2, psi: 5.03 },
       redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.8, ph: 7.4, lyso: 2.2, psi: 5.03 },
     },
+    fus_g3bp1_als: {
+      label: 'Study 19: FUS (+9.6 mV) vs G3BP1 SG (−7.6 mV) & Lipoamide',
+      wave: 'Study 19 · ALS6 FUS (+9.56 mV) & G3BP1+RNA Stress Granules (−7.30 mV)',
+      parentName: 'Mitoxantrone (+2e Cation, +1.85 kJ/mol FUS Donnan Barrier & Lysosome Sink)',
+      redesignName: 'Lipoamide (Q = 0, λ = 0.74 — Donnan-Immune, −24.2%* SG Dissolver!)',
+      noteParent: 'Dicationic Mitoxantrone (pKa 8.3/8.1, +2e) suffers quadratic acidic-organelle sequestration plus +1.85 kJ/mol electrostatic repulsion from +9.56 mV FUS condensates, parking in a 1.22× interfacial corona (Kp_core = 0.787).',
+      noteRedesign: 'Neutral amphiphilic Lipoamide (Q = 0, λ = 0.74) experiences 0% lysosomal trapping and zero Donnan penalty across both +9.5 mV FUS and −7.3 mV G3BP1+RNA (Kp = 1.03–1.08), progressively dissolving stress granules (−24.2%*, p = 0.0145*)!',
+      parent:   { mode: 'dibase',  pka1: 8.3, pka2: 8.1, clogp: 1.8, ph: 7.4, lyso: 3.0, psi: 9.56 },
+      redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 2.1, ph: 7.4, lyso: 3.0, psi: 9.56 },
+    },
   };
 
   function calcPhysics(st) {

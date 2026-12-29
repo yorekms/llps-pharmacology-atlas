@@ -676,6 +676,7 @@ def main() -> None:
         "study16_anesthetics_synaptic_gnomad": (24, 720.0, 12, 180.0),
         "study17_kcnh1_v643m_epilepsy": (24, 965.0, 84, 980.0),
         "study18_simp2_signaling_atlas": (49, 980.0, 6, 60.0),
+        "study19_fus_als_g3bp1_sg": (24, 720.0, 12, 180.0),
     }
     cg_slabs = 189
     cg_ns = 2079.0

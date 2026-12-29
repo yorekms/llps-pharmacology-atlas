@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2026-12-29T14:36:00+00:00",
-  "file_count": 656,
-  "total_bytes": 353583810,
+  "generated_at": "2026-12-29T16:00:53+00:00",
+  "file_count": 687,
+  "total_bytes": 373304376,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -1908,6 +1908,161 @@
       "path": "studies/study18_simp2_signaling_atlas/videos/01_SimP2_80nm_cAMP_Firewall_and_120atm_Anesthetic_Reversal_1080p.mp4",
       "bytes": 4811842,
       "sha256": "4b790e6a95bee846977aaf92134d6ad93ac99a6ab28a00b9525ac6de9fc63fd9"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/apps/als_sg_allatom_4d_studio.html",
+      "bytes": 1008266,
+      "sha256": "944afc051a701064eaab8e1dd7eb59f92636a0cbd3982e58a24be42c0e9f60d1"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/apps/fus_g3bp1_als_sg_rescue_cockpit.html",
+      "bytes": 183315,
+      "sha256": "bb305bcd8a1ef403b518cdc738880482a6926f4ed7b1c503451d3c71cd3c496e"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/LIVE_SIM_P21_FUS_G3BP1_SUMMARY.csv",
+      "bytes": 7658,
+      "sha256": "359c89f32f921972868014e9255d1728ce63abf9b410135272c5e4257c746868"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/p21_manifest.json",
+      "bytes": 39051,
+      "sha256": "9c6bbc97f244862f08c33c2659f7ab906ae215efa7b3c33749a6c6270cb3a3d3"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table1_Master_36_Jobs_Verified_Audit.csv",
+      "bytes": 7227,
+      "sha256": "41375964a1da09eb9958a05b48bd30ac7bf10fed7373d5384527d1bbc67c03ab"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table2_FUS_ALS_Mutations_RtoK_and_KapB2_RNA_Rescue_Stats.csv",
+      "bytes": 2374,
+      "sha256": "d7e7af908bf6e67085165f1de5f916e1de86f802bda455b295f35592f4ea0748"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table3_G3BP1_StressGranule_RNA_Phospho_Lipoamide_and_Ionic_Stats.csv",
+      "bytes": 2656,
+      "sha256": "2d4574a433c2063c856a5eb818a1570c0a3a2979ae6ecc04b1e40a45d9a172fc"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table4_P21C_Drug_Partitioning_Core_vs_Interface_Donnan_DeltaG.csv",
+      "bytes": 1788,
+      "sha256": "161a3eb8efd720e6ae57c293278efc8e78c4e94d50ec351b561aad6fb0d589a0"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table5_P21B_AllAtom_MD_PerReplicate_Audit.csv",
+      "bytes": 4754,
+      "sha256": "fb59f4417ac261d5d53d85127f9faf54fec404b5beefea8a7c4d97a84ab173d5"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table6_P21B_AllAtom_MD_Group_Statistics.csv",
+      "bytes": 34718,
+      "sha256": "e5328d21fd84fccf02f4d29c819e82009ac94e44a3cd15378aefc5d8e89ebd34"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table7_Sequence_and_Pharmacophore_Biophysics.csv",
+      "bytes": 1692,
+      "sha256": "658d808cfe102aee0229f16b07b2b6a7380b166ef2b8004c2bae13217d3d8311"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/data/Table8_Slab_vs_Dispersed_and_BoxLength_Convergence_Audit.csv",
+      "bytes": 1615,
+      "sha256": "40b942643c27c86e32e7d3337dab4b7ee27300e401df8b463a59b4ee95c56ef7"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/figures/Fig1_FUS_ALS_RtoK_Grammar_and_KapB2_Rescue.png",
+      "bytes": 1224347,
+      "sha256": "067b0523f9124f7815da02db6701af843a2f5797826356cd020c90c57e723264"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/figures/Fig2_G3BP1_StressGranule_RNA_Phospho_Ionic_and_Lipoamide.png",
+      "bytes": 1485920,
+      "sha256": "6349be63da2005a2ac10b590b2d512f2200cf9ee92c5c28bb559c60d623630bf"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/figures/Fig3_P21C_Opposite_Donnan_Drug_Partitioning_and_Thermodynamics.png",
+      "bytes": 1377837,
+      "sha256": "f6c7030fb739f9a66f3387764d274e8284ab5288af1026e27fdac2b27cfb0d35"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/figures/Fig4_P21B_4FDD_KapB2_FUS_PYNLS_ALS6_AllAtom_MD.png",
+      "bytes": 2431582,
+      "sha256": "d5a64d6ce8a6620660347c3aaaa18f23d548f6f8a3f0eed25a8dc15477497d0c"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/figures/Fig5_P21B_4FCM_G3BP1_NTF2L_F33W_AllAtom_MD.png",
+      "bytes": 2198016,
+      "sha256": "accb10f81b9aa48f2882322f0a3ccf86dbc40685306699be33a177780e4add55"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/figures/Fig6_Campaign_QC_Convergence_Biophysics_and_Master_Synthesis.png",
+      "bytes": 1054160,
+      "sha256": "d37d7398b877b52d9687faab316e3927b74eb28d359120fa5d2f17b43644f393"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/pdbs/4FCM_G3BP1_NTF2L_FGPocket_Complex.pdb",
+      "bytes": 93834,
+      "sha256": "49543edc709109f3e7841e674a7a8c6d4cebe138d2420e248f73daa51046cb32"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/pdbs/4FDD_KapB2_FUS_PYNLS_ALS6_Complex.pdb",
+      "bytes": 355338,
+      "sha256": "602f722434150b4780373e179dbb0c7726f737bfdad4052d2bbc7f2e1c22137e"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/reports/Sim_P21_Comprehensive_Technical_Analysis_Report.md",
+      "bytes": 38815,
+      "sha256": "c843f61822957cf707c9462a7c712bb286cf05ec31d8c7a946c7dd0a6aa7ee6c"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/reports/Sim_P21_WetLab_Falsification_and_Translational_SOP.md",
+      "bytes": 4732,
+      "sha256": "3559164e24920b83cb23e9308ccbafaccd9af1ae5e5b261ee54ac3ae56bab79a"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/scripts/01_audit_and_extract_p21.py",
+      "bytes": 34705,
+      "sha256": "ea158a8d8963972d715190017376b935575ac247108ce2aa9e47e24d1749bf1d"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/scripts/02_deep_mechanistic_and_tables_p21.py",
+      "bytes": 33400,
+      "sha256": "5739feeeaba3a9906d3478a40a4308b6763b4c90f967a0c7a4895c521d8220a6"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/scripts/03_generate_figures_1_to_3_p21.py",
+      "bytes": 34428,
+      "sha256": "61e20403e1f7d8910017c1d2ecd0013a2a6b62b6547f4cb2f9c9a05b5f9e9664"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/scripts/04_generate_figures_4_to_6_p21.py",
+      "bytes": 32782,
+      "sha256": "05cbdaabaf4b06fbfc717f9e34077c778b3fe9f2c43170038ccdc212951cdae9"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/scripts/05_build_executive_deck_p21.py",
+      "bytes": 27824,
+      "sha256": "39e859c5b6c9d79293b24225022eda4c76517167d289fedeb9d8b7a4c5d52200"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/scripts/run_p21_fus_g3bp1_campaign.py",
+      "bytes": 46346,
+      "sha256": "5f544205abe4eb7ee2c148ec2f6856cfb4ff598ca60f2c5e42ce0b5daba71777"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/study.json",
+      "bytes": 13596,
+      "sha256": "1df221265f73e4ee86934b59d6f98cad7b99e3c80184fbd8430ba930341e6af0"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/videos/01_FUS_KapB2_Rescue_and_G3BP1_Lipoamide_Dissolution_1080p.mp4",
+      "bytes": 3175945,
+      "sha256": "f5a2dc96690ebc53be46d07dda48c6874ad1f4cf12d5827c58945c26e51b1e64"
+    },
+    {
+      "path": "studies/study19_fus_als_g3bp1_sg/videos/02_AllAtom_4FDD_KapB2_FUS_ALS6_and_4FCM_G3BP1_F33W_1080p.mp4",
+      "bytes": 4761845,
+      "sha256": "a74cd33218d2a520c1c05eaf3887b6f4fd0ef74801d37383b88d25a0549f0de3"
     },
     {
       "path": "studies/wave01_synaptic_neuropsych/data/bootstrap_and_exact_tests_summary.json",

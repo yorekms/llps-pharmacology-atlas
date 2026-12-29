@@ -1,0 +1,1404 @@
+{
+  "project": "Sim_P21_FUS_ALS_and_G3BP1_StressGranule_Rescue",
+  "description": "FUS ALS Type 6 & G3BP1 Stress-Granule Hardening, KapB2 Rescue & Lipoamide Pharmacology (36 jobs)",
+  "debye_calibration": "exact_physical_310.15K_0.7785nm_at_150mM",
+  "total_jobs": 36,
+  "jobs": [
+    {
+      "job_id": "P21A_01_FUS_WT_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "FUS_WT",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21001
+      }
+    },
+    {
+      "job_id": "P21A_02_FUS_WT_disp",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "FUS_WT",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21002
+      }
+    },
+    {
+      "job_id": "P21A_03_FUS_ALS_R521C_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_R521C",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDCRERPY",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "FUS_R521C",
+        "scaffold_species": "FUS_R521C",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21003
+      }
+    },
+    {
+      "job_id": "P21A_04_FUS_ALS_R521C_disp",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_R521C",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDCRERPY",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "FUS_R521C",
+        "scaffold_species": "FUS_R521C",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21004
+      }
+    },
+    {
+      "job_id": "P21A_05_FUS_ALS_P525L_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_P525L",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERLY",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "FUS_P525L",
+        "scaffold_species": "FUS_P525L",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21005
+      }
+    },
+    {
+      "job_id": "P21A_06_FUS_ALS_P525L_disp",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_P525L",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERLY",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "FUS_P525L",
+        "scaffold_species": "FUS_P525L",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21006
+      }
+    },
+    {
+      "job_id": "P21A_07_FUS_RGG_RtoK_KillSwitch_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_RK",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSKKADFNKGGGNGKGGKGKGGPMGKGGYGGGGSGGGGKGGFPSGGGGGGGQQKAGDWKCPNPTCENMNFSWKNECNQCKAPKPDGPGGGPGGSHMGGNYGDDKKGGKGGYDKGGYKGKGGDKGGFKGGKGGGDKGGFGPGKMDSKGEHKQDKKEKPY",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "FUS_RK",
+        "scaffold_species": "FUS_RK",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21007
+      }
+    },
+    {
+      "job_id": "P21A_08_FUS_WT_plus_KapB2_AcidicRescue_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          },
+          {
+            "name": "KapB2_Loop",
+            "sequence": "IDIILLKGDVEEDETIPDSEQDIRPRFHRSRTVAQQHDEDGIEEEDDDDDEIDDDDTISDWNLRKCSAAALDVLANVYRD",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "FUS_WT",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21008
+      }
+    },
+    {
+      "job_id": "P21A_09_FUS_P525L_plus_KapB2_AcidicRescue_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_P525L",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERLY",
+            "n_molecules": 32
+          },
+          {
+            "name": "KapB2_Loop",
+            "sequence": "IDIILLKGDVEEDETIPDSEQDIRPRFHRSRTVAQQHDEDGIEEEDDDDDEIDDDDTISDWNLRKCSAAALDVLANVYRD",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "FUS_P525L",
+        "scaffold_species": "FUS_P525L",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21009
+      }
+    },
+    {
+      "job_id": "P21A_10_FUS_WT_plus_RNA30_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 16
+          }
+        ],
+        "focal_species": "RNA30",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21010
+      }
+    },
+    {
+      "job_id": "P21A_11_G3BP1_Apo_WT_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "G3BP1",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21011
+      }
+    },
+    {
+      "job_id": "P21A_12_G3BP1_Apo_WT_disp",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          }
+        ],
+        "focal_species": "G3BP1",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21012
+      }
+    },
+    {
+      "job_id": "P21A_13_G3BP1_WT_plus_RNA30_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "G3BP1",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21013
+      }
+    },
+    {
+      "job_id": "P21A_14_G3BP1_WT_plus_RNA30_disp",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "G3BP1",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21014
+      }
+    },
+    {
+      "job_id": "P21A_15_G3BP1_pS149_plus_RNA30_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1_pS149",
+            "sequence": "GFVTEPQEEpEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "G3BP1_pS149",
+        "scaffold_species": "G3BP1_pS149",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21015
+      }
+    },
+    {
+      "job_id": "P21A_16_G3BP1_pS149_pS232_plus_RNA30_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1_2pS",
+            "sequence": "GFVTEPQEEpEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSpPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "G3BP1_2pS",
+        "scaffold_species": "G3BP1_2pS",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21016
+      }
+    },
+    {
+      "job_id": "P21A_17_G3BP1_RNA30_plus_Lipoamide_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          },
+          {
+            "name": "Lipoamide",
+            "sequence": "oo",
+            "n_molecules": 180
+          }
+        ],
+        "focal_species": "G3BP1",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21017
+      }
+    },
+    {
+      "job_id": "P21A_18_G3BP1_RNA30_60mM_Hypotonic_slab",
+      "suite": "P21A_FUS_G3BP1_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "G3BP1",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.06,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21018
+      }
+    },
+    {
+      "job_id": "P21B_01_4FDD_KapB2_FUS_WT_rep1",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FDD.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            371,
+            890
+          ],
+          "B": [
+            507,
+            526
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21101,
+        "region1_res": [
+          507,
+          526
+        ],
+        "region2_res": [
+          430,
+          520
+        ],
+        "latch1_pair": [
+          [
+            "B",
+            521
+          ],
+          [
+            "A",
+            509
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "B",
+            525
+          ],
+          [
+            "A",
+            430
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_02_4FDD_KapB2_FUS_WT_rep2",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FDD.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            371,
+            890
+          ],
+          "B": [
+            507,
+            526
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21102,
+        "region1_res": [
+          507,
+          526
+        ],
+        "region2_res": [
+          430,
+          520
+        ],
+        "latch1_pair": [
+          [
+            "B",
+            521
+          ],
+          [
+            "A",
+            509
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "B",
+            525
+          ],
+          [
+            "A",
+            430
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_03_4FDD_KapB2_FUS_R521C_rep1",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FDD.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            371,
+            890
+          ],
+          "B": [
+            507,
+            526
+          ]
+        },
+        "mutations": {
+          "B": [
+            "ARG-521-CYS"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21103,
+        "region1_res": [
+          507,
+          526
+        ],
+        "region2_res": [
+          430,
+          520
+        ],
+        "latch1_pair": [
+          [
+            "B",
+            521
+          ],
+          [
+            "A",
+            509
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "B",
+            525
+          ],
+          [
+            "A",
+            430
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_04_4FDD_KapB2_FUS_R521C_rep2",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FDD.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            371,
+            890
+          ],
+          "B": [
+            507,
+            526
+          ]
+        },
+        "mutations": {
+          "B": [
+            "ARG-521-CYS"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21104,
+        "region1_res": [
+          507,
+          526
+        ],
+        "region2_res": [
+          430,
+          520
+        ],
+        "latch1_pair": [
+          [
+            "B",
+            521
+          ],
+          [
+            "A",
+            509
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "B",
+            525
+          ],
+          [
+            "A",
+            430
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_05_4FDD_KapB2_FUS_P525L_rep1",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FDD.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            371,
+            890
+          ],
+          "B": [
+            507,
+            526
+          ]
+        },
+        "mutations": {
+          "B": [
+            "PRO-525-LEU"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21105,
+        "region1_res": [
+          507,
+          526
+        ],
+        "region2_res": [
+          430,
+          520
+        ],
+        "latch1_pair": [
+          [
+            "B",
+            521
+          ],
+          [
+            "A",
+            509
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "B",
+            525
+          ],
+          [
+            "A",
+            430
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_06_4FDD_KapB2_FUS_P525L_rep2",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FDD.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            371,
+            890
+          ],
+          "B": [
+            507,
+            526
+          ]
+        },
+        "mutations": {
+          "B": [
+            "PRO-525-LEU"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21106,
+        "region1_res": [
+          507,
+          526
+        ],
+        "region2_res": [
+          430,
+          520
+        ],
+        "latch1_pair": [
+          [
+            "B",
+            521
+          ],
+          [
+            "A",
+            509
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "B",
+            525
+          ],
+          [
+            "A",
+            430
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_07_4FCM_G3BP1_NTF2L_WT_rep1",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FCM.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21121,
+        "region1_res": [
+          15,
+          42
+        ],
+        "region2_res": [
+          110,
+          135
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            15
+          ],
+          [
+            "A",
+            33
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            124
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_08_4FCM_G3BP1_NTF2L_WT_rep2",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FCM.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21122,
+        "region1_res": [
+          15,
+          42
+        ],
+        "region2_res": [
+          110,
+          135
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            15
+          ],
+          [
+            "A",
+            33
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            124
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_09_4FCM_G3BP1_NTF2L_WT_rep3",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FCM.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21123,
+        "region1_res": [
+          15,
+          42
+        ],
+        "region2_res": [
+          110,
+          135
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            15
+          ],
+          [
+            "A",
+            33
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            124
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_10_4FCM_G3BP1_NTF2L_F33W_rep1",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FCM.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "PHE-33-TRP"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21131,
+        "region1_res": [
+          15,
+          42
+        ],
+        "region2_res": [
+          110,
+          135
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            15
+          ],
+          [
+            "A",
+            33
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            124
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_11_4FCM_G3BP1_NTF2L_F33W_rep2",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FCM.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "PHE-33-TRP"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21132,
+        "region1_res": [
+          15,
+          42
+        ],
+        "region2_res": [
+          110,
+          135
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            15
+          ],
+          [
+            "A",
+            33
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            124
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21B_12_4FCM_G3BP1_NTF2L_F33W_rep3",
+      "suite": "P21B_ALS_SG_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "4FCM.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "PHE-33-TRP"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 21133,
+        "region1_res": [
+          15,
+          42
+        ],
+        "region2_res": [
+          110,
+          135
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            15
+          ],
+          [
+            "A",
+            33
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            124
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P21C_01_FUS_WT_Cisplatin_0e",
+      "suite": "P21C_ALS_SG_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          },
+          {
+            "name": "Cisplatin",
+            "sequence": "cc",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Cisplatin",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21201
+      }
+    },
+    {
+      "job_id": "P21C_02_FUS_WT_Mitoxantrone_plus2e",
+      "suite": "P21C_ALS_SG_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          },
+          {
+            "name": "Mitoxantrone",
+            "sequence": "mm",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Mitoxantrone",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21202
+      }
+    },
+    {
+      "job_id": "P21C_03_FUS_WT_Lipoamide_0e",
+      "suite": "P21C_ALS_SG_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          },
+          {
+            "name": "Lipoamide",
+            "sequence": "oo",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Lipoamide",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21203
+      }
+    },
+    {
+      "job_id": "P21C_04_FUS_WT_EGCG_0e",
+      "suite": "P21C_ALS_SG_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "FUS_WT",
+            "sequence": "MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY",
+            "n_molecules": 32
+          },
+          {
+            "name": "EGCG",
+            "sequence": "gg",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "EGCG",
+        "scaffold_species": "FUS_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21204
+      }
+    },
+    {
+      "job_id": "P21C_05_G3BP1_RNA_Cromolyn_minus2e",
+      "suite": "P21C_ALS_SG_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          },
+          {
+            "name": "Cromolyn",
+            "sequence": "rr",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Cromolyn",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21205
+      }
+    },
+    {
+      "job_id": "P21C_06_G3BP1_RNA_HCQ_plus1e",
+      "suite": "P21C_ALS_SG_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "G3BP1",
+            "sequence": "GFVTEPQEESEEEVEEPEERQQTPEVVPDDSGTFYDQAVVSNDMEEHLEEPVAEPEPDPEPEPEQEPVSEIQEEKPEPVLEETAPEDAQKSSSPAPADIAQTVQEDLRTFSWASVTSKNLPPSGAVPVTGIPPHVVKVPASQPRPESKPESQIPPQRPQRDQRVREQRINIPPQRGPRPIREAGEQGDIEPRRMVRHPDSHQLFIGNLPHEVDKSELKDFFQSYGNVVELRINSGGKLPNFGFVVFDDSEPVQKVLSNRPIMFRGEVRLNVEEKKTRAAREGDRRDNRLRGPGGPRGGLGGGMRGPPRGGMVQKPGFGVGRGLAPRQ",
+            "n_molecules": 32
+          },
+          {
+            "name": "RNA30",
+            "sequence": "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            "n_molecules": 24
+          },
+          {
+            "name": "HCQ",
+            "sequence": "hh",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "HCQ",
+        "scaffold_species": "G3BP1",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 21206
+      }
+    }
+  ]
+}

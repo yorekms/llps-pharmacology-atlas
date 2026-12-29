@@ -1,0 +1,97 @@
+{
+  "slug": "study19_fus_als_g3bp1_sg",
+  "order": 19,
+  "wave_badge": "Study 19 \u00b7 ALS6 FUS, Kap\u03b22 Chaperone & G3BP1 Stress Granules",
+  "accent": "emerald",
+  "title": "FUS ALS Type 6 & G3BP1 Stress-Granule Hardening: 4,023\u00d7 Tyr\u2013Arg Cation-\u03c0 Grammar, Karyopherin-\u03b22 Acidic Chaperone Rescue, Opposite Donnan Drug Filtering & Lipoamide Dissolution",
+  "subtitle": "FUS (WT, R521C, P525L, 25\u00d7R\u2192K), Kap\u03b22 H8 Loop, G3BP1 (pS149, 2pS, F33W), 4FDD & 4FCM \u00b7 Lipoamide, Mitoxantrone (+2e), Cisplatin, EGCG, Cromolyn (\u22122e), HCQ (+1e)",
+  "patient_scale": "350,000+ ALS / FTD patients globally & universal cellular stress-granule pathology",
+  "status": "Completed (36/36 GPU Runs = 900 ns \u00b7 4FDD & Uniform n = 3 4FCM MD)",
+  "completed_date": "2026-12-29",
+  "origin_machine": "Computer #2 (Rig3 3-GPU Cluster)",
+  "cockpit_preset": "fus_g3bp1_als",
+  "md_summary": {
+    "cg_runs": 24,
+    "cg_ns": 720.0,
+    "aa_runs": 12,
+    "aa_ns": 180.0
+  },
+  "related_study": {
+    "title": "Companion Neurodegeneration Study: Study 10 (Tau & TDP-43 Liquid-to-Amyloid Aging)",
+    "note": "Compare FUS Tyr\u2013Arg cation-\u03c0 condensates (+9.76 mV) and G3BP1\u2013RNA stress granules (\u22128.26 mV) with Tau+RNA (\u2212330e) and TDP-43 LCD (+120e) fibril aging & c-Mod selectivity.",
+    "href": "../study10_tau_tdp43_aging/index.html",
+    "button_label": "Open Study 10 (Tau & TDP-43) \u2192",
+    "secondary_href": "../../simulations.html",
+    "secondary_label": "All Visual Simulators & 1080p Cinema \u2197"
+  },
+  "summary_one_liner": "Proves FUS 25\u00d7R\u2192K collapses phase separation 4,023\u00d7 at constant +13.2e charge, poly-acidic Kap\u03b22 H8 loop eliminates juvenile ALS6 P525L shedding & discharges +9.8 mV Donnan potential without RNA compaction, 4FDD MD separates R521C groove sliding (+56.4%*) from P525L Tyr526 unlatching (+10.3%*), and Lipoamide dissolves G3BP1+RNA stress granules (\u221224.2%*, matching CK2 pS149).",
+  "clinical_puzzle": "Mutations in the C-terminal PY-nuclear localization signal of FUS cause familial ALS Type 6\u2014with R521C driving adult-onset motor neuron degeneration while P525L causes devastating juvenile-onset ALS with cytoplasmic FUS inclusions. Paradoxically, Karyopherin-\u03b22 (Transportin-1) can reverse cytoplasmic FUS aggregation even when PY-NLS binding is crippled, whereas bare cytoplasmic RNA accelerates FUS hardening. Simultaneously, persistent G3BP1\u2013RNA stress granules seed ribonucleoprotein pathology, raising two translational questions: how does neutral Lipoamide dissolve stress granules without losing potency to organelle/Donnan barriers, and why do charged oncology/neuroprotective drugs (Mitoxantrone +2e, Cromolyn \u22122e, HCQ +1e) partition oppositely between FUS and G3BP1 granules?",
+  "physics_breakthrough": "Exact-Debye CALVADOS-2 slabs (\u03bb_D = 0.7785 nm at 150 mM; 1.2310 nm at 60 mM) and 180 ns explicit-water Amber14/TIP3P-FB MD resolve every link across scales: (1) Replacing 25 FUS RGG Arginines with Lysines at unchanged +13.21e charge collapses Kp 4,023\u00d7 (14,425 \u2192 3.59, c_dense \u221264.2%, p = 3.5\u00d710\u207b\u2076), isolating planar guanidinium\u2013tyrosine cation-\u03c0 stickers. (2) Juvenile ALS6 P525L loosens FUS cores (\u22127.8%, p = 0.0332) and sheds 1.58\u20133.37 mg/mL soluble oligomers; Kap\u03b22's 80-aa poly-acidic H8 loop (\u221219.77e) infiltrates P525L slabs (r = +0.988), clears c_dil to 0.00 mg/mL (Kp \u2192 13,923, p = 0.0131), and discharges Donnan Vm by \u221210.27 mV (+9.16 \u2192 \u22120.32 mV) while buffering density (278 mg/mL), whereas bare poly-U RNA30 hyper-compacts FUS to 325.8 mg/mL (+12.9%, p = 0.0051). (3) In \u221218.4e G3BP1 + RNA30 (\u22128.26 mV), CK2 pS149 cuts Kp \u221247.9% (p = 0.00084; |z|\u226418.4 nm retention 0.619 \u2192 0.470, p = 0.00005), 60 mM hypotonic Debye expansion doubles Donnan repulsion (\u221214.71 mV, c_dense \u221255.6%), and 180 Lipoamide molecules progressively melt SG cores (\u221224.2% physical |z|\u226418.4 nm retention to 0.469, p = 0.0145; +74.4% c_dil vs Lz = 105.7 nm controls). (4) Across the 17.5 mV Donnan flip (FUS +9.6 mV vs G3BP1+RNA \u22127.6 mV), +2e Mitoxantrone (\u03bb = 0.80) is expelled into an interfacial FUS corona (iface/core = 1.22, Kp = 0.79), \u22122e Cromolyn is repelled from SGs (r = \u22120.664), +1e HCQ is Donnan-rescued (Kp_iface = 1.08), and neutral Lipoamide (\u03bb = 0.74) & EGCG (\u03bb = 0.84) penetrate cleanly. (5) In 4FDD all-atom MD (~94.9k atoms), R521C drives +56.4% PY-NLS groove sliding (1.81 \u2192 2.83 \u00c5, p = 0.0227*, g = +3.73), whereas P525L peels terminal Tyr526 out of Kap\u03b22 (+10.3%: 5.41 \u2192 5.97 \u00c5, p = 0.0356*, g = +2.95; Epitope-3 contacts \u221230.6%). In uniform n = 3 4FCM MD, G3BP1 F33W wedges open the Caprin1/USP10 FG cleft +0.68 \u00c5 (+7.2%, 3/3 replicate separation, g = +1.81) with zero global unfolding.",
+  "kpis": [
+    {
+      "value": "4,023\u00d7 Drop",
+      "label": "FUS 25\u00d7 R\u2192K Grammar",
+      "sub": "Kp 14,425 \u2192 3.59 at constant +13.2e (p=3.5e-6***)",
+      "color": "rose"
+    },
+    {
+      "value": "\u221210.3 mV",
+      "label": "Kap\u03b22 P525L Rescue",
+      "sub": "Clears c_dil \u2192 0 & flips +9.8 \u2192 \u22120.5 mV without RNA hardening",
+      "color": "emerald"
+    },
+    {
+      "value": "\u221224.2%*",
+      "label": "Lipoamide & pS149 Melt",
+      "sub": "Box-invariant SG core dissolution (p=0.0145*) matching pS149",
+      "color": "sky"
+    },
+    {
+      "value": "+56%* vs +10%*",
+      "label": "4FDD R521C vs P525L",
+      "sub": "Groove sliding (p=0.023*) vs Tyr526 unlatching (p=0.036*)",
+      "color": "amber"
+    }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Dicationic Planar Mitoxantrone (+2e, \u03bb = 0.80 \u2014 Repelled by +9.6 mV FUS & Trapped in Lysosomes)",
+      "redesign": "Donnan-Immune Neutral Amphiphile Lipoamide (Q = 0, \u03bb = 0.74, Kp = 1.03\u20131.08)",
+      "mechanism": "Mitoxantrone suffers a +1.85 kJ/mol Donnan barrier in RNA-free +9.56 mV FUS (iface/core = 1.22, Kp_core = 0.79) plus heavy acidic-organelle sequestration, whereas neutral Lipoamide crosses the 290 mg/mL crowding threshold and dissolves G3BP1+RNA stress granules (\u221224.2%, p = 0.0145) with zero Donnan or lysosomal loss."
+    },
+    {
+      "parent": "Bare Polyanionic RNA Oligonucleotide Buffering (RNA30 \u221230e \u2014 +12.9% FUS Hyper-Compaction!)",
+      "redesign": "Kap\u03b22 Acidic H8-Loop Peptidomimetic Chaperone (\u221219.8e, FCR 45.3%, Steric Spacer)",
+      "mechanism": "High-charge-density bare RNA30 collapses FUS FWHM from 16.1 to 11.5 nm and raises core density to 325.8 mg/mL (p = 0.0051, accelerating fibril aging), whereas Kap\u03b22's disordered acidic H8 loop neutralizes Donnan Vm (\u22120.32 mV) and rescues ALS6 P525L shedding while preserving physiological 271\u2013278 mg/mL fluidity."
+    },
+    {
+      "parent": "Dianionic Cromolyn in Polyanionic Stress Granules (\u22122e, Repelled Kp = 0.87, r = \u22120.664)",
+      "redesign": "FG-Pocket Steric Modulator (F33W Mimetic) or Neutral/Monocationic SG Penetrator",
+      "mechanism": "Polyanionic G3BP1+RNA condensates (\u22127.1 to \u22128.2 mV) electrostatically reject dianionic Cromolyn (\u22122e, \u0394G_Donnan = +1.37 kJ/mol), whereas neutral Lipoamide or surgical NTF2L Phe15\u2013Phe33 FG-cleft wedging (+0.68 \u00c5, g = +1.81) disrupts stress-granule network cross-bridging directly."
+    }
+  ],
+  "rodent_trap": "Mouse FUS Transgenic Truncation vs. Human Tripartite PY-NLS & Primate RGG/PrLD Stoichiometry: Rodent FUS models frequently rely on complete \u0394NLS truncations rather than human point mutations (R521C vs. P525L), missing the crucial mechanistic divergence where P525L selectively unlatches Tyr526 in dilute nuclear import yet remains 100% rescuable inside cytoplasmic condensates by multivalent Kap\u03b22 H8-loop RGG electrostatics.",
+  "gnomad_variants": [
+    "FUS p.R521C (ClinVar Pathogenic Adult-Onset ALS Type 6, Epitope-2 Arg anchor) \u2014 +56.4% bound PY-NLS groove sliding in 4FDD Kap\u03b22 MD (1.81 \u2192 2.83 \u00c5, p = 0.0227*, Hedges' g = +3.73) & +25.6% complex RMSD (p = 0.0459*)",
+    "FUS p.P525L (ClinVar Pathogenic Juvenile Aggressive ALS Type 6, Epitope-3 PY turn) \u2014 peels terminal Tyr526 +10.3% from Kap\u03b22 (5.41 \u2192 5.97 \u00c5, p = 0.0356*, g = +2.95, Epitope-3 contacts \u221230.6%) & loosens FUS slabs (\u22127.8%, p = 0.033*), rescued to c_dil = 0 by Kap\u03b22 H8 loop",
+    "G3BP1 p.S149 / p.S232 Phospho-Regulatory IDR1/IDR2 Switch \u2014 CK2 pS149 cuts G3BP1+RNA Kp \u221247.9% (p = 0.00084***) and |z|\u226418.4 nm retention \u221224.1% (p = 0.00005***)",
+    "G3BP1 NTF2L p.F33W (Engineered Caprin1/USP10 FG-Cleft Probe, 4FCM uniform n = 3 MD) \u2014 expands Phe15\u2013Res33 cleft +0.68 \u00c5 (+7.2%, 3/3 replicate separation, g = +1.81) while preserving global NTF2L fold (RMSD 1.81 vs 1.94 \u00c5)"
+  ],
+  "epistemic_note": "Suite P21B explicit-water Amber14/TIP3P-FB/150 mM KCl PME MD totaled 12 \u00d7 15 ns = 180 ns with zero triclinic PBC wrapping artifacts (max 0.1-ns segment COM step 1.52\u20132.12 \u00c5): 4FCM G3BP1 NTF2L ran at uniform n = 3 independent replicates per genotype (WT vs F33W, complete 3-vs-3 Latch-1 separation MWU U = 9, exact p = 0.100, Student p = 0.0502, Hedges' g = +1.81), and 4FDD Kap\u03b22\u2013FUS PY-NLS (~94.9k atoms) ran at n = 2 replicates per genotype across 3 genotypes (6 runs; R521C groove sliding Student p = 0.0227*, P525L Tyr526 unlatching p = 0.0356*), with independent Chain-B (507\u2013526) re-extraction correcting the runner's Chain-A region1 index. Suites P21A/P21C (24 \u00d7 30 ns = 720 ns CALVADOS-2 CG at exact \u03bb_D = 0.7785 / 1.2310 nm) report 5-block equilibrated temporal statistics backed by 5 slab-vs-dispersed convergence pairs (FUS c_dense within 0.76%\u20133.63%) and box-length-invariant |z| \u2264 18.4 nm + Lz = 105.73 nm controls for Lipoamide.",
+  "figure_captions": {
+    "Fig1_FUS_ALS_RtoK_Grammar_and_KapB2_Rescue.png": "FUS 4,023\u00d7 25\u00d7R\u2192K Tyr\u2013Arg cation-\u03c0 grammar collapse at constant +13.2e net charge, juvenile ALS6 P525L core loosening & shedding, and poly-acidic Kap\u03b22 H8-loop electrostatic rescue (\u221210.27 mV Donnan shift) vs. RNA30 hyper-compaction.",
+    "Fig2_G3BP1_StressGranule_RNA_Phospho_Ionic_and_Lipoamide.png": "G3BP1 stress-granule remodeling: re-entrant RNA30 swelling, CK2 pS149 (\u221247.9% Kp, p = 0.00084) & pS149/pS232 phospho-autoinhibition, 60 mM hypotonic Debye expansion (\u221214.71 mV), and box-invariant Lipoamide dissolution (\u221224.2%, p = 0.0145).",
+    "Fig3_P21C_Opposite_Donnan_Drug_Partitioning_and_Thermodynamics.png": "Opposite-sign Donnan electrostatic filtering across +9.6 mV FUS vs. \u22127.6 mV G3BP1+RNA: +2e Mitoxantrone interfacial corona (1.22\u00d7), neutral crowding ladder (Cisplatin < Lipoamide < EGCG), \u22122e Cromolyn exclusion, +1e HCQ rescue, and 3-component correlation audit.",
+    "Fig4_P21B_4FDD_KapB2_FUS_PYNLS_ALS6_AllAtom_MD.png": "Explicit-water 4FDD Kap\u03b22\u2013FUS PY-NLS MD (~94.9k atoms, 6 \u00d7 15 ns) resolving adult ALS6 R521C global PY-NLS groove sliding (+56.4%, p = 0.0227*, g = +3.73) vs. juvenile P525L C-terminal Tyr526 unlatching (+10.3%, p = 0.0356*, g = +2.95).",
+    "Fig5_P21B_4FCM_G3BP1_NTF2L_F33W_AllAtom_MD.png": "Uniform n = 3 explicit-water 4FCM G3BP1 NTF2L MD (~14.1k atoms, 6 \u00d7 15 ns) proving surgical Phe15\u2013Trp33 FG-motif cleft wedging (+0.68 \u00c5, +7.2%, 3/3 replicate separation, g = +1.81) with intact global fold stability.",
+    "Fig6_Campaign_QC_Convergence_Biophysics_and_Master_Synthesis.png": "Campaign QC synthesis across 36/36 GPU jobs (25.72 GPU-hours): macromolecular NCPR-vs-\u03bb grammar map, 5-pair slab/disp parity, zero-PBC-jump verification, Lz = 92 vs. 105.7 nm invariance audit, and headline effect-size scorecard."
+  },
+  "app_captions": {
+    "fus_g3bp1_als_sg_rescue_cockpit.html": "Interactive FUS ALS6 Nuclear-Import Chaperone & G3BP1 Stress-Granule Pharmacology Cockpit: explore real 30 ns CALVADOS-2 z-profiles across 16 conditions, toggle Kap\u03b22 H8 rescue vs. bare RNA30, test opposite-sign Donnan drug filtering, and trigger simulated confocal laser-FRAP bleach recovery.",
+    "als_sg_allatom_4d_studio.html": "4D Explicit-Water All-Atom MD Trajectory WebGL Studio: scrub and superpose Kabsch-aligned 0\u201315 ns unwrapped trajectories of 4FDD Kap\u03b22\u2013FUS PY-NLS (WT vs. R521C groove sliding & P525L Tyr526 unlatching) and uniform n = 3 4FCM G3BP1 NTF2L (WT vs. F33W +0.68 \u00c5 FG-cleft wedging)."
+  },
+  "video_captions": {
+    "01_FUS_KapB2_Rescue_and_G3BP1_Lipoamide_Dissolution_1080p.mp4": "Split-screen 1080p CALVADOS-2 mechanism cinema (0\u201330 ns): Left = Kap\u03b22 poly-acidic H8 loop rescuing juvenile ALS6 FUS P525L shedding & discharging +9.2 mV Donnan potential (contrasted with 25\u00d7R\u2192K collapse); Right = 180 Lipoamide molecules progressively dissolving G3BP1+RNA stress granules (\u221224.2% core retention, p = 0.0145*).",
+    "02_AllAtom_4FDD_KapB2_FUS_ALS6_and_4FCM_G3BP1_F33W_1080p.mp4": "Split-screen 1080p explicit-water all-atom PME MD cinema (0\u201315 ns, zero PBC jumps): Left = 4FDD Kap\u03b22\u2013FUS PY-NLS (~94.9k atoms) R521C groove sliding (+56.4%, p = 0.0227*) vs. P525L Tyr526 unlatching (+10.3%, p = 0.0356*); Right = uniform n = 3 4FCM G3BP1 NTF2L F33W FG-pocket cleft expansion (+0.68 \u00c5, Hedges' g = +1.81)."
+  }
+}

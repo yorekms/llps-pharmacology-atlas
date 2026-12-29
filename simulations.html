@@ -26,23 +26,23 @@
   <main class="container">
     <section class="hero">
       <div class="badge-row">
-        <span class="badge badge-emerald" id="sim-badge-apps">16 Interactive Multiphysics Simulators</span>
-        <span class="badge badge-violet" id="sim-badge-vids">18 Full-HD 1080p MD Movies</span>
-        <span class="badge badge-sky">13.65 &mu;s Explicit OpenMM Trajectories</span>
+        <span class="badge badge-emerald" id="sim-badge-apps">22 Interactive Simulators &amp; Studios</span>
+        <span class="badge badge-violet" id="sim-badge-vids">20 Full-HD 1080p MD Movies</span>
+        <span class="badge badge-sky" id="sim-badge-us">14.55 &mu;s Explicit OpenMM Trajectories</span>
         <span class="badge badge-amber">Zero-Server WebGL &amp; HTML5 Canvas</span>
       </div>
       <h1>Visual Multiphysics Simulators &amp; 1080p Molecular Dynamics Cinema</h1>
       <p class="lead">
         Explore real OpenMM coarse-grained (<code>CALVADOS-2</code> exact-&lambda;<sub>D</sub>) and explicit-water all-atom (<code>Amber14/TIP3P-FB</code>)
         trajectories interactively in your browser. Every cockpit embeds authentic equilibrium density slabs, PBC-unwrapped 3D/4D protein trajectories,
-        live electrophysiological or reaction-diffusion solvers, and wet-lab falsification protocols—uniting all <strong>18 Atlas studies</strong>
+        live electrophysiological or reaction-diffusion solvers, and wet-lab falsification protocols—uniting all <strong id="sim-lead-studies">19 Atlas studies</strong>
         with our foundational <strong>TLR4 Myddosome</strong>, <strong>PDE4 80 nm Spine Signalosome</strong>, <strong>TRPM8 Cold-Osmotic Oscillator</strong>, and <strong>SCN8A Precision Epilepsy</strong> studios.
       </p>
       <div class="btn-row">
         <a class="btn btn-primary" href="#interactive-apps">Jump to Interactive Simulators ↓</a>
         <a class="btn btn-emerald" href="#cinema-gallery">Jump to 1080p MD Cinema ↓</a>
         <a class="btn" href="cockpit.html">Donnan Phase-Steering Cockpit</a>
-        <a class="btn" href="viewer3d.html">58-Complex 3D Molecular Studio</a>
+        <a class="btn" id="sim-btn-3d" href="viewer3d.html">60-Complex 3D Molecular Studio</a>
       </div>
     </section>
 
@@ -52,7 +52,7 @@
       <button class="filter-pill" data-suite="suite2">Suite 2 · Innate Immunity (NLRP3, cGAS–STING &amp; TLR4)</button>
       <button class="filter-pill" data-suite="suite3">Suite 3 · Bioelectric Batteries, Channelome &amp; TRPM8</button>
       <button class="filter-pill" data-suite="suite4">Suite 4 · Oncology Drug-Sponges &amp; 80 nm cAMP / PDE4</button>
-      <button class="filter-pill" data-suite="suite5">Suite 5 · Amyloid Aging (Tau/TDP-43) &amp; Mitochondrial MATOs</button>
+      <button class="filter-pill" data-suite="suite5">Suite 5 · ALS/Amyloid Aging (FUS, G3BP1, Tau/TDP-43) &amp; MATOs</button>
     </div>
 
     <!-- SECTION 1: INTERACTIVE MULTIPHYSICS SIMULATORS & 3D/4D STUDIOS -->
@@ -89,7 +89,8 @@
       study12_prkar1a_flc_ar_polyq:        'suite4',
       study18_simp2_signaling_atlas:       'suite4',
       study10_tau_tdp43_aging:             'suite5',
-      study14_larp1_mato_omm:              'suite5'
+      study14_larp1_mato_omm:              'suite5',
+      study19_fus_als_g3bp1_sg:            'suite5'
     };
 
     const EXTERNAL_FLAGSHIPS = [
@@ -177,6 +178,14 @@
 
       document.getElementById('sim-badge-apps').textContent = `${allApps.length + EXTERNAL_FLAGSHIPS.length} Interactive Simulators & Studios`;
       document.getElementById('sim-badge-vids').textContent = `${allVids.length} Full-HD 1080p MD Movies`;
+      if (D.kpis) {
+        const usEl = document.getElementById('sim-badge-us');
+        if (usEl && D.kpis.total_combined_md_ns) usEl.textContent = `${(D.kpis.total_combined_md_ns / 1000).toFixed(2)} μs Explicit OpenMM Trajectories`;
+        const stEl = document.getElementById('sim-lead-studies');
+        if (stEl && D.kpis.registered_studies) stEl.textContent = `${D.kpis.registered_studies} Atlas studies`;
+        const b3d = document.getElementById('sim-btn-3d');
+        if (b3d && D.kpis.total_pdbs) b3d.textContent = `${D.kpis.total_pdbs}-Complex 3D Molecular Studio`;
+      }
 
       let activeSuite = 'all';
 

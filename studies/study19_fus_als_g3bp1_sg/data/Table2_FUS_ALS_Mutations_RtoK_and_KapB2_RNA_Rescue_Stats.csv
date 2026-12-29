@@ -1,0 +1,11 @@
+job_id,condition,init_geometry,fus_species,partner_species,Kp_FUS,Kp_FUS_SEM,c_dense_FUS_mg_mL,c_dil_FUS_mg_mL,f_core40_FUS,fwhm_nm,mean_n_clusters,donnan_Vm_core_mV,delta_Vm_vs_ref_mV,r_coloc_partner,Kp_partner,c_dense_partner_mg_mL,f_core40_partner,ref_job_id,ddG_FUS_vs_ref_kJ_mol,block_welch_p_c_dense,block_welch_p_c_dil,block_welch_p_f_core40,hedges_g_c_dense
+P21A_01_FUS_WT_slab,FUS WT (Slab Ref),slab,FUS_WT,,14425.424,363.864,288.508,0.0,0.9978,16.1,1.28,9.76,0.0,,,,,P21A_01_FUS_WT_slab,-0.0,1.0,1.0,1.0,0.0
+P21A_02_FUS_WT_disp,FUS WT (Dispersed),disp,FUS_WT,,8792.64,2505.672,286.307,0.0326,0.9886,14.95,1.38,9.79,0.03,,,,,P21A_01_FUS_WT_slab,1.277,0.82463,0.3739,0.33101,-0.131
+P21A_03_FUS_ALS_R521C_slab,"FUS R521C (ALS6 Adult, Slab)",slab,FUS_R521C,,14434.84,207.613,288.697,0.0,0.9941,13.8,1.48,9.26,-0.5,,,,,P21A_01_FUS_WT_slab,-0.002,0.98276,1.0,0.36302,0.013
+P21A_04_FUS_ALS_R521C_disp,"FUS R521C (ALS6 Adult, Disp)",disp,FUS_R521C,,80.29,194.452,292.103,3.6381,0.9679,14.95,2.54,9.44,-0.35,,,,,P21A_02_FUS_WT_disp,12.11,0.47732,0.01535,0.06526,0.428
+P21A_05_FUS_ALS_P525L_slab,"FUS P525L (ALS6 Juvenile, Slab)",slab,FUS_P525L,,168.334,3284.236,265.977,1.5801,0.9826,17.25,1.86,9.16,-0.6,,,,,P21A_01_FUS_WT_slab,11.477,0.03316,0.19521,0.08471,-1.667
+P21A_06_FUS_ALS_P525L_disp,"FUS P525L (ALS6 Juvenile, Disp)",disp,FUS_P525L,,76.054,117.129,256.334,3.3704,0.9601,16.1,2.58,9.01,-0.78,,,,,P21A_02_FUS_WT_disp,12.25,0.04477,0.0147,0.02254,-1.413
+P21A_07_FUS_RGG_RtoK_KillSwitch_slab,FUS 25x R->K Kill-Switch (Slab),slab,FUS_RK,,3.586,1.279,103.287,28.8013,0.6311,33.35,3.18,3.59,-6.16,,,,,P21A_01_FUS_WT_slab,21.403,0.0,0.00764,0.0003,-11.796
+P21A_08_FUS_WT_plus_KapB2_AcidicRescue_slab,FUS WT + KapB2 Acidic H8 Loop,slab,FUS_WT,KapB2_Loop,13541.504,164.264,270.83,0.0,0.9984,17.25,1.26,-0.51,-10.26,0.9803,72.128,58.452,0.9633,P21A_01_FUS_WT_slab,0.163,0.07224,1.0,0.78196,-1.265
+P21A_09_FUS_P525L_plus_KapB2_AcidicRescue_slab,FUS P525L + KapB2 Acidic H8 Loop,slab,FUS_P525L,KapB2_Loop,13923.234,147.11,278.465,0.0,0.9981,16.1,1.32,-0.32,-9.47,0.9879,80.047,54.275,0.9698,P21A_05_FUS_ALS_P525L_slab,-11.386,0.0131,0.19521,0.08143,1.822
+P21A_10_FUS_WT_plus_RNA30_slab,FUS WT + Poly-U RNA30,slab,FUS_WT,RNA30,16289.281,114.691,325.786,0.0,0.9999,11.5,1.18,-1.66,-11.41,0.936,2671.515,53.43,1.0,P21A_01_FUS_WT_slab,-0.313,0.00509,1.0,0.31783,2.791

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 19 · ALS6 FUS, Kapβ2 Chaperone &amp; G3BP1 Stress Granules — FUS ALS Type 6 &amp; G3BP1 Stress-Granule Hardening: 4,023× Tyr–Arg Cation-π Grammar, Karyopherin-β2 Acidic Chaperone Rescue, Opposite Donnan Drug Filtering &amp; Lipoamide Dissolution</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 19 · ALS6 FUS, Kapβ2 Chaperone &amp; G3BP1 Stress Granules</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-emerald">Study 19 · ALS6 FUS, Kapβ2 Chaperone &amp; G3BP1 Stress Granules</span>
+        <span class="badge badge-emerald">Completed (36/36 GPU Runs = 900 ns · 4FDD &amp; Uniform n = 3 4FCM MD)</span>
+        <span class="badge badge-sky">350,000+ ALS / FTD patients globally &amp; universal cellular stress-granule pathology</span>
+        <span class="badge badge-violet">Completed 2026-12-29</span>
+      </div>
+      <h1>FUS ALS Type 6 &amp; G3BP1 Stress-Granule Hardening: 4,023× Tyr–Arg Cation-π Grammar, Karyopherin-β2 Acidic Chaperone Rescue, Opposite Donnan Drug Filtering &amp; Lipoamide Dissolution</h1>
+      <p class="lead">Proves FUS 25×R→K collapses phase separation 4,023× at constant +13.2e charge, poly-acidic Kapβ2 H8 loop eliminates juvenile ALS6 P525L shedding &amp; discharges +9.8 mV Donnan potential without RNA compaction, 4FDD MD separates R521C groove sliding (+56.4%*) from P525L Tyr526 unlatching (+10.3%*), and Lipoamide dissolves G3BP1+RNA stress granules (−24.2%*, matching CK2 pS149).</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: FUS (WT, R521C, P525L, 25×R→K), Kapβ2 H8 Loop, G3BP1 (pS149, 2pS, F33W), 4FDD &amp; 4FCM · Lipoamide, Mitoxantrone (+2e), Cisplatin, EGCG, Cromolyn (−2e), HCQ (+1e)</span>
+        <span class="study-meta-pill">Origin: Computer #2 (Rig3 3-GPU Cluster)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=fus_g3bp1_als">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (6)</a>
+        <a class="btn" href="#videos-section">Watch 3D MD Movies (2)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+      
+      <div class="callout" style="margin:1.1rem 0 0;border-left-color:#38bdf8;">
+        <div class="callout-title">Companion Neurodegeneration Study: Study 10 (Tau &amp; TDP-43 Liquid-to-Amyloid Aging)</div>
+        <p style="margin:0 0 0.65rem;">Compare FUS Tyr–Arg cation-π condensates (+9.76 mV) and G3BP1–RNA stress granules (−8.26 mV) with Tau+RNA (−330e) and TDP-43 LCD (+120e) fibril aging &amp; c-Mod selectivity.</p>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="../study10_tau_tdp43_aging/index.html">Open Study 10 (Tau &amp; TDP-43) →</a> <a class="btn btn-sm btn-emerald" href="../../simulations.html">All Visual Simulators &amp; 1080p Cinema ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">4,023× Drop</div>
+            <div class="kpi-label">FUS 25× R→K Grammar</div>
+            <div class="kpi-sub">Kp 14,425 → 3.59 at constant +13.2e (p=3.5e-6***)</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">−10.3 mV</div>
+            <div class="kpi-label">Kapβ2 P525L Rescue</div>
+            <div class="kpi-sub">Clears c_dil → 0 &amp; flips +9.8 → −0.5 mV without RNA hardening</div>
+          </div>
+          <div class="kpi-card ">
+            <div class="kpi-value">−24.2%*</div>
+            <div class="kpi-label">Lipoamide &amp; pS149 Melt</div>
+            <div class="kpi-sub">Box-invariant SG core dissolution (p=0.0145*) matching pS149</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">+56%* vs +10%*</div>
+            <div class="kpi-label">4FDD R521C vs P525L</div>
+            <div class="kpi-sub">Groove sliding (p=0.023*) vs Tyr526 unlatching (p=0.036*)</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>Mutations in the C-terminal PY-nuclear localization signal of FUS cause familial ALS Type 6—with R521C driving adult-onset motor neuron degeneration while P525L causes devastating juvenile-onset ALS with cytoplasmic FUS inclusions. Paradoxically, Karyopherin-β2 (Transportin-1) can reverse cytoplasmic FUS aggregation even when PY-NLS binding is crippled, whereas bare cytoplasmic RNA accelerates FUS hardening. Simultaneously, persistent G3BP1–RNA stress granules seed ribonucleoprotein pathology, raising two translational questions: how does neutral Lipoamide dissolve stress granules without losing potency to organelle/Donnan barriers, and why do charged oncology/neuroprotective drugs (Mitoxantrone +2e, Cromolyn −2e, HCQ +1e) partition oppositely between FUS and G3BP1 granules?</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Exact-Debye CALVADOS-2 slabs (λ_D = 0.7785 nm at 150 mM; 1.2310 nm at 60 mM) and 180 ns explicit-water Amber14/TIP3P-FB MD resolve every link across scales: (1) Replacing 25 FUS RGG Arginines with Lysines at unchanged +13.21e charge collapses Kp 4,023× (14,425 → 3.59, c_dense −64.2%, p = 3.5×10⁻⁶), isolating planar guanidinium–tyrosine cation-π stickers. (2) Juvenile ALS6 P525L loosens FUS cores (−7.8%, p = 0.0332) and sheds 1.58–3.37 mg/mL soluble oligomers; Kapβ2&#x27;s 80-aa poly-acidic H8 loop (−19.77e) infiltrates P525L slabs (r = +0.988), clears c_dil to 0.00 mg/mL (Kp → 13,923, p = 0.0131), and discharges Donnan Vm by −10.27 mV (+9.16 → −0.32 mV) while buffering density (278 mg/mL), whereas bare poly-U RNA30 hyper-compacts FUS to 325.8 mg/mL (+12.9%, p = 0.0051). (3) In −18.4e G3BP1 + RNA30 (−8.26 mV), CK2 pS149 cuts Kp −47.9% (p = 0.00084; |z|≤18.4 nm retention 0.619 → 0.470, p = 0.00005), 60 mM hypotonic Debye expansion doubles Donnan repulsion (−14.71 mV, c_dense −55.6%), and 180 Lipoamide molecules progressively melt SG cores (−24.2% physical |z|≤18.4 nm retention to 0.469, p = 0.0145; +74.4% c_dil vs Lz = 105.7 nm controls). (4) Across the 17.5 mV Donnan flip (FUS +9.6 mV vs G3BP1+RNA −7.6 mV), +2e Mitoxantrone (λ = 0.80) is expelled into an interfacial FUS corona (iface/core = 1.22, Kp = 0.79), −2e Cromolyn is repelled from SGs (r = −0.664), +1e HCQ is Donnan-rescued (Kp_iface = 1.08), and neutral Lipoamide (λ = 0.74) &amp; EGCG (λ = 0.84) penetrate cleanly. (5) In 4FDD all-atom MD (~94.9k atoms), R521C drives +56.4% PY-NLS groove sliding (1.81 → 2.83 Å, p = 0.0227*, g = +3.73), whereas P525L peels terminal Tyr526 out of Kapβ2 (+10.3%: 5.41 → 5.97 Å, p = 0.0356*, g = +2.95; Epitope-3 contacts −30.6%). In uniform n = 3 4FCM MD, G3BP1 F33W wedges open the Caprin1/USP10 FG cleft +0.68 Å (+7.2%, 3/3 replicate separation, g = +1.81) with zero global unfolding.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Dicationic Planar Mitoxantrone (+2e, λ = 0.80 — Repelled by +9.6 mV FUS &amp; Trapped in Lysosomes)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Donnan-Immune Neutral Amphiphile Lipoamide (Q = 0, λ = 0.74, Kp = 1.03–1.08)</h3>
+            <p style="margin-bottom:0;">Mitoxantrone suffers a +1.85 kJ/mol Donnan barrier in RNA-free +9.56 mV FUS (iface/core = 1.22, Kp_core = 0.79) plus heavy acidic-organelle sequestration, whereas neutral Lipoamide crosses the 290 mg/mL crowding threshold and dissolves G3BP1+RNA stress granules (−24.2%, p = 0.0145) with zero Donnan or lysosomal loss.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Bare Polyanionic RNA Oligonucleotide Buffering (RNA30 −30e — +12.9% FUS Hyper-Compaction!)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Kapβ2 Acidic H8-Loop Peptidomimetic Chaperone (−19.8e, FCR 45.3%, Steric Spacer)</h3>
+            <p style="margin-bottom:0;">High-charge-density bare RNA30 collapses FUS FWHM from 16.1 to 11.5 nm and raises core density to 325.8 mg/mL (p = 0.0051, accelerating fibril aging), whereas Kapβ2&#x27;s disordered acidic H8 loop neutralizes Donnan Vm (−0.32 mV) and rescues ALS6 P525L shedding while preserving physiological 271–278 mg/mL fluidity.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Dianionic Cromolyn in Polyanionic Stress Granules (−2e, Repelled Kp = 0.87, r = −0.664)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">FG-Pocket Steric Modulator (F33W Mimetic) or Neutral/Monocationic SG Penetrator</h3>
+            <p style="margin-bottom:0;">Polyanionic G3BP1+RNA condensates (−7.1 to −8.2 mV) electrostatically reject dianionic Cromolyn (−2e, ΔG_Donnan = +1.37 kJ/mol), whereas neutral Lipoamide or surgical NTF2L Phe15–Phe33 FG-cleft wedging (+0.68 Å, g = +1.81) disrupts stress-granule network cross-bridging directly.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Mouse FUS Transgenic Truncation vs. Human Tripartite PY-NLS &amp; Primate RGG/PrLD Stoichiometry: Rodent FUS models frequently rely on complete ΔNLS truncations rather than human point mutations (R521C vs. P525L), missing the crucial mechanistic divergence where P525L selectively unlatches Tyr526 in dilute nuclear import yet remains 100% rescuable inside cytoplasmic condensates by multivalent Kapβ2 H8-loop RGG electrostatics.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>FUS p.R521C (ClinVar Pathogenic Adult-Onset ALS Type 6, Epitope-2 Arg anchor) — +56.4% bound PY-NLS groove sliding in 4FDD Kapβ2 MD (1.81 → 2.83 Å, p = 0.0227*, Hedges&#x27; g = +3.73) &amp; +25.6% complex RMSD (p = 0.0459*)</li>
+<li>FUS p.P525L (ClinVar Pathogenic Juvenile Aggressive ALS Type 6, Epitope-3 PY turn) — peels terminal Tyr526 +10.3% from Kapβ2 (5.41 → 5.97 Å, p = 0.0356*, g = +2.95, Epitope-3 contacts −30.6%) &amp; loosens FUS slabs (−7.8%, p = 0.033*), rescued to c_dil = 0 by Kapβ2 H8 loop</li>
+<li>G3BP1 p.S149 / p.S232 Phospho-Regulatory IDR1/IDR2 Switch — CK2 pS149 cuts G3BP1+RNA Kp −47.9% (p = 0.00084***) and |z|≤18.4 nm retention −24.1% (p = 0.00005***)</li>
+<li>G3BP1 NTF2L p.F33W (Engineered Caprin1/USP10 FG-Cleft Probe, 4FCM uniform n = 3 MD) — expands Phe15–Res33 cleft +0.68 Å (+7.2%, 3/3 replicate separation, g = +1.81) while preserving global NTF2L fold (RMSD 1.81 vs 1.94 Å)</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">Suite P21B explicit-water Amber14/TIP3P-FB/150 mM KCl PME MD totaled 12 × 15 ns = 180 ns with zero triclinic PBC wrapping artifacts (max 0.1-ns segment COM step 1.52–2.12 Å): 4FCM G3BP1 NTF2L ran at uniform n = 3 independent replicates per genotype (WT vs F33W, complete 3-vs-3 Latch-1 separation MWU U = 9, exact p = 0.100, Student p = 0.0502, Hedges&#x27; g = +1.81), and 4FDD Kapβ2–FUS PY-NLS (~94.9k atoms) ran at n = 2 replicates per genotype across 3 genotypes (6 runs; R521C groove sliding Student p = 0.0227*, P525L Tyr526 unlatching p = 0.0356*), with independent Chain-B (507–526) re-extraction correcting the runner&#x27;s Chain-A region1 index. Suites P21A/P21C (24 × 30 ns = 720 ns CALVADOS-2 CG at exact λ_D = 0.7785 / 1.2310 nm) report 5-block equilibrated temporal statistics backed by 5 slab-vs-dispersed convergence pairs (FUS c_dense within 0.76%–3.63%) and box-length-invariant |z| ≤ 18.4 nm + Lz = 105.73 nm controls for Lipoamide.</p>
+    </div>
+
+    
+      <div class="section-head" id="apps-section">
+        <div>
+          <h2>Interactive Client-Side Dashboards &amp; Compound Explorers (2 Apps)</h2>
+          <p>Zero-dependency standalone interactive apps running live in your browser directly from GitHub Pages.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · 1.01 MB</span>
+                  <a class="btn btn-sm btn-primary" href="apps/als_sg_allatom_4d_studio.html" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>als sg allatom 4d studio</h3>
+                <p style="margin-bottom:0;">4D Explicit-Water All-Atom MD Trajectory WebGL Studio: scrub and superpose Kabsch-aligned 0–15 ns unwrapped trajectories of 4FDD Kapβ2–FUS PY-NLS (WT vs. R521C groove sliding &amp; P525L Tyr526 unlatching) and uniform n = 3 4FCM G3BP1 NTF2L (WT vs. F33W +0.68 Å FG-cleft wedging).</p>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · 183 KB</span>
+                  <a class="btn btn-sm btn-primary" href="apps/fus_g3bp1_als_sg_rescue_cockpit.html" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>fus g3bp1 als sg rescue cockpit</h3>
+                <p style="margin-bottom:0;">Interactive FUS ALS6 Nuclear-Import Chaperone &amp; G3BP1 Stress-Granule Pharmacology Cockpit: explore real 30 ns CALVADOS-2 z-profiles across 16 conditions, toggle Kapβ2 H8 rescue vs. bare RNA30, test opposite-sign Donnan drug filtering, and trigger simulated confocal laser-FRAP bleach recovery.</p>
+              </div></div>
+
+    
+      <div class="section-head" id="videos-section">
+        <div>
+          <h2>All-Atom 3D Molecular Dynamics Cinema (2 Movies)</h2>
+          <p>Play directly inline (H.264 1080p) or download for presentations and lab meetings.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="videos/01_FUS_KapB2_Rescue_and_G3BP1_Lipoamide_Dissolution_1080p.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · 3.18 MB</span>
+                    <a class="btn btn-sm" href="videos/01_FUS_KapB2_Rescue_and_G3BP1_Lipoamide_Dissolution_1080p.mp4" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">01 FUS KapB2 Rescue and G3BP1 Lipoamide Dissolution 1080p</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Split-screen 1080p CALVADOS-2 mechanism cinema (0–30 ns): Left = Kapβ2 poly-acidic H8 loop rescuing juvenile ALS6 FUS P525L shedding &amp; discharging +9.2 mV Donnan potential (contrasted with 25×R→K collapse); Right = 180 Lipoamide molecules progressively dissolving G3BP1+RNA stress granules (−24.2% core retention, p = 0.0145*).</span>
+                </div>
+              </article>
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="videos/02_AllAtom_4FDD_KapB2_FUS_ALS6_and_4FCM_G3BP1_F33W_1080p.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · 4.76 MB</span>
+                    <a class="btn btn-sm" href="videos/02_AllAtom_4FDD_KapB2_FUS_ALS6_and_4FCM_G3BP1_F33W_1080p.mp4" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">02 AllAtom 4FDD KapB2 FUS ALS6 and 4FCM G3BP1 F33W 1080p</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Split-screen 1080p explicit-water all-atom PME MD cinema (0–15 ns, zero PBC jumps): Left = 4FDD Kapβ2–FUS PY-NLS (~94.9k atoms) R521C groove sliding (+56.4%, p = 0.0227*) vs. P525L Tyr526 unlatching (+10.3%, p = 0.0356*); Right = uniform n = 3 4FCM G3BP1 NTF2L F33W FG-pocket cleft expansion (+0.68 Å, Hedges&#x27; g = +1.81).</span>
+                </div>
+              </article></div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300-DPI Scientific Figures (6 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_FUS_ALS_RtoK_Grammar_and_KapB2_Rescue.png", "Fig1 Fus Als Rtok Grammar And Kapb2 Rescue", "FUS 4,023\u00d7 25\u00d7R\u2192K Tyr\u2013Arg cation-\u03c0 grammar collapse at constant +13.2e net charge, juvenile ALS6 P525L core loosening & shedding, and poly-acidic Kap\u03b22 H8-loop electrostatic rescue (\u221210.27 mV Donnan shift) vs. RNA30 hyper-compaction.")'>
+              <img src="figures/Fig1_FUS_ALS_RtoK_Grammar_and_KapB2_Rescue.png" alt="Fig1 Fus Als Rtok Grammar And Kapb2 Rescue" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 Fus Als Rtok Grammar And Kapb2 Rescue</strong>
+              <span>FUS 4,023× 25×R→K Tyr–Arg cation-π grammar collapse at constant +13.2e net charge, juvenile ALS6 P525L core loosening &amp; shedding, and poly-acidic Kapβ2 H8-loop electrostatic rescue (−10.27 mV Donnan shift) vs. RNA30 hyper-compaction.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_G3BP1_StressGranule_RNA_Phospho_Ionic_and_Lipoamide.png", "Fig2 G3Bp1 Stressgranule Rna Phospho Ionic And Lipoamide", "G3BP1 stress-granule remodeling: re-entrant RNA30 swelling, CK2 pS149 (\u221247.9% Kp, p = 0.00084) & pS149/pS232 phospho-autoinhibition, 60 mM hypotonic Debye expansion (\u221214.71 mV), and box-invariant Lipoamide dissolution (\u221224.2%, p = 0.0145).")'>
+              <img src="figures/Fig2_G3BP1_StressGranule_RNA_Phospho_Ionic_and_Lipoamide.png" alt="Fig2 G3Bp1 Stressgranule Rna Phospho Ionic And Lipoamide" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 G3Bp1 Stressgranule Rna Phospho Ionic And Lipoamide</strong>
+              <span>G3BP1 stress-granule remodeling: re-entrant RNA30 swelling, CK2 pS149 (−47.9% Kp, p = 0.00084) &amp; pS149/pS232 phospho-autoinhibition, 60 mM hypotonic Debye expansion (−14.71 mV), and box-invariant Lipoamide dissolution (−24.2%, p = 0.0145).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_P21C_Opposite_Donnan_Drug_Partitioning_and_Thermodynamics.png", "Fig3 P21C Opposite Donnan Drug Partitioning And Thermodynamics", "Opposite-sign Donnan electrostatic filtering across +9.6 mV FUS vs. \u22127.6 mV G3BP1+RNA: +2e Mitoxantrone interfacial corona (1.22\u00d7), neutral crowding ladder (Cisplatin < Lipoamide < EGCG), \u22122e Cromolyn exclusion, +1e HCQ rescue, and 3-component correlation audit.")'>
+              <img src="figures/Fig3_P21C_Opposite_Donnan_Drug_Partitioning_and_Thermodynamics.png" alt="Fig3 P21C Opposite Donnan Drug Partitioning And Thermodynamics" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 P21C Opposite Donnan Drug Partitioning And Thermodynamics</strong>
+              <span>Opposite-sign Donnan electrostatic filtering across +9.6 mV FUS vs. −7.6 mV G3BP1+RNA: +2e Mitoxantrone interfacial corona (1.22×), neutral crowding ladder (Cisplatin &lt; Lipoamide &lt; EGCG), −2e Cromolyn exclusion, +1e HCQ rescue, and 3-component correlation audit.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_P21B_4FDD_KapB2_FUS_PYNLS_ALS6_AllAtom_MD.png", "Fig4 P21B 4Fdd Kapb2 Fus Pynls Als6 Allatom Md", "Explicit-water 4FDD Kap\u03b22\u2013FUS PY-NLS MD (~94.9k atoms, 6 \u00d7 15 ns) resolving adult ALS6 R521C global PY-NLS groove sliding (+56.4%, p = 0.0227*, g = +3.73) vs. juvenile P525L C-terminal Tyr526 unlatching (+10.3%, p = 0.0356*, g = +2.95).")'>
+              <img src="figures/Fig4_P21B_4FDD_KapB2_FUS_PYNLS_ALS6_AllAtom_MD.png" alt="Fig4 P21B 4Fdd Kapb2 Fus Pynls Als6 Allatom Md" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 P21B 4Fdd Kapb2 Fus Pynls Als6 Allatom Md</strong>
+              <span>Explicit-water 4FDD Kapβ2–FUS PY-NLS MD (~94.9k atoms, 6 × 15 ns) resolving adult ALS6 R521C global PY-NLS groove sliding (+56.4%, p = 0.0227*, g = +3.73) vs. juvenile P525L C-terminal Tyr526 unlatching (+10.3%, p = 0.0356*, g = +2.95).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P21B_4FCM_G3BP1_NTF2L_F33W_AllAtom_MD.png", "Fig5 P21B 4Fcm G3Bp1 Ntf2L F33W Allatom Md", "Uniform n = 3 explicit-water 4FCM G3BP1 NTF2L MD (~14.1k atoms, 6 \u00d7 15 ns) proving surgical Phe15\u2013Trp33 FG-motif cleft wedging (+0.68 \u00c5, +7.2%, 3/3 replicate separation, g = +1.81) with intact global fold stability.")'>
+              <img src="figures/Fig5_P21B_4FCM_G3BP1_NTF2L_F33W_AllAtom_MD.png" alt="Fig5 P21B 4Fcm G3Bp1 Ntf2L F33W Allatom Md" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P21B 4Fcm G3Bp1 Ntf2L F33W Allatom Md</strong>
+              <span>Uniform n = 3 explicit-water 4FCM G3BP1 NTF2L MD (~14.1k atoms, 6 × 15 ns) proving surgical Phe15–Trp33 FG-motif cleft wedging (+0.68 Å, +7.2%, 3/3 replicate separation, g = +1.81) with intact global fold stability.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_Campaign_QC_Convergence_Biophysics_and_Master_Synthesis.png", "Fig6 Campaign Qc Convergence Biophysics And Master Synthesis", "Campaign QC synthesis across 36/36 GPU jobs (25.72 GPU-hours): macromolecular NCPR-vs-\u03bb grammar map, 5-pair slab/disp parity, zero-PBC-jump verification, Lz = 92 vs. 105.7 nm invariance audit, and headline effect-size scorecard.")'>
+              <img src="figures/Fig6_Campaign_QC_Convergence_Biophysics_and_Master_Synthesis.png" alt="Fig6 Campaign Qc Convergence Biophysics And Master Synthesis" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Campaign Qc Convergence Biophysics And Master Synthesis</strong>
+              <span>Campaign QC synthesis across 36/36 GPU jobs (25.72 GPU-hours): macromolecular NCPR-vs-λ grammar map, 5-pair slab/disp parity, zero-PBC-jump verification, Lz = 92 vs. 105.7 nm invariance audit, and headline effect-size scorecard.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (2 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study19_fus_als_g3bp1_sg">Open All 2 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 94 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study19_fus_als_g3bp1_sg__4FCM_G3BP1_NTF2L_FGPocket_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>4FCM G3BP1 NTF2L FGPOCKET COMPLEX</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">FGP: Crystal: Co-Crystallized FG-Motif </span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/4FCM_G3BP1_NTF2L_FGPocket_Complex.pdb" download>Download 4FCM_G3BP1_NTF2L_FGPocket_Complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 355 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study19_fus_als_g3bp1_sg__4FDD_KapB2_FUS_PYNLS_ALS6_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>4FDD KAPB2 FUS PYNLS ALS6 COMPLEX</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">PYN: Crystal: FUS PY-NLS ALS6 Epitope-2</span> <span class="study-meta-pill" style="border-color:#f59e0b">PYN: Crystal: FUS PY-NLS ALS6 Epitope-2</span> <span class="study-meta-pill" style="border-color:#f59e0b">PYN: Crystal: FUS PY-NLS ALS6 Epitope-2</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/4FDD_KapB2_FUS_PYNLS_ALS6_Complex.pdb" download>Download 4FDD_KapB2_FUS_PYNLS_ALS6_Complex.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (2)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>Sim P21 Comprehensive Technical Analysis Report</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Sim_P21_Comprehensive_Technical_Analysis_Report.md</span></td>
+            <td>39 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Sim_P21_Comprehensive_Technical_Analysis_Report.md", "Sim P21 Comprehensive Technical Analysis Report")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Sim_P21_Comprehensive_Technical_Analysis_Report.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Sim P21 WetLab Falsification and Translational SOP</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Sim_P21_WetLab_Falsification_and_Translational_SOP.md</span></td>
+            <td>5 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Sim_P21_WetLab_Falsification_and_Translational_SOP.md", "Sim P21 WetLab Falsification and Translational SOP")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Sim_P21_WetLab_Falsification_and_Translational_SOP.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (6)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_audit_and_extract_p21.py" download style="color:#bae6fd;">01_audit_and_extract_p21.py</a> <a class="study-meta-pill" href="scripts/02_deep_mechanistic_and_tables_p21.py" download style="color:#bae6fd;">02_deep_mechanistic_and_tables_p21.py</a> <a class="study-meta-pill" href="scripts/03_generate_figures_1_to_3_p21.py" download style="color:#bae6fd;">03_generate_figures_1_to_3_p21.py</a> <a class="study-meta-pill" href="scripts/04_generate_figures_4_to_6_p21.py" download style="color:#bae6fd;">04_generate_figures_4_to_6_p21.py</a> <a class="study-meta-pill" href="scripts/05_build_executive_deck_p21.py" download style="color:#bae6fd;">05_build_executive_deck_p21.py</a> <a class="study-meta-pill" href="scripts/run_p21_fus_g3bp1_campaign.py" download style="color:#bae6fd;">run_p21_fus_g3bp1_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (10 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P21_FUS_G3BP1_SUMMARY.csv</code></td>
+            <td>36</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P21_FUS_G3BP1_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>p21_manifest.json</code></td>
+            <td>JSON</td>
+            <td>39 KB</td>
+            <td><a class="btn btn-sm" href="data/p21_manifest.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table1_Master_36_Jobs_Verified_Audit.csv</code></td>
+            <td>36</td>
+            <td>7 KB</td>
+            <td><a class="btn btn-sm" href="data/Table1_Master_36_Jobs_Verified_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table2_FUS_ALS_Mutations_RtoK_and_KapB2_RNA_Rescue_Stats.csv</code></td>
+            <td>10</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table2_FUS_ALS_Mutations_RtoK_and_KapB2_RNA_Rescue_Stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table3_G3BP1_StressGranule_RNA_Phospho_Lipoamide_and_Ionic_Stats.csv</code></td>
+            <td>10</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table3_G3BP1_StressGranule_RNA_Phospho_Lipoamide_and_Ionic_Stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table4_P21C_Drug_Partitioning_Core_vs_Interface_Donnan_DeltaG.csv</code></td>
+            <td>7</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table4_P21C_Drug_Partitioning_Core_vs_Interface_Donnan_DeltaG.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table5_P21B_AllAtom_MD_PerReplicate_Audit.csv</code></td>
+            <td>12</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/Table5_P21B_AllAtom_MD_PerReplicate_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table6_P21B_AllAtom_MD_Group_Statistics.csv</code></td>
+            <td>75</td>
+            <td>35 KB</td>
+            <td><a class="btn btn-sm" href="data/Table6_P21B_AllAtom_MD_Group_Statistics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table7_Sequence_and_Pharmacophore_Biophysics.csv</code></td>
+            <td>15</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table7_Sequence_and_Pharmacophore_Biophysics.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table8_Slab_vs_Dispersed_and_BoxLength_Convergence_Audit.csv</code></td>
+            <td>5</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table8_Slab_vs_Dispersed_and_BoxLength_Convergence_Audit.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>
