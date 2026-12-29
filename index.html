@@ -22,10 +22,10 @@
     <!-- HERO -->
     <section class="hero">
       <div class="badge-row">
-        <span class="badge badge-emerald">All 6 / 6 Pragmatic Waves Complete</span>
-        <span class="badge badge-sky">189 Explicit CALVADOS-2 Slabs (2,079 ns)</span>
-        <span class="badge badge-violet">30 Interactive 3D Receptor Complexes</span>
-        <span class="badge badge-amber">282 SHA-256 Verified Open Files</span>
+        <span class="badge badge-emerald">7 Completed Studies (Waves 1–6 + SCN8A Nav1.6)</span>
+        <span class="badge badge-sky">2,699 ns Explicit MD (2,079 ns CG + 620 ns All-Atom)</span>
+        <span class="badge badge-violet">38 Interactive 3D Receptor Complexes</span>
+        <span class="badge badge-amber">65 High-Res Plates · 4 HD Movies · 2 Interactive Apps</span>
       </div>
       <h1>Biomolecular Condensates, Electrostatic Drug Partitioning &amp; Phase-Steering Pharmacology Across Six Clinical Worlds</h1>
       <p class="lead">
@@ -36,9 +36,10 @@
         interactive physics simulators, 3D docking studios, downloadable CSVs, and wet-lab falsification protocols.
       </p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="cockpit.html">Launch Interactive Phase-Steering Cockpit →</a>
-        <a class="btn btn-emerald" href="viewer3d.html">Explore 30 3D Receptor Complexes (WebGL)</a>
-        <a class="btn" href="gallery.html">Browse 42 High-Res Figures</a>
+        <a class="btn btn-primary" href="scn8a-atlas.html">Open SCN8A Mutations, Movies &amp; 35-Drug Atlas →</a>
+        <a class="btn btn-emerald" href="cockpit.html">Interactive Phase-Steering Cockpit</a>
+        <a class="btn" href="viewer3d.html">Explore 38 3D Complexes (WebGL)</a>
+        <a class="btn" href="gallery.html">Browse 65 High-Res Figures</a>
         <a class="btn" href="data-explorer.html">Interactive Charts &amp; Data Explorer</a>
         <button class="btn" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Read Capstone Synthesis</button>
       </div>
@@ -148,10 +149,10 @@
       </article>
     </div>
 
-    <!-- SIX COMPLETED STUDIES + MULTI-COMPUTER DROP-IN CARD -->
+    <!-- COMPLETED STUDIES + MULTI-COMPUTER DROP-IN CARD -->
     <div class="section-head" id="studies">
       <div>
-        <h2>The Six Completed Studies (Plus Plug-and-Play Registry for Additional Simulations)</h2>
+        <h2>Completed Studies (Waves 1–6 + Dedicated SCN8A All-Atom Channelopathy &amp; Plug-and-Play Registry)</h2>
         <p>Each study has its own dedicated educational walkthrough page, interactive simulator preset, 300-DPI figures, 3D complexes, CSV datasets, and reproducible scripts.</p>
       </div>
       <a class="btn btn-sm" href="ADD_NEW_STUDY_GUIDE.md" target="_blank">+ How to Add Simulations From Another Computer</a>
@@ -214,12 +215,12 @@
 
       // Render KPIs
       const kpis = [
-        { val: `${D.kpis.registered_studies} Studies`, lbl: 'Completed Therapeutic Waves', sub: '>1B global patient scope (Waves 1–6)', cls: '' },
-        { val: `${D.kpis.total_completed_slabs_with_n3} Slabs`, lbl: 'Explicit CALVADOS-2 MD', sub: `${D.kpis.total_md_ns_with_n3.toLocaleString()} ns (110 primary + 79 n=3)`, cls: 'k-emerald' },
-        { val: '6 / 6 Waves', lbl: 'Beat cLogP in Human Vd,ss', sub: '1,097 All-FDA drugs (ρ=0.503, p=1.6e-71)', cls: 'k-amber' },
+        { val: `${D.kpis.registered_studies} Studies`, lbl: 'Completed Clinical Programs', sub: 'Waves 1–6 LLPS + Study 7 SCN8A Nav1.6', cls: '' },
+        { val: '2,699 ns', lbl: 'Explicit OpenMM MD', sub: `${D.kpis.total_md_ns_with_n3.toLocaleString()} ns CALVADOS-2 + 620 ns All-Atom Nav1.6`, cls: 'k-emerald' },
+        { val: '5,662 Runs', lbl: 'AutoDock Vina Ensemble', sub: '2,295 n=5 LLPS + 3,367 SCN8A (ROC 1.000)', cls: 'k-amber' },
         { val: '32.02 mV', lbl: 'Peak Condensate Dipole', sub: '25.13 mV core (+11.5 to −13.6 mV)', cls: 'k-violet' },
-        { val: `${D.kpis.total_pdbs} PDBs`, lbl: '3D Crystal Complexes', sub: `${D.kpis.docking_n5_runs_total.toLocaleString()} n=5 Vina runs (46 crystals)`, cls: 'k-rose' },
-        { val: `${D.kpis.total_figures} Plates`, lbl: '300-DPI Audited Figures', sub: '11 rodent traps · 27 gnomAD v4 variants', cls: '' },
+        { val: `${D.kpis.total_pdbs} PDBs`, lbl: '3D Molecular Complexes', sub: 'WebGL 3Dmol.js multi-ligand toggles', cls: 'k-rose' },
+        { val: `${D.kpis.total_figures} Plates`, lbl: '300-DPI Audited Figures', sub: '+ 4 HD 1080p MD Movies & 2 Interactive Apps', cls: '' },
       ];
       document.getElementById('home-kpis').innerHTML = kpis.map(k => `
         <div class="kpi-card ${k.cls}">
@@ -251,6 +252,8 @@
                 <span class="study-meta-pill">${st.figures.length} Figures</span>
                 <span class="study-meta-pill">${st.data.length} Tables</span>
                 <span class="study-meta-pill">${st.pdbs.length} 3D PDBs</span>
+                ${st.videos && st.videos.length ? `<span class="study-meta-pill">${st.videos.length} HD Movies</span>` : ''}
+                ${st.apps && st.apps.length ? `<span class="study-meta-pill">${st.apps.length} Web Apps</span>` : ''}
                 <span class="study-meta-pill">${st.reports.length} Reports/SOPs</span>
               </div>
             </div>

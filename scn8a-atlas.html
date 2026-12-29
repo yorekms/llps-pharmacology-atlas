@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCN8A (Nav1.6) Mutations, MD Movies &amp; 35-Drug Precision Atlas — Matthew S. Yorek, M.S.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+  <style>
+    .mut-chip-grid { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:0.65rem; margin-bottom:1.1rem; }
+    @media (max-width: 980px) { .mut-chip-grid { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+    .mut-chip {
+      text-align:left; padding:0.75rem 0.85rem; border-radius:12px; cursor:pointer;
+      background:#0c1528; border:1px solid #223250; color:#e2e8f0; transition:all .16s ease;
+    }
+    .mut-chip:hover { border-color:#38bdf8; transform:translateY(-1px); }
+    .mut-chip.active { background:linear-gradient(135deg,#132240,#1b2c4e); border-color:#38bdf8; box-shadow:0 0 0 2px rgba(56,189,248,0.28); }
+    .mut-chip .mc-top { display:flex; justify-content:space-between; align-items:center; gap:0.4rem; }
+    .mut-chip .mc-name { font-size:1.08rem; font-weight:800; color:#f8fafc; font-family:var(--font-mono); }
+    .mut-chip .mc-reg { font-size:0.74rem; color:#94a3b8; margin-top:0.2rem; display:block; }
+    .mut-chip .mc-stat { font-size:0.75rem; color:#7dd3fc; margin-top:0.35rem; font-family:var(--font-mono); }
+    .ddg-pos { color:#fda4af; font-weight:700; }
+    .ddg-neg { color:#6ee7b7; font-weight:700; }
+    .ddg-neu { color:#94a3b8; }
+    .filter-pill {
+      padding:0.38rem 0.78rem; border-radius:999px; font-size:0.78rem; font-weight:700;
+      border:1px solid #2a3c5e; background:#0c1528; color:#cbd5e1; cursor:pointer;
+    }
+    .filter-pill.active { background:#0284c7; border-color:#38bdf8; color:#fff; }
+    .drug-tbl td, .drug-tbl th { padding:0.48rem 0.55rem; font-size:0.79rem; white-space:nowrap; }
+    .drug-tbl td.num, .drug-tbl th.num { text-align:right; font-family:var(--font-mono); }
+    .mini-kpi { background:#091122; border:1px solid #1e2e4d; border-radius:10px; padding:0.65rem 0.8rem; }
+    .mini-kpi .mk-v { font-size:1.15rem; font-weight:800; color:#f8fafc; font-family:var(--font-mono); }
+    .mini-kpi .mk-l { font-size:0.72rem; color:#94a3b8; margin-top:0.12rem; }
+  </style>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-rose">SCN8A · Human Nav1.6 (Q9UQD0)</span>
+        <span class="badge badge-sky">620.0 ns All-Atom MD (724k Atoms)</span>
+        <span class="badge badge-emerald">3,367 Vina Dockings · 35 Drugs (ROC-AUC 1.000)</span>
+        <span class="badge badge-violet">20.0 ns Live −300 mV Holo-MD Drug Rescue</span>
+      </div>
+      <h1>SCN8A (Nav1.6) Epilepsy Mutations, Live 3D MD Cinema &amp; 35-Drug Precision Pharmacology Atlas</h1>
+      <p class="lead">
+        Interactive clinical and structural reference uniting <strong>600 ns</strong> of replicated (<code>n = 3</code>) all-atom
+        <strong>CHARMM36_2024</strong> explicit-membrane Nav1.6 MD across <strong>WT + 9 patient gain-of-function mutations</strong>,
+        <strong>3,367 AutoDock Vina v1.2.7</strong> ensemble dockings across <strong>35 clinical ASMs, Class I antiarrhythmics, next-gen I<sub>NaP</sub> blockers &amp; 3 negative controls</strong>,
+        and <strong>20.0 ns of Stage 4 all-atom −300 mV Holo-MD</strong> directly proving how <strong>Carbamazepine</strong> corks <code>N1768D</code>
+        while <strong>Relutrigine (PRAX-562)</strong> allosterically contracts <code>N1877S</code>.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#mutations-section">Explore All 10 Mutations ↓</a>
+        <a class="btn btn-emerald" href="#cinema-section">Watch 4 Live 3D MD Movies ↓</a>
+        <a class="btn" href="#drugs-section">Search All 35 Drugs ↓</a>
+        <a class="btn" href="viewer3d.html?wave=study07_scn8a_nav16_channelopathy">Open 6 Nav1.6 Complexes in 3D Studio ↗</a>
+        <a class="btn" href="studies/study07_scn8a_nav16_channelopathy/apps/SCN8A_Precision_Dashboard_v3.html" target="_blank" rel="noopener">Full Precision Dashboard App ↗</a>
+        <a class="btn" href="studies/study07_scn8a_nav16_channelopathy/apps/scn8a_expanded35_asm_browser.html" target="_blank" rel="noopener">35-Drug 2D Card Browser ↗</a>
+      </div>
+      <div class="callout" style="margin:1.05rem 0 0;border-left-color:#10b981;">
+        <div class="callout-title">Connected UVA Epilepsy &amp; LLPS Pharmacology Ecosystem</div>
+        <p style="margin:0 0 0.6rem;">
+          Directly cross-linked with <strong>Wave 5 Channelome AIS Condensates</strong> (<code>SCN2A/SCN8A</code> phospho-gated AIS electrostatics),
+          <strong>Study 7</strong> (full SHA-256 open-data repository), the <strong>Seizure Transcriptomics Workbench</strong>, and Patel Lab's peer-reviewed
+          <strong>JCI (2026) SCN8A Base-Editing</strong> study.
+        </p>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="studies/study07_scn8a_nav16_channelopathy/index.html">Study 7 Technical Walkthrough →</a>
+          <a class="btn btn-sm btn-emerald" href="studies/wave05_channelome_arrhythmia/index.html">Wave 5 AIS Condensates →</a>
+          <a class="btn btn-sm" href="https://yorekms.github.io/seizure-transcriptomics-workbench/" target="_blank" rel="noopener">Seizure Transcriptomics Workbench ↗</a>
+          <a class="btn btn-sm" href="https://doi.org/10.1172/JCI196402" target="_blank" rel="noopener">JCI (2026): SCN8A Base Editing ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOP KPI STRIP -->
+    <section class="kpi-grid">
+      <div class="kpi-card k-rose">
+        <div class="kpi-value">10 × n=3</div>
+        <div class="kpi-label">600 ns All-Atom Apo Panel</div>
+        <div class="kpi-sub">60 trajectories (724k atoms, unbiased + −300 mV)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">35 Drugs</div>
+        <div class="kpi-label">3,367 Vina v1.2.7 Dockings</div>
+        <div class="kpi-sub">ROC-AUC = 1.000 in 10/10 genotypes (3 neg. ctrls)</div>
+      </div>
+      <div class="kpi-card k-emerald">
+        <div class="kpi-value">−49.6% H₂O</div>
+        <div class="kpi-label">CBZ Live Pore Block (N1768D)</div>
+        <div class="kpi-sub">100% F1754 lock · Na⁺ halted at −1.04 Å (p&lt;10⁻⁴⁰)</div>
+      </div>
+      <div class="kpi-card k-violet">
+        <div class="kpi-value">−0.25 Å S6</div>
+        <div class="kpi-label">Relutrigine Wedge (N1877S)</div>
+        <div class="kpi-sub">DIII–DIV fenestration · IFM latch tightened −8.1%***</div>
+      </div>
+      <div class="kpi-card k-amber">
+        <div class="kpi-value">p &lt; 10⁻⁵</div>
+        <div class="kpi-label">T767I Resistance Proof</div>
+        <div class="kpi-sub">22/27 lose affinity · 4 escapers identified!</div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: INTERACTIVE ALL-10-MUTATIONS EXPLORER -->
+    <div class="section-head" id="mutations-section">
+      <div>
+        <h2>1. Interactive 10-Genotype SCN8A Mutation Explorer (WT + 9 Clinical DEE Variants)</h2>
+        <p>Select any mutation below to inspect its replicated <code>600 ns</code> pore biophysics, matched top clinical ASMs from all 35 drugs, and direct 3D structure.</p>
+      </div>
+    </div>
+
+    <div class="mut-chip-grid" id="mut-chip-grid"></div>
+    <section id="mut-detail-panel" class="card" style="padding:1.25rem 1.35rem;border-color:#2c436b;"></section>
+
+    <div class="card" style="margin-top:1rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.65rem;">
+        <h3 style="margin:0;">All 10 Genotypes Side-by-Side (Pooled n = 3 Replicated 600 ns Summary)</h3>
+        <a class="btn btn-sm" href="studies/study07_scn8a_nav16_channelopathy/data/pooled_10genotype_n3_master_summary.csv" download>Download CSV</a>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table drug-tbl" id="geno-summary-tbl"></table>
+      </div>
+    </div>
+
+    <!-- SECTION 2: LIVE 3D MD CINEMA -->
+    <div class="section-head" id="cinema-section">
+      <div>
+        <h2>2. All-Atom 3D Molecular Dynamics Cinema (4 Playable HD Movies)</h2>
+        <p>Real 724,000-atom OpenMM trajectories rendered in PyMOL and encoded in 1080p H.264 for instant browser playback and lab presentations.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+        <article class="card" style="padding:0.95rem;">
+          <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+            <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+              <source src="studies/study07_scn8a_nav16_channelopathy/videos/01_SCN8A_Executive_Video_Abstract_60s.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div style="margin-top:0.75rem;">
+            <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+              <span class="badge badge-violet">60 s · 1080p H.264</span>
+              <a class="btn btn-sm" href="studies/study07_scn8a_nav16_channelopathy/videos/01_SCN8A_Executive_Video_Abstract_60s.mp4" download>Download .mp4</a>
+            </div>
+            <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">1. Executive 60-Second Video Abstract (5 Acts)</strong>
+            <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">60-second 5-Act executive video abstract: from cortical neuron axon initial segment to full-length Nav1.6 pore mechanics, 600 ns GoF sodium leaks, and 35-drug precision matching.</span>
+          </div>
+        </article>
+
+        <article class="card" style="padding:0.95rem;">
+          <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+            <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+              <source src="studies/study07_scn8a_nav16_channelopathy/videos/02_SCN8A_Stage4_HoloMD_Apo_vs_DrugRescue.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div style="margin-top:0.75rem;">
+            <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+              <span class="badge badge-violet">35 s · 1080p H.264</span>
+              <a class="btn btn-sm" href="studies/study07_scn8a_nav16_channelopathy/videos/02_SCN8A_Stage4_HoloMD_Apo_vs_DrugRescue.mp4" download>Download .mp4</a>
+            </div>
+            <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">2. Stage 4 Live 10 ns Holo-MD: Apo Leak vs. Carbamazepine & Relutrigine Rescue</strong>
+            <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Live 10.0 ns (-300 mV) all-atom Holo-MD split-screen rescue: Carbamazepine physically corking N1768D (-50% H2O, halting Na+ 18.95 Å higher) and Relutrigine wedging N1877S DIII-DIV fenestration (contracting S6 & tightening IFM).</span>
+          </div>
+        </article>
+
+        <article class="card" style="padding:0.95rem;">
+          <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+            <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+              <source src="studies/study07_scn8a_nav16_channelopathy/videos/03_SCN8A_WT_vs_All9_Mutants_Annotated.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div style="margin-top:0.75rem;">
+            <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+              <span class="badge badge-violet">120 s · 900p H.264</span>
+              <a class="btn btn-sm" href="studies/study07_scn8a_nav16_channelopathy/videos/03_SCN8A_WT_vs_All9_Mutants_Annotated.mp4" download>Download .mp4</a>
+            </div>
+            <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">3. Head-to-Head Annotated WT vs. All 9 Clinical SCN8A Mutations</strong>
+            <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Annotated head-to-head comparison keeping healthy WT locked on the left while cycling all 9 clinical SCN8A epilepsy mutations on the right with live Na+ depth telemetry.</span>
+          </div>
+        </article>
+
+        <article class="card" style="padding:0.95rem;">
+          <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+            <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+              <source src="studies/study07_scn8a_nav16_channelopathy/videos/04_SCN8A_Volumetric_360_Turntable.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div style="margin-top:0.75rem;">
+            <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+              <span class="badge badge-violet">18 s · 1080p H.264</span>
+              <a class="btn btn-sm" href="studies/study07_scn8a_nav16_channelopathy/videos/04_SCN8A_Volumetric_360_Turntable.mp4" download>Download .mp4</a>
+            </div>
+            <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">4. 360° 3D Volumetric Density & Pore-Tunnel Turntable</strong>
+            <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">360-degree 3D volumetric density turntable revealing persistent Na+ & water pore tunnels inside the pathogenic Nav1.6 central cavity.</span>
+          </div>
+        </article></div>
+
+    <!-- SECTION 3: INTERACTIVE 35-DRUG PHARMACOLOGY EXPLORER -->
+    <div class="section-head" id="drugs-section">
+      <div>
+        <h2>3. Latest 35-Drug × 10-Genotype Clinical Pharmacology Matrix (3,367 Vina v1.2.7 Dockings)</h2>
+        <p>Filter by drug class, search any ASM or antiarrhythmic, or sort by pan-mutant selectivity, CNS MPO, or resistance-escaping T767I retention.</p>
+      </div>
+      <div class="btn-row" style="margin:0;">
+        <a class="btn btn-sm btn-primary" href="studies/study07_scn8a_nav16_channelopathy/apps/scn8a_expanded35_asm_browser.html" target="_blank" rel="noopener">Open 2D Structure Card Browser ↗</a>
+        <a class="btn btn-sm" href="studies/study07_scn8a_nav16_channelopathy/data/scn8a_expanded35_master_pharmacology_summary.csv" download>Download 35-Drug CSV</a>
+      </div>
+    </div>
+
+    <div class="card" style="padding:1rem 1.15rem;">
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;justify-content:space-between;margin-bottom:0.85rem;">
+        <div id="drug-class-pills" style="display:flex;flex-wrap:wrap;gap:0.4rem;"></div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
+          <input id="drug-search" class="input-ctrl" placeholder="Search drug (e.g. Funapide, Epoxide, Flecainide)..." style="min-width:250px;font-size:0.82rem;" />
+          <select id="drug-sort" class="input-ctrl" style="font-size:0.82rem;">
+            <option value="mean9_dg">Sort: Strongest Pan-Mutant ΔG</option>
+            <option value="mean9_ddg">Sort: Best Pan-Mutant Selectivity (ΔΔG)</option>
+            <option value="mpo">Sort: Highest Brain Penetration (CNS MPO)</option>
+            <option value="T767I">Sort: Strongest on Refractory T767I</option>
+            <option value="active_mut">Sort: Strongest on Selected Mutation</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap" style="max-height:540px;overflow:auto;">
+        <table class="data-table drug-tbl" id="drug-matrix-tbl"></table>
+      </div>
+    </div>
+
+    <!-- SECTION 4: STAGE 4 HOLO-MD & KEY FIGURES LIGHTBOX -->
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. Visual Atlas Highlights &amp; Stage 4 Live Holo-MD Drug Rescue Plates (Click to Zoom)</h2>
+        <p>Click any plate to launch wheel-zoom inspection, or visit <a href="studies/study07_scn8a_nav16_channelopathy/index.html#figures-section">Study 7</a> for all 23 plates, 5 KaTeX technical reports, and 10 downloadable datasets.</p>
+      </div>
+      <a class="btn btn-sm btn-emerald" href="studies/study07_scn8a_nav16_channelopathy/index.html">All 23 Plates, 5 Reports &amp; 10 Datasets →</a>
+    </div>
+    <div class="grid-2">
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig06_pymol_3d_triview_10genotypes_4K.png", "All 10 Genotypes \u2014 3D Tri-View Pore & Gate Atlas", "4K PyMOL 3D Tri-View atlas (side cutaway, extracellular top-down DEKA view, intracellular bottom-up S6 gate) across all 10 genotypes.")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig06_pymol_3d_triview_10genotypes_4K.png" alt="All 10 Genotypes — 3D Tri-View Pore & Gate Atlas" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>All 10 Genotypes — 3D Tri-View Pore & Gate Atlas</strong>
+            <span>4K PyMOL 3D Tri-View atlas (side cutaway, extracellular top-down DEKA view, intracellular bottom-up S6 gate) across all 10 genotypes.</span>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig10_v3_electrostatic_surface_charge_mechanism_4K.png", "3D Screened Electrostatic Mechanism (D1768 vs K984)", "Screened 150 mM NaCl Debye-Huckel 3D electrostatic surface potential revealing D1768 negative gate funnel vs. K984 positive collar.")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig10_v3_electrostatic_surface_charge_mechanism_4K.png" alt="3D Screened Electrostatic Mechanism (D1768 vs K984)" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>3D Screened Electrostatic Mechanism (D1768 vs K984)</strong>
+            <span>Screened 150 mM NaCl Debye-Huckel 3D electrostatic surface potential revealing D1768 negative gate funnel vs. K984 positive collar.</span>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig12_v3_expanded35_master_heatmap_4K.png", "35-Drug \u00d7 10-Genotype Master Affinity & Selectivity Matrix", "Full 35-drug \u00d7 10-genotype (3,367 Vina v1.2.7 dockings) Boltzmann affinity (dG) and mutant-selectivity (ddG vs WT) 4K master heatmap.")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig12_v3_expanded35_master_heatmap_4K.png" alt="35-Drug × 10-Genotype Master Affinity & Selectivity Matrix" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>35-Drug × 10-Genotype Master Affinity & Selectivity Matrix</strong>
+            <span>Full 35-drug × 10-genotype (3,367 Vina v1.2.7 dockings) Boltzmann affinity (dG) and mutant-selectivity (ddG vs WT) 4K master heatmap.</span>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig13_v3_expanded35_charge_filter_and_roc_qc.png", "Triple Negative-Control ROC-AUC = 1.000 & CNS MPO Sweet Spot", "Triple negative-control ROC-AUC = 1.000 (10/10 genotypes), neutral vs. cationic charge-filter test, class profiles, and CNS MPO translational sweet spot.")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig13_v3_expanded35_charge_filter_and_roc_qc.png" alt="Triple Negative-Control ROC-AUC = 1.000 & CNS MPO Sweet Spot" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>Triple Negative-Control ROC-AUC = 1.000 & CNS MPO Sweet Spot</strong>
+            <span>Triple negative-control ROC-AUC = 1.000 (10/10 genotypes), neutral vs. cationic charge-filter test, class profiles, and CNS MPO translational sweet spot.</span>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig14_v3_pymol_3d_expanded35_top_hits_4K.png", "Top 4 New 3D Docked Leads (Funapide, Eleclazine, Vixotrigine, CBZ-Epoxide)", "4K PyMOL 3D ray-traced poses of top newly discovered leads: Funapide (R850Q, -10.60), Eleclazine (N1877S, -9.83), Vixotrigine (R1617Q, -9.39), and CBZ-10,11-Epoxide (N1768D, -8.85).")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig14_v3_pymol_3d_expanded35_top_hits_4K.png" alt="Top 4 New 3D Docked Leads (Funapide, Eleclazine, Vixotrigine, CBZ-Epoxide)" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>Top 4 New 3D Docked Leads (Funapide, Eleclazine, Vixotrigine, CBZ-Epoxide)</strong>
+            <span>4K PyMOL 3D ray-traced poses of top newly discovered leads: Funapide (R850Q, -10.60), Eleclazine (N1877S, -9.83), Vixotrigine (R1617Q, -9.39), and CBZ-10,11-Epoxide (N1768D, -8.85).</span>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig15_v3_stage4_holo_md_drug_rescue_4K.png", "Stage 4 20 ns Holo-MD Rescue Proof (Apo vs. CBZ & Relutrigine)", "Stage 4 20 ns all-atom -300 mV Holo-MD rescue proof: -49.6%/-43.9% cavity dehydration, N1768D Na+ blockade (-19.99 -> -1.04 \u00c5), F1754 lock-in, and N1877S S6 contraction (-0.25 \u00c5) + IFM tightening (-8.1%).")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig15_v3_stage4_holo_md_drug_rescue_4K.png" alt="Stage 4 20 ns Holo-MD Rescue Proof (Apo vs. CBZ & Relutrigine)" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>Stage 4 20 ns Holo-MD Rescue Proof (Apo vs. CBZ & Relutrigine)</strong>
+            <span>Stage 4 20 ns all-atom -300 mV Holo-MD rescue proof: -49.6%/-43.9% cavity dehydration, N1768D Na+ blockade (-19.99 -> -1.04 Å), F1754 lock-in, and N1877S S6 contraction (-0.25 Å) + IFM tightening (-8.1%).</span>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig16_v3_stage4_holo_md_pymol_3d_poses_4K.png", "Stage 4 3D Ray-Traced 10 ns MD Ensembles & Na+ Cloud Displacement", "4K 3D ray-traced 10 ns MD drug ensembles and pore Na+ trajectory clouds comparing untreated Apo leak vs. Carbamazepine pore cork (N1768D) and Relutrigine DIII-DIV fenestration wedge (N1877S).")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig16_v3_stage4_holo_md_pymol_3d_poses_4K.png" alt="Stage 4 3D Ray-Traced 10 ns MD Ensembles & Na+ Cloud Displacement" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>Stage 4 3D Ray-Traced 10 ns MD Ensembles & Na+ Cloud Displacement</strong>
+            <span>4K 3D ray-traced 10 ns MD drug ensembles and pore Na+ trajectory clouds comparing untreated Apo leak vs. Carbamazepine pore cork (N1768D) and Relutrigine DIII-DIV fenestration wedge (N1877S).</span>
+          </div>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-well" onclick='AtlasUI.openLightbox("studies/study07_scn8a_nav16_channelopathy/figures/fig11_v3_md_to_patchclamp_prediction_bridge_4K.png", "Wet-Lab Patch-Clamp I_NaP & IC50 Prediction Bridge", "Quantitative translational bridge translating all-atom MD cavity metrics and docking ddG shifts into testable patch-clamp I_NaP & IC50 predictions.")'>
+            <img src="studies/study07_scn8a_nav16_channelopathy/figures/fig11_v3_md_to_patchclamp_prediction_bridge_4K.png" alt="Wet-Lab Patch-Clamp I_NaP & IC50 Prediction Bridge" loading="lazy" />
+          </div>
+          <div class="figure-caption">
+            <strong>Wet-Lab Patch-Clamp I_NaP & IC50 Prediction Bridge</strong>
+            <span>Quantitative translational bridge translating all-atom MD cavity metrics and docking ddG shifts into testable patch-clamp I_NaP & IC50 predictions.</span>
+          </div>
+        </article></div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    const SCN8A_DATA = {"genotypes":[{"id":"WT","badge":"Healthy Reference","region":"Canonical Nav1.6 (Q9UQD0)","color":"sky","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_WT_8FHD_reference_deka_f1754","desc":"Intact hydrophobic activation gate (9.4 cavity H2O, 0/3 water wires, 0/3 cavity Na+ at -300 mV). Serves as the matched baseline for all 9 patient mutations and 35-drug ddG calculations.","cav_h2o_0mV":2.06,"cav_h2o_ef":9.42,"cav_h2o_ef_sem":4.26,"gate_h2o_ef":6.67,"core_defects_ef":138.3,"q_20ns":0.072,"phi_ef":0.011,"reps_wire":0,"reps_na_ef":0,"roc_auc":1.0,"paired_mean_ddg":0.0,"paired_n_tighter":"Baseline","paired_p":1.0},{"id":"N1877S","badge":"Clinical-5 Champion","region":"CTD Tail / DIII-DIV Linker","color":"emerald","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_N1877S_holo10ns_relutrigine_eleclazine","desc":"#1 S6 activation-gate dilation (14.69 \u00c5*), #1 on-axis Na+ occupancy (50.7%), 41 rapid cavity hops, and active gate water wire. In Stage 4 10 ns Holo-MD, Relutrigine wedges the DIII-DIV fenestration (98.4% F1754), cutting cavity water -43.9%, contracting S6 (-0.245 \u00c5***), and tightening the IFM latch (-8.1%***)!","cav_h2o_0mV":3.23,"cav_h2o_ef":17.52,"cav_h2o_ef_sem":9.8,"gate_h2o_ef":7.88,"core_defects_ef":219.0,"q_20ns":0.161,"phi_ef":0.121,"reps_wire":1,"reps_na_ef":1,"roc_auc":1.0,"paired_mean_ddg":-0.227,"paired_n_tighter":"19/27","paired_p":0.00017},{"id":"N1768D","badge":"Core-5 Champion","region":"DIV-S6 Intracellular Gate","color":"rose","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_N1768D_holo10ns_carbamazepine_cbzepoxide","desc":"Classic SCN8A-DEE index mutation adding a negative charge directly into the hydrophobic S6 gate: floods the cavity (25.2 H2O, 2.7\u00d7 WT), drives deep Na+ plunges (-19.99 \u00c5 in Apo), and hits 12.1\u00d7 electrical depth. In Stage 4 10 ns Holo-MD, Carbamazepine stays 100% locked onto F1754, slashing cavity water -49.6%*** and hard-blocking all four Na+ plunges at -1.04 \u00c5 (p < 10^-40)!","cav_h2o_0mV":4.55,"cav_h2o_ef":25.23,"cav_h2o_ef_sem":5.71,"gate_h2o_ef":6.99,"core_defects_ef":150.3,"q_20ns":0.266,"phi_ef":0.139,"reps_wire":1,"reps_na_ef":1,"roc_auc":1.0,"paired_mean_ddg":-0.198,"paired_n_tighter":"21/27","paired_p":0.00017},{"id":"N1466K","badge":"Clinical-5 Champion","region":"DIII-S6 / IFM Linker Entry","color":"rose","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_N1877S_holo10ns_relutrigine_eleclazine","desc":"#1 IFM inactivation-latch displacement (2.95 \u00c5*) coupled to 14.57 \u00c5* S6 gate dilation, 18 cavity Na+ hops, and full gate water wire. Strong pan-ASM responsiveness (Carbamazepine -8.66, CBZ-Epoxide -8.32, Funapide -10.20, Eleclazine -9.55).","cav_h2o_0mV":0.55,"cav_h2o_ef":8.03,"cav_h2o_ef_sem":4.83,"gate_h2o_ef":8.96,"core_defects_ef":184.0,"q_20ns":0.106,"phi_ef":0.047,"reps_wire":1,"reps_na_ef":1,"roc_auc":1.0,"paired_mean_ddg":-0.019,"paired_n_tighter":"14/27","paired_p":0.56605},{"id":"R1872W","badge":"Core-5 Champion","region":"CTD Tail / Inactivation","color":"violet","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_N1768D_holo10ns_carbamazepine_cbzepoxide","desc":"Recurrent severe DEE hotspot breaking the CTD-linker clamp: 2/3 replicas show sustained cavity Na+ (22.7 H2O, 2-ion S2 knock-on, highest phi_ef = 0.159). 21/27 active Nav blockers bind tighter (p = 0.00125); peak VSD-IV sulfonamide sensitivity (PF-05089771 -8.27, NBI-921352 -7.76) plus Flecainide (-8.46, ddG -0.52*) and Amitriptyline (-8.81).","cav_h2o_0mV":5.76,"cav_h2o_ef":22.71,"cav_h2o_ef_sem":1.6,"gate_h2o_ef":7.01,"core_defects_ef":157.3,"q_20ns":0.273,"phi_ef":0.159,"reps_wire":0,"reps_na_ef":2,"roc_auc":1.0,"paired_mean_ddg":-0.114,"paired_n_tighter":"21/27","paired_p":0.00125},{"id":"R1617Q","badge":"Core-5 Hyper-Resp.","region":"DIV-S4 R1 Gating Charge","color":"sky","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_R1617Q_vixotrigine_quinidine_vsd4","desc":"Neutralizes VSD-IV R1 fast-inactivation voltage sensor: triggers dramatic cavity hydration (21.5 H2O, 202 core defects) and creates the #1 drug-hyper-responsive pore of all 10 genotypes (25/27 active Nav blockers gain affinity, mean ddG = -0.313, p < 10^-5!). Peak hits: Vixotrigine (-9.39, ddG -0.94*, p=0.020*, 4.6\u00d7 Ki), Quinidine (-8.48, -0.61*), CBZ-Epoxide (-8.48, -0.50*), and 100% VSD-IV sulfonamide retention!","cav_h2o_0mV":7.35,"cav_h2o_ef":21.49,"cav_h2o_ef_sem":4.2,"gate_h2o_ef":5.33,"core_defects_ef":201.7,"q_20ns":0.267,"phi_ef":0.059,"reps_wire":1,"reps_na_ef":1,"roc_auc":1.0,"paired_mean_ddg":-0.313,"paired_n_tighter":"25/27","paired_p":0.0},{"id":"R850Q","badge":"Clinical-5 Hit","region":"DII-S4 Gating Charge","color":"amber","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_R850Q_funapide_suzetrigine","desc":"VSD-II activation-sensor mutation showing elevated displacement charge (q_20ns = 0.201) and broad allosteric pore remodeling: 26/27 active Nav blockers bind tighter (mean ddG = -0.206, p < 10^-5!). Hosts the #1 strongest binder of the entire 35-drug campaign: Funapide/XEN402 (-10.60 kcal/mol, ddG -0.52), plus Suzetrigine (-9.73) and Vixotrigine (-9.00, -0.54*, p=0.011*).","cav_h2o_0mV":2.55,"cav_h2o_ef":6.34,"cav_h2o_ef_sem":3.86,"gate_h2o_ef":3.62,"core_defects_ef":159.0,"q_20ns":0.201,"phi_ef":0.046,"reps_wire":0,"reps_na_ef":0,"roc_auc":1.0,"paired_mean_ddg":-0.206,"paired_n_tighter":"26/27","paired_p":0.0},{"id":"I1327V","badge":"Core-5 Selective","region":"DIII-S5 / IFM Backing","color":"sky","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_N1768D_holo10ns_carbamazepine_cbzepoxide","desc":"Subtle DIII-S5 packing mutation elevating unbiased cavity hydration (7.8 H2O) while selectively creating the highest-affinity pocket for tricyclic neutral ASMs: Carbamazepine (-9.41, ddG -1.00), CBZ-10,11-Epoxide (-8.83, -0.84), Eslicarbazepine (-8.29, -0.61), and Eleclazine (-9.74) \u2014 while attenuating VSD-IV sulfonamides (+0.48 to +0.75).","cav_h2o_0mV":7.78,"cav_h2o_ef":14.81,"cav_h2o_ef_sem":6.38,"gate_h2o_ef":6.38,"core_defects_ef":185.3,"q_20ns":0.034,"phi_ef":0.006,"reps_wire":0,"reps_na_ef":0,"roc_auc":1.0,"paired_mean_ddg":-0.193,"paired_n_tighter":"17/27","paired_p":0.00486},{"id":"N984K","badge":"Clinical-5 Collar","region":"DII-S6 Distal Mouth","color":"amber","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_WT_8FHD_reference_deka_f1754","desc":"Introduces a positively charged Lysine collar at the intracellular DII-S6 mouth: drives the highest gate hydration of the panel (14.5 gate H2O, 2.2\u00d7 WT) and a positive electrostatic barrier that repels cationic pore drugs while retaining neutral fenestration binders like Cannabidiol (-8.15, ddG -0.44, #1 genotype for CBD!) and Eleclazine (-9.71).","cav_h2o_0mV":2.28,"cav_h2o_ef":14.91,"cav_h2o_ef_sem":5.22,"gate_h2o_ef":14.5,"core_defects_ef":202.7,"q_20ns":0.077,"phi_ef":0.007,"reps_wire":1,"reps_na_ef":0,"roc_auc":1.0,"paired_mean_ddg":0.051,"paired_n_tighter":"11/27","paired_p":0.15221},{"id":"T767I","badge":"Refractory Mutant","region":"DII-S1 / DIII-S5 Wall","color":"rose","pdb_id":"study07_scn8a_nav16_channelopathy__nav16_T767I_refractory_pore_escapers","desc":"Clinically refractory DII-S1 mutation that constricts the central pore cavity (6.7 cavity H2O vs 9.4 WT) while elevating bilayer core water defects (204.0, p=0.028*). Pan-class resistance confirmed across 22/27 active Nav blockers (mean ddG = +0.160, p < 10^-5!) \u2014 yet 4 resistance-escaping leads retain full affinity: CBZ-10,11-Epoxide (-8.06, -0.07), Flecainide (-8.01, -0.07), Cannabidiol (-7.72, -0.01), and Lacosamide (-6.67, -0.02)!","cav_h2o_0mV":2.29,"cav_h2o_ef":6.73,"cav_h2o_ef_sem":2.42,"gate_h2o_ef":10.14,"core_defects_ef":204.0,"q_20ns":0.104,"phi_ef":0.018,"reps_wire":0,"reps_na_ef":1,"roc_auc":1.0,"paired_mean_ddg":0.16,"paired_n_tighter":"5/27","paired_p":0.0}],"drugs":[{"id":"Carbamazepine","cls":"Common_ASM","site":"Pore","note":"First-line SCN8A Nav blocker","q":0,"mw":236.3,"clogp":3.39,"mpo":4.95,"mean9_dg":-8.74,"mean9_ddg":-0.34,"best_geno":"I1327V","best_dg":-9.41,"best_ddg":-1.0,"dg":{"WT":-8.4,"N1768D":-9.01,"R1872W":-8.58,"R1617Q":-8.82,"I1327V":-9.41,"T767I":-8.31,"R850Q":-8.86,"N984K":-8.23,"N1466K":-8.66,"N1877S":-8.76},"ddg":{"WT":0.0,"N1768D":-0.61,"R1872W":-0.18,"R1617Q":-0.42,"I1327V":-1.0,"T767I":0.09,"R850Q":-0.45,"N984K":0.17,"N1466K":-0.26,"N1877S":-0.36}},{"id":"Oxcarbazepine","cls":"Common_ASM","site":"Pore","note":"First-line SCN8A prodrug","q":0,"mw":252.3,"clogp":2.64,"mpo":5.51,"mean9_dg":-8.16,"mean9_ddg":0.04,"best_geno":"N1768D","best_dg":-8.5,"best_ddg":-0.3,"dg":{"WT":-8.21,"N1768D":-8.5,"R1872W":-8.16,"R1617Q":-8.27,"I1327V":-8.4,"T767I":-7.92,"R850Q":-7.98,"N984K":-7.98,"N1466K":-8.06,"N1877S":-8.16},"ddg":{"WT":0.0,"N1768D":-0.3,"R1872W":0.04,"R1617Q":-0.06,"I1327V":-0.2,"T767I":0.28,"R850Q":0.22,"N984K":0.22,"N1466K":0.14,"N1877S":0.04}},{"id":"Eslicarbazepine","cls":"Common_ASM","site":"Pore","note":"Active (S)-licarbazepine metabolite","q":0,"mw":254.3,"clogp":2.49,"mpo":5.25,"mean9_dg":-7.95,"mean9_ddg":-0.26,"best_geno":"I1327V","best_dg":-8.29,"best_ddg":-0.61,"dg":{"WT":-7.68,"N1768D":-8.17,"R1872W":-7.97,"R1617Q":-8.14,"I1327V":-8.29,"T767I":-7.61,"R850Q":-7.8,"N984K":-7.79,"N1466K":-7.78,"N1877S":-7.97},"ddg":{"WT":0.0,"N1768D":-0.49,"R1872W":-0.29,"R1617Q":-0.46,"I1327V":-0.61,"T767I":0.08,"R850Q":-0.12,"N984K":-0.11,"N1466K":-0.1,"N1877S":-0.29}},{"id":"Phenytoin","cls":"Common_ASM","site":"Pore","note":"Gold-standard SCN8A rescue ASM","q":0,"mw":252.3,"clogp":1.77,"mpo":5.5,"mean9_dg":-8.2,"mean9_ddg":-0.11,"best_geno":"N1768D","best_dg":-8.44,"best_ddg":-0.35,"dg":{"WT":-8.09,"N1768D":-8.44,"R1872W":-8.18,"R1617Q":-8.17,"I1327V":-8.35,"T767I":-7.85,"R850Q":-8.28,"N984K":-7.98,"N1466K":-8.2,"N1877S":-8.39},"ddg":{"WT":0.0,"N1768D":-0.35,"R1872W":-0.09,"R1617Q":-0.07,"I1327V":-0.25,"T767I":0.25,"R850Q":-0.18,"N984K":0.11,"N1466K":-0.1,"N1877S":-0.29}},{"id":"Lacosamide","cls":"Common_ASM","site":"Pore","note":"Slow-inactivation Nav enhancer","q":0,"mw":250.3,"clogp":0.45,"mpo":5.5,"mean9_dg":-6.65,"mean9_ddg":0.01,"best_geno":"R1617Q","best_dg":-6.9,"best_ddg":-0.24,"dg":{"WT":-6.66,"N1768D":-6.64,"R1872W":-6.8,"R1617Q":-6.9,"I1327V":-6.57,"T767I":-6.67,"R850Q":-6.7,"N984K":-6.42,"N1466K":-6.51,"N1877S":-6.63},"ddg":{"WT":0.0,"N1768D":0.01,"R1872W":-0.14,"R1617Q":-0.24,"I1327V":0.09,"T767I":-0.02,"R850Q":-0.04,"N984K":0.24,"N1466K":0.14,"N1877S":0.02}},{"id":"Lamotrigine","cls":"Common_ASM","site":"Pore","note":"Broad-spectrum Nav blocker","q":0,"mw":256.1,"clogp":2.01,"mpo":5.47,"mean9_dg":-6.74,"mean9_ddg":-0.25,"best_geno":"N1877S","best_dg":-6.96,"best_ddg":-0.47,"dg":{"WT":-6.49,"N1768D":-6.54,"R1872W":-6.93,"R1617Q":-6.92,"I1327V":-6.9,"T767I":-6.31,"R850Q":-6.81,"N984K":-6.58,"N1466K":-6.74,"N1877S":-6.96},"ddg":{"WT":0.0,"N1768D":-0.05,"R1872W":-0.44,"R1617Q":-0.43,"I1327V":-0.41,"T767I":0.18,"R850Q":-0.31,"N984K":-0.09,"N1466K":-0.25,"N1877S":-0.47}},{"id":"Cenobamate","cls":"Common_ASM","site":"Pore","note":"Potent clinical I_NaP blocker","q":0,"mw":267.7,"clogp":1.16,"mpo":5.64,"mean9_dg":-6.77,"mean9_ddg":-0.31,"best_geno":"N1877S","best_dg":-7.1,"best_ddg":-0.64,"dg":{"WT":-6.46,"N1768D":-6.92,"R1872W":-6.61,"R1617Q":-7.06,"I1327V":-6.86,"T767I":-6.33,"R850Q":-6.67,"N984K":-6.62,"N1466K":-6.73,"N1877S":-7.1},"ddg":{"WT":0.0,"N1768D":-0.47,"R1872W":-0.15,"R1617Q":-0.6,"I1327V":-0.4,"T767I":0.13,"R850Q":-0.21,"N984K":-0.17,"N1466K":-0.27,"N1877S":-0.64}},{"id":"Rufinamide","cls":"Common_ASM","site":"Pore","note":"Nav1.6-modulating DEE ASM","q":0,"mw":238.2,"clogp":0.7,"mpo":5.83,"mean9_dg":-6.92,"mean9_ddg":-0.12,"best_geno":"R1617Q","best_dg":-7.15,"best_ddg":-0.35,"dg":{"WT":-6.8,"N1768D":-7.03,"R1872W":-6.83,"R1617Q":-7.15,"I1327V":-6.88,"T767I":-6.66,"R850Q":-7.03,"N984K":-6.69,"N1466K":-6.97,"N1877S":-7.06},"ddg":{"WT":0.0,"N1768D":-0.23,"R1872W":-0.03,"R1617Q":-0.35,"I1327V":-0.08,"T767I":0.14,"R850Q":-0.23,"N984K":0.11,"N1466K":-0.18,"N1877S":-0.26}},{"id":"Cannabidiol","cls":"Common_ASM","site":"Pore","note":"DIII-DIV fenestration Nav blocker","q":0,"mw":314.5,"clogp":5.85,"mpo":3.5,"mean9_dg":-7.85,"mean9_ddg":-0.15,"best_geno":"N984K","best_dg":-8.15,"best_ddg":-0.44,"dg":{"WT":-7.71,"N1768D":-8.07,"R1872W":-7.93,"R1617Q":-7.73,"I1327V":-7.55,"T767I":-7.72,"R850Q":-7.95,"N984K":-8.15,"N1466K":-7.89,"N1877S":-7.71},"ddg":{"WT":0.0,"N1768D":-0.36,"R1872W":-0.22,"R1617Q":-0.02,"I1327V":0.15,"T767I":-0.01,"R850Q":-0.24,"N984K":-0.44,"N1466K":-0.18,"N1877S":0.0}},{"id":"Relutrigine","cls":"Selective_INaP","site":"Pore","note":"Phase 2/3 SCN8A-DEE I_NaP blocker","q":0,"mw":407.3,"clogp":3.35,"mpo":4.81,"mean9_dg":-8.32,"mean9_ddg":-0.13,"best_geno":"N1877S","best_dg":-8.7,"best_ddg":-0.51,"dg":{"WT":-8.19,"N1768D":-8.32,"R1872W":-8.2,"R1617Q":-8.46,"I1327V":-8.58,"T767I":-8.01,"R850Q":-8.36,"N984K":-8.14,"N1466K":-8.13,"N1877S":-8.7},"ddg":{"WT":0.0,"N1768D":-0.13,"R1872W":-0.02,"R1617Q":-0.28,"I1327V":-0.4,"T767I":0.17,"R850Q":-0.17,"N984K":0.05,"N1466K":0.06,"N1877S":-0.51}},{"id":"GS-967","cls":"Selective_INaP","site":"Pore","note":"Preclinical N1768D/R1872W rescue","q":0,"mw":347.2,"clogp":4.31,"mpo":4.31,"mean9_dg":-8.98,"mean9_ddg":-0.06,"best_geno":"N1877S","best_dg":-9.37,"best_ddg":-0.45,"dg":{"WT":-8.92,"N1768D":-8.89,"R1872W":-8.99,"R1617Q":-9.11,"I1327V":-9.22,"T767I":-8.65,"R850Q":-9.08,"N984K":-8.77,"N1466K":-8.71,"N1877S":-9.37},"ddg":{"WT":0.0,"N1768D":0.02,"R1872W":-0.07,"R1617Q":-0.2,"I1327V":-0.3,"T767I":0.27,"R850Q":-0.17,"N984K":0.15,"N1466K":0.21,"N1877S":-0.45}},{"id":"Ranolazine","cls":"Selective_INaP","site":"Pore","note":"Basic cationic I_NaP blocker","q":2,"mw":427.5,"clogp":2.31,"mpo":4.27,"mean9_dg":-8.4,"mean9_ddg":0.1,"best_geno":"R1617Q","best_dg":-9.05,"best_ddg":-0.55,"dg":{"WT":-8.5,"N1768D":-8.49,"R1872W":-8.43,"R1617Q":-9.05,"I1327V":-8.32,"T767I":-8.11,"R850Q":-8.52,"N984K":-8.12,"N1466K":-8.23,"N1877S":-8.37},"ddg":{"WT":0.0,"N1768D":0.01,"R1872W":0.07,"R1617Q":-0.55,"I1327V":0.18,"T767I":0.39,"R850Q":-0.02,"N984K":0.37,"N1466K":0.27,"N1877S":0.13}},{"id":"Riluzole","cls":"Selective_INaP","site":"Pore","note":"Classic I_NaP blocker","q":0,"mw":234.2,"clogp":2.78,"mpo":5.44,"mean9_dg":-6.42,"mean9_ddg":-0.21,"best_geno":"R850Q","best_dg":-6.66,"best_ddg":-0.45,"dg":{"WT":-6.21,"N1768D":-6.39,"R1872W":-6.52,"R1617Q":-6.54,"I1327V":-6.56,"T767I":-6.12,"R850Q":-6.66,"N984K":-6.22,"N1466K":-6.28,"N1877S":-6.49},"ddg":{"WT":0.0,"N1768D":-0.18,"R1872W":-0.31,"R1617Q":-0.33,"I1327V":-0.35,"T767I":0.09,"R850Q":-0.45,"N984K":-0.01,"N1466K":-0.07,"N1877S":-0.28}},{"id":"Lidocaine","cls":"Pore_Probe","site":"Pore","note":"Canonical F1759/Y1766 cation probe","q":1,"mw":234.3,"clogp":2.58,"mpo":4.7,"mean9_dg":-6.39,"mean9_ddg":-0.01,"best_geno":"N1768D","best_dg":-6.56,"best_ddg":-0.18,"dg":{"WT":-6.38,"N1768D":-6.56,"R1872W":-6.39,"R1617Q":-6.54,"I1327V":-6.25,"T767I":-6.02,"R850Q":-6.52,"N984K":-6.3,"N1466K":-6.47,"N1877S":-6.45},"ddg":{"WT":0.0,"N1768D":-0.18,"R1872W":-0.01,"R1617Q":-0.16,"I1327V":0.13,"T767I":0.36,"R850Q":-0.14,"N984K":0.08,"N1466K":-0.09,"N1877S":-0.07}},{"id":"NBI-921352","cls":"VSD4_Nav16","site":"VSD4","note":"Clinical Nav1.6-selective VSD4 drug","q":0,"mw":460.6,"clogp":4.1,"mpo":3.81,"mean9_dg":-7.37,"mean9_ddg":0.06,"best_geno":"N1877S","best_dg":-7.88,"best_ddg":-0.46,"dg":{"WT":-7.42,"N1768D":-7.5,"R1872W":-7.76,"R1617Q":-7.41,"I1327V":-6.95,"T767I":-7.28,"R850Q":-6.87,"N984K":-7.34,"N1466K":-7.31,"N1877S":-7.88},"ddg":{"WT":0.0,"N1768D":-0.07,"R1872W":-0.34,"R1617Q":0.01,"I1327V":0.48,"T767I":0.14,"R850Q":0.55,"N984K":0.08,"N1466K":0.12,"N1877S":-0.46}},{"id":"ICA-121431","cls":"VSD4_Nav16","site":"VSD4","note":"Nav1.1/1.3/1.6 VSD4 sulfonamide","q":-1,"mw":449.6,"clogp":4.71,"mpo":3.0,"mean9_dg":-7.69,"mean9_ddg":0.25,"best_geno":"N1466K","best_dg":-8.0,"best_ddg":-0.06,"dg":{"WT":-7.94,"N1768D":-7.84,"R1872W":-7.83,"R1617Q":-7.69,"I1327V":-7.3,"T767I":-7.78,"R850Q":-7.76,"N984K":-7.77,"N1466K":-8.0,"N1877S":-7.26},"ddg":{"WT":0.0,"N1768D":0.1,"R1872W":0.11,"R1617Q":0.25,"I1327V":0.64,"T767I":0.16,"R850Q":0.18,"N984K":0.17,"N1466K":-0.06,"N1877S":0.68}},{"id":"Levetiracetam","cls":"Neg_Control_ASM","site":"Pore","note":"SV2A ASM (non-Nav negative control)","q":0,"mw":170.2,"clogp":-0.13,"mpo":5.83,"mean9_dg":-5.29,"mean9_ddg":-0.13,"best_geno":"N1877S","best_dg":-5.49,"best_ddg":-0.33,"dg":{"WT":-5.16,"N1768D":-5.24,"R1872W":-5.13,"R1617Q":-5.47,"I1327V":-5.21,"T767I":-5.05,"R850Q":-5.45,"N984K":-5.16,"N1466K":-5.41,"N1877S":-5.49},"ddg":{"WT":0.0,"N1768D":-0.07,"R1872W":0.03,"R1617Q":-0.31,"I1327V":-0.05,"T767I":0.12,"R850Q":-0.28,"N984K":0.0,"N1466K":-0.24,"N1877S":-0.33}},{"id":"CBZ-10,11-Epoxide","cls":"Common_ASM_Exp","site":"Pore","note":"Active clinical metabolite of Carbamazepine","q":0,"mw":252.3,"clogp":3.03,"mpo":5.3,"mean9_dg":-8.41,"mean9_ddg":-0.42,"best_geno":"N1768D","best_dg":-8.85,"best_ddg":-0.86,"dg":{"WT":-7.99,"N1768D":-8.85,"R1872W":-8.21,"R1617Q":-8.48,"I1327V":-8.83,"T767I":-8.06,"R850Q":-8.31,"N984K":-8.1,"N1466K":-8.32,"N1877S":-8.54},"ddg":{"WT":0.0,"N1768D":-0.86,"R1872W":-0.22,"R1617Q":-0.5,"I1327V":-0.84,"T767I":-0.07,"R850Q":-0.33,"N984K":-0.11,"N1466K":-0.33,"N1877S":-0.56}},{"id":"Topiramate","cls":"Common_ASM_Exp","site":"Pore","note":"Broad-spectrum clinical ASM (Nav / AMPA)","q":0,"mw":339.4,"clogp":-0.4,"mpo":4.98,"mean9_dg":-6.93,"mean9_ddg":0.04,"best_geno":"R1617Q","best_dg":-7.12,"best_ddg":-0.16,"dg":{"WT":-6.97,"N1768D":-7.1,"R1872W":-6.8,"R1617Q":-7.12,"I1327V":-6.64,"T767I":-6.79,"R850Q":-7.1,"N984K":-6.99,"N1466K":-6.9,"N1877S":-6.94},"ddg":{"WT":0.0,"N1768D":-0.13,"R1872W":0.16,"R1617Q":-0.16,"I1327V":0.33,"T767I":0.18,"R850Q":-0.13,"N984K":-0.02,"N1466K":0.07,"N1877S":0.03}},{"id":"Zonisamide","cls":"Common_ASM_Exp","site":"Pore","note":"Sulfonamide clinical ASM (Nav / Cav3)","q":0,"mw":212.2,"clogp":0.62,"mpo":5.83,"mean9_dg":-6.29,"mean9_ddg":-0.1,"best_geno":"R1617Q","best_dg":-6.67,"best_ddg":-0.48,"dg":{"WT":-6.19,"N1768D":-6.25,"R1872W":-6.23,"R1617Q":-6.67,"I1327V":-6.54,"T767I":-5.94,"R850Q":-6.4,"N984K":-6.0,"N1466K":-6.15,"N1877S":-6.44},"ddg":{"WT":0.0,"N1768D":-0.05,"R1872W":-0.04,"R1617Q":-0.48,"I1327V":-0.34,"T767I":0.25,"R850Q":-0.21,"N984K":0.19,"N1466K":0.04,"N1877S":-0.24}},{"id":"Clobazam","cls":"Adjunct_ASM","site":"Pore","note":"SCN8A adjunct GABA-A benzodiazepine","q":0,"mw":300.8,"clogp":3.37,"mpo":5.13,"mean9_dg":-8.1,"mean9_ddg":-0.14,"best_geno":"I1327V","best_dg":-8.46,"best_ddg":-0.51,"dg":{"WT":-7.96,"N1768D":-8.29,"R1872W":-8.04,"R1617Q":-8.41,"I1327V":-8.46,"T767I":-7.73,"R850Q":-8.13,"N984K":-7.75,"N1466K":-8.01,"N1877S":-8.09},"ddg":{"WT":0.0,"N1768D":-0.34,"R1872W":-0.09,"R1617Q":-0.46,"I1327V":-0.51,"T767I":0.23,"R850Q":-0.18,"N984K":0.21,"N1466K":-0.05,"N1877S":-0.13}},{"id":"Fenfluramine","cls":"Adjunct_ASM","site":"Pore","note":"FDA-approved DEE ASM (5-HT2B / sigma-1)","q":1,"mw":231.3,"clogp":3.25,"mpo":3.96,"mean9_dg":-7.01,"mean9_ddg":-0.03,"best_geno":"R1617Q","best_dg":-7.45,"best_ddg":-0.47,"dg":{"WT":-6.98,"N1768D":-6.94,"R1872W":-7.09,"R1617Q":-7.45,"I1327V":-6.94,"T767I":-6.72,"R850Q":-7.19,"N984K":-6.83,"N1466K":-6.96,"N1877S":-6.93},"ddg":{"WT":0.0,"N1768D":0.04,"R1872W":-0.11,"R1617Q":-0.47,"I1327V":0.04,"T767I":0.26,"R850Q":-0.21,"N984K":0.15,"N1466K":0.02,"N1877S":0.04}},{"id":"Mexiletine","cls":"ClassI_Nav","site":"Pore","note":"Class Ib oral Nav blocker (off-label SCN8A)","q":1,"mw":179.3,"clogp":2.03,"mpo":4.85,"mean9_dg":-5.95,"mean9_ddg":-0.12,"best_geno":"R1617Q","best_dg":-6.23,"best_ddg":-0.4,"dg":{"WT":-5.83,"N1768D":-6.0,"R1872W":-5.88,"R1617Q":-6.23,"I1327V":-6.14,"T767I":-5.59,"R850Q":-6.06,"N984K":-5.71,"N1466K":-5.86,"N1877S":-6.06},"ddg":{"WT":0.0,"N1768D":-0.18,"R1872W":-0.05,"R1617Q":-0.4,"I1327V":-0.31,"T767I":0.24,"R850Q":-0.23,"N984K":0.12,"N1466K":-0.04,"N1877S":-0.23}},{"id":"Flecainide","cls":"ClassI_Nav","site":"Pore","note":"Class Ic potent Nav pore blocker","q":1,"mw":414.4,"clogp":3.44,"mpo":4.14,"mean9_dg":-8.25,"mean9_ddg":-0.32,"best_geno":"N1877S","best_dg":-8.56,"best_ddg":-0.63,"dg":{"WT":-7.94,"N1768D":-8.14,"R1872W":-8.46,"R1617Q":-8.49,"I1327V":-8.3,"T767I":-8.01,"R850Q":-8.18,"N984K":-8.16,"N1466K":-7.98,"N1877S":-8.56},"ddg":{"WT":0.0,"N1768D":-0.2,"R1872W":-0.52,"R1617Q":-0.56,"I1327V":-0.36,"T767I":-0.07,"R850Q":-0.24,"N984K":-0.22,"N1466K":-0.04,"N1877S":-0.63}},{"id":"Quinidine","cls":"ClassI_Nav","site":"Pore","note":"Class Ia channelopathy precision blocker","q":1,"mw":324.4,"clogp":3.17,"mpo":5.0,"mean9_dg":-8.0,"mean9_ddg":-0.13,"best_geno":"R1617Q","best_dg":-8.48,"best_ddg":-0.61,"dg":{"WT":-7.87,"N1768D":-8.12,"R1872W":-7.9,"R1617Q":-8.48,"I1327V":-7.9,"T767I":-7.85,"R850Q":-7.93,"N984K":-7.87,"N1466K":-7.86,"N1877S":-8.05},"ddg":{"WT":0.0,"N1768D":-0.25,"R1872W":-0.04,"R1617Q":-0.61,"I1327V":-0.04,"T767I":0.01,"R850Q":-0.07,"N984K":-0.0,"N1466K":0.0,"N1877S":-0.18}},{"id":"Propafenone","cls":"ClassI_Nav","site":"Pore","note":"Class Ic Nav pore blocker (7FBS cryo-EM)","q":1,"mw":341.4,"clogp":3.24,"mpo":4.63,"mean9_dg":-7.56,"mean9_ddg":-0.06,"best_geno":"R1617Q","best_dg":-7.87,"best_ddg":-0.38,"dg":{"WT":-7.5,"N1768D":-7.6,"R1872W":-7.7,"R1617Q":-7.87,"I1327V":-7.49,"T767I":-7.27,"R850Q":-7.78,"N984K":-7.19,"N1466K":-7.38,"N1877S":-7.73},"ddg":{"WT":0.0,"N1768D":-0.1,"R1872W":-0.21,"R1617Q":-0.38,"I1327V":0.0,"T767I":0.23,"R850Q":-0.28,"N984K":0.3,"N1466K":0.12,"N1877S":-0.24}},{"id":"Amitriptyline","cls":"ClassI_Nav","site":"Pore","note":"Tricyclic Nav persistent-current blocker","q":1,"mw":277.4,"clogp":4.17,"mpo":3.63,"mean9_dg":-8.45,"mean9_ddg":0.06,"best_geno":"R1872W","best_dg":-8.81,"best_ddg":-0.3,"dg":{"WT":-8.51,"N1768D":-8.61,"R1872W":-8.81,"R1617Q":-8.34,"I1327V":-8.49,"T767I":-8.25,"R850Q":-8.56,"N984K":-8.25,"N1466K":-8.27,"N1877S":-8.51},"ddg":{"WT":0.0,"N1768D":-0.1,"R1872W":-0.3,"R1617Q":0.17,"I1327V":0.02,"T767I":0.26,"R850Q":-0.05,"N984K":0.26,"N1466K":0.24,"N1877S":-0.0}},{"id":"Bupivacaine","cls":"ClassI_Nav","site":"Pore","note":"Canonical Site BIG S6 gate blocker (8I5B)","q":1,"mw":288.4,"clogp":3.9,"mpo":4.25,"mean9_dg":-7.55,"mean9_ddg":0.06,"best_geno":"N1877S","best_dg":-7.69,"best_ddg":-0.09,"dg":{"WT":-7.6,"N1768D":-7.54,"R1872W":-7.68,"R1617Q":-7.58,"I1327V":-7.5,"T767I":-7.22,"R850Q":-7.65,"N984K":-7.65,"N1466K":-7.41,"N1877S":-7.69},"ddg":{"WT":0.0,"N1768D":0.06,"R1872W":-0.08,"R1617Q":0.03,"I1327V":0.1,"T767I":0.38,"R850Q":-0.05,"N984K":-0.04,"N1466K":0.19,"N1877S":-0.09}},{"id":"Eleclazine","cls":"NextGen_Nav","site":"Pore","note":"Clinical selective late/I_NaP blocker (GS-967 cousin)","q":0,"mw":415.4,"clogp":4.08,"mpo":4.07,"mean9_dg":-9.67,"mean9_ddg":-0.05,"best_geno":"N1877S","best_dg":-9.83,"best_ddg":-0.21,"dg":{"WT":-9.62,"N1768D":-9.64,"R1872W":-9.62,"R1617Q":-9.78,"I1327V":-9.74,"T767I":-9.47,"R850Q":-9.65,"N984K":-9.71,"N1466K":-9.55,"N1877S":-9.83},"ddg":{"WT":0.0,"N1768D":-0.02,"R1872W":-0.0,"R1617Q":-0.16,"I1327V":-0.13,"T767I":0.14,"R850Q":-0.04,"N984K":-0.1,"N1466K":0.07,"N1877S":-0.21}},{"id":"Vixotrigine","cls":"NextGen_Nav","site":"Pore","note":"Phase 2/3 state-dependent Nav blocker (8I5Y)","q":1,"mw":314.4,"clogp":2.68,"mpo":4.75,"mean9_dg":-8.88,"mean9_ddg":-0.43,"best_geno":"R1617Q","best_dg":-9.39,"best_ddg":-0.94,"dg":{"WT":-8.46,"N1768D":-8.95,"R1872W":-8.6,"R1617Q":-9.39,"I1327V":-8.95,"T767I":-8.57,"R850Q":-9.0,"N984K":-8.51,"N1466K":-8.69,"N1877S":-9.28},"ddg":{"WT":0.0,"N1768D":-0.49,"R1872W":-0.14,"R1617Q":-0.94,"I1327V":-0.5,"T767I":-0.12,"R850Q":-0.54,"N984K":-0.06,"N1466K":-0.23,"N1877S":-0.82}},{"id":"Funapide","cls":"NextGen_Nav","site":"Pore","note":"Xenon spiro-oxindole clinical Nav blocker","q":0,"mw":429.4,"clogp":4.25,"mpo":3.88,"mean9_dg":-10.09,"mean9_ddg":-0.01,"best_geno":"R850Q","best_dg":-10.6,"best_ddg":-0.52,"dg":{"WT":-10.09,"N1768D":-9.96,"R1872W":-9.98,"R1617Q":-10.31,"I1327V":-9.99,"T767I":-9.9,"R850Q":-10.6,"N984K":-9.95,"N1466K":-10.2,"N1877S":-9.95},"ddg":{"WT":0.0,"N1768D":0.13,"R1872W":0.1,"R1617Q":-0.23,"I1327V":0.09,"T767I":0.18,"R850Q":-0.52,"N984K":0.14,"N1466K":-0.11,"N1877S":0.13}},{"id":"Suzetrigine","cls":"NextGen_Nav","site":"Pore","note":"FDA-2025 Nav1.8-selective clinical comparator","q":0,"mw":473.4,"clogp":3.55,"mpo":3.19,"mean9_dg":-9.26,"mean9_ddg":0.08,"best_geno":"R850Q","best_dg":-9.73,"best_ddg":-0.38,"dg":{"WT":-9.34,"N1768D":-9.22,"R1872W":-9.29,"R1617Q":-9.46,"I1327V":-9.16,"T767I":-9.09,"R850Q":-9.73,"N984K":-9.14,"N1466K":-9.2,"N1877S":-9.05},"ddg":{"WT":0.0,"N1768D":0.12,"R1872W":0.06,"R1617Q":-0.12,"I1327V":0.18,"T767I":0.25,"R850Q":-0.38,"N984K":0.2,"N1466K":0.15,"N1877S":0.29}},{"id":"PF-05089771","cls":"VSD4_Nav","site":"VSD4","note":"Pfizer clinical VSD-IV aryl-sulfonamide","q":-1,"mw":500.4,"clogp":5.15,"mpo":1.17,"mean9_dg":-7.93,"mean9_ddg":0.08,"best_geno":"R1872W","best_dg":-8.27,"best_ddg":-0.26,"dg":{"WT":-8.01,"N1768D":-8.02,"R1872W":-8.27,"R1617Q":-8.0,"I1327V":-7.26,"T767I":-7.78,"R850Q":-7.81,"N984K":-8.05,"N1466K":-7.95,"N1877S":-8.26},"ddg":{"WT":0.0,"N1768D":-0.01,"R1872W":-0.26,"R1617Q":0.01,"I1327V":0.75,"T767I":0.23,"R850Q":0.2,"N984K":-0.04,"N1466K":0.06,"N1877S":-0.25}},{"id":"Ethosuximide","cls":"Neg_Control_ASM","site":"Pore","note":"Pure T-type Ca2+ ASM (non-Nav negative ctrl)","q":0,"mw":141.2,"clogp":0.45,"mpo":5.83,"mean9_dg":-5.39,"mean9_ddg":-0.24,"best_geno":"R1617Q","best_dg":-5.7,"best_ddg":-0.54,"dg":{"WT":-5.15,"N1768D":-5.3,"R1872W":-5.33,"R1617Q":-5.7,"I1327V":-5.38,"T767I":-5.22,"R850Q":-5.58,"N984K":-5.18,"N1466K":-5.43,"N1877S":-5.41},"ddg":{"WT":0.0,"N1768D":-0.15,"R1872W":-0.17,"R1617Q":-0.54,"I1327V":-0.22,"T767I":-0.07,"R850Q":-0.43,"N984K":-0.03,"N1466K":-0.28,"N1877S":-0.26}},{"id":"Gabapentin","cls":"Neg_Control_ASM","site":"Pore","note":"Pure alpha2-delta ASM (zwitterion neg ctrl)","q":0,"mw":171.2,"clogp":1.37,"mpo":4.75,"mean9_dg":-5.35,"mean9_ddg":-0.08,"best_geno":"R1617Q","best_dg":-5.7,"best_ddg":-0.43,"dg":{"WT":-5.27,"N1768D":-5.42,"R1872W":-5.19,"R1617Q":-5.7,"I1327V":-5.34,"T767I":-5.09,"R850Q":-5.5,"N984K":-5.11,"N1466K":-5.4,"N1877S":-5.42},"ddg":{"WT":0.0,"N1768D":-0.15,"R1872W":0.08,"R1617Q":-0.43,"I1327V":-0.07,"T767I":0.18,"R850Q":-0.23,"N984K":0.17,"N1466K":-0.13,"N1877S":-0.15}}],"holo":{"N1768D_Carbamazepine":{"water_cavity":{"apo_mean":35.888,"holo_mean":18.072,"delta":-17.816,"pct_change":-49.64,"p_welch":0.0,"p_mannwhitney":1.1762723886886536e-165},"water_gate":{"apo_mean":2.05,"holo_mean":1.617,"delta":-0.433,"pct_change":-21.13,"p_welch":3.3614544154019293e-06,"p_mannwhitney":8.51704335902898e-08},"water_deka":{"apo_mean":10.956,"holo_mean":9.605,"delta":-1.351,"pct_change":-12.33,"p_welch":1.9218483770792484e-23,"p_mannwhitney":1.6272179132269824e-22},"na_min_z_in_pore_A":{"apo_mean":1.184,"holo_mean":3.247,"delta":2.063,"pct_change":174.16,"p_welch":8.508295163471369e-23,"p_mannwhitney":1.4062796275182427e-40},"s6_dilation_A":{"apo_mean":16.233,"holo_mean":16.233,"delta":-0.0,"pct_change":-0.0,"p_welch":0.9995264713499846,"p_mannwhitney":0.652799295500529},"ifm_pocket_dist_A":{"apo_mean":2.22,"holo_mean":2.091,"delta":-0.129,"pct_change":-5.83,"p_welch":5.143673733992154e-24,"p_mannwhitney":1.9918449153027287e-20}},"N1877S_Relutrigine":{"water_cavity":{"apo_mean":33.658,"holo_mean":18.868,"delta":-14.79,"pct_change":-43.94,"p_welch":1.850481981896109e-241,"p_mannwhitney":5.871193219799975e-153},"water_gate":{"apo_mean":11.176,"holo_mean":13.894,"delta":2.718,"pct_change":24.32,"p_welch":1.441641224993541e-27,"p_mannwhitney":5.357907698073382e-26},"water_deka":{"apo_mean":10.89,"holo_mean":12.719,"delta":1.829,"pct_change":16.79,"p_welch":2.0373792623238193e-19,"p_mannwhitney":3.796828162164529e-17},"na_min_z_in_pore_A":{"apo_mean":4.103,"holo_mean":3.66,"delta":-0.442,"pct_change":-10.78,"p_welch":0.15150866221991507,"p_mannwhitney":0.17434510099030454},"s6_dilation_A":{"apo_mean":16.753,"holo_mean":16.508,"delta":-0.245,"pct_change":-1.46,"p_welch":6.581716265333671e-40,"p_mannwhitney":1.7210531477780517e-36},"ifm_pocket_dist_A":{"apo_mean":2.184,"holo_mean":2.007,"delta":-0.176,"pct_change":-8.07,"p_welch":5.576515081011197e-37,"p_mannwhitney":3.741165012056676e-36}}}};
+    let activeMut = 'N1768D';
+    let activeClass = 'ALL';
+
+    const CLASS_LABELS = {
+      ALL: 'All 35 Drugs',
+      Common_ASM: 'Common ASMs & Epoxide',
+      NextGen: 'Selective I_NaP & Next-Gen',
+      ClassI_Nav: 'Class I Antiarrhythmics',
+      VSD4: 'VSD-IV Sulfonamides',
+      Neg_Control_ASM: '3 Non-Nav Neg. Controls',
+    };
+
+    function matchesClass(d, cls) {
+      if (cls === 'ALL') return true;
+      if (cls === 'Common_ASM') return d.cls === 'Common_ASM' || d.cls === 'Common_ASM_Exp' || d.cls === 'Adjunct_ASM';
+      if (cls === 'NextGen') return d.cls === 'Selective_INaP' || d.cls === 'NextGen_Nav';
+      if (cls === 'VSD4') return d.site === 'VSD4';
+      return d.cls === cls;
+    }
+
+    function fmtDDG(v) {
+      const cls = v <= -0.25 ? 'ddg-neg' : (v >= 0.15 ? 'ddg-pos' : 'ddg-neu');
+      const s = v > 0 ? `+${v.toFixed(2)}` : v.toFixed(2);
+      return `<span class="${cls}">${s}</span>`;
+    }
+
+    function renderChips() {
+      const grid = document.getElementById('mut-chip-grid');
+      grid.innerHTML = SCN8A_DATA.genotypes.map(g => `
+        <button class="mut-chip ${g.id === activeMut ? 'active' : ''}" data-g="${g.id}">
+          <div class="mc-top">
+            <span class="mc-name">${g.id}</span>
+            <span class="badge badge-${g.color}" style="font-size:0.66rem;padding:0.12rem 0.45rem;">${g.badge}</span>
+          </div>
+          <span class="mc-reg">${g.region}</span>
+          <div class="mc-stat">H₂O: ${g.cav_h2o_ef.toFixed(1)} · ΔΔG: ${g.id === 'WT' ? 'Ref' : (g.paired_mean_ddg > 0 ? '+' : '') + g.paired_mean_ddg.toFixed(2)}</div>
+        </button>
+      `).join('');
+      grid.querySelectorAll('.mut-chip').forEach(btn => {
+        btn.onclick = () => {
+          activeMut = btn.dataset.g;
+          renderChips();
+          renderMutDetail();
+          renderDrugTable();
+        };
+      });
+    }
+
+    function renderMutDetail() {
+      const g = SCN8A_DATA.genotypes.find(x => x.id === activeMut);
+      const panel = document.getElementById('mut-detail-panel');
+      // Rank top 6 active drugs for this genotype
+      const activeDrugs = SCN8A_DATA.drugs.filter(d => d.cls !== 'Neg_Control_ASM');
+      const topByAff = [...activeDrugs].sort((a, b) => a.dg[g.id] - b.dg[g.id]).slice(0, 6);
+      const topBySel = g.id === 'WT' ? topByAff : [...activeDrugs].sort((a, b) => a.ddg[g.id] - b.ddg[g.id]).slice(0, 5);
+
+      let holoCard = '';
+      if (g.id === 'N1768D') {
+        holoCard = `
+          <div class="callout c-emerald" style="margin:0.85rem 0 0;">
+            <div class="callout-title">Stage 4 Live 10.0 ns (−300 mV) Holo-MD Drug Rescue Proof — Carbamazepine</div>
+            <p style="margin:0;">Carbamazepine stays <strong>100.0% locked onto F1754</strong> (3.53 Å), slashes cavity water <strong>−49.6%</strong> (35.9 → 18.1 H₂O, p = 1.2×10⁻¹⁶⁵), tightens the IFM latch (2.22 → 2.09 Å***), and halts every Na⁺ ion at <strong>−1.04 Å vs −19.99 Å Apo</strong> (+2.06 Å upward shift, p = 1.4×10⁻⁴⁰)!</p>
+          </div>`;
+      } else if (g.id === 'N1877S') {
+        holoCard = `
+          <div class="callout c-emerald" style="margin:0.85rem 0 0;">
+            <div class="callout-title">Stage 4 Live 10.0 ns (−300 mV) Holo-MD Drug Rescue Proof — Relutrigine (PRAX-562)</div>
+            <p style="margin:0;">Relutrigine wedges into the <strong>DIII–DIV fenestration</strong> (L1456 99%, S1452 98%, W1338 91%, F1754 98.4%), slashes cavity water <strong>−43.9%</strong> (33.7 → 18.9 H₂O***), physically <strong>contracts the dilated S6 gate −0.245 Å</strong> (16.75 → 16.51 Å, p = 1.7×10⁻³⁶), and pulls the IFM latch <strong>8.1% tighter</strong> (2.18 → 2.01 Å***)!</p>
+          </div>`;
+      } else if (g.id === 'T767I') {
+        holoCard = `
+          <div class="callout c-rose" style="margin:0.85rem 0 0;">
+            <div class="callout-title">Pan-Class Resistance Alert (22/27 Lose Affinity, p &lt; 10⁻⁵) — 4 Escape Leads!</div>
+            <p style="margin:0;">Only 4 active drugs resist T767I's constricted pore penalty: <strong>CBZ-10,11-Epoxide</strong> (−8.06, ΔΔG −0.07), <strong>Flecainide</strong> (−8.01, −0.07), <strong>Cannabidiol</strong> (−7.72, −0.01), and <strong>Lacosamide</strong> (−6.67, −0.02).</p>
+          </div>`;
+      }
+
+      panel.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:0.7rem;margin-bottom:0.8rem;">
+          <div>
+            <div class="badge-row" style="margin-bottom:0.35rem;">
+              <span class="badge badge-${g.color}">${g.badge}</span>
+              <span class="badge badge-sky">${g.region}</span>
+              <span class="badge badge-emerald">Triple-Control ROC-AUC = ${g.roc_auc.toFixed(3)}</span>
+            </div>
+            <h2 style="margin:0;font-size:1.45rem;">SCN8A <code>${g.id}</code> — 600 ns MD &amp; 35-Drug Precision Profile</h2>
+          </div>
+          <div class="btn-row" style="margin:0;">
+            <a class="btn btn-sm btn-primary" href="viewer3d.html?pdb=${g.pdb_id}">Open 3D Complex in WebGL Studio ↗</a>
+            <a class="btn btn-sm" href="#drugs-section" onclick="document.getElementById('drug-sort').value='active_mut';renderDrugTable();">Rank All 35 Drugs on ${g.id} ↓</a>
+          </div>
+        </div>
+        <p style="color:#cbd5e1;margin:0 0 0.9rem;line-height:1.55;">${g.desc}</p>
+        <div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0.55rem;margin-bottom:0.9rem;">
+          <div class="mini-kpi"><div class="mk-v">${g.cav_h2o_ef.toFixed(1)} ± ${g.cav_h2o_ef_sem.toFixed(1)}</div><div class="mk-l">Cavity H₂O (−300 mV)</div></div>
+          <div class="mini-kpi"><div class="mk-v">${g.gate_h2o_ef.toFixed(1)}</div><div class="mk-l">Gate H₂O (−300 mV)</div></div>
+          <div class="mini-kpi"><div class="mk-v">${g.core_defects_ef.toFixed(0)}</div><div class="mk-l">Bilayer Core H₂O</div></div>
+          <div class="mini-kpi"><div class="mk-v">${g.phi_ef.toFixed(3)}</div><div class="mk-l">Elec. Permeation φ</div></div>
+          <div class="mini-kpi"><div class="mk-v">${g.reps_na_ef}/3 · ${g.reps_wire}/3</div><div class="mk-l">Cav Na⁺ · Wire Reps</div></div>
+          <div class="mini-kpi"><div class="mk-v">${g.id === 'WT' ? 'Baseline' : (g.paired_mean_ddg > 0 ? '+' : '') + g.paired_mean_ddg.toFixed(3)}</div><div class="mk-l">27-Nav Mean ΔΔG (${g.paired_n_tighter})</div></div>
+        </div>
+        <div class="grid-2" style="gap:0.9rem;">
+          <div>
+            <h3 style="margin:0 0 0.45rem;font-size:0.95rem;color:#7dd3fc;">Top 6 Strongest Binders on ${g.id} (kcal/mol)</h3>
+            <table class="data-table drug-tbl">
+              <thead><tr><th>Drug</th><th>Site</th><th class="num">ΔG (${g.id})</th><th class="num">ΔΔG vs WT</th><th class="num">MPO</th></tr></thead>
+              <tbody>
+                ${topByAff.map(d => `<tr><td><strong>${d.id}</strong></td><td>${d.site}</td><td class="num">${d.dg[g.id].toFixed(2)}</td><td class="num">${fmtDDG(d.ddg[g.id])}</td><td class="num">${d.mpo.toFixed(2)}</td></tr>`).join('')}
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="margin:0 0 0.45rem;font-size:0.95rem;color:#6ee7b7;">${g.id === 'WT' ? 'Triple Non-Nav Negative Controls (QC Baseline)' : `Top 5 Mutant-Selective Gains on ${g.id} (ΔΔG vs WT)`}</h3>
+            <table class="data-table drug-tbl">
+              <thead><tr><th>Drug</th><th>Class</th><th class="num">ΔG (${g.id})</th><th class="num">ΔΔG vs WT</th><th class="num">MPO</th></tr></thead>
+              <tbody>
+                ${(g.id === 'WT' ? SCN8A_DATA.drugs.filter(d => d.cls === 'Neg_Control_ASM') : topBySel).map(d => `<tr><td><strong>${d.id}</strong></td><td>${d.cls.replace(/_/g,' ')}</td><td class="num">${d.dg[g.id].toFixed(2)}</td><td class="num">${fmtDDG(d.ddg[g.id])}</td><td class="num">${d.mpo.toFixed(2)}</td></tr>`).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        ${holoCard}
+      `;
+    }
+
+    function renderGenoSummaryTable() {
+      const tbl = document.getElementById('geno-summary-tbl');
+      tbl.innerHTML = `
+        <thead>
+          <tr>
+            <th>Genotype</th><th>Structural Region</th><th class="num">Cav H₂O (0 mV)</th><th class="num">Cav H₂O (−300 mV)</th>
+            <th class="num">Gate H₂O</th><th class="num">Core Defects</th><th class="num">Elec. φ</th>
+            <th class="num">Cav Na⁺ Reps</th><th class="num">27-Nav Mean ΔΔG</th><th class="num">Tighter</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${SCN8A_DATA.genotypes.map(g => `
+            <tr style="cursor:pointer;" onclick="activeMut='${g.id}';renderChips();renderMutDetail();renderDrugTable();document.getElementById('mutations-section').scrollIntoView({behavior:'smooth'});">
+              <td><strong><code>${g.id}</code></strong></td>
+              <td>${g.region}</td>
+              <td class="num">${g.cav_h2o_0mV.toFixed(2)}</td>
+              <td class="num">${g.cav_h2o_ef.toFixed(2)} ± ${g.cav_h2o_ef_sem.toFixed(1)}</td>
+              <td class="num">${g.gate_h2o_ef.toFixed(2)}</td>
+              <td class="num">${g.core_defects_ef.toFixed(1)}</td>
+              <td class="num">${g.phi_ef.toFixed(3)}</td>
+              <td class="num">${g.reps_na_ef} / 3</td>
+              <td class="num">${g.id === 'WT' ? 'Baseline' : fmtDDG(g.paired_mean_ddg)}</td>
+              <td class="num">${g.paired_n_tighter}</td>
+            </tr>`).join('')}
+        </tbody>`;
+    }
+
+    function renderClassPills() {
+      const box = document.getElementById('drug-class-pills');
+      box.innerHTML = Object.entries(CLASS_LABELS).map(([k, lbl]) => `
+        <button class="filter-pill ${k === activeClass ? 'active' : ''}" data-c="${k}">${lbl}</button>
+      `).join('');
+      box.querySelectorAll('.filter-pill').forEach(b => {
+        b.onclick = () => { activeClass = b.dataset.c; renderClassPills(); renderDrugTable(); };
+      });
+    }
+
+    function renderDrugTable() {
+      const q = (document.getElementById('drug-search').value || '').trim().toLowerCase();
+      const sortKey = document.getElementById('drug-sort').value;
+      let rows = SCN8A_DATA.drugs.filter(d => matchesClass(d, activeClass));
+      if (q) rows = rows.filter(d => d.id.toLowerCase().includes(q) || d.note.toLowerCase().includes(q) || d.cls.toLowerCase().includes(q));
+      rows.sort((a, b) => {
+        if (sortKey === 'mpo') return b.mpo - a.mpo;
+        if (sortKey === 'mean9_ddg') return a.mean9_ddg - b.mean9_ddg;
+        if (sortKey === 'T767I') return a.dg.T767I - b.dg.T767I;
+        if (sortKey === 'active_mut') return a.dg[activeMut] - b.dg[activeMut];
+        return a.mean9_dg - b.mean9_dg;
+      });
+
+      const genos = ['WT','N1768D','R1872W','R1617Q','I1327V','T767I','R850Q','N984K','N1466K','N1877S'];
+      const tbl = document.getElementById('drug-matrix-tbl');
+      tbl.innerHTML = `
+        <thead>
+          <tr>
+            <th>Drug (${rows.length})</th><th>Site</th><th class="num">Q</th><th class="num">MPO</th>
+            <th class="num">9-Mut ΔG</th><th class="num">9-Mut ΔΔG</th>
+            ${genos.map(g => `<th class="num" style="${g === activeMut ? 'color:#38bdf8;' : ''}">${g}</th>`).join('')}
+          </tr>
+        </thead>
+        <tbody>
+          ${rows.map(d => `
+            <tr>
+              <td><strong>${d.id}</strong><br><span style="color:#94a3b8;font-size:0.71rem;">${d.note}</span></td>
+              <td>${d.site}</td>
+              <td class="num">${d.q > 0 ? '+' + d.q : d.q}</td>
+              <td class="num">${d.mpo.toFixed(2)}</td>
+              <td class="num"><strong>${d.mean9_dg.toFixed(2)}</strong></td>
+              <td class="num">${fmtDDG(d.mean9_ddg)}</td>
+              ${genos.map(g => `<td class="num" style="${g === activeMut ? 'background:rgba(56,189,248,0.08);font-weight:700;' : ''}">${d.dg[g].toFixed(2)}</td>`).join('')}
+            </tr>`).join('')}
+        </tbody>`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('scn8a', '');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('');
+      renderChips();
+      renderMutDetail();
+      renderGenoSummaryTable();
+      renderClassPills();
+      renderDrugTable();
+      document.getElementById('drug-search').oninput = renderDrugTable;
+      document.getElementById('drug-sort').onchange = renderDrugTable;
+    });
+  </script>
+</body>
+</html>

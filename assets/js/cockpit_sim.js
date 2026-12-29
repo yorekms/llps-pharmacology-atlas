@@ -75,6 +75,16 @@
       parent:   { mode: 'base', pka1: 8.7, pka2: 6.0, clogp: 7.6, ph: 7.4, lyso: 4.0, psi: 8.5 },
       redesign: { mode: 'base', pka1: 4.9, pka2: 4.0, clogp: 7.4, ph: 7.4, lyso: 4.0, psi: 8.5 },
     },
+    scn8a_nav16_pore: {
+      label: 'Study 7: SCN8A Nav1.6 Cationic vs Neutral ASMs',
+      wave: 'Study 7 · Epileptic AIS & Nav1.6 Pore Blockade',
+      parentName: 'Flecainide / Ranolazine (Q = +1/+2, AIS Drift)',
+      redesignName: 'CBZ-Epoxide / Relutrigine (Q = 0, MPO 4.8–5.3)',
+      noteParent: 'Cationic pore blockers (Flecainide pKa 9.3) experience lysosomal trapping and +43% AIS phosphorylation drift alongside steric sensitivity in mutant Nav1.6 cavities.',
+      noteRedesign: 'Neutral CNS-optimized SCN8A leads (Carbamazepine, CBZ-10,11-Epoxide, Relutrigine, Eleclazine) ignore AIS electrostatic flips and sustain >80% Nav1.6 pore engagement (-49.6% cavity H2O in live 10 ns Holo-MD!).',
+      parent:   { mode: 'base',    pka1: 9.3, pka2: 6.0, clogp: 3.4, ph: 7.4, lyso: 3.0, psi: -6.1 },
+      redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.2, ph: 7.4, lyso: 3.0, psi: -6.1 },
+    },
   };
 
   function calcPhysics(st) {

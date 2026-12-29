@@ -25,20 +25,29 @@
     <section class="hero">
       <div class="badge-row">
         <span class="badge badge-violet">Wave 5 · Arrhythmia, Epilepsy &amp; CFTR</span>
-        <span class="badge badge-emerald">Completed (Core + 18-Slab MD; 3D Cryo-EM Audit Ready Next)</span>
+        <span class="badge badge-emerald">Completed (Core + 18-Slab MD + Live Nav1.6 3D Holo-MD PDBs)</span>
         <span class="badge badge-sky">60M+ arrhythmia/HF + 50M epilepsy + 105K CF patients globally</span>
-        <span class="badge badge-violet">Completed 2026-12-25</span>
+        <span class="badge badge-violet">Completed 2026-12-29</span>
       </div>
       <h1>Cardiac Arrhythmia, Epilepsy &amp; CFTR Phospho-Gated Channelome Condensates (SCN5A, hERG, HCN4, SCN2A/8A, CFTR)</h1>
       <p class="lead">Why cardiac antiarrhythmics accumulate 4–1,000× more than antiseizure NaV blockers (and cause Amiodarone pulmonary phospholipidosis), why neutral epilepsy drugs ignore AIS phosphorylation flips, and how primate SCN5A &amp; Mouse CFTR create hidden preclinical gaps.</p>
       <div class="study-meta-strip" style="margin-bottom:0.8rem;">
         <span class="study-meta-pill">Focus: Amiodarone, Dronedarone, Flecainide, Ivabradine, Dofetilide, Amlodipine vs Nifedipine, Neutral AEDs, Trikafta/Lumacaftor</span>
-        <span class="study-meta-pill">Origin: Primary Linux Workstation (Core Ultra 7 155H)</span>
+        <span class="study-meta-pill">Origin: Primary Linux Workstation + RIG3 RTX 4070 (Nav1.6 3D Extension)</span>
       </div>
       <div class="btn-row">
         <a class="btn btn-primary" href="../../cockpit.html?preset=amiodarone_channel">Simulate This Mechanism in Interactive Cockpit →</a>
         <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures (4)</a>
+        
         <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+      
+      <div class="callout" style="margin:1.1rem 0 0;border-left-color:#38bdf8;">
+        <div class="callout-title">Expanded SCN8A (Nav1.6) All-Atom Channelopathy &amp; 35-Drug Precision Companion</div>
+        <p style="margin:0 0 0.65rem;">Wave 5&#x27;s SCN2A/SCN8A epilepsy AIS findings are now directly extended with 620 ns of all-atom explicit-membrane Nav1.6 MD across 10 patient genotypes, 3,367 Vina dockings (35 drugs), 4 1080p MD movies, and live -300 mV Holo-MD drug rescue!</p>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="../../scn8a-atlas.html">Open Dedicated SCN8A Mutations &amp; 35-Drug Atlas ↗</a> <a class="btn btn-sm btn-emerald" href="../study07_scn8a_nav16_channelopathy/index.html">Open Study 7 Full Technical Walkthrough →</a>
+        </div>
       </div>
     </section>
 
@@ -142,6 +151,10 @@
       <p style="margin:0;">All 4 core modules and 18/18 CALVADOS-2 slabs (198 ns, 486 MD-coupled pairs) are 100% complete and zero-NaN audited. Wave 5 is the ideal next target for a downstream 3D cryo-EM docking audit (NaV1.5 6UZ3, hERG 7CN1, HCN4 7NP4, NaV1.2 6J8E, CFTR 8EIQ) and n = 3 independent-seed replication of KCNH2 R1047L and SCN5A variants.</p>
     </div>
 
+    
+
+    
+
     <div class="section-head" id="figures-section">
       <div>
         <h2>4. High-Resolution 300-DPI Scientific Figures (4 Plates)</h2>
@@ -187,10 +200,36 @@
           </article></div>
 
     
-      <div class="callout c-amber" style="margin-top:1.8rem;">
-        <div class="callout-title">3D Cryo-EM Docking Audit Ready Next</div>
-        <p style="margin:0;">All 4 core biophysical modules and 18/18 explicit OpenMM CALVADOS-2 slabs are complete and published here. Drop any future 3D cryo-EM complex PDBs into <code>pdbs/</code> and re-run <code>python3 scripts/build_hub.py</code> to activate the 3D Molecular Studio for this study automatically.</p>
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (2 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=wave05_channelome_arrhythmia">Open All 2 in 3D Studio →</a>
       </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 1.30 MB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave05_channelome_arrhythmia__nav16_N1768D_holo10ns_carbamazepine_cbzepoxide">Open in 3D Studio ↗</a>
+                </div>
+                <h3>NAV16 N1768D HOLO10NS CARBAMAZEPINE CBZEPOXIDE</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">CBZ: Crystal: Carbamazepine_10ns_HoloMD</span> <span class="study-meta-pill" style="border-color:#38bdf8">P01: CBZ-10,11-Epoxide (-8.85 kcal/mol,</span> <span class="study-meta-pill" style="border-color:#10b981">P02: Phenytoin (-8.44 kcal/mol, ddG -0.</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/nav16_N1768D_holo10ns_carbamazepine_cbzepoxide.pdb" download>Download nav16_N1768D_holo10ns_carbamazepine_cbzepoxide.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 1.31 MB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=wave05_channelome_arrhythmia__nav16_N1877S_holo10ns_relutrigine_eleclazine">Open in 3D Studio ↗</a>
+                </div>
+                <h3>NAV16 N1877S HOLO10NS RELUTRIGINE ELECLAZINE</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">REL: Crystal: Relutrigine_10ns_HoloMD (</span> <span class="study-meta-pill" style="border-color:#38bdf8">P01: Eleclazine GS6615 (-9.83 kcal/mol,</span> <span class="study-meta-pill" style="border-color:#10b981">P02: Flecainide (-8.56 kcal/mol, ddG -0</span> <span class="study-meta-pill" style="border-color:#a78bfa">P03: Cenobamate (-7.10 kcal/mol, ddG -0</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/nav16_N1877S_holo10ns_relutrigine_eleclazine.pdb" download>Download nav16_N1877S_holo10ns_relutrigine_eleclazine.pdb</a>
+                </div>
+              </div></div>
 
     <div class="section-head" id="downloads-section">
       <div>
@@ -229,13 +268,13 @@
           <tr>
             <td><code>antiarrhythmic_phospholipidosis_hysteresis_pkpd.csv</code></td>
             <td>105</td>
-            <td>11 KB</td>
+            <td>12 KB</td>
             <td><a class="btn btn-sm" href="data/antiarrhythmic_phospholipidosis_hysteresis_pkpd.csv" download>Download</a></td>
           </tr>
           <tr>
             <td><code>calvados2_wave5_md_coupled_drug_partitioning.csv</code></td>
             <td>486</td>
-            <td>50 KB</td>
+            <td>51 KB</td>
             <td><a class="btn btn-sm" href="data/calvados2_wave5_md_coupled_drug_partitioning.csv" download>Download</a></td>
           </tr>
           <tr>
@@ -271,7 +310,7 @@
           <tr>
             <td><code>epilepsy_ais_and_cftr_pka_pkpd.csv</code></td>
             <td>70</td>
-            <td>7 KB</td>
+            <td>8 KB</td>
             <td><a class="btn btn-sm" href="data/epilepsy_ais_and_cftr_pka_pkpd.csv" download>Download</a></td>
           </tr>
           <tr>
@@ -283,7 +322,7 @@
           <tr>
             <td><code>module5B_summary.json</code></td>
             <td>JSON</td>
-            <td>691 B</td>
+            <td>713 B</td>
             <td><a class="btn btn-sm" href="data/module5B_summary.json" download>Download</a></td>
           </tr></tbody>
           </table>

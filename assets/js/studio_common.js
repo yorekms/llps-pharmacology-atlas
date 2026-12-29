@@ -10,6 +10,7 @@
       if (!navEl) return;
       const items = [
         { id: 'home',     label: 'Atlas Hub',         href: p + 'index.html' },
+        { id: 'scn8a',    label: 'SCN8A Atlas',       href: p + 'scn8a-atlas.html' },
         { id: 'cockpit',  label: 'Interactive Cockpit', href: p + 'cockpit.html' },
         { id: 'viewer3d', label: '3D Molecular Studio', href: p + 'viewer3d.html' },
         { id: 'gallery',  label: 'Figures Gallery',   href: p + 'gallery.html' },
@@ -123,6 +124,9 @@
             });
             let htmlOut = window.marked.parse(protectedText);
             htmlOut = htmlOut.replace(/@@MATHTOKEN(\d+)@@/g, (_, idx) => mathStore[Number(idx)]);
+            // Resolve ../figures/ links inside study reports cleanly when opened inline from studies/<slug>/index.html
+            htmlOut = htmlOut.replace(/src="\.\.\/(figures|videos|apps)\//g, 'src="$1/');
+            htmlOut = htmlOut.replace(/href="\.\.\/(figures|videos|apps|data)\//g, 'href="$1/');
             body.innerHTML = htmlOut;
           } else {
             body.innerHTML = '<pre style="white-space:pre-wrap">' + text.replace(/</g, '&lt;') + '</pre>';

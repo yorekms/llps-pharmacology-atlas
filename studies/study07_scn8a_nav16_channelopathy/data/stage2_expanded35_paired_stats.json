@@ -1,0 +1,298 @@
+{
+  "Common_ASM_9": {
+    "N1768D": {
+      "mean_ddg": -0.313,
+      "n_tighter": "8/9",
+      "paired_t_p": 0.00173,
+      "wilcoxon_p": 0.00781
+    },
+    "R1872W": {
+      "mean_ddg": -0.166,
+      "n_tighter": "8/9",
+      "paired_t_p": 0.00864,
+      "wilcoxon_p": 0.01172
+    },
+    "R1617Q": {
+      "mean_ddg": -0.296,
+      "n_tighter": "9/9",
+      "paired_t_p": 0.00255,
+      "wilcoxon_p": 0.00391
+    },
+    "I1327V": {
+      "mean_ddg": -0.301,
+      "n_tighter": "7/9",
+      "paired_t_p": 0.03719,
+      "wilcoxon_p": 0.03906
+    },
+    "T767I": {
+      "mean_ddg": 0.124,
+      "n_tighter": "2/9",
+      "paired_t_p": 0.00664,
+      "wilcoxon_p": 0.01953
+    },
+    "R850Q": {
+      "mean_ddg": -0.176,
+      "n_tighter": "8/9",
+      "paired_t_p": 0.02557,
+      "wilcoxon_p": 0.04297
+    },
+    "N984K": {
+      "mean_ddg": 0.007,
+      "n_tighter": "4/9",
+      "paired_t_p": 0.93115,
+      "wilcoxon_p": 0.71484
+    },
+    "N1466K": {
+      "mean_ddg": -0.116,
+      "n_tighter": "7/9",
+      "paired_t_p": 0.06544,
+      "wilcoxon_p": 0.07422
+    },
+    "N1877S": {
+      "mean_ddg": -0.249,
+      "n_tighter": "6/9",
+      "paired_t_p": 0.01347,
+      "wilcoxon_p": 0.03906
+    }
+  },
+  "ClassI_Nav_6": {
+    "N1768D": {
+      "mean_ddg": -0.127,
+      "n_tighter": "5/6",
+      "paired_t_p": 0.03529,
+      "wilcoxon_p": 0.0625
+    },
+    "R1872W": {
+      "mean_ddg": -0.197,
+      "n_tighter": "6/6",
+      "paired_t_p": 0.05113,
+      "wilcoxon_p": 0.03125
+    },
+    "R1617Q": {
+      "mean_ddg": -0.29,
+      "n_tighter": "4/6",
+      "paired_t_p": 0.07382,
+      "wilcoxon_p": 0.15625
+    },
+    "I1327V": {
+      "mean_ddg": -0.095,
+      "n_tighter": "3/6",
+      "paired_t_p": 0.27808,
+      "wilcoxon_p": 0.5625
+    },
+    "T767I": {
+      "mean_ddg": 0.177,
+      "n_tighter": "1/6",
+      "paired_t_p": 0.04936,
+      "wilcoxon_p": 0.09375
+    },
+    "R850Q": {
+      "mean_ddg": -0.152,
+      "n_tighter": "6/6",
+      "paired_t_p": 0.01912,
+      "wilcoxon_p": 0.03125
+    },
+    "N984K": {
+      "mean_ddg": 0.07,
+      "n_tighter": "2/6",
+      "paired_t_p": 0.43,
+      "wilcoxon_p": 0.4375
+    },
+    "N1466K": {
+      "mean_ddg": 0.082,
+      "n_tighter": "2/6",
+      "paired_t_p": 0.1533,
+      "wilcoxon_p": 0.3125
+    },
+    "N1877S": {
+      "mean_ddg": -0.225,
+      "n_tighter": "5/6",
+      "paired_t_p": 0.04902,
+      "wilcoxon_p": 0.0625
+    }
+  },
+  "NextGen_INaP_8": {
+    "N1768D": {
+      "mean_ddg": -0.066,
+      "n_tighter": "4/8",
+      "paired_t_p": 0.38553,
+      "wilcoxon_p": 0.54688
+    },
+    "R1872W": {
+      "mean_ddg": -0.037,
+      "n_tighter": "4/8",
+      "paired_t_p": 0.46013,
+      "wilcoxon_p": 0.625
+    },
+    "R1617Q": {
+      "mean_ddg": -0.346,
+      "n_tighter": "8/8",
+      "paired_t_p": 0.0086,
+      "wilcoxon_p": 0.00781
+    },
+    "I1327V": {
+      "mean_ddg": -0.149,
+      "n_tighter": "5/8",
+      "paired_t_p": 0.16548,
+      "wilcoxon_p": 0.1875
+    },
+    "T767I": {
+      "mean_ddg": 0.176,
+      "n_tighter": "1/8",
+      "paired_t_p": 0.01139,
+      "wilcoxon_p": 0.02344
+    },
+    "R850Q": {
+      "mean_ddg": -0.284,
+      "n_tighter": "8/8",
+      "paired_t_p": 0.00702,
+      "wilcoxon_p": 0.00781
+    },
+    "N984K": {
+      "mean_ddg": 0.096,
+      "n_tighter": "3/8",
+      "paired_t_p": 0.12003,
+      "wilcoxon_p": 0.16406
+    },
+    "N1466K": {
+      "mean_ddg": 0.042,
+      "n_tighter": "3/8",
+      "paired_t_p": 0.50056,
+      "wilcoxon_p": 0.64062
+    },
+    "N1877S": {
+      "mean_ddg": -0.214,
+      "n_tighter": "5/8",
+      "paired_t_p": 0.15595,
+      "wilcoxon_p": 0.19531
+    }
+  },
+  "All_Active_Nav_27": {
+    "N1768D": {
+      "mean_ddg": -0.198,
+      "n_tighter": "21/27",
+      "paired_t_p": 0.00017,
+      "wilcoxon_p": 0.00021
+    },
+    "R1872W": {
+      "mean_ddg": -0.114,
+      "n_tighter": "21/27",
+      "paired_t_p": 0.00125,
+      "wilcoxon_p": 0.00211
+    },
+    "R1617Q": {
+      "mean_ddg": -0.313,
+      "n_tighter": "25/27",
+      "paired_t_p": 0.0,
+      "wilcoxon_p": 2e-05
+    },
+    "I1327V": {
+      "mean_ddg": -0.193,
+      "n_tighter": "17/27",
+      "paired_t_p": 0.00486,
+      "wilcoxon_p": 0.00882
+    },
+    "T767I": {
+      "mean_ddg": 0.16,
+      "n_tighter": "5/27",
+      "paired_t_p": 0.0,
+      "wilcoxon_p": 6e-05
+    },
+    "R850Q": {
+      "mean_ddg": -0.206,
+      "n_tighter": "26/27",
+      "paired_t_p": 0.0,
+      "wilcoxon_p": 3e-05
+    },
+    "N984K": {
+      "mean_ddg": 0.051,
+      "n_tighter": "11/27",
+      "paired_t_p": 0.15221,
+      "wilcoxon_p": 0.0987
+    },
+    "N1466K": {
+      "mean_ddg": -0.019,
+      "n_tighter": "14/27",
+      "paired_t_p": 0.56605,
+      "wilcoxon_p": 0.58877
+    },
+    "N1877S": {
+      "mean_ddg": -0.227,
+      "n_tighter": "19/27",
+      "paired_t_p": 0.00017,
+      "wilcoxon_p": 0.00055
+    }
+  },
+  "MultiControl_ROC_AUC_All10": {
+    "WT": {
+      "roc_auc": 1.0,
+      "active_mean": -7.73,
+      "neg_mean": -5.19,
+      "neg_best": -5.27,
+      "gap_means": 2.53
+    },
+    "N1768D": {
+      "roc_auc": 1.0,
+      "active_mean": -7.92,
+      "neg_mean": -5.32,
+      "neg_best": -5.42,
+      "gap_means": 2.6
+    },
+    "R1872W": {
+      "roc_auc": 1.0,
+      "active_mean": -7.84,
+      "neg_mean": -5.22,
+      "neg_best": -5.33,
+      "gap_means": 2.62
+    },
+    "R1617Q": {
+      "roc_auc": 1.0,
+      "active_mean": -8.04,
+      "neg_mean": -5.62,
+      "neg_best": -5.7,
+      "gap_means": 2.42
+    },
+    "I1327V": {
+      "roc_auc": 1.0,
+      "active_mean": -7.92,
+      "neg_mean": -5.31,
+      "neg_best": -5.38,
+      "gap_means": 2.61
+    },
+    "T767I": {
+      "roc_auc": 1.0,
+      "active_mean": -7.57,
+      "neg_mean": -5.12,
+      "neg_best": -5.22,
+      "gap_means": 2.45
+    },
+    "R850Q": {
+      "roc_auc": 1.0,
+      "active_mean": -7.93,
+      "neg_mean": -5.51,
+      "neg_best": -5.58,
+      "gap_means": 2.42
+    },
+    "N984K": {
+      "roc_auc": 1.0,
+      "active_mean": -7.67,
+      "neg_mean": -5.15,
+      "neg_best": -5.18,
+      "gap_means": 2.52
+    },
+    "N1466K": {
+      "roc_auc": 1.0,
+      "active_mean": -7.75,
+      "neg_mean": -5.41,
+      "neg_best": -5.43,
+      "gap_means": 2.33
+    },
+    "N1877S": {
+      "roc_auc": 1.0,
+      "active_mean": -7.95,
+      "neg_mean": -5.44,
+      "neg_best": -5.49,
+      "gap_means": 2.51
+    }
+  }
+}

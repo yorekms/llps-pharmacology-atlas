@@ -164,6 +164,76 @@ def render_study_page(study: Dict[str, Any]) -> str:
     # gnomAD bullets
     gnomad_items = "\n".join(f"<li>{esc(v)}</li>" for v in study.get("gnomad_variants", []))
 
+    # Optional related-study / companion atlas cross-link banner
+    rel_html = ""
+    rel = study.get("related_study")
+    if rel:
+        sec_btn = ""
+        if rel.get("secondary_href") and rel.get("secondary_label"):
+            sec_btn = f' <a class="btn btn-sm btn-emerald" href="{esc(rel["secondary_href"])}">{esc(rel["secondary_label"])}</a>'
+        rel_html = f"""
+      <div class="callout" style="margin:1.1rem 0 0;border-left-color:#38bdf8;">
+        <div class="callout-title">{esc(rel.get('title', 'Companion Deep-Dive'))}</div>
+        <p style="margin:0 0 0.65rem;">{esc(rel.get('note', ''))}</p>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="{esc(rel.get('href', '#'))}">{esc(rel.get('button_label', 'Open Companion Page →'))}</a>{sec_btn}
+        </div>
+      </div>"""
+
+    # Optional Interactive Client-Side Web Apps (apps/*.html)
+    apps_section = ""
+    if study.get("apps"):
+        app_cards = []
+        for ap in study["apps"]:
+            app_cards.append(f"""
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · {esc(ap['size_str'])}</span>
+                  <a class="btn btn-sm btn-primary" href="apps/{esc(ap['filename'])}" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>{esc(ap['title'])}</h3>
+                <p style="margin-bottom:0;">{esc(ap['caption'])}</p>
+              </div>""")
+        apps_section = f"""
+      <div class="section-head" id="apps-section">
+        <div>
+          <h2>Interactive Client-Side Dashboards &amp; Compound Explorers ({len(study['apps'])} Apps)</h2>
+          <p>Zero-dependency standalone interactive apps running live in your browser directly from GitHub Pages.</p>
+        </div>
+      </div>
+      <div class="grid-2">{''.join(app_cards)}</div>"""
+
+    # Optional HTML5 Video Cinema Showcase (videos/*.mp4)
+    videos_section = ""
+    if study.get("videos"):
+        vid_cards = []
+        for vd in study["videos"]:
+            vsrc = f"videos/{vd['filename']}"
+            vid_cards.append(f"""
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="{esc(vsrc)}" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · {esc(vd['size_str'])}</span>
+                    <a class="btn btn-sm" href="{esc(vsrc)}" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">{esc(vd['title'])}</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">{esc(vd['caption'])}</span>
+                </div>
+              </article>""")
+        videos_section = f"""
+      <div class="section-head" id="videos-section">
+        <div>
+          <h2>All-Atom 3D Molecular Dynamics Cinema ({len(study['videos'])} Movies)</h2>
+          <p>Play directly inline (H.264 1080p) or download for presentations and lab meetings.</p>
+        </div>
+      </div>
+      <div class="grid-2">{''.join(vid_cards)}</div>"""
+
     # Figures grid
     fig_cards = []
     for fig in study["figures"]:
@@ -291,8 +361,10 @@ def render_study_page(study: Dict[str, Any]) -> str:
       <div class="btn-row">
         <a class="btn btn-primary" href="../../cockpit.html?preset={preset}">Simulate This Mechanism in Interactive Cockpit →</a>
         <a class="btn btn-emerald" href="#figures-section">Jump to 300-DPI Figures ({len(study['figures'])})</a>
+        {f'<a class="btn" href="#videos-section">Watch 3D MD Movies ({len(study["videos"])})</a>' if study.get('videos') else ''}
         <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
       </div>
+      {rel_html}
     </section>
 
     <section class="kpi-grid">{''.join(kpi_html)}</section>
@@ -346,6 +418,10 @@ def render_study_page(study: Dict[str, Any]) -> str:
       <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
       <p style="margin:0;">{esc(study['epistemic_note'])}</p>
     </div>
+
+    {apps_section}
+
+    {videos_section}
 
     <div class="section-head" id="figures-section">
       <div>
@@ -487,11 +563,43 @@ def main() -> None:
                     "size_str": human_size(sp.stat().st_size),
                 })
 
+        # Videos (optional videos/*.mp4)
+        videos = []
+        vid_caps = meta.get("video_captions", {})
+        vid_dir = sdir / "videos"
+        if vid_dir.exists():
+            for vp in sorted(vid_dir.glob("*.mp4")):
+                v_title = vp.stem.replace("_", " ").strip()
+                videos.append({
+                    "filename": vp.name,
+                    "path": f"studies/{slug}/videos/{vp.name}",
+                    "title": v_title,
+                    "caption": vid_caps.get(vp.name, f"High-definition simulation animation from {meta['wave_badge']}."),
+                    "size_str": human_size(vp.stat().st_size),
+                })
+
+        # Interactive HTML apps (optional apps/*.html)
+        apps = []
+        app_caps = meta.get("app_captions", {})
+        app_dir = sdir / "apps"
+        if app_dir.exists():
+            for ap in sorted(app_dir.glob("*.html")):
+                a_title = ap.stem.replace("_", " ").strip()
+                apps.append({
+                    "filename": ap.name,
+                    "path": f"studies/{slug}/apps/{ap.name}",
+                    "title": a_title,
+                    "caption": app_caps.get(ap.name, f"Standalone interactive web dashboard from {meta['wave_badge']}."),
+                    "size_str": human_size(ap.stat().st_size),
+                })
+
         meta["figures"] = figs
         meta["pdbs"] = pdbs
         meta["data"] = data_files
         meta["reports"] = reports
         meta["scripts"] = scripts
+        meta["videos"] = videos
+        meta["apps"] = apps
         studies.append(meta)
 
     studies.sort(key=lambda s: (s.get("order", 999), s["slug"]))
@@ -570,15 +678,16 @@ def main() -> None:
 
     # Compute SHA-256 manifest for all curated artifacts
     manifest_entries = []
-    exts = {".csv", ".json", ".pdb", ".png", ".svg", ".md", ".py"}
+    exts = {".csv", ".json", ".pdb", ".png", ".svg", ".md", ".py", ".mp4"}
     for p in sorted(STUDIES_DIR.rglob("*")):
-        if p.is_file() and p.suffix.lower() in exts and "_template" not in p.parts:
-            rel = p.relative_to(ROOT).as_posix()
-            manifest_entries.append({
-                "path": rel,
-                "bytes": p.stat().st_size,
-                "sha256": sha256_file(p),
-            })
+        if p.is_file() and "_template" not in p.parts:
+            if p.suffix.lower() in exts or (p.suffix.lower() == ".html" and "apps" in p.parts):
+                rel = p.relative_to(ROOT).as_posix()
+                manifest_entries.append({
+                    "path": rel,
+                    "bytes": p.stat().st_size,
+                    "sha256": sha256_file(p),
+                })
     manifest = {
         "repository": "llps-pharmacology-atlas",
         "generated_at": bundle["generated_at"],

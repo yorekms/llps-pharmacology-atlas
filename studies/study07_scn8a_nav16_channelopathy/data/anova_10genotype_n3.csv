@@ -1,0 +1,31 @@
+mode,metric,label,anova_F,anova_p,kruskal_H,kruskal_p
+efield,water_cavity,Central Cavity H2O,1.732,0.14678,14.032,0.12118
+efield,water_gate,S6 Gate H2O,1.207,0.34427,9.903,0.35838
+efield,water_deka,DEKA Filter H2O,0.477,0.87272,8.665,0.4688
+efield,gate_water_wire_frac,Continuous Water Wire Frac,0.957,0.50118,5.821,0.75774
+efield,gate_water_wire_gap_median_A,Water-Wire Gap (A),1.85,0.12083,13.895,0.12612
+efield,S6_gate_min_clearance_A,S6 Gate Min Clearance (A),2.322,0.05595,16.088,0.06506
+efield,S6_DII_DIV_CA_dist_A,S6 DII-DIV Distance (A),2.43,0.04713,15.718,0.073
+efield,DIV_S6_tilt_deg,DIV-S6 Tilt (deg),1.729,0.14735,14.488,0.10599
+efield,IFM_pocket_contacts,IFM Pocket Contacts,0.636,0.75328,5.998,0.74013
+efield,IFM_displacement_from_8FHD_A,IFM Displacement (A),1.222,0.33598,8.381,0.49629
+efield,CTD_DIII_DIV_contacts,CTD-Linker Contacts,1.09,0.41197,8.561,0.47871
+efield,na_deka,Na+ DEKA Occupancy,1.927,0.10649,8.346,0.49971
+efield,na_cavity,Na+ Central Cavity Occupancy,0.803,0.61862,7.374,0.59822
+efield,na_gate,Na+ S6 Gate Occupancy,0.887,0.55286,6.755,0.66262
+efield,na_deepest_p05_z_A,Deepest Na+ p05 z (A),1.799,0.13147,12.028,0.21174
+unbiased,water_cavity,Central Cavity H2O,2.156,0.07325,12.802,0.17176
+unbiased,water_gate,S6 Gate H2O,1.293,0.30037,9.705,0.37486
+unbiased,water_deka,DEKA Filter H2O,1.964,0.10018,13.662,0.13485
+unbiased,gate_water_wire_frac,Continuous Water Wire Frac,,1.0,,1.0
+unbiased,gate_water_wire_gap_median_A,Water-Wire Gap (A),,1.0,,1.0
+unbiased,S6_gate_min_clearance_A,S6 Gate Min Clearance (A),1.64,0.17064,13.215,0.15311
+unbiased,S6_DII_DIV_CA_dist_A,S6 DII-DIV Distance (A),2.195,0.06873,15.581,0.07617
+unbiased,DIV_S6_tilt_deg,DIV-S6 Tilt (deg),1.989,0.09617,13.972,0.12332
+unbiased,IFM_pocket_contacts,IFM Pocket Contacts,0.455,0.88755,5.224,0.81439
+unbiased,IFM_displacement_from_8FHD_A,IFM Displacement (A),0.368,0.93708,4.587,0.86872
+unbiased,CTD_DIII_DIV_contacts,CTD-Linker Contacts,0.816,0.60789,7.624,0.57247
+unbiased,na_deka,Na+ DEKA Occupancy,0.98,0.48474,7.932,0.54103
+unbiased,na_cavity,Na+ Central Cavity Occupancy,0.809,0.61402,7.526,0.58257
+unbiased,na_gate,Na+ S6 Gate Occupancy,0.678,0.71948,6.625,0.67608
+unbiased,na_deepest_p05_z_A,Deepest Na+ p05 z (A),1.698,0.15506,16.191,0.06299

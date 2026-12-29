@@ -586,6 +586,7 @@ table.data-table tr:hover td { background: rgba(56, 189, 248, 0.06); }
 }
 .md-modal-body h1, .md-modal-body h2, .md-modal-body h3 { color: var(--text-bright); margin-top: 1.4rem; }
 .md-modal-body table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.82rem; }
+.md-modal-body img { max-width: 100%; height: auto; border-radius: 10px; margin: 0.85rem 0; border: 1px solid var(--border); display: block; }
 .md-modal-body th, .md-modal-body td { border: 1px solid var(--border); padding: 0.45rem 0.65rem; text-align: left; }
 .md-modal-body th { background: #0b1324; color: var(--sky); }
 
