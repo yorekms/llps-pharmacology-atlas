@@ -1,0 +1,97 @@
+{
+  "slug": "study20_bioelectric_vsd_coupling",
+  "order": 20,
+  "wave_badge": "Study 20 \u00b7 Membrane Biophysics v2: Embedded 4G7V S4-VSD Coupling",
+  "accent": "sky",
+  "title": "Bioelectric Condensate Batteries v2: All-Atom Embedded 4G7V S1\u2013S4 Voltage-Sensor Domain Coupling, Guanidinium Rotamer Torque & Channelome PIP2 / PKA Shunts",
+  "subtitle": "Unrestrained 4G7V Ci-VSP S1\u2013S4 VSD in Explicit POPC + \u00b140e / Q=0 Condensates \u00b7 Nav1.6 + AKAP5 \u00d7 PIP2, CFTR 9pS & HCN2 6pS",
+  "patient_scale": "Direct atomistic voltage-sensor mechanism across epilepsy (SCN8A), cardiac pacing (HCN2/CaV1.2) & cystic fibrosis (CFTR)",
+  "status": "Completed (24/24 GPU Runs = 660 ns \u00b7 Uniform n = 3 4G7V VSD PME + 2D-PM CG)",
+  "completed_date": "2026-12-30",
+  "origin_machine": "Computer #2 (Rig3 3-GPU Cluster)",
+  "cockpit_preset": "bioelectric_vsd_4g7v",
+  "md_summary": {
+    "cg_runs": 12,
+    "cg_ns": 360.0,
+    "aa_runs": 12,
+    "aa_ns": 300.0
+  },
+  "related_study": {
+    "title": "Foundational Precursor Study: Study 13 (Sim_P16 Protein-Free POPC Condensate Batteries)",
+    "note": "Study 13 proved \u00b143 mV Donnan polarization across bare POPC bilayers and projected S4 gating shifts analytically; Study 20 embeds the unrestrained 136-residue 4G7V S1\u2013S4 VSD directly inside POPC to resolve vestibule penetration (70.2 mV**), guanidinium rotamer torque (\u22122.19 \u00c5*), and Glu183\u2013Arg226 countercharge tightening (\u22121.80 \u00c5*).",
+    "href": "../study13_bioelectric_batteries/index.html",
+    "button_label": "Open Study 13 (POPC Batteries v1) \u2192",
+    "secondary_href": "../../simulations.html",
+    "secondary_label": "All Visual Simulators & 1080p Cinema \u2197"
+  },
+  "summary_one_liner": "Embedding an unrestrained 136-aa 4G7V S1\u2013S4 voltage-sensor domain in 46,000-atom POPC bilayers (uniform n = 3, 300 ns PME) proves wetted \u00b140e condensates drive a 72.4 mV bipolar Donnan swing (70.2 mV directly inside the R3/R4 vestibule; 0.0 mV Q=0 artifact), exerting \u22122.19 \u00c5* guanidinium rotamer torque, \u22121.80 \u00c5* Glu183\u2013Arg226 tightening, and \u221246.5%*** VSD RMSD clamping, while PKA 4pS/6pS shunts Nav1.6 and HCN2 channel batteries by 55\u201394%.",
+  "clinical_puzzle": "In Study 13, protein-free POPC bilayers showed that charged condensates generate \u00b128 to \u00b143 mV Donnan potentials, raising a critical biophysical question: when an actual 4-helix S1\u2013S4 voltage-sensor domain\u2014carrying its own basic intracellular vestibule and Phe161 hydrophobic gasket\u2014is embedded in the membrane, does the condensate electric field penetrate into the S1\u2013S4 gating canal to torque R1\u2013R4 arginines without unfolding the bundle, and how do PIP2 inner-leaflet enrichment and PKA phosphorylation regulate real Nav1.6, CFTR, and HCN2 channel batteries?",
+  "physics_breakthrough": "Across 12 \u00d7 25 ns = 300 ns explicit-water Amber14/TIP3P-FB POPC + 100 mM KCl PME trajectories (~46k atoms/run, uniform n = 3, zero PBC jumps max CA\u2013CA = 4.10 \u00c5), the embedded 4G7V Ci-VSP S1\u2013S4 VSD establishes a +11.07 \u00b1 0.86 mV intrinsic basic-vestibule baseline that is unchanged by an isosteric uncharged Q = 0 condensate (+10.17 \u00b1 0.76 mV, p = 0.245 NS). Wetting an anionic (\u221240e) vs. cationic (+40e) condensate enriches K\u207a 3.37\u00d7 (0.615 M) vs. Cl\u207b 4.78\u00d7 (0.654 M), driving a 72.39 mV bipolar Donnan swing (\u221230.67 to +41.73 mV, p = 2.12e-5***, ANOVA F = 407.6, p = 4.3e-9) that penetrates 70.18 mV directly into the S1\u2013S4 intracellular vestibule (z = +1.4..2.8 nm, \u221235.71 to +34.48 mV, p = 0.0032**). On the 25 ns timescale, this field triggers four direct atomistic responses: (1) \u22122.19 \u00c5 extracellular guanidinium sidechain swivel (z_CZ \u2212 z_CA) in +40e vs. Q = 0 (p = 0.0154*, g = \u22122.65) and \u22121.70 \u00c5 in \u221240e (p = 0.0219*); (2) \u22121.80 \u00c5 tightening of the internal S3 Glu183 \u2013 S4 Arg226 [R2] countercharge salt bridge (15.05 \u2192 13.25 \u00c5, p = 0.0388*); (3) +4.02 \u00c5 inward (+Z) S4 pre-sliding stabilization under \u221240e vs. Q = 0 (3/3 replicate separation, g = +1.71) versus 8.02\u00b0 upright S4 alignment under +40e (3/3 separation); and (4) \u221246.5%*** (+40e, p = 3.07e-4) and \u221236.1%* (\u221240e, p = 0.0478) counterion-double-layer VSD RMSD clamping. In 12 \u00d7 30 ns = 360 ns exact-Debye 2D-PM CALVADOS-2 slabs, diluting KCl (150 \u2192 60 mM) boosts Nav1.6+AKAP5 Kp 10.9\u00d7 and Donnan Vm 3.57\u00d7 (+4.02 \u2192 +14.37 mV, p = 1.66e-9***), PIP2 enrichment doubles AKAP5 wetting 2.14\u00d7 (+9.51 mV), PKA 4\u00d7pS orthogonally boosts wetting (Kp \u2192 17.82) while discharging voltage \u221254.5% (p = 1.58e-8***), CFTR 9\u00d7pS scales 2.16\u00d7 to \u221221.55 mV (p = 3.56e-12***), and HCN2 6\u00d7pS executes a \u221294.1%*** isostructural voltage shunt (+12.36 \u2192 +0.73 mV at 99.9% wetting)!",
+  "kpis": [
+    {
+      "value": "72.4 mV***",
+      "label": "Embedded-VSD Battery",
+      "sub": "70.2 mV** inside VSD vestibule; Q=0 null p=0.245",
+      "color": "sky"
+    },
+    {
+      "value": "\u22122.19 \u00c5*",
+      "label": "S4 Guanidinium Torque",
+      "sub": "R1\u2013R4 swivel (p=0.015*) & E183\u2013R226 \u22121.80 \u00c5*",
+      "color": "rose"
+    },
+    {
+      "value": "\u221246.5%***",
+      "label": "Counterion VSD Clamp",
+      "sub": "S1\u2013S4 RMSD 6.34 \u2192 3.39 \u00c5 (p=3.1e-4, g=\u22127.63)",
+      "color": "emerald"
+    },
+    {
+      "value": "\u221294.1%***",
+      "label": "PKA Bioelectric Shunt",
+      "sub": "HCN2 6pS (+12.4\u2192+0.7 mV) & Nav1.6 4pS \u221255%***",
+      "color": "amber"
+    }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "High-pKa Cationic VSD / Pore Blockers (Flecainide pKa 9.3, Lidocaine pKa 7.9 \u2014 Vesicle-Sunk & Kinase-Shifted)",
+      "redesign": "Donnan-Immune Neutral VSD Modulators (Suzetrigine / VX-548 & Cenobamate Class, Q = 0)",
+      "mechanism": "Strongly basic channel blockers trap inside acidic vesicles and surge/deplete whenever PKA 4pS/6pS shunts perimembrane Nav1.6 or HCN2 batteries by \u22125 to \u221212 mV, whereas neutral Q = 0 VSD/pore leads traverse \u221231 mV to +42 mV inner-leaflet double layers uniformly with 0% organelle sink loss."
+    },
+    {
+      "parent": "Pore-Occluding Antiarrhythmics & Anticonvulsants (Peak Conduction Block & Pro-Arrhythmia)",
+      "redesign": "Isostructural Kinase / Acidic-Peptide Electrostatic Shunts (Nav1.6 4pS & HCN2 6pS Mimetics)",
+      "mechanism": "Discharging pathological +9.5 to +14.4 mV inner-leaflet scaffold charge by \u221255% to \u221294% shifts local V1/2 back by +8 to +16 mV while preserving 100% scaffold tethering and normal peak open-channel conductance."
+    },
+    {
+      "parent": "Salt-Sensitive Charged Modulators in Hypotonic / Edematous Microdomains (60 mM Debye Expansion)",
+      "redesign": "Goldilocks pKa 6.5 Electrostatic-Buffered Channel Modulators",
+      "mechanism": "Local ionic dilution (150 \u2192 60 mM) expands Debye length (0.78 \u2192 1.23 nm) and amplifies CFTR 9pS (\u221221.6 mV) and Nav1.6+AKAP5 (+14.4 mV) Donnan batteries 2.2\u20133.6\u00d7; moderated pKa ~6.5 leads stay predominantly neutral in cytosol to resist microdomain voltage swings."
+    }
+  ],
+  "rodent_trap": "Mouse AKAP150 Repetitive Acidic Insert & Basal Sympathetic PKA Tone vs. Human AKAP5 / SCN8A / HCN2 Stoichiometry: Rodent AKAP150 diverges sharply in net charge density from human AKAP5 while mouse sinoatrial/neuronal firing maintains elevated basal PKA phosphorylation, blunting the human dynamic range between unphosphorylated +9.5/+12.4 mV Nav1.6\u2013AKAP5 / HCN2 batteries and PKA 4pS/6pS shunted states.",
+  "gnomad_variants": [
+    "SCN8A p.R1617Q & S4 Gating-Charge Variants (DIV S4 R1\u2192Q1 Developmental & Epileptic Encephalopathy) \u2014 loss of an S4 guanidinium gating charge directly alters coupling to the +9.5 to +14.4 mV Nav1.6\u2013AKAP5\u2013PIP2 inner-leaflet Donnan battery (tested directly next in Sim_P23!)",
+    "SCN8A I\u2013II Loop PKA Phospho-Motif Missense Variants \u2014 disrupt the 4\u00d7pS orthogonal electrostatic shunt (\u221254.5% Donnan voltage discharge at preserved AKAP5 wetting)",
+    "CFTR R-Domain PKA Phosphosite Variants (Ser660 / Ser700 / Ser737 / Ser795 / Ser813) \u2014 attenuate the \u221210.0 to \u221221.6 mV anionic R-domain perimembrane battery",
+    "HCN2 / HCN4 C-Terminal Arg-Rich IDR Variants \u2014 perturb the +12.4 \u2192 +0.7 mV isostructural PKA pacemaker battery shunt"
+  ],
+  "epistemic_note": "Suite P22B ran 12 \u00d7 25 ns = 300 ns explicit-water Amber14 + TIP3P-FB + 100 mM KCl PME POPC bilayer trajectories (~45.7k\u201346.5k atoms) containing the completely unrestrained 136-residue 4G7V Chain S Ci-VSP S1\u2013S4 VSD at uniform n = 3 independent replicates across all 4 states (1-way ANOVA on V_Donnan,cond F(3,8) = 407.6, p = 4.3e-9; zero PBC jumps max CA\u2013CA = 4.10 \u00c5). At physiological 310.15 K without artificial \u00b1400 mV hyperpolarizing clamps, 25 ns resolves exact sub-2-ns Donnan double-layer charging, 70.2 mV vestibule penetration (p = 0.0032**), \u22122.19 \u00c5 guanidinium rotamer torque (p = 0.0154*), \u22121.80 \u00c5 Glu183\u2013Arg226 salt-bridge tightening (p = 0.0388*), +4.02 \u00c5 inward S4 pre-sliding bias (3/3 separation), and \u221246.5%*** VSD RMSD clamping, whereas full 10\u201313 \u00c5 S4 helical clicks across Phe161 occur on \u03bcs\u2013ms timescales projected via Boltzmann thermodynamic integration across \u03b1 \u2208 [0.35, 0.75]. Suite P22A ran 12 \u00d7 30 ns = 360 ns 2D-PM CALVADOS-2 trajectories at exact physical \u03bb_D = 0.7785 / 0.9535 / 1.2310 nm with 5-block equilibrated temporal statistics (R\u00b2 = 1.000 collapse onto analytical Nernst\u2013Donnan theory).",
+  "figure_captions": {
+    "Fig1_P22B_AllAtom_Embedded_4G7V_VSD_Donnan_Battery.png": "All-atom POPC + unrestrained 4G7V S1\u2013S4 VSD PME electrostatics (12 \u00d7 25 ns, uniform n = 3): 3.37\u00d7 K+ / 4.78\u00d7 Cl- Donnan double layers, 72.4 mV*** condensate & 70.2 mV** VSD-vestibule swing, zero Q=0 steric artifact (p = 0.245), sub-2-ns equilibration, and 4.38 V*** FFT-Poisson screening cascade.",
+    "Fig2_P22B_Direct_4G7V_S4_Gating_Charge_and_Rotamer_Coupling.png": "Direct nanosecond 4G7V S4 structural response: R1\u2013R4 + Phe161 gating ladder, \u22122.19 \u00c5* guanidinium sidechain torque (z_CZ \u2212 z_CA, p = 0.0154*), +4.02 \u00c5 inward S4 axial pull vs. 8.0\u00b0 upright alignment (3/3 separation), \u22121.80 \u00c5* Glu183\u2013Arg226 tightening, and \u221246.5%*** counterion RMSD clamping.",
+    "Fig3_P22B_3D_Structural_CrossSection_and_Electrostatic_Work.png": "Kabsch-aligned 4G7V S1\u2013S4 membrane cross-sections (Neutral Q=0, Anionic \u221240e, Cationic +40e), Phe161 gasket-focused per-arginine electrostatic work (~3.9 k_B T combined R1\u2013R4 swing), per-residue RMSF, and 136\u00d7136 \u0394D_ij contact matrix.",
+    "Fig4_P22A_Nav16_AKAP5_PIP2_and_Debye_Salt_Synergy.png": "2D-PM CALVADOS-2 Nav1.6 (SCN8A) + AKAP5 wetting switchboard: 10.9\u00d7 Kp & 3.57\u00d7 Donnan amplification (150 \u2192 60 mM, p = 1.7e-9***), 2.14\u00d7 PIP2 inner-leaflet synergy, and PKA 4\u00d7pS orthogonal \u221254.5%*** voltage shunt at elevated scaffold recruitment.",
+    "Fig5_P22A_CFTR_9pS_Anionic_and_HCN2_PKA_Shunt_Batteries.png": "CFTR 9\u00d7pS anionic R-domain 2.16\u00d7 Debye scaling (\u221210.0 \u2192 \u221221.55 mV***), HCN2 6\u00d7pS \u221294.1%*** isostructural pacemaker voltage shunt (+12.36 \u2192 +0.73 mV at 99.9% wetting), 35.9 mV 12-run channelome spectrum, and R\u00b2 = 1.000 analytical Nernst\u2013Donnan master curve.",
+    "Fig6_Boltzmann_Channel_Translation_and_Campaign_Synthesis.png": "Electrophysiological Boltzmann translation across Nav1.6 (7.4\u00d7 subthreshold P_open gain at \u03b1 = 0.50), Ci-VSP (4G7V), CaV1.2, and KCNH1, 3-GPU distributed fleet load balance (24/24 jobs, 38.96 GPU-hr), and Hedges' g hypothesis forest plot."
+  },
+  "app_captions": {
+    "embedded_4g7v_vsd_battery_cockpit.html": "Embedded 4G7V S1\u2013S4 VSD Bioelectric Battery & Channelome PIP2 / PKA Switchboard Cockpit: couple real 300 ns explicit-membrane K+/Cl- double-layer profiles (\u221230.7 to +41.7 mV) and 12 P22A Nav1.6/CFTR/HCN2 wetting states directly to S4 guanidinium torque and Boltzmann V1/2 shifts.",
+    "vsd_4g7v_allatom_4d_studio.html": "4D Explicit-Water All-Atom 4G7V S1\u2013S4 VSD Trajectory WebGL Studio: scrub Kabsch-aligned 0\u201325 ns unwrapped trajectories comparing Anionic \u221240e (+4.02 \u00c5 inward S4 stabilization & Glu183\u2013Arg226 lock), Cationic +40e (\u22122.19 \u00c5* guanidinium swivel & 8.0\u00b0 upright S4), Neutral Q=0, and Bare VSD."
+  },
+  "video_captions": {
+    "01_AllAtom_Embedded_4G7V_VSD_Bipolar_Donnan_Battery_1080p.mp4": "Split-screen 1080p explicit-water POPC + 4G7V S1\u2013S4 VSD PME cinema (0\u201325 ns, zero PBC jumps): Left = Anionic \u221240e battery (\u221230.7 mV, 3.37\u00d7 K+, +4.02 \u00c5 inward S4 pull); Right = Cationic +40e battery (+41.7 mV, 4.78\u00d7 Cl\u2212, \u22122.19 \u00c5* R1\u2013R4 guanidinium swivel & 8.0\u00b0 upright S4) + live 72.4 mV*** Donnan & rotamer traces.",
+    "02_Channelome_PIP2_Debye_and_PKA_Isostructural_Shunt_1080p.mp4": "Split-screen 1080p 2D-PM exact-Debye CALVADOS-2 channelome cinema (0\u201330 ns): Left = Nav1.6 (SCN8A) + AKAP5 10.9\u00d7 Debye amplification, 2.14\u00d7 PIP2 synergy & PKA 4\u00d7pS \u221254.5%*** voltage discharge; Right = CFTR 9\u00d7pS (\u221221.55 mV***) & HCN2 6\u00d7pS \u221294.1%*** isostructural pacemaker voltage shunt."
+  }
+}

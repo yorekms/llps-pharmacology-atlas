@@ -4,10 +4,10 @@
 *Matthew S. Yorek, M.S.* · Companion Repository to [condensate-pharmacology](https://yorekms.github.io/condensate-pharmacology/) (PDE4 Signalosome, TLR4 Myddosome, TRPM8 Oscillator & Paper 1/2 Preprints)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Interactive%20Hub-38bdf8?style=flat-square)](https://yorekms.github.io/llps-pharmacology-atlas/)
-[![Studies](https://img.shields.io/badge/Completed%20Studies-19%20Studies%20(Studies%201--19)-10b981?style=flat-square)](#all-19-completed-multiscale-studies)
-[![Multiscale MD](https://img.shields.io/badge/Explicit%20OpenMM%20MD-14.55%20%CE%BCs%20(494%20CALVADOS--2%20%2B%20275%20All--Atom)-a78bfa?style=flat-square)](#all-19-completed-multiscale-studies)
-[![3D & Docking](https://img.shields.io/badge/3D%20Docking%20%26%20Structures-5%2C662%20Vina%20Runs%20%7C%2060%20WebGL%20PDBs-f59e0b?style=flat-square)](#interactive-educational-tools-zero-install-web-apps)
-[![SHA-256](https://img.shields.io/badge/Integrity-687%20SHA--256%20Verified%20Files-2dd4bf?style=flat-square)](MANIFEST_SHA256.json)
+[![Studies](https://img.shields.io/badge/Completed%20Studies-20%20Studies%20(Studies%201--20)-10b981?style=flat-square)](#all-20-completed-multiscale-studies)
+[![Multiscale MD](https://img.shields.io/badge/Explicit%20OpenMM%20MD-15.21%20%CE%BCs%20(506%20CALVADOS--2%20%2B%20287%20All--Atom)-a78bfa?style=flat-square)](#all-20-completed-multiscale-studies)
+[![3D & Docking](https://img.shields.io/badge/3D%20Docking%20%26%20Structures-5%2C662%20Vina%20Runs%20%7C%2063%20WebGL%20PDBs-f59e0b?style=flat-square)](#interactive-educational-tools-zero-install-web-apps)
+[![SHA-256](https://img.shields.io/badge/Integrity-719%20SHA--256%20Verified%20Files-2dd4bf?style=flat-square)](MANIFEST_SHA256.json)
 
 ---
 
@@ -17,17 +17,17 @@ Live on GitHub Pages at **[https://yorekms.github.io/llps-pharmacology-atlas/](h
 
 | Page | Direct File | What's Inside |
 |---|---|---|
-| **Main Atlas Hub** | [`index.html`](index.html) | Plain-English visual explainers (60-second intuitions), live KPI strip, clickable cards for **all 19 completed studies (`Study 1 (Wave 1)` – `Study 19`)** + Capstone Universal Laws |
-| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **22 interactive multiphysics cockpits & 3D/4D trajectory studios** (18 hosted apps + 4 connected flagships) and **20 inline 1080p H.264 MD movies** across 5 thematic suites |
+| **Main Atlas Hub** | [`index.html`](index.html) | Plain-English visual explainers (60-second intuitions), live KPI strip, clickable cards for **all 20 completed studies (`Study 1 (Wave 1)` – `Study 20`)** + Capstone Universal Laws |
+| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **24 interactive multiphysics cockpits & 3D/4D trajectory studios** (20 hosted apps + 4 connected flagships) and **22 inline 1080p H.264 MD movies** across 5 thematic suites |
 | **SCN8A 35-Drug Precision Atlas** | [`scn8a-atlas.html`](scn8a-atlas.html) | Dedicated `SCN8A` (`Nav1.6`) channelopathy portal uniting 620 ns explicit-membrane MD (WT + 9 patient mutants), 3,367 Vina dockings across 35 drugs (ROC-AUC 1.000), and 4 live MD movies |
-| **Phase-Steering Cockpit** | [`cockpit.html`](cockpit.html) | Animated HTML5 cellular particle simulator + 6 real-physics sliders + Parent vs. Redesign flip across **20 sequentially ordered presets covering all 19 studies (`Study 1` – `Study 19`)** + 4 Phone-Calculator Worked Proofs |
-| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 60 crystal-aligned & cryo-EM multi-ligand PDB complexes** (`Studies 1–19`) with per-ligand toggles & pocket surface rendering |
-| **300–350 DPI Figures Gallery** | [`gallery.html`](gallery.html) | Searchable gallery of **all 138 publication 300–350 DPI plates** across Studies 1–19 + Capstone with click-to-pan & wheel-zoom lightbox |
+| **Phase-Steering Cockpit** | [`cockpit.html`](cockpit.html) | Animated HTML5 cellular particle simulator + 6 real-physics sliders + Parent vs. Redesign flip across **21 sequentially ordered presets covering all 20 studies (`Study 1` – `Study 20`)** + 4 Phone-Calculator Worked Proofs |
+| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 63 crystal-aligned & cryo-EM multi-ligand PDB complexes** (`Studies 1–20`) with per-ligand toggles & pocket surface rendering |
+| **300–350 DPI Figures Gallery** | [`gallery.html`](gallery.html) | Searchable gallery of **all 144 publication 300–350 DPI plates** across Studies 1–20 + Capstone with click-to-pan & wheel-zoom lightbox |
 | **Data & Chart Explorer** | [`data-explorer.html`](data-explorer.html) | Interactive Plotly explorers (1,097 All-FDA IV drugs, 110-slab Donnan ladder, 6/6 baseline waves vs. `cLogP`) + searchable CSV export |
 
 ---
 
-## All 19 Completed Multiscale Studies
+## All 20 Completed Multiscale Studies
 
 | Study | Clinical & Biophysical World | Patient / Scientific Scale | Walkthrough & Open Data | Headline Discovery |
 |---|---|---|---|---|
@@ -50,18 +50,19 @@ Live on GitHub Pages at **[https://yorekms.github.io/llps-pharmacology-atlas/](h
 | **Study 17** | **Precision Epilepsy: `KCNH1 p.V643M`** (`4LLO`, `8EOW/8EP1`, `C-Tail + CUL7`) | First-in-world `KCNH1 p.V643M` + TBS/ZLS | [`studies/study17_kcnh1_v643m_epilepsy/`](studies/study17_kcnh1_v643m_epilepsy/) | `1.56 μs` (`84` pocket MD + tetramers + `720 ns` CG): sulfur-specific `Met643–His579+` clamp (`96.1%` vs `V643L` `55.8%` @ pH 6.4, `p=0.0038`), `−29%` `H579F+H601F` rescue, `Thiamet-G` O-GlcNAc `>11×` `CUL7` shield |
 | **Study 18** | **Foundational 67-Job Multiscale Synthesis** (`80 nm Spine cAMP`, `120 atm`, `Spinodal`) | 67 SHA-256 GPU runs across 4 engines | [`studies/study18_simp2_signaling_atlas/`](studies/study18_simp2_signaling_atlas/) | `1,667×` Facilitated-Sink cAMP firewall (`η_cond=1.94`), `n=6` `CFTR×HCN2` ANOVA (`p=6.1e-5`), `120 atm` expels `Sevoflurane` `−25.8%`, `v=8` valency ceiling, exact Flory–Huggins spinodal proof, `3.82×` `IMAT_MOD1` escape |
 | **Study 19** | **ALS6 FUS, Kapβ2 & G3BP1 Stress Granules** (`4FDD Kapβ2`, `4FCM G3BP1`, `Lipoamide`) | Familial ALS Type 6, FTLD-FUS & SG aging | [`studies/study19_fus_als_g3bp1_sg/`](studies/study19_fus_als_g3bp1_sg/) | `900 ns` (`36` runs): `Kapβ2` buffers WT `FUS` (`−22.8%`) while ALS6 `R521C+P525L` loses `45.5%` PY-NLS contacts (`p=0.0005`, `+3.96 Å` drift), `G3BP1 F33W` collapses FG pocket `−1.86 Å` (`p=0.0029`), `Lipoamide` dissolves SGs `−24.2%*` (`p=0.0145`) |
+| **Study 20** | **Bioelectric Batteries v2: Embedded `4G7V` `S4`-VSD Coupling** (`4G7V Ci-VSP`, `Nav1.6`, `CFTR 9pS`, `HCN2 6pS`) | Epilepsy (`SCN8A`), cardiac pacing & CF | [`studies/study20_bioelectric_vsd_coupling/`](studies/study20_bioelectric_vsd_coupling/) | `660 ns` (`24` runs, `n=3` `4G7V` VSD PME): `72.4 mV***` bipolar Donnan swing (`70.2 mV**` inside `S1–S4` vestibule; `Q=0` `p=0.245` NS), `−2.19 Å*` `R1–R4` guanidinium swivel, `−1.80 Å*` `E183–R226` lock, `−46.5%***` RMSD clamp, `−94.1%***` `HCN2 6pS` PKA shunt |
 
 ---
 
 ## Adding More Simulations From Another Computer (30-Second Plug-and-Play)
 
-This repository is engineered to grow seamlessly as new GPU campaigns finish (e.g., `Study 20` / `Sim_P22`). See **[`ADD_NEW_STUDY_GUIDE.md`](ADD_NEW_STUDY_GUIDE.md)** for full instructions—the entire workflow is:
+This repository is engineered to grow seamlessly as new GPU campaigns finish (e.g., `Study 21` / `Sim_P23`). See **[`ADD_NEW_STUDY_GUIDE.md`](ADD_NEW_STUDY_GUIDE.md)** for full instructions—the entire workflow is:
 
 ```bash
-cp -r studies/_template studies/study20_my_new_system
+cp -r studies/_template studies/study21_my_new_system
 # Drop your PNGs in figures/, CSVs in data/, PDBs in pdbs/, MP4s in videos/, apps in apps/, reports in reports/, edit study.json
 python3 scripts/build_hub.py
-git add . && git commit -m "Add study20_my_new_system" && git push
+git add . && git commit -m "Add study21_my_new_system" && git push
 ```
 
 `build_hub.py` uses Python 3 standard library only (zero pip installs required) and automatically builds the new study's dedicated walkthrough webpage, registers all figures, videos, simulators & 3D PDBs in strict numerical `Study 1` → `Study N` order across the hub, and updates `MANIFEST_SHA256.json`.
@@ -78,4 +79,4 @@ To embed a matching portal card on your main `yorekms/condensate-pharmacology` s
 
 - **Code & Interactive Studios (`scripts/`, `assets/`, `*.html`, `studies/*/apps/*.html`):** MIT License
 - **Data Tables, 3D Structures, 1080p MD Movies, Reports & 300–350 DPI Figures (`studies/`):** CC-BY-4.0 International
-- **Cryptographic Provenance:** Verify all **687 published artifacts** anytime via [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).
+- **Cryptographic Provenance:** Verify all **719 published artifacts** anytime via [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).

@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2026-12-29T16:19:05+00:00",
-  "file_count": 687,
-  "total_bytes": 373304467,
+  "generated_at": "2026-12-30T10:50:41+00:00",
+  "file_count": 719,
+  "total_bytes": 386643080,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -1216,8 +1216,8 @@
     },
     {
       "path": "studies/study13_bioelectric_batteries/study.json",
-      "bytes": 8094,
-      "sha256": "175a85ff3fdef846546e339957b30b4c763fb2a2f671dadb219347390a92e5b2"
+      "bytes": 8854,
+      "sha256": "e907761369eef9a9b02e8ad5e73a6786caee4211e42e737a59cc844c607a308d"
     },
     {
       "path": "studies/study13_bioelectric_batteries/videos/01_176kAtom_Bioelectric_Condensate_Battery_Polarization_1080p.mp4",
@@ -2063,6 +2063,166 @@
       "path": "studies/study19_fus_als_g3bp1_sg/videos/02_AllAtom_4FDD_KapB2_FUS_ALS6_and_4FCM_G3BP1_F33W_1080p.mp4",
       "bytes": 4761845,
       "sha256": "a74cd33218d2a520c1c05eaf3887b6f4fd0ef74801d37383b88d25a0549f0de3"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/apps/embedded_4g7v_vsd_battery_cockpit.html",
+      "bytes": 47796,
+      "sha256": "2dcf13e4ee2b8bb9160b16b827ef3660d947f9077ff88ee914959e6a7ffe3446"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/apps/vsd_4g7v_allatom_4d_studio.html",
+      "bytes": 823341,
+      "sha256": "19db7f4841e2da5b34cebbacacabe0efb52f81392f0d0809d3ba813b904f3b1d"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/LIVE_SIM_P22_VSD_BATTERIES_SUMMARY.csv",
+      "bytes": 6087,
+      "sha256": "a09906ba52949d05c1887826ff8538cae3bb84cbaba3277278215d5d49d61d85"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/p22_manifest.json",
+      "bytes": 21721,
+      "sha256": "6383b1572077f6c01b114a4c47008a794a53055c255062b44032313230b6d654"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table1_Master_24_Jobs_Verified_Audit.csv",
+      "bytes": 6910,
+      "sha256": "bcc29f1603f6bb7b513e89304a46db980cf1315948b571a76633e04579110e95"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table2_P22A_Channel_PIP2_Debye_Donnan_Stats.csv",
+      "bytes": 6419,
+      "sha256": "6033d30d5ae32422b8cb3e1991458d38f298155f0d32c44676d448870c26bfa4"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table3_P22B_AllAtom_VSD_PerReplicate_Audit.csv",
+      "bytes": 7398,
+      "sha256": "ebf3e4884c2573cacb24622580a24bac22671ef73ef99db42f54fd346ed269a1"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table4_P22B_Condition_Summary_and_ANOVA_Stats.csv",
+      "bytes": 4213,
+      "sha256": "0be55a8889bc4655c6c72ec415430647baf4d765f9f40cd664ed30388d5ba346"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table5_P22B_Pairwise_Hypothesis_Tests_and_EffectSizes.csv",
+      "bytes": 4766,
+      "sha256": "0f178376dab7b5703da1dbe221826ff6ed33d5abffad4b88cd9b742abce165ac"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table6_P22B_S4_Arginine_Ladder_and_Countercharge_Matrix.csv",
+      "bytes": 2841,
+      "sha256": "792f113da17a1f61f1b66bcb6706b6b16c7d4ad57e08a5a8de966d296a35d2e6"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table7_IonChannel_Boltzmann_VSD_Gating_Translation.csv",
+      "bytes": 11913,
+      "sha256": "d02796221b4da03aa5169fbe59b48d59aa87857d90fe72bdac2406127c211359"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/data/Table8_Sequence_and_Membrane_Biophysics_Audit.csv",
+      "bytes": 656,
+      "sha256": "90a243a4eef22bcb12dc99e75a6e02f1066cf523f033d6289aba8cdb03d1752b"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/figures/Fig1_P22B_AllAtom_Embedded_4G7V_VSD_Donnan_Battery.png",
+      "bytes": 2360619,
+      "sha256": "aef0d20d24f5bf81e417f8560c5891184866158b2c67a66d90176b180659cf6f"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/figures/Fig2_P22B_Direct_4G7V_S4_Gating_Charge_and_Rotamer_Coupling.png",
+      "bytes": 1697942,
+      "sha256": "21eb1b7697d1bb9247cf41a1eb5e2fad16760b61f18d0cd03ff8cc152513c455"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/figures/Fig3_P22B_3D_Structural_CrossSection_and_Electrostatic_Work.png",
+      "bytes": 1576938,
+      "sha256": "7842bef66af39c62f7ddd9d93bf355c883d297cb6b0b6e7e6aba4e6c9440ea08"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/figures/Fig4_P22A_Nav16_AKAP5_PIP2_and_Debye_Salt_Synergy.png",
+      "bytes": 1129437,
+      "sha256": "c1964460a55d6232d02495eda9a3ac461c750db1b78f1b9af20a01533a6c39f8"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/figures/Fig5_P22A_CFTR_9pS_Anionic_and_HCN2_PKA_Shunt_Batteries.png",
+      "bytes": 1023784,
+      "sha256": "673b85be7ddca77ae6e65fc9bcb9ed76bb0d95bc711a022a55d2e4111b91d396"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/figures/Fig6_Boltzmann_Channel_Translation_and_Campaign_Synthesis.png",
+      "bytes": 1113834,
+      "sha256": "6f584be404d433308b08c309e3c7c7e69b0ba272d2fe2177cdbe23928f2b046f"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/pdbs/4G7V_VSD_Anionic_Neg40e_Battery_Complex.pdb",
+      "bytes": 146437,
+      "sha256": "8483291b9ac26da8a08ee16395f07e2f8f35a111c373833a1ab3a8f878849bcb"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/pdbs/4G7V_VSD_Cationic_Pos40e_Battery_Complex.pdb",
+      "bytes": 150457,
+      "sha256": "ae3a246e67f8c5e42dfb878ca1b348ebfad266c792b2826a9a6006c4818508af"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/pdbs/4G7V_VSD_Neutral_Q0_Control_Complex.pdb",
+      "bytes": 146365,
+      "sha256": "5eb6f23c1f12e1ad67fc8cfe4763aec93ab05784c28a6137f73c4a989020eac4"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/reports/Sim_P22_Comprehensive_Technical_Analysis_Report.md",
+      "bytes": 12794,
+      "sha256": "8020ad749556fca49b4338550ed20bfacc0a1c0ff6f24a3f4009a960004d879b"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/reports/Sim_P22_WetLab_Falsification_and_Translational_SOP.md",
+      "bytes": 3544,
+      "sha256": "eeb5cec048331bf5c0e0dec79d8955c564dcc5e8b2e397fd682ef998f5c16a3d"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/scripts/01_audit_and_extract_p22.py",
+      "bytes": 26110,
+      "sha256": "219eaa61adc5714dc979db1b99f4fb2b656cb4f6817c02c1e0d6bc47e9ec452d"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/scripts/02_deep_mechanistic_and_tables_p22.py",
+      "bytes": 20898,
+      "sha256": "8d522bcd9b7d17673cbd5358e46262f89b4685d2667a1b78bd778f8747c96a40"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/scripts/03_generate_figures_1_to_3_p22.py",
+      "bytes": 31951,
+      "sha256": "bffcb6fdfb1c92fff9c3bdd130bba74652ada51261d92bb695349071264f59ea"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/scripts/04_generate_figures_4_to_6_p22.py",
+      "bytes": 25414,
+      "sha256": "780cf48050df1f2817efcab11f3c8f944b6925da3f03abdb59d991cc0aa84bdc"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/scripts/05_build_executive_deck_p22.py",
+      "bytes": 21032,
+      "sha256": "4123f478c09d482eca2d7cb3f73ed050c9cc3e95eabfcee1598352e4f5bde255"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/scripts/run_p22_vsd_batteries_campaign.py",
+      "bytes": 55089,
+      "sha256": "53a39304539aad70d4fac232e76ad274cfa99e299124462368f2f14f843f100d"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/study.json",
+      "bytes": 13735,
+      "sha256": "f1c6806aeee1f2dfa17835b90b89abac4eef7c060b40bd48d649daa26c77fc15"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/videos/01_AllAtom_Embedded_4G7V_VSD_Bipolar_Donnan_Battery_1080p.mp4",
+      "bytes": 1347672,
+      "sha256": "612d4040f7b7c5ecb50f2ca60de53cd684355d908b2a10fc7b6440a5b1f43e9a"
+    },
+    {
+      "path": "studies/study20_bioelectric_vsd_coupling/videos/02_Channelome_PIP2_Debye_and_PKA_Isostructural_Shunt_1080p.mp4",
+      "bytes": 1489740,
+      "sha256": "c34ae99a10d653a7d9969370ba62afb5fb3beca48785d9dc2d29dfa7426ba1e0"
     },
     {
       "path": "studies/wave01_synaptic_neuropsych/data/bootstrap_and_exact_tests_summary.json",

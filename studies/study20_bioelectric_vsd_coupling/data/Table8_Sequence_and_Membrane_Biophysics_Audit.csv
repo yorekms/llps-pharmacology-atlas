@@ -1,0 +1,11 @@
+construct_name,length_aa,net_charge_pH74_e,NCPR_e_per_res,FCR,n_basic_RK,n_acidic_DE_pS,n_phospho_pS,n_aromatic_FYW
+Nav16_WT,304,9.34,0.0307,0.3257,54,45,0,19
+AKAP5,200,8.22,0.0411,0.37,41,33,0,3
+Nav16_4pS,304,1.53,0.005,0.3388,54,49,4,19
+CFTR_9pS,178,-14.23,-0.0799,0.3146,25,31,9,9
+HCN2_WT,185,13.11,0.0709,0.1243,18,5,0,3
+HCN2_6pS,185,1.4,0.0076,0.1568,18,11,6,3
+4G7V_CiVSP_VSD_S1_S4 (101-236),136,-1.88,-0.0139,0.1765,11,13,0,19
+"P22B_Neutral_12mer (x4 chains, Q=0)",12,0.0,0.0,0.0,0,0,0,0
+"P22B_Anionic_12mer (x4 chains, -40e total)",12,-9.99,-0.8329,0.8333,0,10,0,0
+"P22B_Cationic_12mer (x4 chains, +40e total)",12,9.0,0.7496,0.75,9,0,0,0

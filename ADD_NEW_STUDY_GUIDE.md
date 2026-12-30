@@ -1,6 +1,6 @@
 # Adding Simulations From Another Computer (30-Second Drop-In Guide)
 
-This repository (`llps-pharmacology-atlas`) uses a **declarative folder registry** (`studies/<slug>/study.json`) plus a zero-dependency Python 3 builder (`scripts/build_hub.py`). You can add any number of new simulation studies (currently `Studies 1–19` complete; next slot `Study 20`) from another Linux, macOS, or Windows computer without editing a single line of HTML or JavaScript.
+This repository (`llps-pharmacology-atlas`) uses a **declarative folder registry** (`studies/<slug>/study.json`) plus a zero-dependency Python 3 builder (`scripts/build_hub.py`). You can add any number of new simulation studies (currently `Studies 1–20` complete; next slot `Study 21`) from another Linux, macOS, or Windows computer without editing a single line of HTML or JavaScript.
 
 ---
 
@@ -17,7 +17,7 @@ cd llps-pharmacology-atlas
 ## Step 2 — Copy the Template & Drop In Your Files
 
 ```bash
-cp -r studies/_template studies/study20_your_topic_slug
+cp -r studies/_template studies/study21_your_topic_slug
 ```
 
 Place your curated outputs into the subfolders (keep raw gigabyte trajectories/caches outside Git so the repo stays fast and GitHub-Pages friendly):
@@ -34,12 +34,12 @@ Place your curated outputs into the subfolders (keep raw gigabyte trajectories/c
 
 ---
 
-## Step 3 — Fill In `studies/study20_your_topic_slug/study.json`
+## Step 3 — Fill In `studies/study21_your_topic_slug/study.json`
 
 Edit the short JSON metadata file:
-- Set `"order": 20` (controls numerical `Study 1` → `Study N` ordering across the main hub, 3D Studio, and Figures Gallery)
-- Set `"wave_badge": "Study 20 · <Your Short Domain Label>"`, `"accent"` (`sky`, `emerald`, `amber`, `violet`, `rose`, or `teal`), `"title"`, `"subtitle"`, `"patient_scale"`, `"origin_machine"` (e.g. `"Workstation #2"`), `"clinical_puzzle"`, `"physics_breakthrough"`, `"kpis"`, `"redesign_highlights"`, `"rodent_trap"`, `"gnomad_variants"`, `"epistemic_note"`, and optional `"figure_captions"`, `"app_captions"`, `"video_captions"`, and `"md_summary"` (`{"cg_runs": 24, "cg_ns": 720.0, "aa_runs": 12, "aa_ns": 180.0}`).
-- Pick any `"cockpit_preset"` from `assets/js/cockpit_sim.js` (`ssri_synapse`, `cardiac_gdmt`, `med1_oncology`, `dyrk1a_tki`, `amiodarone_channel`, `hcq_mtx`, `mtx_speckle`, `scn8a_nav16_pore`, `nlrp3_cmod`, `cgas_sting_savi`, `tau_tdp43_cmod`, `npm1c_sponge`, `flc_ar_polyq`, `bioelectric_battery`, `larp1_mato_omm`, `channelome_pka`, `anesthetic_synapse`, `kcnh1_ph_oglcnac`, `spine_camp_imat`, `fus_g3bp1_als`)—or add a new preset entry in `assets/js/cockpit_sim.js`—for the study's *"Simulate This Mechanism"* button.
+- Set `"order": 21` (controls numerical `Study 1` → `Study N` ordering across the main hub, 3D Studio, and Figures Gallery)
+- Set `"wave_badge": "Study 21 · <Your Short Domain Label>"`, `"accent"` (`sky`, `emerald`, `amber`, `violet`, `rose`, or `teal`), `"title"`, `"subtitle"`, `"patient_scale"`, `"origin_machine"` (e.g. `"Workstation #2"`), `"clinical_puzzle"`, `"physics_breakthrough"`, `"kpis"`, `"redesign_highlights"`, `"rodent_trap"`, `"gnomad_variants"`, `"epistemic_note"`, and optional `"figure_captions"`, `"app_captions"`, `"video_captions"`, and `"md_summary"` (`{"cg_runs": 24, "cg_ns": 720.0, "aa_runs": 12, "aa_ns": 180.0}`).
+- Pick any `"cockpit_preset"` from `assets/js/cockpit_sim.js` (`ssri_synapse`, `cardiac_gdmt`, `med1_oncology`, `dyrk1a_tki`, `amiodarone_channel`, `hcq_mtx`, `mtx_speckle`, `scn8a_nav16_pore`, `nlrp3_cmod`, `cgas_sting_savi`, `tau_tdp43_cmod`, `npm1c_sponge`, `flc_ar_polyq`, `bioelectric_battery`, `larp1_mato_omm`, `channelome_pka`, `anesthetic_synapse`, `kcnh1_ph_oglcnac`, `spine_camp_imat`, `fus_g3bp1_als`, `bioelectric_vsd_4g7v`)—or add a new preset entry in `assets/js/cockpit_sim.js`—for the study's *"Simulate This Mechanism"* button.
 
 ---
 
@@ -50,7 +50,7 @@ python3 scripts/build_hub.py
 ```
 
 This single command automatically:
-1. Generates `studies/study20_your_topic_slug/index.html` (complete dark-navy educational walkthrough page)
+1. Generates `studies/study21_your_topic_slug/index.html` (complete dark-navy educational walkthrough page)
 2. Rebuilds `assets/js/hub_data.js` (registering the new study card in `index.html`, all apps/movies in `simulations.html`, all figures in `gallery.html`, and all PDBs in `viewer3d.html`)
 3. Recomputes `MANIFEST_SHA256.json` across every curated file in the repo!
 
@@ -62,7 +62,7 @@ This single command automatically:
 python3 -m http.server 8080
 # Inspect http://localhost:8080 in your browser, then Ctrl+C and push:
 git add .
-git commit -m "Add study20: <short description>"
+git commit -m "Add study21: <short description>"
 git push
 ```
 

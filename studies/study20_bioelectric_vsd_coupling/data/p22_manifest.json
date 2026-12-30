@@ -1,0 +1,671 @@
+{
+  "project": "Sim_P22_Bioelectric_Batteries_v2_Embedded_S4_VSD",
+  "description": "Bioelectric Condensate Batteries v2 \u2014 Embedded 4G7V S1-S4 VSD Direct Gating Coupling (24 jobs)",
+  "debye_calibration": "exact_physical_310.15K_0.7785nm_at_150mM",
+  "total_jobs": 24,
+  "jobs": [
+    {
+      "job_id": "P22A_01_Nav16_WT_AKAP5_150mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "Nav16_WT",
+            "sequence": "KEAEFKAMLEQLKKQQEEAQAAAMATSAGTVSEDAIEEEGEEGGGSPRSSSEISKLSSKSAKERRNRRKKRKQKELSEGEEKGDPEKVFKSESEDGMRRKAFRLPDNRIGRKFSIMNQSLLSIPGSPFLSRHNSKSSIFSFRGPGRFRDPGSENEFADDEHSTVEESEGRRDSLFIPIRARERRSSYSGYSGYSQGSRSSRIFPSLRRSVKRNSTVDCNGVVSLIGGPGSHIGGRLLPEATTEVEIKKKGPGSLLVSMDQLASYGRKDRINSIMSVVTNTLVEELEESQRKCPPCWYKFANTFL",
+            "n_molecules": 16,
+            "pm_anchored": true
+          },
+          {
+            "name": "AKAP5",
+            "sequence": "METTISEIHVENKDEKRSAEGSPGAERQKEKASMLCFKRRKKAAKALKPKAGSEAADVARKCPQEAGASDQPEPTRGAWASLKRLVTRRKRSESSKQQKPLEGEMQPAINAEDADLSKKKAKSRLKIPCIKFPRGPKRSNHSKIIEDSDCSIKVQEEAEILDIQTQTPLNDQATKAKSTQDLSEGISRKDGDEVCESNVS",
+            "n_molecules": 16,
+            "pm_anchored": false
+          }
+        ],
+        "focal_species": "AKAP5",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22001
+      }
+    },
+    {
+      "job_id": "P22A_02_Nav16_WT_AKAP5_100mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "Nav16_WT",
+            "sequence": "KEAEFKAMLEQLKKQQEEAQAAAMATSAGTVSEDAIEEEGEEGGGSPRSSSEISKLSSKSAKERRNRRKKRKQKELSEGEEKGDPEKVFKSESEDGMRRKAFRLPDNRIGRKFSIMNQSLLSIPGSPFLSRHNSKSSIFSFRGPGRFRDPGSENEFADDEHSTVEESEGRRDSLFIPIRARERRSSYSGYSGYSQGSRSSRIFPSLRRSVKRNSTVDCNGVVSLIGGPGSHIGGRLLPEATTEVEIKKKGPGSLLVSMDQLASYGRKDRINSIMSVVTNTLVEELEESQRKCPPCWYKFANTFL",
+            "n_molecules": 16,
+            "pm_anchored": true
+          },
+          {
+            "name": "AKAP5",
+            "sequence": "METTISEIHVENKDEKRSAEGSPGAERQKEKASMLCFKRRKKAAKALKPKAGSEAADVARKCPQEAGASDQPEPTRGAWASLKRLVTRRKRSESSKQQKPLEGEMQPAINAEDADLSKKKAKSRLKIPCIKFPRGPKRSNHSKIIEDSDCSIKVQEEAEILDIQTQTPLNDQATKAKSTQDLSEGISRKDGDEVCESNVS",
+            "n_molecules": 16,
+            "pm_anchored": false
+          }
+        ],
+        "focal_species": "AKAP5",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.1,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22002
+      }
+    },
+    {
+      "job_id": "P22A_03_Nav16_WT_AKAP5_60mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "Nav16_WT",
+            "sequence": "KEAEFKAMLEQLKKQQEEAQAAAMATSAGTVSEDAIEEEGEEGGGSPRSSSEISKLSSKSAKERRNRRKKRKQKELSEGEEKGDPEKVFKSESEDGMRRKAFRLPDNRIGRKFSIMNQSLLSIPGSPFLSRHNSKSSIFSFRGPGRFRDPGSENEFADDEHSTVEESEGRRDSLFIPIRARERRSSYSGYSGYSQGSRSSRIFPSLRRSVKRNSTVDCNGVVSLIGGPGSHIGGRLLPEATTEVEIKKKGPGSLLVSMDQLASYGRKDRINSIMSVVTNTLVEELEESQRKCPPCWYKFANTFL",
+            "n_molecules": 16,
+            "pm_anchored": true
+          },
+          {
+            "name": "AKAP5",
+            "sequence": "METTISEIHVENKDEKRSAEGSPGAERQKEKASMLCFKRRKKAAKALKPKAGSEAADVARKCPQEAGASDQPEPTRGAWASLKRLVTRRKRSESSKQQKPLEGEMQPAINAEDADLSKKKAKSRLKIPCIKFPRGPKRSNHSKIIEDSDCSIKVQEEAEILDIQTQTPLNDQATKAKSTQDLSEGISRKDGDEVCESNVS",
+            "n_molecules": 16,
+            "pm_anchored": false
+          }
+        ],
+        "focal_species": "AKAP5",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.06,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22003
+      }
+    },
+    {
+      "job_id": "P22A_04_Nav16_WT_AKAP5_100mM_PIP2RichPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "Nav16_WT",
+            "sequence": "KEAEFKAMLEQLKKQQEEAQAAAMATSAGTVSEDAIEEEGEEGGGSPRSSSEISKLSSKSAKERRNRRKKRKQKELSEGEEKGDPEKVFKSESEDGMRRKAFRLPDNRIGRKFSIMNQSLLSIPGSPFLSRHNSKSSIFSFRGPGRFRDPGSENEFADDEHSTVEESEGRRDSLFIPIRARERRSSYSGYSGYSQGSRSSRIFPSLRRSVKRNSTVDCNGVVSLIGGPGSHIGGRLLPEATTEVEIKKKGPGSLLVSMDQLASYGRKDRINSIMSVVTNTLVEELEESQRKCPPCWYKFANTFL",
+            "n_molecules": 16,
+            "pm_anchored": true
+          },
+          {
+            "name": "AKAP5",
+            "sequence": "METTISEIHVENKDEKRSAEGSPGAERQKEKASMLCFKRRKKAAKALKPKAGSEAADVARKCPQEAGASDQPEPTRGAWASLKRLVTRRKRSESSKQQKPLEGEMQPAINAEDADLSKKKAKSRLKIPCIKFPRGPKRSNHSKIIEDSDCSIKVQEEAEILDIQTQTPLNDQATKAKSTQDLSEGISRKDGDEVCESNVS",
+            "n_molecules": 16,
+            "pm_anchored": false
+          }
+        ],
+        "focal_species": "AKAP5",
+        "pm_surface_charge_e_nm2": -0.4,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.1,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22004
+      }
+    },
+    {
+      "job_id": "P22A_05_Nav16_4pS_AKAP5_150mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "Nav16_4pS",
+            "sequence": "KEAEFKAMLEQLKKQQEEAQAAAMATSAGTVSEDAIEEEGEEGGGSPRSSSEISKLSSKSAKERRNRRKKRKQKELSEGEEKGDPEKVFKSESEDGMRRKAFRLPDNRIGRKFpIMNQSLLSIPGSPFLSRHNSKSSIFSFRGPGRFRDPGSENEFADDEHSTVEESEGRRDpLFIPIRARERRSpYSGYSGYSQGSRSSRIFPSLRRSVKRNpTVDCNGVVSLIGGPGSHIGGRLLPEATTEVEIKKKGPGSLLVSMDQLASYGRKDRINSIMSVVTNTLVEELEESQRKCPPCWYKFANTFL",
+            "n_molecules": 16,
+            "pm_anchored": true
+          },
+          {
+            "name": "AKAP5",
+            "sequence": "METTISEIHVENKDEKRSAEGSPGAERQKEKASMLCFKRRKKAAKALKPKAGSEAADVARKCPQEAGASDQPEPTRGAWASLKRLVTRRKRSESSKQQKPLEGEMQPAINAEDADLSKKKAKSRLKIPCIKFPRGPKRSNHSKIIEDSDCSIKVQEEAEILDIQTQTPLNDQATKAKSTQDLSEGISRKDGDEVCESNVS",
+            "n_molecules": 16,
+            "pm_anchored": false
+          }
+        ],
+        "focal_species": "AKAP5",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22005
+      }
+    },
+    {
+      "job_id": "P22A_06_Nav16_4pS_AKAP5_100mM_PIP2RichPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "Nav16_4pS",
+            "sequence": "KEAEFKAMLEQLKKQQEEAQAAAMATSAGTVSEDAIEEEGEEGGGSPRSSSEISKLSSKSAKERRNRRKKRKQKELSEGEEKGDPEKVFKSESEDGMRRKAFRLPDNRIGRKFpIMNQSLLSIPGSPFLSRHNSKSSIFSFRGPGRFRDPGSENEFADDEHSTVEESEGRRDpLFIPIRARERRSpYSGYSGYSQGSRSSRIFPSLRRSVKRNpTVDCNGVVSLIGGPGSHIGGRLLPEATTEVEIKKKGPGSLLVSMDQLASYGRKDRINSIMSVVTNTLVEELEESQRKCPPCWYKFANTFL",
+            "n_molecules": 16,
+            "pm_anchored": true
+          },
+          {
+            "name": "AKAP5",
+            "sequence": "METTISEIHVENKDEKRSAEGSPGAERQKEKASMLCFKRRKKAAKALKPKAGSEAADVARKCPQEAGASDQPEPTRGAWASLKRLVTRRKRSESSKQQKPLEGEMQPAINAEDADLSKKKAKSRLKIPCIKFPRGPKRSNHSKIIEDSDCSIKVQEEAEILDIQTQTPLNDQATKAKSTQDLSEGISRKDGDEVCESNVS",
+            "n_molecules": 16,
+            "pm_anchored": false
+          }
+        ],
+        "focal_species": "AKAP5",
+        "pm_surface_charge_e_nm2": -0.4,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.1,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22006
+      }
+    },
+    {
+      "job_id": "P22A_07_CFTR_9pS_Anionic_150mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "CFTR_9pS",
+            "sequence": "PDFSSKLMGCDSFDQFSAERRNpILTETLHRFpLEGDAPVSWTETKKQpFKQTGEFGEKRKNpILNPINSIRKFpIVQKTPLQMNGIEEDSDEPLERRLpLVPDSEQGEAILPRIpVISTGPTLQARRRQpVLNLMTHSVNQGQNIHRKTTASTRKVpLAPQANLTELDIYSRRLSQE",
+            "n_molecules": 24,
+            "pm_anchored": true
+          }
+        ],
+        "focal_species": "CFTR_9pS",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22007
+      }
+    },
+    {
+      "job_id": "P22A_08_CFTR_9pS_Anionic_100mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "CFTR_9pS",
+            "sequence": "PDFSSKLMGCDSFDQFSAERRNpILTETLHRFpLEGDAPVSWTETKKQpFKQTGEFGEKRKNpILNPINSIRKFpIVQKTPLQMNGIEEDSDEPLERRLpLVPDSEQGEAILPRIpVISTGPTLQARRRQpVLNLMTHSVNQGQNIHRKTTASTRKVpLAPQANLTELDIYSRRLSQE",
+            "n_molecules": 24,
+            "pm_anchored": true
+          }
+        ],
+        "focal_species": "CFTR_9pS",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.1,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22008
+      }
+    },
+    {
+      "job_id": "P22A_09_CFTR_9pS_Anionic_60mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "CFTR_9pS",
+            "sequence": "PDFSSKLMGCDSFDQFSAERRNpILTETLHRFpLEGDAPVSWTETKKQpFKQTGEFGEKRKNpILNPINSIRKFpIVQKTPLQMNGIEEDSDEPLERRLpLVPDSEQGEAILPRIpVISTGPTLQARRRQpVLNLMTHSVNQGQNIHRKTTASTRKVpLAPQANLTELDIYSRRLSQE",
+            "n_molecules": 24,
+            "pm_anchored": true
+          }
+        ],
+        "focal_species": "CFTR_9pS",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.06,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22009
+      }
+    },
+    {
+      "job_id": "P22A_10_HCN2_WT_Cationic_100mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "HCN2_WT",
+            "sequence": "AELGQRVGLFPPPPPPPQVTSAIATLQQAAAMSFCPQVARPLVGPLALGSPRLVRRPPPGPAPAAASPGPPPPASPPGAPASPRAPRTSPYGGLPAAPLAGPALPARRLSRASRPLSASQPSLPHGAPGPAASTRPASSSTPRLGPTPAARAAAPSPDRRDSASPGAAGGLDPQDSARSRLSSNL",
+            "n_molecules": 24,
+            "pm_anchored": true
+          }
+        ],
+        "focal_species": "HCN2_WT",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.1,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22010
+      }
+    },
+    {
+      "job_id": "P22A_11_HCN2_WT_Cationic_100mM_PIP2RichPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "HCN2_WT",
+            "sequence": "AELGQRVGLFPPPPPPPQVTSAIATLQQAAAMSFCPQVARPLVGPLALGSPRLVRRPPPGPAPAAASPGPPPPASPPGAPASPRAPRTSPYGGLPAAPLAGPALPARRLSRASRPLSASQPSLPHGAPGPAASTRPASSSTPRLGPTPAARAAAPSPDRRDSASPGAAGGLDPQDSARSRLSSNL",
+            "n_molecules": 24,
+            "pm_anchored": true
+          }
+        ],
+        "focal_species": "HCN2_WT",
+        "pm_surface_charge_e_nm2": -0.4,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.1,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22011
+      }
+    },
+    {
+      "job_id": "P22A_12_HCN2_6pS_Neutralized_100mM_StdPM",
+      "suite": "P22A_Channel_PIP2_Donnan_CG",
+      "engine": "p22_calvados_bioelectric",
+      "params": {
+        "components": [
+          {
+            "name": "HCN2_6pS",
+            "sequence": "AELGQRVGLFPPPPPPPQVTSAIATLQQAAAMSFCPQVARPLVGPLALGpPRLVRRPPPGPAPAAApPGPPPPApPPGAPApPRAPRTSPYGGLPAAPLAGPALPARRLpRASRPLSASQPSLPHGAPGPAASTRPASSSTPRLGPTPAARAAAPSPDRRDpASPGAAGGLDPQDSARSRLSSNL",
+            "n_molecules": 24,
+            "pm_anchored": true
+          }
+        ],
+        "focal_species": "HCN2_6pS",
+        "pm_surface_charge_e_nm2": -0.2,
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.1,
+        "init_geometry": "slab",
+        "box_nm": [
+          22.0,
+          22.0,
+          72.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 22012
+      }
+    },
+    {
+      "job_id": "P22B_01_POPC_4G7V_BareVSD_Control_100mM_rep1",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "bare",
+        "mutations_12mer": null,
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22101
+      }
+    },
+    {
+      "job_id": "P22B_02_POPC_4G7V_BareVSD_Control_100mM_rep2",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "bare",
+        "mutations_12mer": null,
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22102
+      }
+    },
+    {
+      "job_id": "P22B_03_POPC_4G7V_BareVSD_Control_100mM_rep3",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "bare",
+        "mutations_12mer": null,
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22103
+      }
+    },
+    {
+      "job_id": "P22B_04_POPC_4G7V_NeutralQ0_VSD_100mM_rep1",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "neutral",
+        "mutations_12mer": [
+          "ASP-6-GLN",
+          "ILE-7-ASN",
+          "LYS-8-GLN",
+          "ALA-9-GLN",
+          "LYS-10-ASN",
+          "MET-11-ALA",
+          "ALA-13-ASN",
+          "SER-14-GLN",
+          "ILE-15-GLN",
+          "GLU-16-ASN",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22104
+      }
+    },
+    {
+      "job_id": "P22B_05_POPC_4G7V_NeutralQ0_VSD_100mM_rep2",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "neutral",
+        "mutations_12mer": [
+          "ASP-6-GLN",
+          "ILE-7-ASN",
+          "LYS-8-GLN",
+          "ALA-9-GLN",
+          "LYS-10-ASN",
+          "MET-11-ALA",
+          "ALA-13-ASN",
+          "SER-14-GLN",
+          "ILE-15-GLN",
+          "GLU-16-ASN",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22105
+      }
+    },
+    {
+      "job_id": "P22B_06_POPC_4G7V_NeutralQ0_VSD_100mM_rep3",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "neutral",
+        "mutations_12mer": [
+          "ASP-6-GLN",
+          "ILE-7-ASN",
+          "LYS-8-GLN",
+          "ALA-9-GLN",
+          "LYS-10-ASN",
+          "MET-11-ALA",
+          "ALA-13-ASN",
+          "SER-14-GLN",
+          "ILE-15-GLN",
+          "GLU-16-ASN",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22106
+      }
+    },
+    {
+      "job_id": "P22B_07_POPC_4G7V_AnionicNeg40e_VSD_100mM_rep1",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "anionic",
+        "mutations_12mer": [
+          "ASP-6-GLU",
+          "ILE-7-ASP",
+          "LYS-8-GLU",
+          "ALA-9-GLU",
+          "LYS-10-ASP",
+          "MET-11-ALA",
+          "GLN-12-GLU",
+          "ALA-13-ASP",
+          "SER-14-GLU",
+          "ILE-15-GLU",
+          "GLU-16-ASP",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22107
+      }
+    },
+    {
+      "job_id": "P22B_08_POPC_4G7V_AnionicNeg40e_VSD_100mM_rep2",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "anionic",
+        "mutations_12mer": [
+          "ASP-6-GLU",
+          "ILE-7-ASP",
+          "LYS-8-GLU",
+          "ALA-9-GLU",
+          "LYS-10-ASP",
+          "MET-11-ALA",
+          "GLN-12-GLU",
+          "ALA-13-ASP",
+          "SER-14-GLU",
+          "ILE-15-GLU",
+          "GLU-16-ASP",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22108
+      }
+    },
+    {
+      "job_id": "P22B_09_POPC_4G7V_AnionicNeg40e_VSD_100mM_rep3",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "anionic",
+        "mutations_12mer": [
+          "ASP-6-GLU",
+          "ILE-7-ASP",
+          "LYS-8-GLU",
+          "ALA-9-GLU",
+          "LYS-10-ASP",
+          "MET-11-ALA",
+          "GLN-12-GLU",
+          "ALA-13-ASP",
+          "SER-14-GLU",
+          "ILE-15-GLU",
+          "GLU-16-ASP",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22109
+      }
+    },
+    {
+      "job_id": "P22B_10_POPC_4G7V_CationicPos40e_VSD_100mM_rep1",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "cationic",
+        "mutations_12mer": [
+          "ASP-6-LYS",
+          "ILE-7-ARG",
+          "ALA-9-LYS",
+          "LYS-10-ARG",
+          "MET-11-ALA",
+          "GLN-12-LYS",
+          "ALA-13-ARG",
+          "SER-14-LYS",
+          "ILE-15-LYS",
+          "GLU-16-ARG",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22110
+      }
+    },
+    {
+      "job_id": "P22B_11_POPC_4G7V_CationicPos40e_VSD_100mM_rep2",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "cationic",
+        "mutations_12mer": [
+          "ASP-6-LYS",
+          "ILE-7-ARG",
+          "ALA-9-LYS",
+          "LYS-10-ARG",
+          "MET-11-ALA",
+          "GLN-12-LYS",
+          "ALA-13-ARG",
+          "SER-14-LYS",
+          "ILE-15-LYS",
+          "GLU-16-ARG",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22111
+      }
+    },
+    {
+      "job_id": "P22B_12_POPC_4G7V_CationicPos40e_VSD_100mM_rep3",
+      "suite": "P22B_AllAtom_POPC_4G7V_VSD_PME",
+      "engine": "p22_vsd_bilayer_pme_md",
+      "params": {
+        "condensate_type": "cationic",
+        "mutations_12mer": [
+          "ASP-6-LYS",
+          "ILE-7-ARG",
+          "ALA-9-LYS",
+          "LYS-10-ARG",
+          "MET-11-ALA",
+          "GLN-12-LYS",
+          "ALA-13-ARG",
+          "SER-14-LYS",
+          "ILE-15-LYS",
+          "GLU-16-ARG",
+          "LYS-17-ALA"
+        ],
+        "temperature_K": 310.15,
+        "ionic_M": 0.1,
+        "steps": 12500000,
+        "save_every": 50000,
+        "seed": 22112
+      }
+    }
+  ]
+}

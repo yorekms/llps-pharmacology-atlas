@@ -1,7 +1,7 @@
 /* ============================================================================
    Phase-Steering & Condensate Voltage Cockpit — Live Physics & Canvas Engine
    Exact Henderson–Hasselbalch + Diprotic de Duve + Donnan Boltzmann (T = 310 K)
-   Harmonized Sequential Presets Across All 19 Completed Studies (Studies 1–19)
+   Harmonized Sequential Presets Across All 20 Completed Studies (Studies 1–20)
    ============================================================================ */
 
 (function () {
@@ -206,6 +206,16 @@
       parent:   { mode: 'dibase',  pka1: 8.3, pka2: 8.1, clogp: 1.8, ph: 7.4, lyso: 3.0, psi: 9.56 },
       redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 2.1, ph: 7.4, lyso: 3.0, psi: 9.56 },
     },
+    bioelectric_vsd_4g7v: {
+      label: 'Study 20: Embedded 4G7V S4-VSD (+14.4 mV) & VSD Modulators',
+      wave: 'Study 20 · Embedded 4G7V S1–S4 VSD (72.4 mV*** Swing) & Nav1.6+AKAP5 (+14.37 mV)',
+      parentName: 'Cationic Channel Blocker (pKa 9.1, Repelled by +14.4 mV Nav1.6/HCN2 & Vesicle-Sunk)',
+      redesignName: 'Donnan-Immune VSD Modulator (Suzetrigine / Cenobamate Class, Q = 0 — Zero Sink Loss!)',
+      noteParent: 'Basic amine channel blockers trap in acidic vesicles and get repelled by +9.5 to +14.4 mV unphosphorylated Nav1.6+AKAP5 / HCN2 inner-leaflet batteries, then surge abruptly when PKA 4pS/6pS shunts voltage −55% to −94%!',
+      noteRedesign: 'Neutral VSD/pore modulators (Q = 0) traverse −31 mV anionic to +42 mV cationic embedded-VSD double layers uniformly with 0% vesicle sink loss, engaging S1–S4 voltage sensors cleanly across all kinase & salt states!',
+      parent:   { mode: 'base',    pka1: 9.1, pka2: 6.0, clogp: 3.6, ph: 7.4, lyso: 2.5, psi: 14.37 },
+      redesign: { mode: 'neutral', pka1: 4.2, pka2: 4.0, clogp: 3.8, ph: 7.4, lyso: 2.5, psi: 14.37 },
+    },
   };
 
   function calcPhysics(st) {
@@ -288,9 +298,9 @@
       cvKin: document.getElementById('cv-kinetics'),
     };
 
-    // Build preset buttons in strict Study 1 -> Study 19 order
+    // Build preset buttons in strict Study 1 -> Study 20 order
     const presetBadge = document.getElementById('cockpit-preset-badge');
-    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Presets Across All 19 Studies (Parent vs. Redesign)`;
+    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Presets Across All 20 Studies (Parent vs. Redesign)`;
     els.presetBar.innerHTML = Object.entries(PRESETS).map(([k, pr]) =>
       `<button class="preset-btn ${k === activeKey ? 'active' : ''}" data-preset="${k}" title="${pr.wave}">${pr.label}</button>`
     ).join('');

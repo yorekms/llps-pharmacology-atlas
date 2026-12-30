@@ -18,13 +18,13 @@
     <section class="hero" style="padding:1.55rem 1.8rem;">
       <div class="badge-row">
         <span class="badge badge-sky">Publication 300–350 DPI Plates</span>
-        <span class="badge badge-emerald" id="gal-count-badge">138 Visually Audited Figures</span>
+        <span class="badge badge-emerald" id="gal-count-badge">144 Visually Audited Figures</span>
         <span class="badge badge-amber">Click Any Plate for Pan &amp; Wheel-Zoom</span>
       </div>
-      <h1>High-Resolution Figures Gallery Across All 19 Studies</h1>
+      <h1>High-Resolution Figures Gallery Across All 20 Studies</h1>
       <p class="lead" style="margin-bottom:0;">
         Every ACS-1996 2D chemical structure grid, Lombardo human V<sub>d,ss</sub> validation plot, cross-species IDR map, explicit OpenMM CALVADOS-2 slab plate,
-        all-atom explicit-water cryo-EM/crystal trajectory panel, 3D AutoDock Vina Pareto frontier, and n = 3 statistical power audit across Studies 1–19—searchable and zoomable in one place.
+        all-atom explicit-water cryo-EM/crystal trajectory panel, 3D AutoDock Vina Pareto frontier, and n = 3 statistical power audit across Studies 1–20—searchable and zoomable in one place.
       </p>
     </section>
 
@@ -54,7 +54,7 @@
       const grid = document.getElementById('gal-grid');
       const shown = document.getElementById('gal-shown');
 
-      const opts = [['all', `All 19 Studies + Capstone (${D.figures.length})`], ['capstone', 'Capstone Master Plate (Studies 1–6 / Waves 1–6)']];
+      const opts = [['all', `All ${D.studies.length} Studies + Capstone (${D.figures.length})`], ['capstone', 'Capstone Master Plate (Studies 1–6 / Waves 1–6)']];
       for (const s of D.studies) opts.push([s.slug, `${s.wave_badge} (${s.figures.length})`]);
       sel.innerHTML = opts.map(([v, l]) => `<option value="${v}">${l}</option>`).join('');
 
