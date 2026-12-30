@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2026-12-30T10:50:41+00:00",
-  "file_count": 719,
-  "total_bytes": 386643080,
+  "generated_at": "2026-12-30T13:29:16+00:00",
+  "file_count": 732,
+  "total_bytes": 392404490,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -83,6 +83,31 @@
       "path": "studies/study07_scn8a_nav16_channelopathy/data/replica_metrics_60runs.csv",
       "bytes": 24581,
       "sha256": "c9ae30a6b1659196d329e1e2e763b9c1dab899e6370af580bc2f8eb0c7c450d5"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/data/s1p_panel_15ligands_master.csv",
+      "bytes": 4234,
+      "sha256": "2097a10998669c1254cfe58b935617d3012e3c257ff8ac7388fc6e9f77500bb4"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/data/s1p_stageA_8site_wt_summary.csv",
+      "bytes": 17394,
+      "sha256": "3ee2de5d29e9ac2a7f277ee6cbce908ce1f049a44320b3f2eb5a4f4a4bf199d2"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/data/s1p_stageB_10genotype_n3_stats.csv",
+      "bytes": 17285,
+      "sha256": "e5a3edcd9940e55dad36bd4b7384a595e914b7aaed08015d10c8ea9ed07f1d28"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/data/s1p_stageB_thermodynamic_linkage.csv",
+      "bytes": 4479,
+      "sha256": "3a7b0d3a43ca0fef1ccbcece1617b79aa915c930f24f6f80affad824fcf6fe57"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/data/s1p_stageC_strain_electrostatics_vinardo.csv",
+      "bytes": 20234,
+      "sha256": "a1d85ebf36e28916e134ea8d30e8789c58e8da9daf98380875f84f33ad14357a"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/data/scn8a_expanded35_master_pharmacology_summary.csv",
@@ -225,6 +250,21 @@
       "sha256": "dea3e1f0d204864af899624e048a4fd19187970a2c5b472325a1bbc8b40eb54f"
     },
     {
+      "path": "studies/study07_scn8a_nav16_channelopathy/figures/fig24_s1p_ligand_panel_2d.png",
+      "bytes": 218657,
+      "sha256": "672567694716e89aeacc0297206936685d34a908ccedeaff1355756e4a4359aa"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/figures/fig25_s1p_8site_master_evaluation_4K.png",
+      "bytes": 1021136,
+      "sha256": "14c4a809a642845716a7e8be3aba9a5990e31855093a6edef87a486f01bcc01b"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/figures/fig26_s1p_pymol_3d_vs_openers_4K.png",
+      "bytes": 3097740,
+      "sha256": "7ed0372274cbeaa91a029f20e46a24d3e787533db39d56f3f247eaf603441391"
+    },
+    {
       "path": "studies/study07_scn8a_nav16_channelopathy/pdbs/nav16_N1768D_holo10ns_carbamazepine_cbzepoxide.pdb",
       "bytes": 1304564,
       "sha256": "92955443326be724e7f8beceb2bb75c145c20eb5667565b411dda6d045298f57"
@@ -255,6 +295,11 @@
       "sha256": "ad322457fa276d00f02932abcdb9e74304c0b28764249d2108fc4015e3141d3c"
     },
     {
+      "path": "studies/study07_scn8a_nav16_channelopathy/pdbs/nav16_WT_S1P_vs_Veratridine_Deltamethrin.pdb",
+      "bytes": 1281051,
+      "sha256": "051ad71bfbc2f3eb4b50268a94aeb39b5478addb1057cbd308088611e67cf938"
+    },
+    {
       "path": "studies/study07_scn8a_nav16_channelopathy/reports/01_SCN8A_GoF_Conduction_600ns_Report.md",
       "bytes": 21966,
       "sha256": "32a74d0661aa5003d1d711d525731a3ed2f42ce9a5bf7b646f27376b3e109243"
@@ -280,39 +325,59 @@
       "sha256": "4dcb1e810c325599a68c90dce8c9c3c623f766c588eea970c1e458b514d84b8a"
     },
     {
+      "path": "studies/study07_scn8a_nav16_channelopathy/reports/06_SCN8A_S1P_Direct_Potentiation_Docking_Report.md",
+      "bytes": 19745,
+      "sha256": "a0e1c85f00829ced61b5de4d5fc5c676bca5c9334c6d82ac4afdd8c9eb71b9b3"
+    },
+    {
       "path": "studies/study07_scn8a_nav16_channelopathy/scripts/01_panel_config.py",
-      "bytes": 21498,
-      "sha256": "f9d5575f5b4900a9b505005f5604b87faf8b854c575c4acec8867fe1c6597571"
+      "bytes": 20986,
+      "sha256": "435fce379285e7130c10fe784080680b9e402f90d972eeaac73a68f930c1167d"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/scripts/02_run_production_hmr.py",
-      "bytes": 31099,
-      "sha256": "26f640aa0346819404b89859c280a7dfa1313a7eba46e970099e7af6bb416744"
+      "bytes": 30425,
+      "sha256": "b2436a7e73f2cace5524a27048a6087220c237fd5c29378d8bcd5b67325851c5"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/scripts/03_run_expanded35_ensemble_docking.py",
-      "bytes": 23417,
-      "sha256": "d720e52ed081eb564645f4f85d803729fd004f94d6e7e3aa0b9a0ecd60483ed1"
+      "bytes": 22936,
+      "sha256": "1d0238f75beef224fccc013d14a43820df699680749704995aadab0253cb9bf9"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/scripts/04_prepare_stage4_holo_complexes.py",
-      "bytes": 13496,
-      "sha256": "40c8405dac966ec3d29d772b72003f89fa664a70cc651988243dbfa5419e110d"
+      "bytes": 13190,
+      "sha256": "0f208c0eaf68fd9c854a5f83106ab1396e74f2dbc046a0cad8ceeadc544e5db7"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/scripts/05_run_stage4_holo_md_rescue.py",
-      "bytes": 38396,
-      "sha256": "dcb6b05ad5facdbec0cf98a7663ab900be0edd74291bb80b031bf0362f22374d"
+      "bytes": 37625,
+      "sha256": "0501c5df4ae7571cb596c4b6dc3efb6812e88b99f85491b33c39575fc9986554"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/scripts/06_analyze_stage4_holo_md.py",
-      "bytes": 22051,
-      "sha256": "f12d6f092d9b2350c73c1d285a1f4bf2e13c3cf1ac6a459f85aa0f561e956831"
+      "bytes": 21573,
+      "sha256": "067466c06e2f15b5fb5a24b19781d9e4c7e66c2d14c2bf8ecc3dbf2d5ff7b22a"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/scripts/07_s1p_8site_whole_channel_vina_scan.py",
+      "bytes": 22451,
+      "sha256": "c0ab242b34828a2fe7a04f5ff48b105b8f93936d62e9673c0592975e630d9893"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/scripts/08_s1p_10genotype_state_linkage_screen.py",
+      "bytes": 15856,
+      "sha256": "269bca04c53c5f8827627399f2a5ad0d7c683f5e20181fbc89ec2c0c514df2da"
+    },
+    {
+      "path": "studies/study07_scn8a_nav16_channelopathy/scripts/09_s1p_strain_electrostatics_vinardo_audit.py",
+      "bytes": 16900,
+      "sha256": "e08be976c82bb1f8e285d45130b0bedd5bdce816eb96fc6d6c5b48c62780ab9b"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/study.json",
-      "bytes": 13651,
-      "sha256": "db209a76498fea037ccfe6f43d7c0aaabdcd5fc8151db5421ec5ee8d4cb082d7"
+      "bytes": 14703,
+      "sha256": "58bd6c0f6fc7d080b8968804ba08afd8c69576a3fa8743cef2299eb72c396ff9"
     },
     {
       "path": "studies/study07_scn8a_nav16_channelopathy/videos/01_SCN8A_Executive_Video_Abstract_60s.mp4",
@@ -2021,28 +2086,28 @@
     },
     {
       "path": "studies/study19_fus_als_g3bp1_sg/scripts/01_audit_and_extract_p21.py",
-      "bytes": 34705,
-      "sha256": "ea158a8d8963972d715190017376b935575ac247108ce2aa9e47e24d1749bf1d"
+      "bytes": 35390,
+      "sha256": "a9e34a0d724e91b511d0e90c25a22bc870473036b1b832020c220c9638461bad"
     },
     {
       "path": "studies/study19_fus_als_g3bp1_sg/scripts/02_deep_mechanistic_and_tables_p21.py",
-      "bytes": 33400,
-      "sha256": "5739feeeaba3a9906d3478a40a4308b6763b4c90f967a0c7a4895c521d8220a6"
+      "bytes": 34013,
+      "sha256": "6d41d9a08af145cb6414aa709e9c54acc5dc7b6133dceb87a654c1ca042aac09"
     },
     {
       "path": "studies/study19_fus_als_g3bp1_sg/scripts/03_generate_figures_1_to_3_p21.py",
-      "bytes": 34428,
-      "sha256": "61e20403e1f7d8910017c1d2ecd0013a2a6b62b6547f4cb2f9c9a05b5f9e9664"
+      "bytes": 35038,
+      "sha256": "71f58f743068514fa9329e5e57e48e21cf3e39fda0a6d2596260f5e349752fc1"
     },
     {
       "path": "studies/study19_fus_als_g3bp1_sg/scripts/04_generate_figures_4_to_6_p21.py",
-      "bytes": 32782,
-      "sha256": "05cbdaabaf4b06fbfc717f9e34077c778b3fe9f2c43170038ccdc212951cdae9"
+      "bytes": 33368,
+      "sha256": "8eb6b1a6f09fdaf46eb6754fa0c65d0dfb5693f1f2e3a4b9b09f99b5ff59cd8f"
     },
     {
       "path": "studies/study19_fus_als_g3bp1_sg/scripts/05_build_executive_deck_p21.py",
-      "bytes": 27824,
-      "sha256": "39e859c5b6c9d79293b24225022eda4c76517167d289fedeb9d8b7a4c5d52200"
+      "bytes": 28288,
+      "sha256": "5e53e2250c43a59243cd04503deb6822e4b02752526d89b43d04e79f878fc040"
     },
     {
       "path": "studies/study19_fus_als_g3bp1_sg/scripts/run_p21_fus_g3bp1_campaign.py",
@@ -2171,43 +2236,43 @@
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/reports/Sim_P22_Comprehensive_Technical_Analysis_Report.md",
-      "bytes": 12794,
-      "sha256": "8020ad749556fca49b4338550ed20bfacc0a1c0ff6f24a3f4009a960004d879b"
+      "bytes": 12862,
+      "sha256": "c47021b05633ba986d4c13edc552d830c2de13a0ea0aa906d8b76ca44dec31ad"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/reports/Sim_P22_WetLab_Falsification_and_Translational_SOP.md",
-      "bytes": 3544,
-      "sha256": "eeb5cec048331bf5c0e0dec79d8955c564dcc5e8b2e397fd682ef998f5c16a3d"
+      "bytes": 3565,
+      "sha256": "9274a029d33f0445f548786e78f7178f64d0b75f99f13867cda6c437be918737"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/scripts/01_audit_and_extract_p22.py",
-      "bytes": 26110,
-      "sha256": "219eaa61adc5714dc979db1b99f4fb2b656cb4f6817c02c1e0d6bc47e9ec452d"
+      "bytes": 26616,
+      "sha256": "7fda9d791f7f1135bdbd7525c5121a80a26b1e6c4ff40e73a5f1b6666466d3cd"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/scripts/02_deep_mechanistic_and_tables_p22.py",
-      "bytes": 20898,
-      "sha256": "8d522bcd9b7d17673cbd5358e46262f89b4685d2667a1b78bd778f8747c96a40"
+      "bytes": 21263,
+      "sha256": "776a86a3edcf842ae60bb1c85af6d0cac056641bae059e3077b2b9ef39aeb344"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/scripts/03_generate_figures_1_to_3_p22.py",
-      "bytes": 31951,
-      "sha256": "bffcb6fdfb1c92fff9c3bdd130bba74652ada51261d92bb695349071264f59ea"
+      "bytes": 32530,
+      "sha256": "e5810d82e71d37c956226bfdc220e643f7c0942f7f669ad6843d6611a6feb4e7"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/scripts/04_generate_figures_4_to_6_p22.py",
-      "bytes": 25414,
-      "sha256": "780cf48050df1f2817efcab11f3c8f944b6925da3f03abdb59d991cc0aa84bdc"
+      "bytes": 25890,
+      "sha256": "d9fa3a7c01ef6f89227f454d5014d4403866ba533be565506a1664015d15bd30"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/scripts/05_build_executive_deck_p22.py",
-      "bytes": 21032,
-      "sha256": "4123f478c09d482eca2d7cb3f73ed050c9cc3e95eabfcee1598352e4f5bde255"
+      "bytes": 21380,
+      "sha256": "5b6397e609d21370fb48a3d09c1901629601a6ac292fea2bfdbb28b257445955"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/scripts/run_p22_vsd_batteries_campaign.py",
-      "bytes": 55089,
-      "sha256": "53a39304539aad70d4fac232e76ad274cfa99e299124462368f2f14f843f100d"
+      "bytes": 56186,
+      "sha256": "01ca94077d581400f3900f995f0116fd3b9f44fec9fd563324234fc53544ca1d"
     },
     {
       "path": "studies/study20_bioelectric_vsd_coupling/study.json",
