@@ -685,6 +685,7 @@ def main() -> None:
         "study18_simp2_signaling_atlas": (49, 980.0, 6, 60.0),
         "study19_fus_als_g3bp1_sg": (24, 720.0, 12, 180.0),
         "study20_bioelectric_vsd_coupling": (12, 360.0, 12, 300.0),
+        "study21_nav16_r1617q_vsd_ais": (18, 540.0, 12, 300.0),
     }
     cg_slabs = 189
     cg_ns = 2079.0

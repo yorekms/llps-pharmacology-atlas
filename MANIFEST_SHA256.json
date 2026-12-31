@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2026-12-30T10:50:41+00:00",
-  "file_count": 719,
-  "total_bytes": 386643080,
+  "generated_at": "2026-12-31T13:00:18+00:00",
+  "file_count": 749,
+  "total_bytes": 397382858,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -2223,6 +2223,156 @@
       "path": "studies/study20_bioelectric_vsd_coupling/videos/02_Channelome_PIP2_Debye_and_PKA_Isostructural_Shunt_1080p.mp4",
       "bytes": 1489740,
       "sha256": "c34ae99a10d653a7d9969370ba62afb5fb3beca48785d9dc2d29dfa7426ba1e0"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/apps/nav16_8fhd_r1617q_allatom_4d_studio.html",
+      "bytes": 408463,
+      "sha256": "91138f887c679d8938fd0def37c0fe8ef4fc898ee2b27704bff9bdfdc267f01f"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/apps/nav16_r1617q_vsd_ais_cockpit.html",
+      "bytes": 74913,
+      "sha256": "07d55cd54422a237b25fdbaaaceeb47128e3968ef4eaae7e59815a3eb756f3d8"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/LIVE_SIM_P23_NAV16_R1617Q_SUMMARY.csv",
+      "bytes": 7624,
+      "sha256": "4d747f29361a4c03cc52d86faed71a11f046df3f5bde60c1df84aa4d3f668ea3"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/p23_manifest.json",
+      "bytes": 35911,
+      "sha256": "b56fef66996c954da0f5773ca5e85de6f2f53de87c260a7dcce38f2e729086d9"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table1_Master_30_Jobs_Verified_Audit.csv",
+      "bytes": 6925,
+      "sha256": "fc42a98c04ec6930bc3a332abe31b54c4c64b395f3d39c520b430b80b28b7112"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table2_P23B_AllAtom_8FHD_VSD_PerReplicate_Audit.csv",
+      "bytes": 8251,
+      "sha256": "871e8ee43be11804d2c6546050f50cd093e79f55b62f644ce639a913f8e45540"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table3_P23B_2x3_Genotype_x_Condensate_Group_Stats.csv",
+      "bytes": 10827,
+      "sha256": "bbbff3587252dc510743504cd0530d2c7cdf6f896adf6a4bf9e840f8228c8d03"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table4_P23B_Factorial_ANOVA_and_Hypothesis_Tests.csv",
+      "bytes": 13625,
+      "sha256": "ed6a9f43037c244570a2bd636348d110616edbb09fa5f03196e3d02e96f2a1fc"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table5_P23A_AIS_Membrane_Wetting_and_Donnan_Audit.csv",
+      "bytes": 4409,
+      "sha256": "01556b9505bf70e550169ab82083299e0493af3e5b94e66fcf7470eeed0fc770"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table6_P23C_AIS_Epilepsy_Drug_Partitioning_DeltaG.csv",
+      "bytes": 2785,
+      "sha256": "bee0e91d3fd7da774874c77a2eee6b69084064c20ca29fb19d03ba748cbc7b71"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table7_CrossCampaign_SimP22_CiVSP_vs_SimP23_HumanNav16_DIV.csv",
+      "bytes": 1437,
+      "sha256": "b336702669757b04e144a1e2a57f049f2821c71ebf06ec6844f0f03f008bfe8f"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table8_Translational_R1617Q_Cortical_PatchClamp_Bridge.csv",
+      "bytes": 2037,
+      "sha256": "1bdc85c53c5d8bd87dc5884a8721439b5e672b9c3cec435751c90a4a6ae731be"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig1_P23B_Human_Nav16_DIV_S4_R1617Q_2x3_Factorial_Gating_Discovery.png",
+      "bytes": 1668793,
+      "sha256": "73607337c67490887987292af690afa988b1590c01359a9c12e3d45374946c4a"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig2_P23B_PME_Poisson_Electrostatics_Donnan_and_EField_Decomposition.png",
+      "bytes": 992335,
+      "sha256": "2a235886334fb944c4551723ba36118aba4e5a59de217395d8e704ce404955fd"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig3_P23B_3D_VSD_Allostery_PerResidue_RMSF_and_SimP22_Comparison.png",
+      "bytes": 796676,
+      "sha256": "f3ec0cd82257b80356e6e867bfc85393160bc04938de05feb62b38abec0f7619"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig4_P23A_AIS_2DPM_Condensate_Wetting_Kinase_and_PIP2_Switches.png",
+      "bytes": 1088980,
+      "sha256": "04138086a71adde3a945872ee5d3afb9c9d1af9083f3ed60ce76af1b7e947fef"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig5_P23C_Precision_Epilepsy_AED_AIS_Partitioning_and_Thermodynamics.png",
+      "bytes": 718127,
+      "sha256": "99c6b8699bb62589cec463bca054ffb35a06fb7b3a0fd31de1558e73245a3c43"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig6_Translational_R1617Q_Layer45_Electrophysiology_Bridge_and_Master_Synthesis.png",
+      "bytes": 923497,
+      "sha256": "c0d1050a10b08b05a1a3b37c4584374ac84e82bbdac22f52a0a66f9720c83a6d"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/8FHD_Nav16_R1617Q_Anionic_Neg40e_DIV_S4_Complex.pdb",
+      "bytes": 149257,
+      "sha256": "560bd4196eff88b79454aeeeb003fce9666737f98b42738c4da43d9f9152c257"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/8FHD_Nav16_WT_Anionic_Neg40e_DIV_S4_Complex.pdb",
+      "bytes": 149562,
+      "sha256": "7dfb632ba80a8bcfd27d2824be346a02ef544983111afdb27e09962ec82fc477"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/8FHD_Nav16_WT_Cationic_Pos40e_DIV_S4_Complex.pdb",
+      "bytes": 154812,
+      "sha256": "1acc73fe812c366ba390eadb24f657df08def72781cb1e676d76e3ada83e443f"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/reports/Sim_P23_Comprehensive_Technical_Analysis_Report.md",
+      "bytes": 39198,
+      "sha256": "759281a4e0d6db3a1991f4b301df047564f89386e52e474761333108a5c435b8"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/reports/Sim_P23_WetLab_Falsification_and_Translational_SOP.md",
+      "bytes": 7485,
+      "sha256": "7700a0d995e61e5d0044876b4f4b5d2e94a9257ac309f31ae0b8d230f1d97fc5"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/scripts/01_extract_and_audit_p23.py",
+      "bytes": 53256,
+      "sha256": "0d7be5eea88c2069da0ca03a06d51df35739a93bc2778ce89f236d09a1e26fea"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/scripts/02_generate_figures_p23.py",
+      "bytes": 47335,
+      "sha256": "9b7a10c131c01320f0412016a6dc8ccf1cdb3c84034e113a02d8353a30d1cc31"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/scripts/03_build_executive_deck_p23.py",
+      "bytes": 27825,
+      "sha256": "37030490441b44b79ca6088ffaa8b913b0fd1dac62e62574adbc18a1ae48be20"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/scripts/run_p23_nav16_r1617q_campaign.py",
+      "bytes": 57366,
+      "sha256": "7cc29e0af360714e19e7eb4d0f3808346957db65d9325e6209260134028fe456"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/study.json",
+      "bytes": 20058,
+      "sha256": "dc767e3f0a6751ac81bb47c82292cc8380d18287a83eceab3a207e1a9ca67625"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/videos/01_AllAtom_8FHD_Nav16_WT_vs_R1617Q_DIV_S4_Coupling_1080p.mp4",
+      "bytes": 2343181,
+      "sha256": "31f84ce8c03df70ada68069fbe9a036705af580a7bdbb07f562fd887ee478ccd"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/videos/02_AIS_CK2_PKA_PIP2_Triad_and_Layer45_R1617Q_AED_Rescue_1080p.mp4",
+      "bytes": 924828,
+      "sha256": "5d2307819f3a401388286863bd336e4cd0ba8afa9824fc7424d8bf79ac3d5493"
     },
     {
       "path": "studies/wave01_synaptic_neuropsych/data/bootstrap_and_exact_tests_summary.json",

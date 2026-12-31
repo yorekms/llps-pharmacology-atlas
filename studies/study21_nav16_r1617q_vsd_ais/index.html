@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 21 · SCN8A Nav1.6 p.R1617Q DIV S4 &amp; AIS Coupling — Human Nav1.6 (SCN8A 8FHD) Domain IV S4 Epilepsy p.R1617Q &amp; Bioelectric AIS Condensate-Gating Coupling Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 21 · SCN8A Nav1.6 p.R1617Q DIV S4 &amp; AIS Coupling</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-rose">Study 21 · SCN8A Nav1.6 p.R1617Q DIV S4 &amp; AIS Coupling</span>
+        <span class="badge badge-emerald">Completed (30/30 GPU Runs = 840 ns · 2×3 All-Atom 8FHD PME + 18 AIS 2D-PM CG)</span>
+        <span class="badge badge-sky">SCN8A Developmental &amp; Epileptic Encephalopathy (p.R1617Q DEE) &amp; Layer 4–5 Cortical Pyramidal Ramp Hyperexcitability</span>
+        <span class="badge badge-violet">Completed 2026-12-31</span>
+      </div>
+      <h1>Human Nav1.6 (SCN8A 8FHD) Domain IV S4 Epilepsy p.R1617Q &amp; Bioelectric AIS Condensate-Gating Coupling Atlas</h1>
+      <p class="lead">Across 30 explicit GPU trajectories (840 ns MD), wetting an anionic (−40e) condensate battery onto human Nav1.6 (8FHD) DIV S1–S4 pulls WT DIV S4 inward by +3.40 Å* Cζ / +4.02 Å* Cα (4.8× larger than Ci-VSP 4G7V, dragging R1626 +4.43 Å across the F1561 plug), whereas epilepsy p.R1617Q retracts S4 +2.26 Å** at rest (−1.12 e*** lost gating charge) and inverts anionic condensate coupling (+4.63 Å** Cζ / +5.02 Å** Cα interaction) despite an identical −39.0 mV K+ battery—explaining Layer 4–5 cortical ramp bursting (70 spikes, ~93 Hz) and confirming barrier-free AIS access for neutral Relutrigine and Cenobamate (|ΔG| ≤ 0.23 kJ/mol).</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: All-Atom 8FHD Human Nav1.6 DIV S1–S4 VSD (WT vs. p.R1617Q × ±40e) · CK2/PKA/PIP2 AIS Switches · 6 Clinical AEDs &amp; Layer 4–5 Cortical Patch-Clamp</span>
+        <span class="study-meta-pill">Origin: 3-GPU CUDA Fleet (Rig3 · Patel_Lab_AA · Patel_Lab_AI · 40.86 GPU-hr)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=nav16_r1617q_vsd">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300–350 DPI Figures (6)</a>
+        <a class="btn" href="#videos-section">Watch 3D MD Movies (2)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+      
+      <div class="callout" style="margin:1.1rem 0 0;border-left-color:#38bdf8;">
+        <div class="callout-title">Companion Structural &amp; Channelopathy Studies: Study 20 (Ci-VSP 4G7V VSD) &amp; Study 7 (SCN8A 35-Drug Precision Atlas)</div>
+        <p style="margin:0 0 0.65rem;">Study 20 proved ±40e condensate batteries torque the 4-arginine Ci-VSP (4G7V) sensor (+0.71 Å); Study 21 embeds the human 5-arginine Nav1.6 (8FHD) Domain IV fast-inactivation VSD directly in POPC, uncovering a 4.8× larger WT anionic gating stroke (+3.40 Å Cζ / +4.02 Å* Cα, pulling R1626 +4.43 Å across F1561) that epilepsy p.R1617Q retracts +2.26 Å** at rest and inverts (+4.63 Å** Cζ / +5.02 Å** Cα interaction), bridging directly to our Layer 4–5 cortical mouse patch-clamp recordings and Study 7&#x27;s 35-drug SCN8A rescue atlas.</p>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="../study20_bioelectric_vsd_coupling/index.html">Open Study 20 (4G7V VSD v2) →</a> <a class="btn btn-sm btn-emerald" href="../../scn8a-atlas.html">Open Study 7 (SCN8A 35-Drug Portal) ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">+4.63 Å**</div>
+            <div class="kpi-label">R1617Q × Battery Inversion</div>
+            <div class="kpi-sub">WT +3.40 Å* vs R1617Q −1.23 Å (Cα +5.02 Å**, p=0.0036)</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">−1.12 e***</div>
+            <div class="kpi-label">Baseline Gating-Charge Loss</div>
+            <div class="kpi-sub">Q_ext 3.97 → 2.85 e (p=5.0e-6) &amp; +2.26 Å** retraction</div>
+          </div>
+          <div class="kpi-card ">
+            <div class="kpi-value">−15.1 mV</div>
+            <div class="kpi-label">CK2 AIS Anionic Battery</div>
+            <div class="kpi-sub">PKA 20.9× FGF14 release &amp; 2,410× PIP2 AIS Triad</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">≤0.23 kJ/mol</div>
+            <div class="kpi-label">Barrier-Free AED AIS Access</div>
+            <div class="kpi-sub">Relutrigine, Cenobamate, GS967 &amp; NBI-921352 (&lt;0.09 RT)</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>De novo heterozygous SCN8A p.Arg1617Gln (p.R1617Q) neutralizes the outermost gating arginine (R1) of the human Nav1.6 Domain IV voltage sensor—the dedicated trigger for fast inactivation—producing severe developmental &amp; epileptic encephalopathy and relentless Layer 4–5 cortical pyramidal ramp hyperexcitability (RMP −53.2 mV, threshold −50.9 mV, 70 sustained spikes at ~93 Hz in Scn8a^{R1617Q/+} mouse slices). At the axon initial segment (AIS), Nav1.6 sits inside dense, kinase-tuned Ankyrin-G, FGF14, and AKAP5 condensates. How does losing R1617 alter DIV S4 structural register, sever homeostatic anionic condensate-to-VSD bioelectric braking, and affect whether precision persistent-Na+ (INaP) epilepsy drugs can permeate the phosphorylated AIS brush?</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>Across 12 × 25 ns = 300 ns explicit-water Amber14/Lipid17/TIP3P-FB POPC + 100 mM KCl PME simulations (~45.5k atoms/run, zero PBC tears max Cα–Cα = 4.12 Å, stationarity r = 0.969), wetting an intracellular anionic (−40e) battery onto WT human Nav1.6 (8FHD) DIV S1–S4 generates a −37.05 ± 3.21 mV Nernst–Donnan potential (4.61× K+ / 0.32× Cl−), doubles the inward ion+condensate core electric field (+178.6 → +348.3 mV/nm), and pulls DIV S4 +3.40 Å inward on 5-locus Cζ (p = 0.0467*; pooled p = 0.0309*) and +4.02 Å on pure 1617–1629 backbone Cα (p = 0.0310*; pooled p = 0.0134*), physically dragging R1626 (R4) +4.43 Å across the F1561 hydrophobic plug (−0.59 → +3.85 Å) while cationic (+40e, +44.73 mV) restores S4 extracellularly (−7.71 Å). Epilepsy p.R1617Q breaks the extracellular 1617–Glu1551 anchor (+2.60 Å widening), retracting DIV S4 +2.26 Å inward at rest (p = 0.0038**, g = +9.23; 93% pure backbone Cα shift +2.09 Å, p = 0.0307*), pre-placing R1626 below F1561 (+1.49 Å), and collapsing extracellular gating charge −1.12 e (3.97 → 2.85 e, F(1,6) = 238.3, p = 5.0e-6***). Crucially, under an identical −38.99 ± 5.75 mV anionic battery (p = 0.80 vs. WT), R1617Q fails to pull inward and inverts to −1.23 Å outward—producing a +4.63 Å Cζ (p = 0.0056**) / +5.02 Å pure Cα (p = 0.0036**) Genotype × Condensate interaction! In 18 × 30 ns = 540 ns exact-Debye (λ_D = 0.7785 nm) 2D-PM AIS CG slabs, CK2 4pS phosphorylation of the Nav1.6 II–III loop deepens the physiological AnkG anionic battery from −11.47 to −15.13 mV, PKA 4pS tunes FGF14 retention down 20.9× (Kp 446.5 → 21.3×, ΔΔG = +7.84 kJ/mol), PIP2 (−0.40 e/nm²) ignites 2,410× cooperative Nav1.6–AnkG–AKAP5 triad condensation (abolished to 0.99× by 300 mM salt), and all 5 neutral clinical AEDs (GS967, Cenobamate, Phenytoin, NBI-921352, Relutrigine/PRAX-562) traverse phosphorylated AIS brushes barrier-free (Kp = 0.915–1.053, |ΔG| ≤ 0.23 kJ/mol &lt; 0.09 RT), versus +23.8% inner-leaflet focusing for cationic Lidocaine (+1e).</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">DIV-VSD Aryl-Sulfonamide Inhibitors (NBI-921352 / XEN901 — Direct DIV S4 Arginine Engagement)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Neutral Pore-State Persistent-Na+ (INaP) Blockers (Relutrigine / PRAX-562 &amp; Cenobamate, Q = 0)</h3>
+            <p style="margin-bottom:0;">While NBI-921352 permeates the AIS brush cleanly (Kp = 0.926), its binding pocket directly coordinates the DIV S4 outer arginines disrupted by p.R1617Q (+2.26 Å retracted, −1.12 e collapsed). Neutral open/inactivated-pore INaP blockers (Relutrigine Kp = 0.915, Cenobamate Kp = 1.027, GS967 Kp = 1.053) bypass the broken DIV sensor and permeate AIS brushes with |ΔG| ≤ 0.23 kJ/mol and 0% Donnan penalty.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Cationic Local Anesthetics &amp; Basic Class I Blockers (Lidocaine +1e, Flecainide — AIS &amp; Vesicle Sensitive)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Donnan-Immune Neutral Ramp-Spiking Suppressors (Cenobamate / Relutrigine Pharmacophore)</h3>
+            <p style="margin-bottom:0;">Cationic +1e blockers enrich +23.8% in the 3–9 nm negatively charged AIS inner-leaflet brush (Lidocaine Kp_3-9nm = 1.238) and fluctuate with CK2 (−11.5 → −15.1 mV) and PKA (+6.7 → +4.8 mV) phosphorylation state, whereas Q = 0 INaP leads deliver uniform, kinase-invariant concentration directly to Nav1.6 at the proximal AIS.</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Unbuffered CK2-Driven AIS Bioelectric Braking (Broken in p.R1617Q, +4.63 Å** Interaction)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Mechanistic CK2 (CX-4945) &amp; PKA (FGF14) Double-Dissociation Biomarker Assay</h3>
+            <p style="margin-bottom:0;">Because CK2 deepens the II–III/AnkG AIS anionic battery (−11.5 → −15.1 mV) that pulls WT DIV S4 inward (+3.40 Å*) but fails to couple in R1617Q (−1.23 Å), acute CX-4945 blockade separates WT from R1617Q cortical slices cleanly while PKA-regulated FGF14 dissociation (20.9× Kp drop) provides a secondary targetable axis for INaP suppression.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Basal AIS Kinase Tone (CK2 / PKA) &amp; Cortical Layer 4–5 Ramp Interplay in Scn8a^{R1617Q/+} Mice vs. Human DEE: Although human and mouse Nav1.6 DIV S1–S4 (residues 1515–1645, including F1561, E1551, and R1617–R1629) are 100% conserved—validating Scn8a^{R1617Q/+} Layer 4–5 pyramidal recordings (RMP −53.2 mV, 70 ramp spikes at ~93 Hz) as a faithful structural model—rodent AKAP150 diverges from human AKAP5 in acidic insert charge density and baseline cortical slices differ in CK2/PKA tone, requiring explicit CX-4945 and Forskolin clamp controls when translating AIS condensate modulation to human neurons.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>SCN8A p.Arg1617Gln (p.R1617Q — Pathogenic DEE Hotspot, DIV S4 R1) — Directly simulated here: +2.26 Å** baseline S4 inward retraction, −1.12 e*** extracellular gating charge loss, +2.60 Å E1551 unpinning, and +4.63 Å** / +5.02 Å** Cα inversion of anionic AIS battery coupling.</li>
+<li>SCN8A DIV S4 R2–R4 Epilepsy Variants (p.R1620L/Q, p.R1623Q, p.R1626Q) — Perturb the exact R1626 (+4.43 Å across F1561) and R1620/R1623 inner-vestibule ratcheting rungs resolved in our single-residue P23B trajectories.</li>
+<li>SCN8A II–III Loop CK2 Phospho-Motif &amp; AnkG-Anchor Variants (residues 1086–1124) — Impair the −11.47 → −15.13 mV physiological anionic AnkG AIS battery mapped in Suite P23A (P23A_05 / P23A_06).</li>
+<li>SCN8A C-Terminal PKA / FGF14 Interface Variants &amp; ANK3 / FGF14 / AKAP5 AIS Scaffold Variants — Alter the 20.9× PKA-gated FGF14 retention switch (P23A_07 / P23A_08) and 2,410× PIP2 cooperative AIS triad (P23A_11).</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">All 30/30 GPU trajectories (840.0 ns combined MD, 40.86 GPU-hr across 3 CUDA workstations) completed with zero errors and were audited strictly on CPU (CUDA_VISIBLE_DEVICES=&#x27;&#x27;). Suite P23B (12 × 25 ns explicit-water Amber14/Lipid17/TIP3P-FB POPC + human 8FHD DIV S1–S4 PME, 2 × 3 × n = 2) passed four rigorous controls: (1) zero PBC tears across 3,000 frames (max Cα–Cα = 4.12 Å, S1–S3 RMSD = 1.37–2.27 Å, early/late stationarity r = 0.969); (2) pure backbone Cα (1617–1629) and chemically identical R2–R5 Cζ controls eliminated Arg-CZ vs. Gln-CD length bias and strengthened the headline WT stroke (+4.02 Å*, p = 0.0310*) and 2 × 2 interaction (+5.02 Å**, p = 0.0036**); (3) periodic FFT-Poisson and thermodynamic Nernst–Donnan ψ_{K/Cl} eliminated open-boundary ion-wrap drift (Condensate F(2,6) = 215.5, p = 3.0e-6***; WT vs R1617Q battery parity p = 0.80); and (4) n = 2 biological replicates per cell provide exact df = 2 pairwise / df = 4 interaction / df = 6 pooled ANOVA inference, transparently noting wider inter-replicate spread in R1617Q + Cationic (+40e) due to two unpinned Q1617 tip conformations. Suite P23A/P23C (18 × 30 ns CALVADOS-2 exact-λ_D 2D-PM CG) verified Slab/Disp parity (ΔV_D = 0.32 mV), 300 mM high-salt falsification (Kp = 0.992×), and paired regularized Kp with bounded 0–20 nm wet mass fractions f_wet.</p>
+    </div>
+
+    
+      <div class="section-head" id="apps-section">
+        <div>
+          <h2>Interactive Client-Side Dashboards &amp; Compound Explorers (2 Apps)</h2>
+          <p>Zero-dependency standalone interactive apps running live in your browser directly from GitHub Pages.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · 408 KB</span>
+                  <a class="btn btn-sm btn-primary" href="apps/nav16_8fhd_r1617q_allatom_4d_studio.html" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>nav16 8fhd r1617q allatom 4d studio</h3>
+                <p style="margin-bottom:0;">4D Explicit-Water All-Atom 8FHD Human Nav1.6 DIV S1–S4 Trajectory WebGL Studio: scrub Kabsch-aligned 0–25 ns unwrapped 131-residue Cα trajectories comparing WT Bare, WT + Anionic −40e (+4.02 Å* backbone stroke dragging R1626 +4.43 Å past the gold F1561 plug), WT + Cationic +40e, R1617Q Bare (+2.26 Å** retracted &amp; 19.7° tilted), and R1617Q + Anionic −40e (+4.63 Å** coupling inversion).</p>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · 75 KB</span>
+                  <a class="btn btn-sm btn-primary" href="apps/nav16_r1617q_vsd_ais_cockpit.html" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>nav16 r1617q vsd ais cockpit</h3>
+                <p style="margin-bottom:0;">Human Nav1.6 p.R1617Q DIV S4 Bioelectric Coupling, AIS Kinase/PIP2 Switchboard &amp; Layer 4–5 Cortical Ramp Cockpit: interactively compare all 6 WT vs. R1617Q × ±40e all-atom trajectories (0–25 ns), per-arginine R1617–R1629 vs. F1561 register shifts, all 12 P23A AIS kinase/PIP2 wetting states, all 6 P23C clinical epilepsy drugs, and live Layer 4–5 ramp Boltzmann h_∞(V) / INaP pharmacology rescue.</p>
+              </div></div>
+
+    
+      <div class="section-head" id="videos-section">
+        <div>
+          <h2>All-Atom 3D Molecular Dynamics Cinema (2 Movies)</h2>
+          <p>Play directly inline (H.264 1080p) or download for presentations and lab meetings.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="videos/01_AllAtom_8FHD_Nav16_WT_vs_R1617Q_DIV_S4_Coupling_1080p.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · 2.34 MB</span>
+                    <a class="btn btn-sm" href="videos/01_AllAtom_8FHD_Nav16_WT_vs_R1617Q_DIV_S4_Coupling_1080p.mp4" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">01 AllAtom 8FHD Nav16 WT vs R1617Q DIV S4 Coupling 1080p</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Full-HD 1080p split-screen explicit-water POPC + human 8FHD Nav1.6 DIV S1–S4 PME cinema (0–25 ns, zero PBC jumps): Left = WT + Anionic −40e battery (−37.1 mV, 4.61× K+) pulling DIV S4 +3.40 Å* Cζ / +4.02 Å* Cα inward and dragging R1626 +4.43 Å across the gold F1561 plug; Right = Epilepsy p.R1617Q + Anionic −40e (−39.0 mV, 4.35× K+) showing baseline retraction and +4.63 Å** inverted coupling with synchronized live Δz(t) and Q_ext telemetry.</span>
+                </div>
+              </article>
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="videos/02_AIS_CK2_PKA_PIP2_Triad_and_Layer45_R1617Q_AED_Rescue_1080p.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · 925 KB</span>
+                    <a class="btn btn-sm" href="videos/02_AIS_CK2_PKA_PIP2_Triad_and_Layer45_R1617Q_AED_Rescue_1080p.mp4" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">02 AIS CK2 PKA PIP2 Triad and Layer45 R1617Q AED Rescue 1080p</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Full-HD 1080p split-screen AIS multiphysics &amp; translational epilepsy cinema (0–30 ns): Left = Suite P23A exact-Debye AIS wetting switches (CK2 −15.1 mV AnkG anionic battery, PKA 20.9× FGF14 release, 2,410× PIP2 Nav1.6–AnkG–AKAP5 triad &amp; 300 mM falsifier); Right = Suite P23C barrier-free Relutrigine/Cenobamate AIS permeation (|ΔG| ≤ 0.23 kJ/mol) vs. cationic Lidocaine (+23.8% inner-leaflet focusing) coupled to Layer 4–5 cortical R1617Q ramp INaP rescue.</span>
+                </div>
+              </article></div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300–350 DPI Scientific Figures (6 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_P23B_Human_Nav16_DIV_S4_R1617Q_2x3_Factorial_Gating_Discovery.png", "Fig1 P23B Human Nav16 Div S4 R1617Q 2X3 Factorial Gating Discovery", "Headline 2\u00d73 Factorial Discovery (Suite P23B, 12 \u00d7 25 ns All-Atom Explicit POPC + Human 8FHD Nav1.6 DIV S1\u2013S4 PME): (A) Full 0\u201325 ns equilibrated trajectories showing WT DIV S4 (C\u03b6 vs. F1561 plug) plunging inward under the Anionic \u221240e battery (\u22127.99 \u2192 \u22124.59 \u00c5, +3.40 \u00c5* inward stroke) while Cationic +40e restores the extracellular fast-inactivation state (\u22127.71 \u00c5), whereas epilepsy p.R1617Q starts retracted +2.26 \u00c5** at rest (\u22125.74 \u00c5) and inverts outward (\u22126.97 \u00c5) under Anionic \u221240e. (B) Genotype \u00d7 Condensate interaction crossing diagram proving a +4.63 \u00c5** C\u03b6 (p = 0.0056**) / +5.02 \u00c5** pure backbone C\u03b1 (p = 0.0036**) coupling inversion. (C) Pure backbone C\u03b1 audit confirming 93% true helical translation without Arg/Gln sidechain-length artifact. (D) Single-residue R1617\u2013R1629 register map revealing that WT + Anionic pulls R1626 (R4) +4.43 \u00c5 across the F1561 hydrophobic plug (\u22120.59 \u2192 +3.85 \u00c5), whereas R1617Q already places R1626 below F1561 at baseline (+1.49 \u00c5). (E) Extracellular gating charge Q_ext collapses \u22121.12 e*** in R1617Q (3.97 \u2192 2.85 e, F(1,6) = 238.3, p = 5.0e-6) and locks insensitive to anionic polarization.")'>
+              <img src="figures/Fig1_P23B_Human_Nav16_DIV_S4_R1617Q_2x3_Factorial_Gating_Discovery.png" alt="Fig1 P23B Human Nav16 Div S4 R1617Q 2X3 Factorial Gating Discovery" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 P23B Human Nav16 Div S4 R1617Q 2X3 Factorial Gating Discovery</strong>
+              <span>Headline 2×3 Factorial Discovery (Suite P23B, 12 × 25 ns All-Atom Explicit POPC + Human 8FHD Nav1.6 DIV S1–S4 PME): (A) Full 0–25 ns equilibrated trajectories showing WT DIV S4 (Cζ vs. F1561 plug) plunging inward under the Anionic −40e battery (−7.99 → −4.59 Å, +3.40 Å* inward stroke) while Cationic +40e restores the extracellular fast-inactivation state (−7.71 Å), whereas epilepsy p.R1617Q starts retracted +2.26 Å** at rest (−5.74 Å) and inverts outward (−6.97 Å) under Anionic −40e. (B) Genotype × Condensate interaction crossing diagram proving a +4.63 Å** Cζ (p = 0.0056**) / +5.02 Å** pure backbone Cα (p = 0.0036**) coupling inversion. (C) Pure backbone Cα audit confirming 93% true helical translation without Arg/Gln sidechain-length artifact. (D) Single-residue R1617–R1629 register map revealing that WT + Anionic pulls R1626 (R4) +4.43 Å across the F1561 hydrophobic plug (−0.59 → +3.85 Å), whereas R1617Q already places R1626 below F1561 at baseline (+1.49 Å). (E) Extracellular gating charge Q_ext collapses −1.12 e*** in R1617Q (3.97 → 2.85 e, F(1,6) = 238.3, p = 5.0e-6) and locks insensitive to anionic polarization.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_P23B_PME_Poisson_Electrostatics_Donnan_and_EField_Decomposition.png", "Fig2 P23B Pme Poisson Electrostatics Donnan And Efield Decomposition", "All-Atom PME Periodic FFT-Poisson Electrostatics, Nernst\u2013Donnan Battery Invariance & Core Electric-Field Decomposition (Suite P23B): (A\u2013B) Transmembrane K+ and Cl\u2212 molarity profiles across the POPC bilayer showing identical intracellular Donnan ion batteries in WT (4.61\u00d7 K+ / 0.32\u00d7 Cl\u2212 under \u221240e; 0.16\u00d7 K+ / 3.35\u00d7 Cl\u2212 under +40e) and R1617Q (4.35\u00d7 K+ / 0.27\u00d7 Cl\u2212 under \u221240e; 0.27\u00d7 K+ / 3.60\u00d7 Cl\u2212 under +40e). (C) Thermodynamic Nernst\u2013Donnan potential \u03c8_{K/Cl} across all 6 conditions demonstrating an 81.8 mV bipolar WT swing (\u221237.05 to +44.73 mV; Condensate ANOVA F(2,6) = 215.5, p = 3.0e-6***) and statistical parity between WT and R1617Q under Anionic \u221240e (\u221237.05 vs. \u221238.99 mV, p = 0.80), proving the R1617Q inversion is an intrinsic voltage-sensor failure rather than a battery failure. (D\u2013E) Periodic 1D FFT-Poisson potential decomposition (ions + peptides vs. lipid dipole vs. water cancellation) and hydrophobic-core electric field E_z(|z| \u2264 1.2 nm), showing Anionic \u221240e amplifies the inward ion+peptide driving field from +178.6 to +348.3 mV/nm (WT) and +509.1 mV/nm (R1617Q).")'>
+              <img src="figures/Fig2_P23B_PME_Poisson_Electrostatics_Donnan_and_EField_Decomposition.png" alt="Fig2 P23B Pme Poisson Electrostatics Donnan And Efield Decomposition" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 P23B Pme Poisson Electrostatics Donnan And Efield Decomposition</strong>
+              <span>All-Atom PME Periodic FFT-Poisson Electrostatics, Nernst–Donnan Battery Invariance &amp; Core Electric-Field Decomposition (Suite P23B): (A–B) Transmembrane K+ and Cl− molarity profiles across the POPC bilayer showing identical intracellular Donnan ion batteries in WT (4.61× K+ / 0.32× Cl− under −40e; 0.16× K+ / 3.35× Cl− under +40e) and R1617Q (4.35× K+ / 0.27× Cl− under −40e; 0.27× K+ / 3.60× Cl− under +40e). (C) Thermodynamic Nernst–Donnan potential ψ_{K/Cl} across all 6 conditions demonstrating an 81.8 mV bipolar WT swing (−37.05 to +44.73 mV; Condensate ANOVA F(2,6) = 215.5, p = 3.0e-6***) and statistical parity between WT and R1617Q under Anionic −40e (−37.05 vs. −38.99 mV, p = 0.80), proving the R1617Q inversion is an intrinsic voltage-sensor failure rather than a battery failure. (D–E) Periodic 1D FFT-Poisson potential decomposition (ions + peptides vs. lipid dipole vs. water cancellation) and hydrophobic-core electric field E_z(|z| ≤ 1.2 nm), showing Anionic −40e amplifies the inward ion+peptide driving field from +178.6 to +348.3 mV/nm (WT) and +509.1 mV/nm (R1617Q).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_P23B_3D_VSD_Allostery_PerResidue_RMSF_and_SimP22_Comparison.png", "Fig3 P23B 3D Vsd Allostery Perresidue Rmsf And Simp22 Comparison", "3D Allosteric Coupling Mechanism, Four-Coordinate Sensitivity Audit & Cross-Campaign Comparison vs. Study 20 (Ci-VSP 4G7V): (A) Kabsch-aligned 3D S1\u2013S4 cross-sections contrasting WT Bare, WT + Anionic \u221240e (R1626 crossing F1561 plug), R1617Q Bare (+2.26 \u00c5 slumped & 19.7\u00b0 tilted helix), and R1617Q + Anionic \u221240e (straightened to 11.8\u00b0 without downward transfer). (B) Sensitivity audit across all four S4 coordinate definitions (5-locus C\u03b6/C\u03b4, chemically identical R2\u2013R5 C\u03b6, pure 1617\u20131629 backbone C\u03b1, and Kabsch S1\u2013S3 bundle axis) confirming that pure C\u03b1 strengthens both the WT stroke (+4.02 \u00c5*) and 2\u00d72 interaction (+5.02 \u00c5**). (C) Per-residue C\u03b1 RMSF across residues 1515\u20131645 and internal countercharge distances showing p.R1617Q unpins the extracellular 1617\u2013Glu1551 anchor by +2.60 \u00c5 (14.55 \u2192 17.16 \u00c5) and crowds R1623 against F1561. (D) Head-to-head comparison with Study 20 (Sim_P22 Ci-VSP 4G7V) proving human Nav1.6 DIV S4 delivers a 4.8\u00d7 C\u03b6 (5.7\u00d7 C\u03b1) larger anionic gating stroke (+3.40 / +4.02 \u00c5 vs. +0.71 \u00c5 in Ci-VSP).")'>
+              <img src="figures/Fig3_P23B_3D_VSD_Allostery_PerResidue_RMSF_and_SimP22_Comparison.png" alt="Fig3 P23B 3D Vsd Allostery Perresidue Rmsf And Simp22 Comparison" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 P23B 3D Vsd Allostery Perresidue Rmsf And Simp22 Comparison</strong>
+              <span>3D Allosteric Coupling Mechanism, Four-Coordinate Sensitivity Audit &amp; Cross-Campaign Comparison vs. Study 20 (Ci-VSP 4G7V): (A) Kabsch-aligned 3D S1–S4 cross-sections contrasting WT Bare, WT + Anionic −40e (R1626 crossing F1561 plug), R1617Q Bare (+2.26 Å slumped &amp; 19.7° tilted helix), and R1617Q + Anionic −40e (straightened to 11.8° without downward transfer). (B) Sensitivity audit across all four S4 coordinate definitions (5-locus Cζ/Cδ, chemically identical R2–R5 Cζ, pure 1617–1629 backbone Cα, and Kabsch S1–S3 bundle axis) confirming that pure Cα strengthens both the WT stroke (+4.02 Å*) and 2×2 interaction (+5.02 Å**). (C) Per-residue Cα RMSF across residues 1515–1645 and internal countercharge distances showing p.R1617Q unpins the extracellular 1617–Glu1551 anchor by +2.60 Å (14.55 → 17.16 Å) and crowds R1623 against F1561. (D) Head-to-head comparison with Study 20 (Sim_P22 Ci-VSP 4G7V) proving human Nav1.6 DIV S4 delivers a 4.8× Cζ (5.7× Cα) larger anionic gating stroke (+3.40 / +4.02 Å vs. +0.71 Å in Ci-VSP).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_P23A_AIS_2DPM_Condensate_Wetting_Kinase_and_PIP2_Switches.png", "Fig4 P23A Ais 2Dpm Condensate Wetting Kinase And Pip2 Switches", "Physiological Axon-Initial-Segment (AIS) 2D-PM Condensate Wetting, Kinase Switches & PIP2 Triad (Suite P23A, 12 \u00d7 30 ns Exact-\u03bb_D CALVADOS-2): (A) Membrane-proximal z-density profiles (z = 3\u201318 nm inner leaflet vs. bulk) across the 3 physiological AIS modules: PKA 4pS tunes FGF14 retention down 20.9\u00d7 (Kp 446.5 \u2192 21.3\u00d7, \u0394\u0394G = +7.84 kJ/mol); CK2 4pS on the Nav1.6 II\u2013III loop increases AnkG 0\u201320 nm wet mass from 57.4% to 68.1%; and PIP2-rich AIS membrane (\u22120.40 e/nm\u00b2, 100 mM) ignites 2,410\u00d7 cooperative Nav1.6\u2013AnkG\u2013AKAP5 triad assembly (f_wet = 84.3%, \u0394G = \u221220.08 kJ/mol), completely abolished to Kp = 0.992\u00d7 by 300 mM high-salt screening. (B) Full 22.9 mV AIS Donnan electrostatic spectrum spanning CK2 II\u2013III + AnkG (\u221215.13 mV, the physiological anionic battery driving WT DIV S4 coupling) to PIP2-recruited AnkG/FGF14 (+7.74 mV), with bidirectional Slab vs. Dispersed convergence parity (\u0394V_D = 0.32 mV). (C\u2013D) Free energy \u0394G_wet and bounded wet-mass landscape across all 12 AIS conditions.")'>
+              <img src="figures/Fig4_P23A_AIS_2DPM_Condensate_Wetting_Kinase_and_PIP2_Switches.png" alt="Fig4 P23A Ais 2Dpm Condensate Wetting Kinase And Pip2 Switches" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 P23A Ais 2Dpm Condensate Wetting Kinase And Pip2 Switches</strong>
+              <span>Physiological Axon-Initial-Segment (AIS) 2D-PM Condensate Wetting, Kinase Switches &amp; PIP2 Triad (Suite P23A, 12 × 30 ns Exact-λ_D CALVADOS-2): (A) Membrane-proximal z-density profiles (z = 3–18 nm inner leaflet vs. bulk) across the 3 physiological AIS modules: PKA 4pS tunes FGF14 retention down 20.9× (Kp 446.5 → 21.3×, ΔΔG = +7.84 kJ/mol); CK2 4pS on the Nav1.6 II–III loop increases AnkG 0–20 nm wet mass from 57.4% to 68.1%; and PIP2-rich AIS membrane (−0.40 e/nm², 100 mM) ignites 2,410× cooperative Nav1.6–AnkG–AKAP5 triad assembly (f_wet = 84.3%, ΔG = −20.08 kJ/mol), completely abolished to Kp = 0.992× by 300 mM high-salt screening. (B) Full 22.9 mV AIS Donnan electrostatic spectrum spanning CK2 II–III + AnkG (−15.13 mV, the physiological anionic battery driving WT DIV S4 coupling) to PIP2-recruited AnkG/FGF14 (+7.74 mV), with bidirectional Slab vs. Dispersed convergence parity (ΔV_D = 0.32 mV). (C–D) Free energy ΔG_wet and bounded wet-mass landscape across all 12 AIS conditions.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P23C_Precision_Epilepsy_AED_AIS_Partitioning_and_Thermodynamics.png", "Fig5 P23C Precision Epilepsy Aed Ais Partitioning And Thermodynamics", "Precision Nav1.6 Epilepsy Drug Partitioning & Donnan Immunity Across Phosphorylated AIS Brushes (Suite P23C, 6 \u00d7 30 ns Exact-\u03bb_D CG): (A) Normalized z-concentration profiles of 6 clinical drugs across the phosphorylated Nav1.6_4pS + AnkG_IDR AIS brush (z = 3\u201318 nm) showing flat, barrier-free penetration for all five neutral clinical ASMs\u2014GS967 (1.053\u00d7), Cenobamate (1.027\u00d7), Phenytoin (1.002\u00d7), NBI-921352 (0.926\u00d7), and Relutrigine/PRAX-562 (0.915\u00d7)\u2014contrasted with sharp electrostatic focusing of cationic Lidocaine (+1e) directly at the negatively charged inner leaflet (Kp_3-9nm = 1.238\u00d7, overall 1.112\u00d7). (B) 5-block equilibrated transfer free energies \u0394G_AIS \u00b1 SEM proving neutral INaP and DIV-VSD inhibitors cross the AIS brush within |\u0394G| \u2264 0.23 kJ/mol (< 0.09 RT), guaranteeing kinase- and Donnan-invariant drug delivery to Nav1.6. (C) Pharmacophore-vs-Mechanism matrix mapping AIS permeability against R1617Q mutation resilience.")'>
+              <img src="figures/Fig5_P23C_Precision_Epilepsy_AED_AIS_Partitioning_and_Thermodynamics.png" alt="Fig5 P23C Precision Epilepsy Aed Ais Partitioning And Thermodynamics" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P23C Precision Epilepsy Aed Ais Partitioning And Thermodynamics</strong>
+              <span>Precision Nav1.6 Epilepsy Drug Partitioning &amp; Donnan Immunity Across Phosphorylated AIS Brushes (Suite P23C, 6 × 30 ns Exact-λ_D CG): (A) Normalized z-concentration profiles of 6 clinical drugs across the phosphorylated Nav1.6_4pS + AnkG_IDR AIS brush (z = 3–18 nm) showing flat, barrier-free penetration for all five neutral clinical ASMs—GS967 (1.053×), Cenobamate (1.027×), Phenytoin (1.002×), NBI-921352 (0.926×), and Relutrigine/PRAX-562 (0.915×)—contrasted with sharp electrostatic focusing of cationic Lidocaine (+1e) directly at the negatively charged inner leaflet (Kp_3-9nm = 1.238×, overall 1.112×). (B) 5-block equilibrated transfer free energies ΔG_AIS ± SEM proving neutral INaP and DIV-VSD inhibitors cross the AIS brush within |ΔG| ≤ 0.23 kJ/mol (&lt; 0.09 RT), guaranteeing kinase- and Donnan-invariant drug delivery to Nav1.6. (C) Pharmacophore-vs-Mechanism matrix mapping AIS permeability against R1617Q mutation resilience.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_Translational_R1617Q_Layer45_Electrophysiology_Bridge_and_Master_Synthesis.png", "Fig6 Translational R1617Q Layer45 Electrophysiology Bridge And Master Synthesis", "Translational Bridge from Atomistic DIV S4 Mechanics to Layer 4\u20135 Cortical Scn8a^{R1617Q/+} Mouse Patch-Clamp Electrophysiology & Master Campaign QC: (A) Direct mechanistic link between Sim_P23 baseline DIV S4 retraction (+2.26 \u00c5**), \u22121.12 e*** gating-charge collapse, and broken CK2\u2013AnkG anionic braking (+4.63 \u00c5** inversion) and empirical Layer 4\u20135 cortical R1617Q pyramidal ramp recordings (2025_9_11msy_0001.abf: RMP \u221253.19 mV, threshold \u221250.90 mV [2.29 mV headroom], 70 sustained spikes at ~93 Hz [Mean ISI 10.71 ms], +956.2 V/s upstroke, APD50 0.098 ms). (B) Projected Boltzmann h_\u221e(V) & persistent window-current (INaP) expansion across \u221253 to \u221245 mV and predicted rescue by neutral pore-state blockers (Relutrigine/Cenobamate) vs. CK2 CX-4945 double-dissociation. (C) 30/30 trajectory QC scorecard confirming 0 errors, max C\u03b1\u2013C\u03b1 \u2264 4.12 \u00c5, early/late stationarity r = 0.969, and balanced 3-GPU fleet execution (40.86 GPU-hr).")'>
+              <img src="figures/Fig6_Translational_R1617Q_Layer45_Electrophysiology_Bridge_and_Master_Synthesis.png" alt="Fig6 Translational R1617Q Layer45 Electrophysiology Bridge And Master Synthesis" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Translational R1617Q Layer45 Electrophysiology Bridge And Master Synthesis</strong>
+              <span>Translational Bridge from Atomistic DIV S4 Mechanics to Layer 4–5 Cortical Scn8a^{R1617Q/+} Mouse Patch-Clamp Electrophysiology &amp; Master Campaign QC: (A) Direct mechanistic link between Sim_P23 baseline DIV S4 retraction (+2.26 Å**), −1.12 e*** gating-charge collapse, and broken CK2–AnkG anionic braking (+4.63 Å** inversion) and empirical Layer 4–5 cortical R1617Q pyramidal ramp recordings (2025_9_11msy_0001.abf: RMP −53.19 mV, threshold −50.90 mV [2.29 mV headroom], 70 sustained spikes at ~93 Hz [Mean ISI 10.71 ms], +956.2 V/s upstroke, APD50 0.098 ms). (B) Projected Boltzmann h_∞(V) &amp; persistent window-current (INaP) expansion across −53 to −45 mV and predicted rescue by neutral pore-state blockers (Relutrigine/Cenobamate) vs. CK2 CX-4945 double-dissociation. (C) 30/30 trajectory QC scorecard confirming 0 errors, max Cα–Cα ≤ 4.12 Å, early/late stationarity r = 0.969, and balanced 3-GPU fleet execution (40.86 GPU-hr).</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (3 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study21_nav16_r1617q_vsd_ais">Open All 3 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 149 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study21_nav16_r1617q_vsd_ais__8FHD_Nav16_R1617Q_Anionic_Neg40e_DIV_S4_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>8FHD NAV16 R1617Q ANIONIC NEG40E DIV S4 COMPLEX</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">S4R: Crystal: Epilepsy p.R1617Q DIV S4 </span> <span class="study-meta-pill" style="border-color:#38bdf8">CND: Anionic -40e Condensate 4x12-mer R</span> <span class="study-meta-pill" style="border-color:#10b981">POP: Annular POPC Bilayer Phosphodieste</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/8FHD_Nav16_R1617Q_Anionic_Neg40e_DIV_S4_Complex.pdb" download>Download 8FHD_Nav16_R1617Q_Anionic_Neg40e_DIV_S4_Complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 150 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study21_nav16_r1617q_vsd_ais__8FHD_Nav16_WT_Anionic_Neg40e_DIV_S4_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>8FHD NAV16 WT ANIONIC NEG40E DIV S4 COMPLEX</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">S4R: Crystal: WT DIV S4 Arginines R1617</span> <span class="study-meta-pill" style="border-color:#38bdf8">CND: Anionic -40e Condensate 4x12-mer R</span> <span class="study-meta-pill" style="border-color:#10b981">POP: Annular POPC Bilayer Phosphodieste</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/8FHD_Nav16_WT_Anionic_Neg40e_DIV_S4_Complex.pdb" download>Download 8FHD_Nav16_WT_Anionic_Neg40e_DIV_S4_Complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 155 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study21_nav16_r1617q_vsd_ais__8FHD_Nav16_WT_Cationic_Pos40e_DIV_S4_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>8FHD NAV16 WT CATIONIC POS40E DIV S4 COMPLEX</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">S4R: Crystal: WT DIV S4 Arginines R1617</span> <span class="study-meta-pill" style="border-color:#38bdf8">CND: Cationic +40e Condensate 4x12-mer </span> <span class="study-meta-pill" style="border-color:#10b981">POP: Annular POPC Bilayer Phosphodieste</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/8FHD_Nav16_WT_Cationic_Pos40e_DIV_S4_Complex.pdb" download>Download 8FHD_Nav16_WT_Cationic_Pos40e_DIV_S4_Complex.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (2)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>Sim P23 Comprehensive Technical Analysis Report</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Sim_P23_Comprehensive_Technical_Analysis_Report.md</span></td>
+            <td>39 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Sim_P23_Comprehensive_Technical_Analysis_Report.md", "Sim P23 Comprehensive Technical Analysis Report")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Sim_P23_Comprehensive_Technical_Analysis_Report.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Sim P23 WetLab Falsification and Translational SOP</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Sim_P23_WetLab_Falsification_and_Translational_SOP.md</span></td>
+            <td>7 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Sim_P23_WetLab_Falsification_and_Translational_SOP.md", "Sim P23 WetLab Falsification and Translational SOP")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Sim_P23_WetLab_Falsification_and_Translational_SOP.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (4)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_extract_and_audit_p23.py" download style="color:#bae6fd;">01_extract_and_audit_p23.py</a> <a class="study-meta-pill" href="scripts/02_generate_figures_p23.py" download style="color:#bae6fd;">02_generate_figures_p23.py</a> <a class="study-meta-pill" href="scripts/03_build_executive_deck_p23.py" download style="color:#bae6fd;">03_build_executive_deck_p23.py</a> <a class="study-meta-pill" href="scripts/run_p23_nav16_r1617q_campaign.py" download style="color:#bae6fd;">run_p23_nav16_r1617q_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (10 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P23_NAV16_R1617Q_SUMMARY.csv</code></td>
+            <td>30</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P23_NAV16_R1617Q_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>p23_manifest.json</code></td>
+            <td>JSON</td>
+            <td>36 KB</td>
+            <td><a class="btn btn-sm" href="data/p23_manifest.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table1_Master_30_Jobs_Verified_Audit.csv</code></td>
+            <td>30</td>
+            <td>7 KB</td>
+            <td><a class="btn btn-sm" href="data/Table1_Master_30_Jobs_Verified_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table2_P23B_AllAtom_8FHD_VSD_PerReplicate_Audit.csv</code></td>
+            <td>12</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/Table2_P23B_AllAtom_8FHD_VSD_PerReplicate_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table3_P23B_2x3_Genotype_x_Condensate_Group_Stats.csv</code></td>
+            <td>6</td>
+            <td>11 KB</td>
+            <td><a class="btn btn-sm" href="data/Table3_P23B_2x3_Genotype_x_Condensate_Group_Stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table4_P23B_Factorial_ANOVA_and_Hypothesis_Tests.csv</code></td>
+            <td>80</td>
+            <td>14 KB</td>
+            <td><a class="btn btn-sm" href="data/Table4_P23B_Factorial_ANOVA_and_Hypothesis_Tests.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table5_P23A_AIS_Membrane_Wetting_and_Donnan_Audit.csv</code></td>
+            <td>12</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/Table5_P23A_AIS_Membrane_Wetting_and_Donnan_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table6_P23C_AIS_Epilepsy_Drug_Partitioning_DeltaG.csv</code></td>
+            <td>6</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table6_P23C_AIS_Epilepsy_Drug_Partitioning_DeltaG.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table7_CrossCampaign_SimP22_CiVSP_vs_SimP23_HumanNav16_DIV.csv</code></td>
+            <td>10</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/Table7_CrossCampaign_SimP22_CiVSP_vs_SimP23_HumanNav16_DIV.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table8_Translational_R1617Q_Cortical_PatchClamp_Bridge.csv</code></td>
+            <td>4</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table8_Translational_R1617Q_Cortical_PatchClamp_Bridge.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

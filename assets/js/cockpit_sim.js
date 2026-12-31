@@ -216,6 +216,16 @@
       parent:   { mode: 'base',    pka1: 9.1, pka2: 6.0, clogp: 3.6, ph: 7.4, lyso: 2.5, psi: 14.37 },
       redesign: { mode: 'neutral', pka1: 4.2, pka2: 4.0, clogp: 3.8, ph: 7.4, lyso: 2.5, psi: 14.37 },
     },
+    nav16_r1617q_vsd: {
+      label: 'Study 21: Nav1.6 p.R1617Q DIV S4 (−15.1 mV CK2) & Relutrigine',
+      wave: 'Study 21 · Human Nav1.6 (8FHD) p.R1617Q DIV S4 (+4.63 Å** Inversion) & CK2 AIS (−15.13 mV)',
+      parentName: 'Lidocaine (+1e Cation, +23.8% Inner-Leaflet AIS Focus & Kinase/Vesicle Sensitive)',
+      redesignName: 'Relutrigine / Cenobamate (Q = 0 — Barrier-Free AIS Access |ΔG| ≤ 0.23 kJ/mol, R1617Q-Resilient!)',
+      noteParent: 'Cationic local anesthetics (Lidocaine pKa 7.9, +1e) focus +23.8% directly inside the 3–9 nm negatively charged AIS brush (Kp_brush = 1.238) and fluctuate whenever CK2 (−11.5 → −15.1 mV) or PKA (+6.7 → +4.8 mV) shifts AIS electrostatics.',
+      noteRedesign: 'Neutral open/inactivated-pore INaP blockers (Relutrigine/PRAX-562 Kp = 0.915, Cenobamate Kp = 1.027, GS967 Kp = 1.053) cross phosphorylated Nav1.6–AnkG AIS brushes barrier-free (<0.09 RT), bypass the broken R1617Q DIV S4 sensor, and collapse Layer 4–5 ramp bursting!',
+      parent:   { mode: 'base',    pka1: 7.9, pka2: 6.0, clogp: 2.4, ph: 7.4, lyso: 2.5, psi: -15.13 },
+      redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.1, ph: 7.4, lyso: 2.5, psi: -15.13 },
+    },
   };
 
   function calcPhysics(st) {
@@ -298,9 +308,9 @@
       cvKin: document.getElementById('cv-kinetics'),
     };
 
-    // Build preset buttons in strict Study 1 -> Study 20 order
+    // Build preset buttons in strict Study 1 -> Study 21 order
     const presetBadge = document.getElementById('cockpit-preset-badge');
-    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Presets Across All 20 Studies (Parent vs. Redesign)`;
+    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Presets Across All 21 Studies (Parent vs. Redesign)`;
     els.presetBar.innerHTML = Object.entries(PRESETS).map(([k, pr]) =>
       `<button class="preset-btn ${k === activeKey ? 'active' : ''}" data-preset="${k}" title="${pr.wave}">${pr.label}</button>`
     ).join('');
