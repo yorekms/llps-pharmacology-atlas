@@ -282,11 +282,7 @@ def render_study_page(study: Dict[str, Any]) -> str:
       </div>
       <div class="grid-3">{''.join(pdb_cards)}</div>"""
     else:
-        pdb_section = """
-      <div class="callout c-amber" style="margin-top:1.8rem;">
-        <div class="callout-title">3D Cryo-EM / All-Atom Complex Slot Ready</div>
-        <p style="margin:0;">All multiscale simulations, high-resolution scientific plates, and SHA-256 verified CSV tables for this study are complete and published here. Drop any future 3D complex PDBs into <code>pdbs/</code> and re-run <code>python3 scripts/build_hub.py</code> to activate the 3D Molecular Studio for this study automatically.</p>
-      </div>"""
+        pdb_section = ""
 
     # Reports & SOPs
     rep_rows = []

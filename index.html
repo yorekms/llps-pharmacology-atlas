@@ -150,13 +150,12 @@
       </article>
     </div>
 
-    <!-- COMPLETED STUDIES + MULTI-COMPUTER DROP-IN CARD -->
+    <!-- COMPLETED STUDIES -->
     <div class="section-head" id="studies">
       <div>
         <h2 id="studies-heading">All 21 Completed Multiscale Studies (Studies 1–6 [Waves 1–6] + Studies 7–21)</h2>
         <p>Each study has its own dedicated educational walkthrough page, interactive simulator preset, 300–350 DPI figures, 3D complexes, CSV datasets, and reproducible scripts.</p>
       </div>
-      <a class="btn btn-sm" href="ADD_NEW_STUDY_GUIDE.md" target="_blank">+ How to Add Simulations From Another Computer</a>
     </div>
 
     <section class="grid-2" id="studies-grid"></section>
@@ -194,10 +193,6 @@
           <li><strong><a href="https://yorekms.github.io/trpm8-osmo-cold/" target="_blank" rel="noopener">TRPM8 Osmosensation &amp; Cold-Metabolic Relaxation Oscillator</a></strong> — 480 ns n=3 explicit-water MD and interactive 5-ODE simulator.</li>
           <li><strong><a href="https://yorekms.github.io/condensate-pharmacology/preprints.html" target="_blank" rel="noopener">Paper 1 (IDR &amp; LLPS Cell Atlas v3.1) &amp; Paper 2 (Phase-Partitioned Pharmacological Strategy)</a></strong> — Foundational 93,793-protein atlas &amp; 61-drug redesign framework.</li>
         </ul>
-        <div class="callout c-emerald" style="margin-top:0.95rem;margin-bottom:0;">
-          <div class="callout-title">Adding More Simulations From Another Computer?</div>
-          <p style="margin:0;font-size:0.84rem;">Drop any new study folder into <code>studies/&lt;new_slug&gt;/</code> using <code>studies/_template/study.json</code> and run <code>python3 scripts/build_hub.py</code>. The main hub, 3D viewer, gallery, and SHA-256 manifest update automatically!</p>
-        </div>
       </div>
     </div>
   </main>
@@ -291,28 +286,7 @@
         `;
       }).join('');
 
-      const maxOrd = D.studies.reduce((m, s) => Math.max(m, s.order || 0), D.studies.length);
-      const nextOrd = maxOrd + 1;
-      const nextSlugNum = String(nextOrd).padStart(2, '0');
-      const dropInCard = `
-        <article class="study-card" style="border-style:dashed;border-left:4px dashed #38bdf8;background:rgba(15,23,42,0.55);">
-          <div>
-            <div class="badge-row" style="margin-bottom:0.55rem;">
-              <span class="badge badge-sky">Plug-and-Play Multi-Computer Slot</span>
-              <span class="badge badge-amber">Ready for Study ${nextOrd}+</span>
-            </div>
-            <h3 style="margin:0 0 0.4rem;font-size:1.12rem;color:#f8fafc;">Add Simulations From Your Other Computer</h3>
-            <p style="margin:0 0 0.7rem;font-size:0.88rem;color:#cbd5e1;">
-              Copy <code>studies/_template/</code> to <code>studies/study${nextSlugNum}_your_topic/</code>, drop in your PNG figures, CSV tables, optional 3D PDBs, and Markdown reports, then run <code>python3 scripts/build_hub.py</code>. This hub, the 3D Studio, the Figures Gallery, and <code>MANIFEST_SHA256.json</code> update automatically.
-            </p>
-          </div>
-          <div class="btn-row" style="margin-top:0.5rem;">
-            <button class="btn btn-sm btn-primary" onclick="AtlasUI.openReport('ADD_NEW_STUDY_GUIDE.md', 'How to Add Simulations From Another Computer')">Read 30-Second Guide</button>
-            <a class="btn btn-sm" href="studies/_template/study.json" target="_blank">Inspect Template JSON</a>
-          </div>
-        </article>
-      `;
-      grid.innerHTML = cardsHtml + dropInCard;
+      grid.innerHTML = cardsHtml;
     });
   </script>
 </body>

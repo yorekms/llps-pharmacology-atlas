@@ -180,8 +180,7 @@
             <a href="${p}viewer3d.html">3D Molecular Studio</a> ·
             <a href="${p}gallery.html">300–350 DPI Gallery</a> ·
             <a href="${p}data-explorer.html">Data Explorer</a> ·
-            <a href="${p}MANIFEST_SHA256.json" target="_blank">SHA-256 Manifest</a> ·
-            <a href="${p}ADD_NEW_STUDY_GUIDE.md" target="_blank">Add Study From Another Computer</a>
+            <a href="${p}MANIFEST_SHA256.json" target="_blank">SHA-256 Manifest</a>
           </p>
         </div>
       `;
