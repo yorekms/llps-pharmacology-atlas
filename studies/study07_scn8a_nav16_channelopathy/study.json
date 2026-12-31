@@ -3,11 +3,11 @@
   "order": 7,
   "wave_badge": "Study 7 · SCN8A (Nav1.6) Epilepsy & Precision Rescue",
   "accent": "rose",
-  "title": "Human SCN8A (Nav1.6) Developmental Epileptic Encephalopathy: 620 ns All-Atom Channel MD, 35-Drug Ensemble Docking, Stage 4 Holo-MD Rescue & S1P Direct-Opening Audit",
-  "subtitle": "WT + 9 Clinical GoF Mutations (N1768D, R1872W, R1617Q, I1327V, T767I, R850Q, N984K, N1466K, N1877S) · 35 Clinical ASMs & Next-Gen I_NaP Blockers · Sphingosine-1-Phosphate (S1P) 1,128-Docking Audit",
+  "title": "Human SCN8A (Nav1.6) Developmental Epileptic Encephalopathy: 620 ns All-Atom Channel MD, 35-Drug Ensemble Docking & Live Holo-MD Drug Rescue",
+  "subtitle": "WT + 9 Clinical GoF Mutations (N1768D, R1872W, R1617Q, I1327V, T767I, R850Q, N984K, N1466K, N1877S) · 35 Clinical ASMs, Antiarrhythmics & Next-Gen I_NaP Blockers",
   "patient_scale": "SCN8A-DEE / Refractory Epilepsy (Patel Lab UVA Collaboration)",
-  "status": "Completed (600 ns Apo + 3,367 ASM Vina + 20 ns Holo-MD + 1,128 S1P Audit)",
-  "completed_date": "2026-12-30",
+  "status": "Completed (600 ns n=3 Apo + 3,367 Vina + 20 ns Stage 4 Holo-MD)",
+  "completed_date": "2026-12-24",
   "origin_machine": "RIG3 Workstation (RTX 4070 CUDA + Distributed n=3 Replicas)",
   "cockpit_preset": "scn8a_nav16_pore",
   "related_study": {
@@ -29,9 +29,9 @@
       "color": "rose"
     },
     {
-      "value": "4,495 Runs",
-      "label": "ASM + S1P Vina Dockings",
-      "sub": "3,367 (35 ASMs, ROC 1.000) + 1,128 S1P 8-Site/10-Geno Audit",
+      "value": "3,367 Runs",
+      "label": "35-Drug Vina Ensemble",
+      "sub": "ROC-AUC = 1.000 in 10/10 genotypes (3 neg. ctrls)",
       "color": "sky"
     },
     {
@@ -110,9 +110,6 @@
     "fig20_multi_ion_knockon_and_deka_coordination.png": "Multi-ion S2 knock-on dynamics and EEDD-to-DEKA selectivity-filter Na+ coordination transitions.",
     "fig21_replica_voltage_step_gallery_20ns.png": "Complete 30-replica 20 ns voltage-step electrophysiology gallery (unbiased -> -300 mV).",
     "fig22_vsd_s4_coupling_and_hydration_conductance_drivers.png": "VSD S4 gating-charge coupling and universal hydration/conductance drivers across all 30 runs.",
-    "fig23_v3_expanded18_new_drugs_2d_panel.png": "ACS-1996 2D chemical structure panel of all 18 newly curated clinical ASMs, Class I antiarrhythmics, next-gen Nav blockers, and negative controls.",
-    "fig24_s1p_ligand_panel_2d.png": "ACS-1996 2D pH 7.4 chemical panel of Sphingosine-1-phosphate (S1P dianion q=-1 & zwitterion q=0), matched lipid controls (Sphingosine, FTY720-P, LPA 18:1, LPC 16:0), canonical Nav openers (Veratridine, Batrachotoxin, Deltamethrin, Aconitine), and Study 7 anchor controls.",
-    "fig25_s1p_8site_master_evaluation_4K.png": "4K multi-panel S1P direct-opening biophysical audit: 8-site WT MD heatmap (480 dockings), Vinardo torsional entropy tax (+5.3-5.7 kcal/mol), screened Coulomb electrostatics vs. Na+ pore occlusion, and 10-genotype (n=30) thermodynamic linkage test refuting direct S1P channel opening.",
-    "fig26_s1p_pymol_3d_vs_openers_4K.png": "4K ray-traced PyMOL 3D comparison of S1P across Pore/Site-2 (plugging DEKA K1413 & lumen vs. Veratridine -11.39), DII-DIII fenestration (copying cryo-EM POPE at 1.20 A vs. Deltamethrin), and VSD-IV (non-specific anionic S4 salt bridge at K1548/R1620 shared with LPA 18:1)."
+    "fig23_v3_expanded18_new_drugs_2d_panel.png": "ACS-1996 2D chemical structure panel of all 18 newly curated clinical ASMs, Class I antiarrhythmics, next-gen Nav blockers, and negative controls."
   }
 }

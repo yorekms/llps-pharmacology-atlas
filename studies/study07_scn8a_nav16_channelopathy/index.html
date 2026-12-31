@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Study 7 · SCN8A (Nav1.6) Epilepsy &amp; Precision Rescue — Human SCN8A (Nav1.6) Developmental Epileptic Encephalopathy: 620 ns All-Atom Channel MD, 35-Drug Ensemble Docking, Stage 4 Holo-MD Rescue &amp; S1P Direct-Opening Audit</title>
+  <title>Study 7 · SCN8A (Nav1.6) Epilepsy &amp; Precision Rescue — Human SCN8A (Nav1.6) Developmental Epileptic Encephalopathy: 620 ns All-Atom Channel MD, 35-Drug Ensemble Docking &amp; Live Holo-MD Drug Rescue</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -25,19 +25,19 @@
     <section class="hero">
       <div class="badge-row">
         <span class="badge badge-rose">Study 7 · SCN8A (Nav1.6) Epilepsy &amp; Precision Rescue</span>
-        <span class="badge badge-emerald">Completed (600 ns Apo + 3,367 ASM Vina + 20 ns Holo-MD + 1,128 S1P Audit)</span>
+        <span class="badge badge-emerald">Completed (600 ns n=3 Apo + 3,367 Vina + 20 ns Stage 4 Holo-MD)</span>
         <span class="badge badge-sky">SCN8A-DEE / Refractory Epilepsy (Patel Lab UVA Collaboration)</span>
-        <span class="badge badge-violet">Completed 2026-12-30</span>
+        <span class="badge badge-violet">Completed 2026-12-24</span>
       </div>
-      <h1>Human SCN8A (Nav1.6) Developmental Epileptic Encephalopathy: 620 ns All-Atom Channel MD, 35-Drug Ensemble Docking, Stage 4 Holo-MD Rescue &amp; S1P Direct-Opening Audit</h1>
+      <h1>Human SCN8A (Nav1.6) Developmental Epileptic Encephalopathy: 620 ns All-Atom Channel MD, 35-Drug Ensemble Docking &amp; Live Holo-MD Drug Rescue</h1>
       <p class="lead">620 ns of 724,000-atom explicit-membrane human Nav1.6 MD plus 3,367 ensemble dockings and live -300 mV Holo-MD prove how nine SCN8A epilepsy mutations open distinct pore-leak pathways—and why Carbamazepine plugs N1768D while Relutrigine allosterically contracts N1877S.</p>
       <div class="study-meta-strip" style="margin-bottom:0.8rem;">
-        <span class="study-meta-pill">Focus: WT + 9 Clinical GoF Mutations (N1768D, R1872W, R1617Q, I1327V, T767I, R850Q, N984K, N1466K, N1877S) · 35 Clinical ASMs &amp; Next-Gen I_NaP Blockers · Sphingosine-1-Phosphate (S1P) 1,128-Docking Audit</span>
+        <span class="study-meta-pill">Focus: WT + 9 Clinical GoF Mutations (N1768D, R1872W, R1617Q, I1327V, T767I, R850Q, N984K, N1466K, N1877S) · 35 Clinical ASMs, Antiarrhythmics &amp; Next-Gen I_NaP Blockers</span>
         <span class="study-meta-pill">Origin: RIG3 Workstation (RTX 4070 CUDA + Distributed n=3 Replicas)</span>
       </div>
       <div class="btn-row">
         <a class="btn btn-primary" href="../../cockpit.html?preset=scn8a_nav16_pore">Simulate This Mechanism in Interactive Cockpit →</a>
-        <a class="btn btn-emerald" href="#figures-section">Jump to 300–350 DPI Figures (26)</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300–350 DPI Figures (23)</a>
         <a class="btn" href="#videos-section">Watch 3D MD Movies (4)</a>
         <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
       </div>
@@ -58,9 +58,9 @@
             <div class="kpi-sub">600 ns Apo (10×n=3) + 20 ns Stage 4 Holo (724k atoms)</div>
           </div>
           <div class="kpi-card ">
-            <div class="kpi-value">4,495 Runs</div>
-            <div class="kpi-label">ASM + S1P Vina Dockings</div>
-            <div class="kpi-sub">3,367 (35 ASMs, ROC 1.000) + 1,128 S1P 8-Site/10-Geno Audit</div>
+            <div class="kpi-value">3,367 Runs</div>
+            <div class="kpi-label">35-Drug Vina Ensemble</div>
+            <div class="kpi-sub">ROC-AUC = 1.000 in 10/10 genotypes (3 neg. ctrls)</div>
           </div>
           <div class="kpi-card k-emerald">
             <div class="kpi-value">-49.6% H₂O</div>
@@ -247,7 +247,7 @@
 
     <div class="section-head" id="figures-section">
       <div>
-        <h2>4. High-Resolution 300–350 DPI Scientific Figures (26 Plates)</h2>
+        <h2>4. High-Resolution 300–350 DPI Scientific Figures (23 Plates)</h2>
         <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
       </div>
     </div>
@@ -458,42 +458,15 @@
               <strong>Fig23 V3 Expanded18 New Drugs 2D Panel</strong>
               <span>ACS-1996 2D chemical structure panel of all 18 newly curated clinical ASMs, Class I antiarrhythmics, next-gen Nav blockers, and negative controls.</span>
             </div>
-          </article>
-          <article class="figure-card">
-            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig24_s1p_ligand_panel_2d.png", "Fig24 S1P Ligand Panel 2D", "ACS-1996 2D pH 7.4 chemical panel of Sphingosine-1-phosphate (S1P dianion q=-1 & zwitterion q=0), matched lipid controls (Sphingosine, FTY720-P, LPA 18:1, LPC 16:0), canonical Nav openers (Veratridine, Batrachotoxin, Deltamethrin, Aconitine), and Study 7 anchor controls.")'>
-              <img src="figures/fig24_s1p_ligand_panel_2d.png" alt="Fig24 S1P Ligand Panel 2D" loading="lazy" />
-            </div>
-            <div class="figure-caption">
-              <strong>Fig24 S1P Ligand Panel 2D</strong>
-              <span>ACS-1996 2D pH 7.4 chemical panel of Sphingosine-1-phosphate (S1P dianion q=-1 &amp; zwitterion q=0), matched lipid controls (Sphingosine, FTY720-P, LPA 18:1, LPC 16:0), canonical Nav openers (Veratridine, Batrachotoxin, Deltamethrin, Aconitine), and Study 7 anchor controls.</span>
-            </div>
-          </article>
-          <article class="figure-card">
-            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig25_s1p_8site_master_evaluation_4K.png", "Fig25 S1P 8Site Master Evaluation 4K", "4K multi-panel S1P direct-opening biophysical audit: 8-site WT MD heatmap (480 dockings), Vinardo torsional entropy tax (+5.3-5.7 kcal/mol), screened Coulomb electrostatics vs. Na+ pore occlusion, and 10-genotype (n=30) thermodynamic linkage test refuting direct S1P channel opening.")'>
-              <img src="figures/fig25_s1p_8site_master_evaluation_4K.png" alt="Fig25 S1P 8Site Master Evaluation 4K" loading="lazy" />
-            </div>
-            <div class="figure-caption">
-              <strong>Fig25 S1P 8Site Master Evaluation 4K</strong>
-              <span>4K multi-panel S1P direct-opening biophysical audit: 8-site WT MD heatmap (480 dockings), Vinardo torsional entropy tax (+5.3-5.7 kcal/mol), screened Coulomb electrostatics vs. Na+ pore occlusion, and 10-genotype (n=30) thermodynamic linkage test refuting direct S1P channel opening.</span>
-            </div>
-          </article>
-          <article class="figure-card">
-            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/fig26_s1p_pymol_3d_vs_openers_4K.png", "Fig26 S1P Pymol 3D Vs Openers 4K", "4K ray-traced PyMOL 3D comparison of S1P across Pore/Site-2 (plugging DEKA K1413 & lumen vs. Veratridine -11.39), DII-DIII fenestration (copying cryo-EM POPE at 1.20 A vs. Deltamethrin), and VSD-IV (non-specific anionic S4 salt bridge at K1548/R1620 shared with LPA 18:1).")'>
-              <img src="figures/fig26_s1p_pymol_3d_vs_openers_4K.png" alt="Fig26 S1P Pymol 3D Vs Openers 4K" loading="lazy" />
-            </div>
-            <div class="figure-caption">
-              <strong>Fig26 S1P Pymol 3D Vs Openers 4K</strong>
-              <span>4K ray-traced PyMOL 3D comparison of S1P across Pore/Site-2 (plugging DEKA K1413 &amp; lumen vs. Veratridine -11.39), DII-DIII fenestration (copying cryo-EM POPE at 1.20 A vs. Deltamethrin), and VSD-IV (non-specific anionic S4 salt bridge at K1548/R1620 shared with LPA 18:1).</span>
-            </div>
           </article></div>
 
     
       <div class="section-head">
         <div>
-          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (7 Structures)</h2>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (6 Structures)</h2>
           <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
         </div>
-        <a class="btn btn-sm" href="../../viewer3d.html?wave=study07_scn8a_nav16_channelopathy">Open All 7 in 3D Studio →</a>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study07_scn8a_nav16_channelopathy">Open All 6 in 3D Studio →</a>
       </div>
       <div class="grid-3">
               <div class="card">
@@ -561,17 +534,6 @@
                 <div style="margin-top:0.7rem;font-size:0.78rem;">
                   <a href="pdbs/nav16_WT_8FHD_reference_deka_f1754.pdb" download>Download nav16_WT_8FHD_reference_deka_f1754.pdb</a>
                 </div>
-              </div>
-              <div class="card">
-                <div class="badge-row" style="justify-content:space-between;">
-                  <span class="badge badge-sky">3D Complex · 1.28 MB</span>
-                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study07_scn8a_nav16_channelopathy__nav16_WT_S1P_vs_Veratridine_Deltamethrin">Open in 3D Studio ↗</a>
-                </div>
-                <h3>NAV16 WT S1P VS VERATRIDINE DELTAMETHRIN</h3>
-                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">S1P: Ligand S1P (Chain L)</span> <span class="study-meta-pill" style="border-color:#38bdf8">S1F: Ligand S1F (Chain M)</span> <span class="study-meta-pill" style="border-color:#10b981">S1V: Ligand S1V (Chain N)</span> <span class="study-meta-pill" style="border-color:#a78bfa">VER: Ligand VER (Chain O)</span> <span class="study-meta-pill" style="border-color:#fb7185">DLM: Ligand DLM (Chain P)</span></div>
-                <div style="margin-top:0.7rem;font-size:0.78rem;">
-                  <a href="pdbs/nav16_WT_S1P_vs_Veratridine_Deltamethrin.pdb" download>Download nav16_WT_S1P_vs_Veratridine_Deltamethrin.pdb</a>
-                </div>
               </div></div>
 
     <div class="section-head" id="downloads-section">
@@ -583,7 +545,7 @@
 
     <div class="grid-2">
       <div class="card">
-        <h3>Technical Reports &amp; Wet-Lab Protocols (6)</h3>
+        <h3>Technical Reports &amp; Wet-Lab Protocols (5)</h3>
         <div class="table-wrap">
           <table class="data-table">
             <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
@@ -627,23 +589,15 @@
               <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/05_SCN8A_GPU_ROI_Executive_Brief.md", "05 SCN8A GPU ROI Executive Brief")'>Read Inline</button>
               <a class="btn btn-sm" href="reports/05_SCN8A_GPU_ROI_Executive_Brief.md" download>Download .md</a>
             </td>
-          </tr>
-          <tr>
-            <td><strong>06 SCN8A S1P Direct Potentiation Docking Report</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">06_SCN8A_S1P_Direct_Potentiation_Docking_Report.md</span></td>
-            <td>20 KB</td>
-            <td style="white-space:nowrap;">
-              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/06_SCN8A_S1P_Direct_Potentiation_Docking_Report.md", "06 SCN8A S1P Direct Potentiation Docking Report")'>Read Inline</button>
-              <a class="btn btn-sm" href="reports/06_SCN8A_S1P_Direct_Potentiation_Docking_Report.md" download>Download .md</a>
-            </td>
           </tr></tbody>
           </table>
         </div>
-        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (9)</h3>
-        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_panel_config.py" download style="color:#bae6fd;">01_panel_config.py</a> <a class="study-meta-pill" href="scripts/02_run_production_hmr.py" download style="color:#bae6fd;">02_run_production_hmr.py</a> <a class="study-meta-pill" href="scripts/03_run_expanded35_ensemble_docking.py" download style="color:#bae6fd;">03_run_expanded35_ensemble_docking.py</a> <a class="study-meta-pill" href="scripts/04_prepare_stage4_holo_complexes.py" download style="color:#bae6fd;">04_prepare_stage4_holo_complexes.py</a> <a class="study-meta-pill" href="scripts/05_run_stage4_holo_md_rescue.py" download style="color:#bae6fd;">05_run_stage4_holo_md_rescue.py</a> <a class="study-meta-pill" href="scripts/06_analyze_stage4_holo_md.py" download style="color:#bae6fd;">06_analyze_stage4_holo_md.py</a> <a class="study-meta-pill" href="scripts/07_s1p_8site_whole_channel_vina_scan.py" download style="color:#bae6fd;">07_s1p_8site_whole_channel_vina_scan.py</a> <a class="study-meta-pill" href="scripts/08_s1p_10genotype_state_linkage_screen.py" download style="color:#bae6fd;">08_s1p_10genotype_state_linkage_screen.py</a> <a class="study-meta-pill" href="scripts/09_s1p_strain_electrostatics_vinardo_audit.py" download style="color:#bae6fd;">09_s1p_strain_electrostatics_vinardo_audit.py</a></div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (6)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_panel_config.py" download style="color:#bae6fd;">01_panel_config.py</a> <a class="study-meta-pill" href="scripts/02_run_production_hmr.py" download style="color:#bae6fd;">02_run_production_hmr.py</a> <a class="study-meta-pill" href="scripts/03_run_expanded35_ensemble_docking.py" download style="color:#bae6fd;">03_run_expanded35_ensemble_docking.py</a> <a class="study-meta-pill" href="scripts/04_prepare_stage4_holo_complexes.py" download style="color:#bae6fd;">04_prepare_stage4_holo_complexes.py</a> <a class="study-meta-pill" href="scripts/05_run_stage4_holo_md_rescue.py" download style="color:#bae6fd;">05_run_stage4_holo_md_rescue.py</a> <a class="study-meta-pill" href="scripts/06_analyze_stage4_holo_md.py" download style="color:#bae6fd;">06_analyze_stage4_holo_md.py</a></div>
       </div>
 
       <div class="card">
-        <h3>Machine-Readable Result Tables (15 Files)</h3>
+        <h3>Machine-Readable Result Tables (10 Files)</h3>
         <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
           <table class="data-table">
             <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
@@ -677,36 +631,6 @@
             <td>60</td>
             <td>25 KB</td>
             <td><a class="btn btn-sm" href="data/replica_metrics_60runs.csv" download>Download</a></td>
-          </tr>
-          <tr>
-            <td><code>s1p_panel_15ligands_master.csv</code></td>
-            <td>15</td>
-            <td>4 KB</td>
-            <td><a class="btn btn-sm" href="data/s1p_panel_15ligands_master.csv" download>Download</a></td>
-          </tr>
-          <tr>
-            <td><code>s1p_stageA_8site_wt_summary.csv</code></td>
-            <td>120</td>
-            <td>17 KB</td>
-            <td><a class="btn btn-sm" href="data/s1p_stageA_8site_wt_summary.csv" download>Download</a></td>
-          </tr>
-          <tr>
-            <td><code>s1p_stageB_10genotype_n3_stats.csv</code></td>
-            <td>240</td>
-            <td>17 KB</td>
-            <td><a class="btn btn-sm" href="data/s1p_stageB_10genotype_n3_stats.csv" download>Download</a></td>
-          </tr>
-          <tr>
-            <td><code>s1p_stageB_thermodynamic_linkage.csv</code></td>
-            <td>24</td>
-            <td>4 KB</td>
-            <td><a class="btn btn-sm" href="data/s1p_stageB_thermodynamic_linkage.csv" download>Download</a></td>
-          </tr>
-          <tr>
-            <td><code>s1p_stageC_strain_electrostatics_vinardo.csv</code></td>
-            <td>120</td>
-            <td>20 KB</td>
-            <td><a class="btn btn-sm" href="data/s1p_stageC_strain_electrostatics_vinardo.csv" download>Download</a></td>
           </tr>
           <tr>
             <td><code>scn8a_expanded35_master_pharmacology_summary.csv</code></td>
