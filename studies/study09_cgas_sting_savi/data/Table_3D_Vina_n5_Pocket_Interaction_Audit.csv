@@ -1,0 +1,9 @@
+study_slug,target_id,ligand_name,het_code,pdb_chain,pdb_resi,n_seeds,vina_mean_kcal_mol,vina_sd_kcal_mol,vina_best_kcal_mol,heavy_atoms,ligand_efficiency_kcal_ha,min_heavy_atom_dist_A,polar_contacts_3p5A,top_contact_residues_4p2A,holo_sdf_ready
+study09_cgas_sting_savi,4KSY_STING_CTD,diABZI,ABZ,X,900,5,-8.466,0.069,-8.559,35,-0.242,2.898,5,A:TYR167;A:GLU260;A:TYR261;A:TYR163;A:THR263;A:ASP210,True
+study09_cgas_sting_savi,4KSY_STING_CTD,H-151,H15,Y,901,5,-7.55,0.027,-7.588,21,-0.36,3.005,5,A:TYR167;A:GLU260;A:TYR261;A:THR263;A:ASP210;A:GLY166,True
+study09_cgas_sting_savi,4KSY_STING_CTD,HCQ-3F-Morph3One,H3F,Z,902,5,-7.547,0.09,-7.627,25,-0.302,2.901,4,A:TYR167;A:GLU260;A:TYR261;A:TYR245;A:THR263;A:TYR240,True
+study09_cgas_sting_savi,4KSY_STING_CTD,Hydroxychloroquine,HCQ,W,903,5,-6.456,0.114,-6.584,23,-0.281,2.839,4,A:TYR167;A:TYR261;A:GLU260;A:THR263;A:TYR163;A:TYR240,True
+study09_cgas_sting_savi,6CT9_cGAS_Catalytic,RU-521,R52,X,900,5,-8.108,0.019,-8.121,22,-0.369,2.975,2,A:TYR436;A:ARG376;A:LEU495;A:LYS432;A:HIS437;A:PHE488,True
+study09_cgas_sting_savi,6CT9_cGAS_Catalytic,HCQ-3F-Morph3One,H3F,Y,901,5,-7.482,0.34,-7.913,25,-0.299,2.709,9,A:TYR436;A:SER378;A:SER380;A:ARG376;A:PHE379;A:ASP227,True
+study09_cgas_sting_savi,6CT9_cGAS_Catalytic,Hydroxychloroquine,HCQ,Z,902,5,-6.476,0.312,-6.792,23,-0.282,2.955,7,A:TYR436;A:SER378;A:SER380;A:PRO306;A:SER305;A:THR211,True
+study09_cgas_sting_savi,6CT9_cGAS_Catalytic,Cromolyn,CRM,W,903,5,-9.191,0.073,-9.285,34,-0.27,2.711,15,A:ASP227;A:TYR436;A:SER378;A:THR321;A:SER380;A:VAL228,True

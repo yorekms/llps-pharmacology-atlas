@@ -1,0 +1,2 @@
+job_id,study_slug,pdb_filename,cofolding_engine,chain_A_len,chain_B_len,ptm,iptm,mean_plddt_100,min_interchain_heavy_dist_A,interchain_residue_pairs_4p5A,interchain_salt_bridges_4p2A,salt_bridge_list
+Boltz2_PSD95_PDZ2_GluN2B_ESDV_Complex,study22_rab7a_c5orf51_endosomal_r01,Boltz2_Human_PSD95_PDZ2_GluN2B_ESDV_Synaptic_Retention.pdb,Boltz-2 (MIT Open-Source),96,14,0.644,0.516,61.1,2.544,64,6,A:ARG99-B:GLU17;A:ASP23-B:LYS12;A:GLU25-B:LYS12;A:HIS63-B:GLU17;A:LYS71-B:ASP19;A:LYS94-B:GLU11

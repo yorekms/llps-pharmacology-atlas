@@ -24,8 +24,8 @@
       <div class="badge-row">
         <span class="badge badge-emerald" id="hero-badge-studies">24 Completed Multiscale Studies</span>
         <span class="badge badge-sky" id="hero-badge-md">18.75 &mu;s Explicit MD (596 CALVADOS-2 + 335 All-Atom)</span>
-        <span class="badge badge-violet" id="hero-badge-pdbs">73 Interactive 3D Complexes</span>
-        <span class="badge badge-amber" id="hero-badge-files">168 Plates · 27 HD Movies · 25 Web Simulators · 825 Files</span>
+        <span class="badge badge-violet" id="hero-badge-pdbs">80 Interactive 3D Complexes</span>
+        <span class="badge badge-amber" id="hero-badge-files">168 Plates · 30 HD Movies · 32 Web Simulators · 853 Files</span>
       </div>
       <h1>Biomolecular Condensates, Electrostatic Drug Partitioning &amp; Phase-Steering Pharmacology Across Clinical &amp; Biophysical Worlds</h1>
       <p class="lead">
@@ -39,7 +39,7 @@
         <a class="btn btn-primary" href="simulations.html">Explore Simulators &amp; 1080p MD Cinema →</a>
         <a class="btn" href="scn8a-atlas.html">SCN8A 35-Drug Atlas</a>
         <a class="btn btn-emerald" href="cockpit.html">Interactive Phase-Steering Cockpit</a>
-        <a class="btn" id="btn-hero-3d" href="viewer3d.html">Explore 73 3D Complexes (WebGL)</a>
+        <a class="btn" id="btn-hero-3d" href="viewer3d.html">Explore 80 3D Complexes (WebGL)</a>
         <a class="btn" id="btn-hero-figs" href="gallery.html">Browse 168 High-Res Figures</a>
         <a class="btn" href="data-explorer.html">Interactive Charts &amp; Data Explorer</a>
         <button class="btn" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Read Capstone Synthesis</button>
@@ -237,7 +237,7 @@
       const kpis = [
         { val: `${nStudies} Studies`, lbl: 'Completed Clinical Programs', sub: `Studies 1–6 (Waves 1–6) + Studies 7–${nStudies} Multiscale MD`, cls: '' },
         { val: `${totUs} μs`, lbl: 'Explicit OpenMM GPU MD', sub: `${cgNs.toLocaleString()} ns CALVADOS-2 (${cgSlabs}) + ${aaNs.toLocaleString()} ns All-Atom (${aaRuns})`, cls: 'k-emerald' },
-        { val: '5,662 Runs', lbl: 'AutoDock Vina Ensemble', sub: '2,295 n=5 LLPS + 3,367 SCN8A (ROC 1.000)', cls: 'k-amber' },
+        { val: '5,907 Runs', lbl: 'AutoDock Vina Ensemble', sub: '2,540 n=5 LLPS/PPI + 3,367 SCN8A (ROC 1.000)', cls: 'k-amber' },
         { val: '32.02 mV', lbl: 'Peak Condensate Dipole', sub: '−13.6 to +14 mV + 18 mV cGAS/NLRP3 flip', cls: 'k-violet' },
         { val: `${nPdbs} PDBs`, lbl: '3D Molecular Complexes', sub: 'WebGL 3Dmol.js multi-ligand & cryo-EM loci', cls: 'k-rose' },
         { val: `${nFigs} Plates`, lbl: '300–350 DPI Audited Figures', sub: `+ ${nVids} HD Movies · ${nApps} Apps · ${nFiles.toLocaleString()} SHA-256 files`, cls: '' },

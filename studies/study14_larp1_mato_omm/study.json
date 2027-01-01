@@ -67,7 +67,8 @@
     "Fig6_Sim_P17_Integrated_Mechanism_and_QC_Audit.png": "Integrated MATO × OMM contact-site mechanistic synthesis and 32-job trajectory quality-control scorecard."
   },
   "app_captions": {
-    "larp1_omm_mato_contact_cockpit.html": "Interactive LARP1 5'TOP mRNA MATO Switch × 2D Outer-Mitochondrial-Membrane Corona Wetting (AMPK MFF-2pS vs. AKAP1) & PBC-Repaired 4BEJ DRP1 Stalk Double-Dissociation Cockpit."
+    "larp1_omm_mato_contact_cockpit.html": "Interactive LARP1 5'TOP mRNA MATO Switch × 2D Outer-Mitochondrial-Membrane Corona Wetting (AMPK MFF-2pS vs. AKAP1) & PBC-Repaired 4BEJ DRP1 Stalk Double-Dissociation Cockpit.",
+    "larp1_drp1_5v4r_4bej_allatom_4d_studio.html": "Interactive 4D WebGL 3Dmol.js all-atom trajectory studio (0–15 ns) of Voronoi-unwrapped 4BEJ DRP1 stalk encephalopathies (G362D Interface-2 vs. A395D Interface-3) and 5V4R LARP1 DM15 cap-pocket dynamics."
   },
   "video_captions": {
     "01_LARP1_OMM_MATO_Switch_and_5V4R_4BEJ_DRP1_MD_1080p.mp4": "1080p Split-Screen Multiscale MD Cinema: 5'TOP mRNA MATO Switch & mTORC1 6pS Dissolution + Explicit-Water 5V4R DM15 Cap-Gate & 220k-Atom 4BEJ DRP1 G362D vs. A395D Double-Dissociation."

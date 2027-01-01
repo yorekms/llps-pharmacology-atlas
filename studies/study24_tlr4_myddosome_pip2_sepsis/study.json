@@ -81,9 +81,11 @@
     "Fig6_Master_Kagan_Myddosome_Synthesis_and_36_Job_QC.png": "Master Kagan Myddosome Synthesis & 36-Job GPU QC Scorecard: (A) All-atom TIR Hedges' g ± 95% CI forest plot highlighting 8 statistically significant allosteric & RMSF shifts (p < 0.05) across 2Z5V L265P (red) and 2Y92 S180L (teal). (B) End-to-end 4-stage bridge to Jonathan Kagan's TLR4 signaling architecture and falsifiable macrophage TIRF/HDX-MS tests. (C) 36/36 GPU execution scorecard (12.99 GPU-hr, 900 ns, 0 errors, RMSD 1.58–2.99 Å, 0 covalent tears)."
   },
   "app_captions": {
-    "tlr4_myddosome_pip2_sepsis_cockpit.html": "TLR4 Myddosome × PIP2 & Sepsis Pharmacology Interactive Cockpit: interactively explore Kagan's TIRAP–PIP2 tether & Polybasic Kill-Switch, 60→300 mM acidotic sepsis Donnan switch, bidirectional MYD88 L265P/R196C & TIRAP S180L allosteric TIR rewiring, endosomal TICAM2 competition, and 6 clinical sepsis drugs including Atorvastatin enrichment."
+    "tlr4_myddosome_pip2_sepsis_cockpit.html": "TLR4 Myddosome × PIP2 & Sepsis Pharmacology Interactive Cockpit: interactively explore Kagan's TIRAP–PIP2 tether & Polybasic Kill-Switch, 60→300 mM acidotic sepsis Donnan switch, bidirectional MYD88 L265P/R196C & TIRAP S180L allosteric TIR rewiring, endosomal TICAM2 competition, and 6 clinical sepsis drugs including Atorvastatin enrichment.",
+    "myddosome_2z5v_2y92_allatom_4d_studio.html": "Interactive 4D WebGL 3Dmol.js all-atom trajectory studio (0–15 ns) comparing 2Z5V MYD88 TIR WT vs. oncogenic L265P (CD-loop −21.8%*, Latch 2 +0.95 Å) and 2Y92 TIRAP TIR WT vs. sepsis-protective S180L (DD-rim +0.54 Å*, AB-loop −2.01 Å*)."
   },
   "video_captions": {
-    "Sim_P26_TLR4_Myddosome_PIP2_Sepsis_Cinema.mp4": "Full-HD 1080p split-screen multiscale cinema (100% real Sim_P26 trajectory telemetry): Left = 60 mM acidotic sepsis (−7.07 mV, r = +0.89) vs. 300 mM salt & TIRAP PB-Kill PIP2 eviction; Right = 2Z5V MYD88 L265P Latch 2 opening (+0.95 Å) & CD-loop BCD-interface pre-organization (−21.8%*, p_Welch = 0.045*)."
+    "Sim_P26_TLR4_Myddosome_PIP2_Sepsis_Cinema.mp4": "Full-HD 1080p split-screen multiscale cinema (100% real Sim_P26 trajectory telemetry): Left = 60 mM acidotic sepsis (−7.07 mV, r = +0.89) vs. 300 mM salt & TIRAP PB-Kill PIP2 eviction; Right = 2Z5V MYD88 L265P Latch 2 opening (+0.95 Å) & CD-loop BCD-interface pre-organization (−21.8%*, p_Welch = 0.045*).",
+    "02_AllAtom_2Z5V_L265P_and_2Y92_S180L_TIR_3D_1080p.mp4": "Split-screen 1080p 3D molecular trajectory cinema rendering explicit-water 2Z5V MYD88 L265P allosteric TIR pre-organization and 2Y92 TIRAP S180L stabilization across 0–15 ns."
   }
 }

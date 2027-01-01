@@ -61,8 +61,11 @@ def human_size(n: int) -> str:
 
 
 def parse_pdb_metadata(pdb_path: Path, rel_path: str, study_slug: str, study_badge: str) -> Dict[str, Any]:
-    """Parse REMARK 900/901 ligand legends + fallback HETATM scanning."""
+    """Parse REMARK 900/901 ligand legends, REMARK 902 PPI interface tags, chains, and HETATM layers."""
     ligands: List[Dict[str, Any]] = []
+    interfaces: List[Dict[str, Any]] = []
+    protein_chains: List[str] = []
+    seen_chains = set()
     seen_keys = set()
     remark_labels: Dict[tuple, str] = {}
     title_hint = pdb_path.stem.replace("_", " ").upper()
@@ -82,6 +85,17 @@ def parse_pdb_metadata(pdb_path: Path, rel_path: str, study_slug: str, study_bad
                 resn, ch = m.group(1).strip(), m.group(2).strip()
                 desc = line.split("):", 1)[1].strip() if "):" in line else resn
                 remark_labels[(resn, ch)] = desc.replace("_", " ")
+        elif line.startswith("REMARK 902"):
+            # e.g. REMARK 902 INTERFACE: CaV3.2 Brake (A) x CACHD1 C-Tail (B): Boltz-2 Co-Folded PPI (ipTM 0.78, 24 contacts)
+            desc = line[len("REMARK 902"):].lstrip(" :").strip()
+            if desc.upper().startswith("INTERFACE:"):
+                desc = desc[len("INTERFACE:"):].strip()
+            interfaces.append({"label": desc, "color": "#14b8a6"})
+        elif line.startswith("ATOM  "):
+            ch = line[21].strip() or "A"
+            if ch not in seen_chains:
+                seen_chains.add(ch)
+                protein_chains.append(ch)
         elif line.startswith("HETATM"):
             resn = line[17:20].strip()
             ch = line[21].strip() or "X"
@@ -113,6 +127,8 @@ def parse_pdb_metadata(pdb_path: Path, rel_path: str, study_slug: str, study_bad
         "size_str": human_size(pdb_path.stat().st_size),
         "study_slug": study_slug,
         "study_badge": study_badge,
+        "chains": protein_chains,
+        "interfaces": interfaces,
         "ligands": ligands,
         "title_hint": title_hint,
     }

@@ -1,0 +1,11 @@
+study_slug,target_id,ligand_name,het_code,pdb_chain,pdb_resi,n_seeds,vina_mean_kcal_mol,vina_sd_kcal_mol,vina_best_kcal_mol,heavy_atoms,ligand_efficiency_kcal_ha,min_heavy_atom_dist_A,polar_contacts_3p5A,top_contact_residues_4p2A,holo_sdf_ready
+study23_cachd1_cav3_ihka_epilepsy,9AYG_CaV32_DIII,Z944,Z94,X,900,5,-6.159,0.238,-6.537,26,-0.237,2.886,2,A:PHE1441;A:CYS1438;A:SER1501;A:VAL1546;A:LYS1503;A:CYS1437,True
+study23_cachd1_cav3_ihka_epilepsy,9AYG_CaV32_DIII,TTA-P2,TTP,Y,901,5,-6.79,0.165,-7.059,29,-0.234,2.894,1,A:PHE1441;A:VAL1546;A:SER1501;A:LYS1503;A:SER1543;A:PHE1498,True
+study23_cachd1_cav3_ihka_epilepsy,9AYG_CaV32_DIII,Cenobamate,CNB,Z,902,5,-5.36,0.068,-5.442,18,-0.298,2.996,3,A:PHE1441;A:SER1501;A:CYS1437;A:CYS1438;A:PHE1498;A:VAL1434,True
+study23_cachd1_cav3_ihka_epilepsy,9AYG_CaV32_DIII,Zonisamide,ZNS,W,903,5,-5.14,0.071,-5.266,14,-0.367,2.906,1,A:PHE1441;A:CYS1437;A:CYS1438;A:PHE1498;A:SER1501;A:VAL1542,True
+study23_cachd1_cav3_ihka_epilepsy,9AYG_CaV32_DIII,Ethosuximide,ETX,V,904,5,-3.803,0.014,-3.815,10,-0.38,2.949,4,A:SER1501;A:VAL1546;A:SER1502;A:LYS1503;A:SER1543;A:VAL1542,True
+study23_cachd1_cav3_ihka_epilepsy,9AYG_CaV32_DIII,Valproate,VPA,U,905,5,-3.761,0.058,-3.858,10,-0.376,3.492,0,A:PHE1441;A:CYS1438;A:CYS1437;A:PHE1498;A:LEU1494,True
+study23_cachd1_cav3_ihka_epilepsy,9EQ6_CACHD1_FZD5,Gabapentin,GBP,X,900,5,-4.73,0.164,-5.015,12,-0.394,2.972,6,A:ARG914;A:CYS975;A:CYS989;A:LEU903;A:MET978;A:VAL912,True
+study23_cachd1_cav3_ihka_epilepsy,9EQ6_CACHD1_FZD5,Pregabalin,PGB,Y,901,5,-4.396,0.144,-4.564,11,-0.4,2.927,4,A:VAL912;A:ARG914;A:ASN1005;A:CYS989;A:LEU903;A:ASN1007,True
+study23_cachd1_cav3_ihka_epilepsy,9EQ6_CACHD1_FZD5,TTA-P2,TTP,Z,902,5,-7.814,0.125,-8.013,29,-0.269,2.939,6,A:HIS776;A:TYR860;A:ARG858;A:GLU877;A:LEU775;A:GLN772,True
+study23_cachd1_cav3_ihka_epilepsy,9EQ6_CACHD1_FZD5,Z944,Z94,W,903,5,-7.217,0.071,-7.316,26,-0.278,3.026,6,A:HIS776;A:ARG858;A:GLN772;A:SER915;A:GLN913;A:ARG970,True

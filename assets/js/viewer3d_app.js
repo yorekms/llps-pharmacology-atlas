@@ -22,7 +22,7 @@
     const elStudy = document.getElementById('btn-v3d-study');
     const elCanvas = document.getElementById('v3d-canvas');
     const badge = document.getElementById('v3d-count-badge');
-    if (badge) badge.textContent = `${D.pdbs.length} Crystal-Aligned Multi-Ligand Complexes`;
+    if (badge) badge.textContent = `${D.pdbs.length} Crystal, Cryo-EM & Co-Folded Complexes`;
 
     // Build study filter options strictly in Study 1 -> Study N order
     const waveMap = new Map();
@@ -41,9 +41,11 @@
         `<option value="${slug}" ${slug === reqWave ? 'selected' : ''}>${label} (${cnt})</option>`
       ).join('');
 
+    const CHAIN_PALETTE = ['#64748b', '#14b8a6', '#f59e0b', '#fb7185', '#a78bfa', '#38bdf8', '#34d399'];
     let viewer = null;
     let currentPdb = null;
     let visibleLigs = new Set();
+    let showPpiInterface = true;
     let showSurface = false;
     let spinning = false;
     let loadSeq = 0;
@@ -104,8 +106,29 @@
       const v = ensureViewer();
       if (!v || !currentPdb) return;
       v.setStyle({}, {});
-      // Protein cartoon in sleek dark-studio slate/ice-blue
-      v.setStyle({ hetflag: false }, { cartoon: { color: '#64748b', opacity: 0.88 } });
+      const chains = currentPdb.chains || [];
+      if (chains.length > 1) {
+        // Color multi-chain PPI / co-folded complexes distinctly by chain
+        const multiCols = ['#38bdf8', '#14b8a6', '#f59e0b', '#fb7185', '#a78bfa', '#34d399', '#64748b'];
+        chains.forEach((ch, idx) => {
+          v.setStyle({ hetflag: false, chain: ch }, { cartoon: { color: multiCols[idx % multiCols.length], opacity: 0.90 } });
+        });
+        if (showPpiInterface) {
+          const c0 = chains[0];
+          const otherChains = chains.slice(1);
+          v.addStyle(
+            { hetflag: false, chain: c0, within: { distance: 4.5, sel: { hetflag: false, chain: otherChains } } },
+            { stick: { radius: 0.16, colorscheme: 'cyanCarbon' } }
+          );
+          v.addStyle(
+            { hetflag: false, chain: otherChains, within: { distance: 4.5, sel: { hetflag: false, chain: c0 } } },
+            { stick: { radius: 0.16, colorscheme: 'greenCarbon' } }
+          );
+        }
+      } else {
+        // Single-chain receptor cartoon in sleek dark-studio slate
+        v.setStyle({ hetflag: false }, { cartoon: { color: '#64748b', opacity: 0.88 } });
+      }
 
       // Highlight binding-site sidechains within 5 Å of crystal/first ligand
       const refSel = getLigandSel(v, currentPdb.ligands[0]);
@@ -131,12 +154,20 @@
       }
 
       v.removeAllSurfaces();
-      if (showSurface && refSel) {
-        v.addSurface(
-          window.$3Dmol.SurfaceType.VDW,
-          { opacity: 0.26, color: '#38bdf8' },
-          { hetflag: false, within: { distance: 7.0, sel: refSel } }
-        );
+      if (showSurface) {
+        if (refSel) {
+          v.addSurface(
+            window.$3Dmol.SurfaceType.VDW,
+            { opacity: 0.26, color: '#38bdf8' },
+            { hetflag: false, within: { distance: 7.0, sel: refSel } }
+          );
+        } else if (chains.length > 1) {
+          v.addSurface(
+            window.$3Dmol.SurfaceType.VDW,
+            { opacity: 0.22, color: '#14b8a6' },
+            { hetflag: false, chain: chains[0], within: { distance: 6.0, sel: { hetflag: false, chain: chains.slice(1) } } }
+          );
+        }
       }
       if (!skipRender) v.render();
     }
@@ -146,10 +177,18 @@
       if (!v || !currentPdb) return;
       v.resize();
       const refSel = getLigandSel(v, currentPdb.ligands[0]);
-      // Synchronous duration=0 avoids 3Dmol v2.4 animateMotion collision between zoomTo() and zoom()
+      const chains = currentPdb.chains || [];
       if (refSel) {
         v.zoomTo(refSel, 0);
         v.zoom(zoomFactor || 0.78, 0);
+      } else if (chains.length > 1) {
+        const ifaceSel = { hetflag: false, chain: chains[0], within: { distance: 5.5, sel: { hetflag: false, chain: chains.slice(1) } } };
+        if (v.selectedAtoms(ifaceSel).length > 0) {
+          v.zoomTo(ifaceSel, 0);
+          v.zoom(0.82, 0);
+        } else {
+          v.zoomTo({}, 0);
+        }
       } else {
         v.zoomTo({}, 0);
       }
@@ -168,8 +207,10 @@
     async function loadComplex(pdbObj) {
       const mySeq = ++loadSeq;
       currentPdb = pdbObj;
+      const chains = pdbObj.chains || [];
+      const ppiNote = chains.length > 1 ? ` · ${chains.length}-chain PPI` : '';
       elTitle.textContent = pdbObj.name;
-      elSub.textContent = `${pdbObj.study_badge} · ${pdbObj.filename} (${pdbObj.size_str}) · ${pdbObj.ligands.length} ligand layers`;
+      elSub.textContent = `${pdbObj.study_badge} · ${pdbObj.filename} (${pdbObj.size_str}) · ${pdbObj.ligands.length} ligand layers${ppiNote}`;
       elDl.href = pdbObj.path;
       elStudy.href = `studies/${pdbObj.study_slug}/index.html`;
 
@@ -209,20 +250,42 @@
 
     function renderLigandToggles() {
       if (!currentPdb) return;
-      elLigs.innerHTML = currentPdb.ligands.map(l => {
+      const chains = currentPdb.chains || [];
+      const ifaces = currentPdb.interfaces || [];
+      let ppiHtml = '';
+      if (chains.length > 1) {
+        const ifaceDesc = ifaces.length ? ifaces[0].label : `Multi-Chain PPI Contact Sticks (${chains.join(' × ')}, <4.5 Å)`;
+        ppiHtml = `
+          <label class="ligand-toggle" style="border-color:rgba(20,184,166,0.45);">
+            <input type="checkbox" id="cb-ppi-iface" ${showPpiInterface ? 'checked' : ''} />
+            <span class="swatch" style="background:#14b8a6;"></span>
+            <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${ifaceDesc}">
+              <strong>PPI 4.5 Å</strong> · ${ifaceDesc}
+            </span>
+          </label>`;
+      }
+      const ligHtml = currentPdb.ligands.map(l => {
         const key = `${l.resn}:${l.chain}:${l.resi}`;
         const checked = visibleLigs.has(key) ? 'checked' : '';
         return `
           <label class="ligand-toggle">
-            <input type="checkbox" data-key="${key}" ${checked} />
+            <input type="checkbox" class="cb-lig-layer" data-key="${key}" ${checked} />
             <span class="swatch" style="background:${l.color};"></span>
             <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${l.label}">
               <strong>${l.resn}</strong> (${l.chain}) · ${l.label}
             </span>
           </label>`;
       }).join('');
+      elLigs.innerHTML = (ppiHtml + ligHtml) || '<span style="color:#94a3b8;font-size:0.82rem;">Single-chain apo reference structure (use Full Receptor / Spin above).</span>';
 
-      elLigs.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      const ppiCb = document.getElementById('cb-ppi-iface');
+      if (ppiCb) {
+        ppiCb.onchange = () => {
+          showPpiInterface = ppiCb.checked;
+          applyStyles(false);
+        };
+      }
+      elLigs.querySelectorAll('.cb-lig-layer').forEach(cb => {
         cb.onchange = () => {
           if (cb.checked) visibleLigs.add(cb.dataset.key);
           else visibleLigs.delete(cb.dataset.key);
@@ -239,12 +302,17 @@
         if (q && !(p.name.toLowerCase().includes(q) || p.filename.toLowerCase().includes(q) || p.study_badge.toLowerCase().includes(q))) return false;
         return true;
       });
-      elList.innerHTML = filtered.map(p => `
+      elList.innerHTML = filtered.map(p => {
+        const nCh = (p.chains || []).length;
+        const layerBadge = p.ligands.length
+          ? `${p.ligands.length} poses${nCh > 1 ? ` + ${nCh}ch PPI` : ''}`
+          : (nCh > 1 ? `${nCh}-chain PPI` : 'apo ref');
+        return `
         <button class="struct-item ${currentPdb && currentPdb.id === p.id ? 'active' : ''}" data-id="${p.id}">
           <span class="st-name">${p.name}</span>
-          <span class="st-meta">${p.study_badge.split('·')[0].trim()} · ${p.ligands.length} poses · ${p.size_str}</span>
-        </button>
-      `).join('') || '<p style="color:#94a3b8;font-size:0.83rem;">No matching structures.</p>';
+          <span class="st-meta">${p.study_badge.split('·')[0].trim()} · ${layerBadge} · ${p.size_str}</span>
+        </button>`;
+      }).join('') || '<p style="color:#94a3b8;font-size:0.83rem;">No matching structures.</p>';
 
       elList.querySelectorAll('.struct-item').forEach(btn => {
         btn.onclick = () => {

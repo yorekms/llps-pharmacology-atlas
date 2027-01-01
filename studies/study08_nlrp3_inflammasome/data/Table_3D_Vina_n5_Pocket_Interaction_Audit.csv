@@ -1,0 +1,5 @@
+study_slug,target_id,ligand_name,het_code,pdb_chain,pdb_resi,n_seeds,vina_mean_kcal_mol,vina_sd_kcal_mol,vina_best_kcal_mol,heavy_atoms,ligand_efficiency_kcal_ha,min_heavy_atom_dist_A,polar_contacts_3p5A,top_contact_residues_4p2A,holo_sdf_ready
+study08_nlrp3_inflammasome,7ALV_NLRP3_NACHT,MCC950,MCC,X,900,5,-9.852,0.028,-9.9,28,-0.352,2.869,7,A:ARG262;A:HIS260;A:ILE521;A:LEU413;A:GLU152;A:HIS522,True
+study08_nlrp3_inflammasome,7ALV_NLRP3_NACHT,Cromolyn,CRM,Y,901,5,-10.511,0.023,-10.548,34,-0.309,2.936,8,A:LYS232;A:THR233;A:HIS522;A:ILE234;A:TRP416;A:ILE151,True
+study08_nlrp3_inflammasome,7ALV_NLRP3_NACHT,Atorvastatin,ATV,Z,902,5,-10.08,0.156,-10.252,41,-0.246,2.906,10,A:LYS232;A:HIS522;A:THR233;A:GLU152;A:ILE521;A:GLY231,True
+study08_nlrp3_inflammasome,7ALV_NLRP3_NACHT,Hydroxychloroquine,HCQ,W,903,5,-7.684,0.12,-7.852,23,-0.334,3.021,6,A:ILE234;A:HIS522;A:LYS232;A:THR233;A:GLY231;A:TYR381,True

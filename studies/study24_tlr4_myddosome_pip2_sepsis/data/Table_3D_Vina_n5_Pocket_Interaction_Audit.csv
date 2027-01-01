@@ -1,0 +1,10 @@
+study_slug,target_id,ligand_name,het_code,pdb_chain,pdb_resi,n_seeds,vina_mean_kcal_mol,vina_sd_kcal_mol,vina_best_kcal_mol,heavy_atoms,ligand_efficiency_kcal_ha,min_heavy_atom_dist_A,polar_contacts_3p5A,top_contact_residues_4p2A,holo_sdf_ready
+study24_tlr4_myddosome_pip2_sepsis,2Z5V_MYD88_TIR,Atorvastatin,ATV,X,900,5,-3.014,2.144,-6.43,41,-0.074,2.541,5,A:PHE92;A:GLU85;A:SER62;A:SER47;A:GLN89;A:PHE88,True
+study24_tlr4_myddosome_pip2_sepsis,2Z5V_MYD88_TIR,TAK-242,T24,Y,901,5,-5.794,0.148,-6.047,23,-0.252,2.773,5,A:GLN89;A:PHE92;A:CYS19;A:GLU85;A:TYR20;A:PHE17,True
+study24_tlr4_myddosome_pip2_sepsis,2Z5V_MYD88_TIR,Cromolyn,CRM,Z,902,5,-6.013,0.117,-6.173,34,-0.177,2.753,8,A:PHE92;A:GLU85;A:MET72;A:SER62;A:ILE65;A:GLU66,True
+study24_tlr4_myddosome_pip2_sepsis,2Z5V_MYD88_TIR,Dexamethasone,DEX,W,903,5,-4.633,0.035,-4.662,28,-0.165,2.532,5,A:PHE92;A:GLN89;A:GLU85;A:SER62;A:CYS19;A:SER47,True
+study24_tlr4_myddosome_pip2_sepsis,2Z5V_MYD88_TIR,Hydrocortisone,HYC,V,904,5,-5.375,0.017,-5.387,26,-0.207,2.151,4,A:GLN89;A:PHE92;A:PHE88;A:SER62;A:SER47;A:GLU85,True
+study24_tlr4_myddosome_pip2_sepsis,2Y92_TIRAP_TIR,PIP2-IP3,IP3,X,900,5,-4.452,0.023,-4.477,22,-0.202,2.864,7,A:SER180;A:GLY204;A:ALA99;A:PHE206;A:ASP102;A:GLY199,True
+study24_tlr4_myddosome_pip2_sepsis,2Y92_TIRAP_TIR,Atorvastatin,ATV,Y,901,5,-5.734,0.218,-6.03,41,-0.14,2.881,8,A:ARG200;A:PHE206;A:SER180;A:GLY181;A:GLY199;A:ALA99,True
+study24_tlr4_myddosome_pip2_sepsis,2Y92_TIRAP_TIR,TAK-242,T24,Z,902,5,-4.816,0.016,-4.832,23,-0.209,2.975,1,A:PHE206;A:SER180;A:GLY181;A:GLY199;A:ALA99;A:ASP102,True
+study24_tlr4_myddosome_pip2_sepsis,2Y92_TIRAP_TIR,Cromolyn,CRM,W,903,5,-5.321,0.352,-5.833,34,-0.157,2.608,9,A:PHE206;A:ALA99;A:ASP102;A:ASP96;A:VAL98;A:SER180,True

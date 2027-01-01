@@ -1,0 +1,5 @@
+study_slug,target_id,ligand_name,het_code,pdb_chain,pdb_resi,n_seeds,vina_mean_kcal_mol,vina_sd_kcal_mol,vina_best_kcal_mol,heavy_atoms,ligand_efficiency_kcal_ha,min_heavy_atom_dist_A,polar_contacts_3p5A,top_contact_residues_4p2A,holo_sdf_ready
+study17_kcnh1_v643m_epilepsy,4LLO_KCNH1_PAS_CNBHD,Astemizole,AST,X,900,5,-6.285,0.013,-6.298,34,-0.185,3.083,2,B:ARG57;B:HIS56;A:GLY641;A:MET643;A:PRO580;A:HIS579,True
+study17_kcnh1_v643m_epilepsy,4LLO_KCNH1_PAS_CNBHD,Chlorpromazine,CPZ,Y,901,5,-6.047,0.036,-6.089,21,-0.288,3.202,1,B:TYR44;A:SER625;A:GLY624;A:LYS640;B:ARG57;B:VAL22,True
+study17_kcnh1_v643m_epilepsy,4LLO_KCNH1_PAS_CNBHD,Thiamet-G,TMG,Z,902,5,-5.119,0.005,-5.126,16,-0.32,2.834,6,B:ARG57;A:GLY641;A:ASP642;A:HIS579;A:MET643;A:PRO580,True
+study17_kcnh1_v643m_epilepsy,4LLO_KCNH1_PAS_CNBHD,Retigabine,RTG,W,903,5,-5.793,0.065,-5.827,22,-0.263,3.0,2,B:TYR44;A:SER625;B:VAL22;B:ARG57;B:ASP47;A:LYS640,True

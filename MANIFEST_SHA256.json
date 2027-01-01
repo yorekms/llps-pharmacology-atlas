@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2027-01-01T13:35:41+00:00",
-  "file_count": 825,
-  "total_bytes": 430895547,
+  "generated_at": "2027-01-01T16:03:38+00:00",
+  "file_count": 853,
+  "total_bytes": 455596779,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -345,6 +345,11 @@
       "sha256": "80f88f13ba5d2446b29e6132c18109e8966e48c7305beb3ef20992097d70aa63"
     },
     {
+      "path": "studies/study08_nlrp3_inflammasome/data/Table_3D_Vina_n5_Pocket_Interaction_Audit.csv",
+      "bytes": 911,
+      "sha256": "22aef9c06995bec03bfd62d6fa15bd228d5f985045ea5bfba1b266c7391dbc00"
+    },
+    {
       "path": "studies/study08_nlrp3_inflammasome/data/Table_S0_Master_36Job_Campaign_Audit.csv",
       "bytes": 9570,
       "sha256": "d9dd94cd145a51f3143fba5bd41d5a931f8f8c911416c2150c8bd393547744d0"
@@ -436,8 +441,8 @@
     },
     {
       "path": "studies/study08_nlrp3_inflammasome/pdbs/7ALV_NLRP3_NACHT_FISNA.pdb",
-      "bytes": 321106,
-      "sha256": "bcc290c60be08331cda6ecb1d99be3f9200ff16e90b84bb30497ee4e7d35adb0"
+      "bytes": 331360,
+      "sha256": "55e2b301687c7f39ba00b43b27775d1b2d72188a171842182afdfefcac6228f1"
     },
     {
       "path": "studies/study08_nlrp3_inflammasome/reports/SIM_P10_MASTER_SUMMARY_TABLES.md",
@@ -493,6 +498,11 @@
       "path": "studies/study09_cgas_sting_savi/data/LIVE_SIM_P12_CGAS_STING_SUMMARY.csv",
       "bytes": 9337,
       "sha256": "0014f90bca1c54691a49472441a1802df4bef73c64c2ba93ab973c80a21b2a82"
+    },
+    {
+      "path": "studies/study09_cgas_sting_savi/data/Table_3D_Vina_n5_Pocket_Interaction_Audit.csv",
+      "bytes": 1555,
+      "sha256": "4b27199b0afdbd0a99ee409f5d23b810c179dee7ebe9deea9407486f9d7387cc"
     },
     {
       "path": "studies/study09_cgas_sting_savi/data/Table_S0_Master_36Job_Validated_Campaign_Audit.csv",
@@ -566,13 +576,13 @@
     },
     {
       "path": "studies/study09_cgas_sting_savi/pdbs/4KSY_Human_STING_CTD_SAVI.pdb",
-      "bytes": 120491,
-      "sha256": "ea8e833f9c3827a240a8025394775222b02f075194d477c736dde72ac3ea32e8"
+      "bytes": 129188,
+      "sha256": "309afe319e1738455173fa81f87900da845badaf9bbab623b6610797b77efb74"
     },
     {
       "path": "studies/study09_cgas_sting_savi/pdbs/6CT9_Human_cGAS_Catalytic.pdb",
-      "bytes": 235117,
-      "sha256": "18ba91d4e65a7ddb6a54d765ce49c97bbb050358bc607f3b3c0b3ca1397b708a"
+      "bytes": 243741,
+      "sha256": "da5c3340a3b1149bf3a76acf5753a019f81be79900dc5922586f37710350efba"
     },
     {
       "path": "studies/study09_cgas_sting_savi/reports/SIM_P12_CGAS_STING_EXECUTIVE_ANALYSIS_REPORT.md",
@@ -770,6 +780,11 @@
       "sha256": "7ce44a7a99cf07e845797c7278a4abf39ce8b3f1581e122e1a7c8b30dc6ef7be"
     },
     {
+      "path": "studies/study11_npm1c_aml_cbody/apps/npm1c_2vxd_4gq6_allatom_4d_studio.html",
+      "bytes": 818630,
+      "sha256": "ece0c4316b55e176e8d0a74055445a2eaf744b2212bad3ae574fe5831addf596"
+    },
+    {
       "path": "studies/study11_npm1c_aml_cbody/apps/npm1c_cbody_drugsponge_cockpit.html",
       "bytes": 204181,
       "sha256": "e9944de990f61a91b5471f340fc778c6c81716fe19878a12ac8de843ea49471b"
@@ -931,8 +946,8 @@
     },
     {
       "path": "studies/study11_npm1c_aml_cbody/study.json",
-      "bytes": 7528,
-      "sha256": "24b2f62cf265c7d6a5a5069969426010450cc8b4d0fb8dee1558f807f850ecfd"
+      "bytes": 7772,
+      "sha256": "a0f43031ea251c0c10de35c6edd77f19f8667c8e6af3e45e48b77149eb5f95cf"
     },
     {
       "path": "studies/study11_npm1c_aml_cbody/videos/01_NPM1c_CBody_Sponge_IMAT_MOD1_Escape_and_2VXD_MD_1080p.mp4",
@@ -943,6 +958,11 @@
       "path": "studies/study12_prkar1a_flc_ar_polyq/apps/dual_pole_camp_ar_polyq_cockpit.html",
       "bytes": 204166,
       "sha256": "a14f37c5039bfea7592abc4a6732163964efad22040b7c59517321129096ddbd"
+    },
+    {
+      "path": "studies/study12_prkar1a_flc_ar_polyq/apps/prkar1a_flc_4mx3_4wb7_allatom_4d_studio.html",
+      "bytes": 677672,
+      "sha256": "5cdaf6487e71ec4155a939d7b6bdea91ced980830c16c336bfcb31a34e41ad04"
     },
     {
       "path": "studies/study12_prkar1a_flc_ar_polyq/data/LIVE_SIM_P15_PRKAR1A_AR_SUMMARY.csv",
@@ -1111,8 +1131,8 @@
     },
     {
       "path": "studies/study12_prkar1a_flc_ar_polyq/study.json",
-      "bytes": 8779,
-      "sha256": "3adcb10a25baf35bdd7dfaa83fe998813776852ba65edb0533de61ed193d9247"
+      "bytes": 9031,
+      "sha256": "9698f9256b2768a35298d51d3d0dca216732e756f7af2a33b6d73a6b752b2867"
     },
     {
       "path": "studies/study12_prkar1a_flc_ar_polyq/videos/01_PRKAR1A_FLC_4WB7_Oncofusion_and_AR_PolyQ_Ladder_1080p.mp4",
@@ -1223,6 +1243,11 @@
       "path": "studies/study13_bioelectric_batteries/videos/01_176kAtom_Bioelectric_Condensate_Battery_Polarization_1080p.mp4",
       "bytes": 3375661,
       "sha256": "f8cb58bdd8ee52a119b837b9eadf68267a64c8f7dbfc83fd0e91a1ab10d45519"
+    },
+    {
+      "path": "studies/study14_larp1_mato_omm/apps/larp1_drp1_5v4r_4bej_allatom_4d_studio.html",
+      "bytes": 545193,
+      "sha256": "c12ba172f0a4aaf9fb1d092430c975752bd7a32c7fabfe3836d1c6c1a0d2c67b"
     },
     {
       "path": "studies/study14_larp1_mato_omm/apps/larp1_omm_mato_contact_cockpit.html",
@@ -1356,13 +1381,18 @@
     },
     {
       "path": "studies/study14_larp1_mato_omm/study.json",
-      "bytes": 7621,
-      "sha256": "a1b699cc0bfe9ee42bc5265cc296890f194f77b11727a743048ac632cd573d81"
+      "bytes": 7882,
+      "sha256": "48db57383fcbe89e05034e0d2894ad4c8070c09c62fc59f8562e2290205ff93a"
     },
     {
       "path": "studies/study14_larp1_mato_omm/videos/01_LARP1_OMM_MATO_Switch_and_5V4R_4BEJ_DRP1_MD_1080p.mp4",
       "bytes": 2341838,
       "sha256": "e2412f8fe2cdd53cac19b96b8953e1b47aa720c9dc40a4b978af1f2c502bbab8"
+    },
+    {
+      "path": "studies/study15_channelome_phospho/apps/channelome_2pze_3otf_allatom_4d_studio.html",
+      "bytes": 445228,
+      "sha256": "52bf2fbf2129452564c8eb5ea5fd41e1a08f10e0fda1c55aa0fe5dc0fa2a596c"
     },
     {
       "path": "studies/study15_channelome_phospho/apps/channelome_pka_phospho_cockpit.html",
@@ -1506,8 +1536,8 @@
     },
     {
       "path": "studies/study15_channelome_phospho/study.json",
-      "bytes": 8237,
-      "sha256": "4e448f9a2a5490d046233e11adebb856ad9f327134bf01056feafd4b2faab5cb"
+      "bytes": 8243,
+      "sha256": "f5d7763815ecd531aaf80643a45522a1ec2b201947ad47007d506f44dbc72c6e"
     },
     {
       "path": "studies/study15_channelome_phospho/videos/01_Channelome_PKA_Binary_Switch_CFTR_vs_SCN8A_AKAP5_1080p.mp4",
@@ -1715,6 +1745,11 @@
       "sha256": "9b270022701cd3f39e937b91098f4bd60ce2dd29fb236c3f94189eb0bb7daa35"
     },
     {
+      "path": "studies/study17_kcnh1_v643m_epilepsy/data/Table_3D_Vina_n5_Pocket_Interaction_Audit.csv",
+      "bytes": 920,
+      "sha256": "83fc8c3d8666bce477323654e583dedf67583cec96a588429dc8355884508a0e"
+    },
+    {
       "path": "studies/study17_kcnh1_v643m_epilepsy/figures/Fig1_Nature_Visual_Overview_and_3D_Structure.png",
       "bytes": 813239,
       "sha256": "14e24f9d40f5b5730e25c57e5526d29fea71d975324a333cb974c52bb61bbee8"
@@ -1756,8 +1791,8 @@
     },
     {
       "path": "studies/study17_kcnh1_v643m_epilepsy/pdbs/4LLO_KCNH1_PAS_CNBHD_V643M_Acidosis_pH64.pdb",
-      "bytes": 387851,
-      "sha256": "78e6c2705cdbf943ae2d25a2563cf234370b4e9554867830a60b1ec8c18b1752"
+      "bytes": 202514,
+      "sha256": "624446f99f37ad9f0fd1e1f30e65706f3a373724dffefc3158d7baddde9bbd10"
     },
     {
       "path": "studies/study17_kcnh1_v643m_epilepsy/pdbs/4LLO_KCNH1_PAS_CNBHD_WT_Acidosis_pH64.pdb",
@@ -2285,6 +2320,16 @@
       "sha256": "1bdc85c53c5d8bd87dc5884a8721439b5e672b9c3cec435751c90a4a6ae731be"
     },
     {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table_3D_Vina_n5_Pocket_Interaction_Audit.csv",
+      "bytes": 1269,
+      "sha256": "3af6abc0ab2216f617051f6c02e8957d177396bd1c71d5ee15309f22b5d5fef4"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/data/Table_Boltz2_CoFolded_Proposed_PPI_Audit.csv",
+      "bytes": 514,
+      "sha256": "4562bec0bf200e1b0a237c065d1bf360f79633c13ab61772af962acbd9513304"
+    },
+    {
       "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig1_P23B_Human_Nav16_DIV_S4_R1617Q_2x3_Factorial_Gating_Discovery.png",
       "bytes": 1668793,
       "sha256": "73607337c67490887987292af690afa988b1590c01359a9c12e3d45374946c4a"
@@ -2315,6 +2360,11 @@
       "sha256": "c0d1050a10b08b05a1a3b37c4584374ac84e82bbdac22f52a0a66f9720c83a6d"
     },
     {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/8FHD_Nav16_DIV_VSD4_6AED_Pareto_Complex.pdb",
+      "bytes": 100120,
+      "sha256": "4652b0e191af81049d6ac6ca3dbe74e026eff73a51de9ce1564772f0ea3d4e31"
+    },
+    {
       "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/8FHD_Nav16_R1617Q_Anionic_Neg40e_DIV_S4_Complex.pdb",
       "bytes": 149257,
       "sha256": "560bd4196eff88b79454aeeeb003fce9666737f98b42738c4da43d9f9152c257"
@@ -2328,6 +2378,11 @@
       "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/8FHD_Nav16_WT_Cationic_Pos40e_DIV_S4_Complex.pdb",
       "bytes": 154812,
       "sha256": "1acc73fe812c366ba390eadb24f657df08def72781cb1e676d76e3ada83e443f"
+    },
+    {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/Boltz2_Human_Nav16_CTD_FGF14_AIS_Channelosome_Complex.pdb",
+      "bytes": 174653,
+      "sha256": "1ecc5ca198bb324748924b7ace66415d31f168ffe2fd02505cc78896c1f9b5ac"
     },
     {
       "path": "studies/study21_nav16_r1617q_vsd_ais/reports/Sim_P23_Comprehensive_Technical_Analysis_Report.md",
@@ -2373,6 +2428,11 @@
       "path": "studies/study21_nav16_r1617q_vsd_ais/videos/02_AIS_CK2_PKA_PIP2_Triad_and_Layer45_R1617Q_AED_Rescue_1080p.mp4",
       "bytes": 924828,
       "sha256": "5d2307819f3a401388286863bd336e4cd0ba8afa9824fc7424d8bf79ac3d5493"
+    },
+    {
+      "path": "studies/study22_rab7a_c5orf51_endosomal_r01/apps/rab7a_9x2l_1yhn_allatom_4d_studio.html",
+      "bytes": 584909,
+      "sha256": "ff078cf78fc09cb3fa28bbf320056cdf10b0e94c04d2c60499012ea685d49e57"
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/apps/rab7a_c5orf51_endosomal_r01_cockpit.html",
@@ -2425,6 +2485,16 @@
       "sha256": "a92346249e29ccf6caebf3c328077434df618373e4e2da5b42681d18f28f4267"
     },
     {
+      "path": "studies/study22_rab7a_c5orf51_endosomal_r01/data/Table_3D_Vina_n5_Pocket_Interaction_Audit.csv",
+      "bytes": 1585,
+      "sha256": "61ef2d0e9665e92525e7c061d7a1854de7acd51f111c6af31086b2715db73456"
+    },
+    {
+      "path": "studies/study22_rab7a_c5orf51_endosomal_r01/data/Table_Boltz2_CoFolded_Proposed_PPI_Audit.csv",
+      "bytes": 491,
+      "sha256": "89eb3bcae06b6a2fd8a99b901e5bfe5cc8ab001d3e530b4412cc100c43aeb45f"
+    },
+    {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/figures/Fig1_P24B_9X2L_C5orf51_Stabilizes_RAB7A_SwitchI_and_Pocket.png",
       "bytes": 1817189,
       "sha256": "db2288315a98dc065b7c7087527c6871218220051cd53885ae25c3c747d03448"
@@ -2456,13 +2526,18 @@
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/pdbs/1YHN_Human_RAB7A_RILP_Effector_Complex.pdb",
-      "bytes": 165461,
-      "sha256": "d1824c6302c4b7402bdf0691b651ac7a64446454afa326dc0e836254c865e06d"
+      "bytes": 173865,
+      "sha256": "ab6cf7b54fcc50153fa87f226427ae695b4b439bb60799c05c55c60d9966db39"
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/pdbs/9X2L_Human_C5orf51_RAB7A_Complex.pdb",
-      "bytes": 283650,
-      "sha256": "759d9356a881fee79e5d6a3e9977b77d64f5c1795a0ed11aa9a9f0ceb0414448"
+      "bytes": 291470,
+      "sha256": "f1c6f508892eeb7c4750f2119e7ab4c37581ecd1bfbd74c12ced474f5227c968"
+    },
+    {
+      "path": "studies/study22_rab7a_c5orf51_endosomal_r01/pdbs/Boltz2_Human_PSD95_PDZ2_GluN2B_ESDV_Synaptic_Retention.pdb",
+      "bytes": 80258,
+      "sha256": "4c0debaf6667f07d4960270cd641ce6055095a9b4d952bc1ade51fb165c04d6a"
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/reports/Sim_P24_Comprehensive_R01_Technical_Analysis_Report.md",
@@ -2491,13 +2566,23 @@
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/study.json",
-      "bytes": 15350,
-      "sha256": "fe237f1bdfc69d163a96a4efc7ce5543aad59b71f285282cc8a8153c246a407e"
+      "bytes": 15910,
+      "sha256": "d93f50b52a5b068857250efd6f35b923dee23236eb9af692b0000ee1e06b5512"
+    },
+    {
+      "path": "studies/study22_rab7a_c5orf51_endosomal_r01/videos/02_AllAtom_9X2L_SwitchI_and_1YHN_T22N_3D_Trajectory_1080p.mp4",
+      "bytes": 7007444,
+      "sha256": "03b76b0374e5f50e70f6a31648bc5e313972294b74f2e328af3390ca09014fd1"
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/videos/Sim_P24_RAB7A_C5orf51_Sorting_and_SwitchI_Cinema.mp4",
       "bytes": 354909,
       "sha256": "21423b6cb9fee404b6c5b4593aea56f1b1e75392ab811a1ee11b576d5cae56b1"
+    },
+    {
+      "path": "studies/study23_cachd1_cav3_ihka_epilepsy/apps/cachd1_9ayg_9eq6_allatom_4d_studio.html",
+      "bytes": 599412,
+      "sha256": "ebe2986dd95f948d37c634369a0ac75483081402725e098b7da41a49ce120285"
     },
     {
       "path": "studies/study23_cachd1_cav3_ihka_epilepsy/apps/cachd1_cav3_ihka_epilepsy_cockpit.html",
@@ -2550,6 +2635,16 @@
       "sha256": "020d9269497b6ba22c8d2ef6611593d97fe75e075f0a245224245b6d84e200cb"
     },
     {
+      "path": "studies/study23_cachd1_cav3_ihka_epilepsy/data/Table_3D_Vina_n5_Pocket_Interaction_Audit.csv",
+      "bytes": 1962,
+      "sha256": "f2878ebd5c6720bab1ad6c5d9988a207ab9e470af4721ba0482c4b1acb84aa62"
+    },
+    {
+      "path": "studies/study23_cachd1_cav3_ihka_epilepsy/data/Table_Boltz2_CoFolded_Proposed_PPI_Audit.csv",
+      "bytes": 874,
+      "sha256": "83f2a5f0cedb66f4a755f820084de77ba49d4f45c0c088f32e4a7dd5dd87bb3d"
+    },
+    {
       "path": "studies/study23_cachd1_cav3_ihka_epilepsy/figures/Fig1_P25A_CaV32_vs_CaV31_GatingBrake_LLPS_and_Switches.png",
       "bytes": 1511063,
       "sha256": "376c7b344ea4cbf34ca991533871f15876b58c8af2277cf05aea2ddd9313d26f"
@@ -2581,13 +2676,23 @@
     },
     {
       "path": "studies/study23_cachd1_cav3_ihka_epilepsy/pdbs/9AYG_Human_CaV32_DIII_M1549V_Gate.pdb",
-      "bytes": 117417,
-      "sha256": "d116cb8f9ca143a5a77c89df47b528435d715fc569e0e491d9ecf7bd214b5029"
+      "bytes": 126502,
+      "sha256": "0745f64ba7dca96102bd06c64796a3cf21b4724ec4cb2ffe67b7b82d66dcc631"
     },
     {
       "path": "studies/study23_cachd1_cav3_ihka_epilepsy/pdbs/9EQ6_Human_CACHD1_FZD5_ECD_Complex.pdb",
-      "bytes": 289348,
-      "sha256": "beda84ff74287f0c1328fc68dd0dd7ac65d65440ab0a116e021e3fd749de3900"
+      "bytes": 295853,
+      "sha256": "304c3b6cd6d57dea07c87c58e772d67a054a5807099d87b369894098c3cb31ed"
+    },
+    {
+      "path": "studies/study23_cachd1_cav3_ihka_epilepsy/pdbs/Boltz2_Human_CaV32_GatingBrake_6pS_Mimetic_CACHD1_CTail_Complex.pdb",
+      "bytes": 179496,
+      "sha256": "4720f7bcffa80940008b8c36945bb28ff7039920ff1dc6685601e463ed404e81"
+    },
+    {
+      "path": "studies/study23_cachd1_cav3_ihka_epilepsy/pdbs/Boltz2_Human_CaV32_GatingBrake_WT_CACHD1_CTail_Complex.pdb",
+      "bytes": 178735,
+      "sha256": "c5308fe28938f1e9705d4d5c14c14ccd00db8b2741856b68509ac4e59f92b6f9"
     },
     {
       "path": "studies/study23_cachd1_cav3_ihka_epilepsy/reports/Sim_P25_Comprehensive_Technical_Analysis_and_IHKA_Synthesis.md",
@@ -2616,13 +2721,23 @@
     },
     {
       "path": "studies/study23_cachd1_cav3_ihka_epilepsy/study.json",
-      "bytes": 15219,
-      "sha256": "3283334d596ae3c0dc003acb4cc7db330e0015cd0852f137cbf9e3fe1199f02b"
+      "bytes": 15786,
+      "sha256": "1326e28e5804b900930bfb3ec8793f1d60ee9323b96bc49d297eee4a94b14e01"
+    },
+    {
+      "path": "studies/study23_cachd1_cav3_ihka_epilepsy/videos/02_AllAtom_9AYG_M1549V_GateLock_and_9EQ6_CACHD1_3D_1080p.mp4",
+      "bytes": 6546555,
+      "sha256": "bfa5d688bf7b83aebf88d9ac084de9d17f12752a1a9553fed834c54fe00817fa"
     },
     {
       "path": "studies/study23_cachd1_cav3_ihka_epilepsy/videos/Sim_P25_CACHD1_CaV32_M1549V_and_Voronoi_Cinema.mp4",
       "bytes": 285727,
       "sha256": "1db2f3d5ad5a1df20f415122edcbd666cbed0bb73437a949771315eb3a587ae8"
+    },
+    {
+      "path": "studies/study24_tlr4_myddosome_pip2_sepsis/apps/myddosome_2z5v_2y92_allatom_4d_studio.html",
+      "bytes": 282230,
+      "sha256": "da5a0eed6a156fdd9e1e793e5bd14604629fcc299335ebd3ac9e662123fd0d4a"
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/apps/tlr4_myddosome_pip2_sepsis_cockpit.html",
@@ -2675,6 +2790,16 @@
       "sha256": "2228008904e26d23ec5ec20cdc53acb16c6180de1e416fce9087f3b5633e3f13"
     },
     {
+      "path": "studies/study24_tlr4_myddosome_pip2_sepsis/data/Table_3D_Vina_n5_Pocket_Interaction_Audit.csv",
+      "bytes": 1745,
+      "sha256": "2f15c3683024f77f32631a74b3ab63731ee010b30390c4f858f5eaee30c4e683"
+    },
+    {
+      "path": "studies/study24_tlr4_myddosome_pip2_sepsis/data/Table_Boltz2_CoFolded_Proposed_PPI_Audit.csv",
+      "bytes": 663,
+      "sha256": "4ff832a118dee0bc46790574dadbb89ef18196f64dc3424e61dd321b9bb8ecae"
+    },
+    {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/figures/Fig1_P26A_PIP2_Nucleation_and_Human_Myddosome_Genetics.png",
       "bytes": 1558072,
       "sha256": "2b785b74d97ca1feecafe4b383fc815b665cd5f74286fadce189154196d4abda"
@@ -2706,18 +2831,28 @@
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/pdbs/2Y92_Human_TIRAP_TIR_S180L.pdb",
-      "bytes": 80677,
-      "sha256": "eeb897ff8c9d99dacbdd02c088e32c1da81c80cbe8f2b0b9b74e1fa0b32c66c0"
+      "bytes": 90606,
+      "sha256": "7b804710108c52f6ac7356a9bf7cd6237719e65c38a2d7a39302ce4b04f8501f"
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/pdbs/2Z5V_Human_MYD88_TIR_L265P.pdb",
-      "bytes": 95271,
-      "sha256": "cea95c9c7cf37ac298e348a41ee173523acc584f70337482185fc55de0a06999"
+      "bytes": 107873,
+      "sha256": "57c1e0131dd917c0a9689be12fe05a350a7a7a192eb3f1e56b39550314b311ef"
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/pdbs/3MOP_Human_MYD88_IRAK4_IRAK2_Myddosome_Tower.pdb",
       "bytes": 947172,
       "sha256": "1864a631502855812b1fc64bd6ad31f71f9964f7844810c7b41c8b76b4b820b5"
+    },
+    {
+      "path": "studies/study24_tlr4_myddosome_pip2_sepsis/pdbs/Boltz2_Human_TIRAP_WT_MYD88_L265P_Oncogenic_Heterodimer.pdb",
+      "bytes": 177179,
+      "sha256": "e52fd8d6fa7e90abe8799519cbaf7d910677c0d45c0bdeaf28f322253bd7f305"
+    },
+    {
+      "path": "studies/study24_tlr4_myddosome_pip2_sepsis/pdbs/Boltz2_Human_TIRAP_WT_MYD88_WT_TIR_Heterodimer.pdb",
+      "bytes": 177260,
+      "sha256": "723da3bec17d0244f1ff8a65a10c5f820c6441a0efd62347e6a1c7ee76d1360a"
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/reports/Sim_P26_Comprehensive_Technical_Analysis_and_Kagan_Myddosome_Synthesis.md",
@@ -2746,8 +2881,13 @@
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/study.json",
-      "bytes": 15422,
-      "sha256": "3bafac072ee3a4ef6ed2cbd269fc41e7b75628fdbd93813cc0f33e3ecacecf95"
+      "bytes": 15964,
+      "sha256": "b797aecf118af14f24f2a98ba84ae9145c002c79c9cf207e8b37dbe9abe8140f"
+    },
+    {
+      "path": "studies/study24_tlr4_myddosome_pip2_sepsis/videos/02_AllAtom_2Z5V_L265P_and_2Y92_S180L_TIR_3D_1080p.mp4",
+      "bytes": 6214754,
+      "sha256": "c46608675862853970f082a827fd491bf2edb8309c5102ab817b30a323453694"
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/videos/Sim_P26_TLR4_Myddosome_PIP2_Sepsis_Cinema.mp4",

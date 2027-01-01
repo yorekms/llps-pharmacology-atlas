@@ -68,7 +68,8 @@
     "Fig6_CrossAtlas_Donnan_DrugGrammar_and_Clinical_Condensate_Genetics_Synthesis.png": "Five-campaign cross-atlas Donnan drug-charge grammar (30 drug slabs across P10–P15) and Tier-1 clinical condensate genetics synthesis."
   },
   "app_captions": {
-    "dual_pole_camp_ar_polyq_cockpit.html": "Interactive Dual-Pole cAMP (PRKAR1A RIα Sponge vs. DNAJB1–PRKACA FLC J-Domain Propeller) & Ancestry AR-NTD PolyQ (19Q AFR → 24Q EAS → 46Q SBMA + Aro2A Rescue) Multiphysics Cockpit."
+    "dual_pole_camp_ar_polyq_cockpit.html": "Interactive Dual-Pole cAMP (PRKAR1A RIα Sponge vs. DNAJB1–PRKACA FLC J-Domain Propeller) & Ancestry AR-NTD PolyQ (19Q AFR → 24Q EAS → 46Q SBMA + Aro2A Rescue) Multiphysics Cockpit.",
+    "prkar1a_flc_4mx3_4wb7_allatom_4d_studio.html": "Interactive 4D WebGL 3Dmol.js all-atom trajectory studio (0–15 ns) superposing 4WB5 WT PKA-Cα vs. 4WB7 DNAJB1–PRKACA FLC oncofusion (2.59× J-domain propeller) and 4MX3 PRKAR1A Carney R335C."
   },
   "video_captions": {
     "01_PRKAR1A_FLC_4WB7_Oncofusion_and_AR_PolyQ_Ladder_1080p.mp4": "1080p Split-Screen Multiscale MD Cinema: Ancestry AR PolyQ Ladder & RIα Dissolution + Uniform n=3 Explicit-Water 4WB5 WT vs. 4WB7 DNAJB1–PRKACA Hyper-Mobile J-Domain Propeller (p = 7e-5 vs Core p = 0.960)."

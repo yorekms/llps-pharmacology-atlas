@@ -67,7 +67,8 @@
     "Fig6_CrossAtlas_DrugCharge_Grammar_NLRP3_cGAS_NPM1c_and_Clinical_Translation.png": "Cross-atlas Donnan drug-charge grammar uniting polybasic NLRP3, polyanionic cGAS–dsDNA, Tau+RNA, and polyampholytic NPM1c+ AML C-bodies."
   },
   "app_captions": {
-    "npm1c_cbody_drugsponge_cockpit.html": "Interactive NPM1c+ (W288fs) AML Two-Compartment Nuclear C-Body & Leukemic Lysosome Drug-Sponge Cockpit with Real CALVADOS-2 Profiles, IMAT_MOD1 2.41× Escape, and 2VXD / 4GQ6 All-Atom RMSF."
+    "npm1c_cbody_drugsponge_cockpit.html": "Interactive NPM1c+ (W288fs) AML Two-Compartment Nuclear C-Body & Leukemic Lysosome Drug-Sponge Cockpit with Real CALVADOS-2 Profiles, IMAT_MOD1 2.41× Escape, and 2VXD / 4GQ6 All-Atom RMSF.",
+    "npm1c_2vxd_4gq6_allatom_4d_studio.html": "Interactive 4D WebGL 3Dmol.js all-atom trajectory studio (0–15 ns) of 4GQ6 Menin–MLL1 Revumenib-resistance mutants (M327I, G331R) and 2VXD NPM1c+ W288C/W290A 3-helix bundle destabilization."
   },
   "video_captions": {
     "01_NPM1c_CBody_Sponge_IMAT_MOD1_Escape_and_2VXD_MD_1080p.mp4": "1080p Split-Screen Multiscale MD Cinema: 1,091× NPM1c+/KMT2A C-Body Ignition & IMAT_MOD1 Neutral Morpholine Escape + Explicit-Water 2VXD 3HB Collapse (p = 0.0048) & 4GQ6 Menin–MLL1 Resistance Dynamics."

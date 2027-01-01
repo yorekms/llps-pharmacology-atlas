@@ -1,0 +1,3 @@
+job_id,study_slug,pdb_filename,cofolding_engine,chain_A_len,chain_B_len,ptm,iptm,mean_plddt_100,min_interchain_heavy_dist_A,interchain_residue_pairs_4p5A,interchain_salt_bridges_4p2A,salt_bridge_list
+Boltz2_TIRAP_WT_MYD88_WT_TIR_Heterodimer,study24_tlr4_myddosome_pip2_sepsis,Boltz2_Human_TIRAP_WT_MYD88_WT_TIR_Heterodimer.pdb,Boltz-2 (MIT Open-Source),110,125,0.403,0.108,53.5,2.629,72,3,A:ASP113-B:ARG91;A:ASP69-B:LYS78;A:LYS73-B:ASP74
+Boltz2_TIRAP_WT_MYD88_L265P_TIR_Heterodimer,study24_tlr4_myddosome_pip2_sepsis,Boltz2_Human_TIRAP_WT_MYD88_L265P_Oncogenic_Heterodimer.pdb,Boltz-2 (MIT Open-Source),110,125,0.39,0.132,53.1,2.79,22,0,Polar_Hydrophobic_Pack

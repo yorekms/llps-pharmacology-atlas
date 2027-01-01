@@ -81,9 +81,11 @@
     "Fig6_Master_IHKA_Stargazer_Synthesis_and_36_Job_QC.png": "Master 5R01NS120702-05 Translational Synthesis & 36-Job QC Scorecard: (A) All-atom Hedges' g ± 95% CI forest plot contrasting massive 9AYG M1549V gate rigidification (g = −3.71 / −2.64) against rigid 9EQ6 lock-and-key ECD null (g = −0.11). (B) End-to-end mechanistic chain bridging IHKA survival (100% vs. 50%) and Stargazer absence reduction (−30.8%, p = 0.020) through P25A–C to falsifiable patch-clamp/FRAP tests. (C) 36/36 GPU execution profile (27.95 GPU-hr, 900 ns, 0 errors, 0 covalent tears, 2/2 dodecahedral wraps resolved)."
   },
   "app_captions": {
-    "cachd1_cav3_ihka_epilepsy_cockpit.html": "CACHD1 × CaV3.1/CaV3.2 IHKA & Absence Epilepsy Interactive Cockpit: explore ~160× CaV3.2 vs. CaV3.1 gating-brake LLPS, 47× CACHD1 C-tail selectivity, interactive 60→300 mM salt-Donnan & CaMKII 6pS sliders, 9AYG M1549V rigidification, interactive Before/After 9EQ6 Voronoi PBC audit toggle, and 6 clinical T-type AEDs."
+    "cachd1_cav3_ihka_epilepsy_cockpit.html": "CACHD1 × CaV3.1/CaV3.2 IHKA & Absence Epilepsy Interactive Cockpit: explore ~160× CaV3.2 vs. CaV3.1 gating-brake LLPS, 47× CACHD1 C-tail selectivity, interactive 60→300 mM salt-Donnan & CaMKII 6pS sliders, 9AYG M1549V rigidification, interactive Before/After 9EQ6 Voronoi PBC audit toggle, and 6 clinical T-type AEDs.",
+    "cachd1_9ayg_9eq6_allatom_4d_studio.html": "Interactive 4D WebGL 3Dmol.js all-atom trajectory studio (0–15 ns) displaying 9AYG CaV3.2 DIII M1549V GoF gate locking (−3.91 Å**, p=0.0048**) and the exact 27-image Voronoi-reconstructed 9EQ6 CACHD1–FZD5 complex (31.4 persistent interface contacts)."
   },
   "video_captions": {
-    "Sim_P25_CACHD1_CaV32_M1549V_and_Voronoi_Cinema.mp4": "Full-HD 1080p split-screen multiscale cinema (100% real Sim_P25 trajectory telemetry): Left = 9AYG CaV3.2 DIII M1549V GoF rigidification (−3.91 Å**, p = 0.0048**, g = −3.71) & 9EQ6 Voronoi PBC resolution; Right = Suite P25A CaV3.2–CACHD1 47× coacervation & 60 → 300 mM electrostatic salt kill-switch."
+    "Sim_P25_CACHD1_CaV32_M1549V_and_Voronoi_Cinema.mp4": "Full-HD 1080p split-screen multiscale cinema (100% real Sim_P25 trajectory telemetry): Left = 9AYG CaV3.2 DIII M1549V GoF rigidification (−3.91 Å**, p = 0.0048**, g = −3.71) & 9EQ6 Voronoi PBC resolution; Right = Suite P25A CaV3.2–CACHD1 47× coacervation & 60 → 300 mM electrostatic salt kill-switch.",
+    "02_AllAtom_9AYG_M1549V_GateLock_and_9EQ6_CACHD1_3D_1080p.mp4": "Split-screen 1080p 3D molecular trajectory cinema showing live 9AYG CaV3.2 M1549V DIII-S6 gate rigidification and Voronoi-unwrapped 9EQ6 CACHD1–FZD5 complex dynamics across 0–15 ns."
   }
 }

@@ -1,0 +1,9 @@
+study_slug,target_id,ligand_name,het_code,pdb_chain,pdb_resi,n_seeds,vina_mean_kcal_mol,vina_sd_kcal_mol,vina_best_kcal_mol,heavy_atoms,ligand_efficiency_kcal_ha,min_heavy_atom_dist_A,polar_contacts_3p5A,top_contact_residues_4p2A,holo_sdf_ready
+study22_rab7a_c5orf51_endosomal_r01,9X2L_C5orf51_RAB7A,GDP,GDP,X,900,5,-8.33,0.09,-8.421,28,-0.298,2.894,21,A:LYS31;A:ASN30;A:ASP44;A:GLY20;A:ARG69;B:TYR76,True
+study22_rab7a_c5orf51_endosomal_r01,9X2L_C5orf51_RAB7A,CID1067700,C77,Y,901,5,-7.758,0.052,-7.824,27,-0.287,2.699,7,A:LYS31;A:ASN26;A:ASP44;A:ASN30;B:TYR76;A:LYS38,True
+study22_rab7a_c5orf51_endosomal_r01,9X2L_C5orf51_RAB7A,Perampanel,PRP,Z,902,5,-7.806,0.003,-7.81,27,-0.289,3.084,0,A:LYS31;A:GLN27;A:VAL29;A:ASN26;A:GLY20;B:PHE36,True
+study22_rab7a_c5orf51_endosomal_r01,9X2L_C5orf51_RAB7A,Memantine,MEM,W,903,5,-5.018,0.387,-5.448,13,-0.386,2.644,2,A:LYS31;A:ASN26;A:LYS38;A:VAL29;A:ASP44;A:SER34,True
+study22_rab7a_c5orf51_endosomal_r01,1YHN_RAB7A_RILP,GTP,GTP,X,900,5,-11.575,1.465,-12.259,32,-0.362,2.713,26,A:LYS126;A:TYR37;A:LYS21;A:GLY20;A:THR22;A:SER23,True
+study22_rab7a_c5orf51_endosomal_r01,1YHN_RAB7A_RILP,CID1067700,C77,Y,901,5,-9.689,0.026,-9.719,27,-0.359,3.03,6,A:SER23;A:LYS126;A:LYS38;A:THR22;A:GLY20;A:TYR37,True
+study22_rab7a_c5orf51_endosomal_r01,1YHN_RAB7A_RILP,Perampanel,PRP,Z,902,5,-8.779,0.791,-9.333,27,-0.325,3.031,4,A:LYS126;A:TYR37;A:GLY18;A:SER23;A:ALA156;A:ASN125,True
+study22_rab7a_c5orf51_endosomal_r01,1YHN_RAB7A_RILP,Ketamine,KET,W,903,5,-6.961,0.02,-6.989,16,-0.435,2.939,3,A:LYS126;A:ASN35;A:PHE33;A:ASN125;A:ASP128;A:LYS157,True

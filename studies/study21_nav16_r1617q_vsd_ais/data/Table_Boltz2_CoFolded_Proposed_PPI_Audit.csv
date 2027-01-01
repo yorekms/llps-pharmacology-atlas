@@ -1,0 +1,2 @@
+job_id,study_slug,pdb_filename,cofolding_engine,chain_A_len,chain_B_len,ptm,iptm,mean_plddt_100,min_interchain_heavy_dist_A,interchain_residue_pairs_4p5A,interchain_salt_bridges_4p2A,salt_bridge_list
+Boltz2_Nav16_CTD_FGF14_Channelosome,study21_nav16_r1617q_vsd_ais,Boltz2_Human_Nav16_CTD_FGF14_AIS_Channelosome_Complex.pdb,Boltz-2 (MIT Open-Source),85,112,0.189,0.082,31.2,2.634,128,10,A:ARG19-B:GLU114;A:ARG19-B:GLU93;A:ASP6-B:ARG25;A:ASP7-B:ARG22;A:ASP7-B:ARG23;A:GLU14-B:ARG22;A:GLU14-B:LYS20;A:GLU3-B:ARG132

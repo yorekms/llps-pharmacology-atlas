@@ -6,8 +6,8 @@
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Interactive%20Hub-38bdf8?style=flat-square)](https://yorekms.github.io/llps-pharmacology-atlas/)
 [![Studies](https://img.shields.io/badge/Completed%20Studies-24%20Studies%20(Studies%201--24)-10b981?style=flat-square)](#all-24-completed-multiscale-studies)
 [![Multiscale MD](https://img.shields.io/badge/Explicit%20OpenMM%20MD-18.75%20%CE%BCs%20(596%20CALVADOS--2%20%2B%20335%20All--Atom)-a78bfa?style=flat-square)](#all-24-completed-multiscale-studies)
-[![3D & Docking](https://img.shields.io/badge/3D%20Docking%20%26%20Structures-5%2C662%20Vina%20Runs%20%7C%2073%20WebGL%20PDBs-f59e0b?style=flat-square)](#interactive-educational-tools-zero-install-web-apps)
-[![SHA-256](https://img.shields.io/badge/Integrity-825%20SHA--256%20Verified%20Files-2dd4bf?style=flat-square)](MANIFEST_SHA256.json)
+[![3D & Docking](https://img.shields.io/badge/3D%20Docking%20%26%20Structures-5%2C907%20Vina%20Runs%20%7C%2080%20WebGL%20PDBs-f59e0b?style=flat-square)](#interactive-educational-tools-zero-install-web-apps)
+[![SHA-256](https://img.shields.io/badge/Integrity-853%20SHA--256%20Verified%20Files-2dd4bf?style=flat-square)](MANIFEST_SHA256.json)
 
 ---
 
@@ -18,10 +18,10 @@ Live on GitHub Pages at **[https://yorekms.github.io/llps-pharmacology-atlas/](h
 | Page | Direct File | What's Inside |
 |---|---|---|
 | **Main Atlas Hub** | [`index.html`](index.html) | Plain-English visual explainers (60-second intuitions), live KPI strip, clickable cards for **all 24 completed studies (`Study 1 (Wave 1)` – `Study 24`)** + Capstone Universal Laws |
-| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **29 interactive multiphysics cockpits & 3D/4D trajectory studios** (25 hosted apps + 4 connected flagships) and **27 inline 1080p H.264 MD movies** across 5 thematic suites |
+| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **36 interactive multiphysics cockpits & 3D/4D trajectory studios** (32 hosted apps + 4 connected flagships) and **30 inline 1080p H.264 MD movies** across 5 thematic suites |
 | **SCN8A 35-Drug Precision Atlas** | [`scn8a-atlas.html`](scn8a-atlas.html) | Dedicated `SCN8A` (`Nav1.6`) channelopathy portal uniting 620 ns explicit-membrane MD (WT + 9 patient mutants), 3,367 Vina dockings across 35 drugs (ROC-AUC 1.000), and 4 live MD movies |
 | **Phase-Steering Cockpit** | [`cockpit.html`](cockpit.html) | Animated HTML5 cellular particle simulator + 6 real-physics sliders + Parent vs. Redesign flip across **25 sequentially ordered presets covering all 24 studies (`Study 1` – `Study 24`)** + 4 Phone-Calculator Worked Proofs |
-| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 73 crystal-aligned & cryo-EM multi-ligand PDB complexes** (`Studies 1–24`) with per-ligand toggles & pocket surface rendering |
+| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 80 crystal-aligned, cryo-EM & Boltz-2 co-folded PDB complexes** (`Studies 1–24`) with per-ligand toggles, `4.5 Å` PPI contact sticks & pocket surface rendering |
 | **300–350 DPI Figures Gallery** | [`gallery.html`](gallery.html) | Searchable gallery of **all 168 publication 300–350 DPI plates** across Studies 1–24 + Capstone with click-to-pan & wheel-zoom lightbox |
 | **Data & Chart Explorer** | [`data-explorer.html`](data-explorer.html) | Interactive Plotly explorers (1,097 All-FDA IV drugs, 110-slab Donnan ladder, 6/6 baseline waves vs. `cLogP`) + searchable CSV export |
 
@@ -68,4 +68,4 @@ To embed a matching portal card on your main `yorekms/condensate-pharmacology` s
 
 - **Code & Interactive Studios (`scripts/`, `assets/`, `*.html`, `studies/*/apps/*.html`):** MIT License
 - **Data Tables, 3D Structures, 1080p MD Movies, Reports & 300–350 DPI Figures (`studies/`):** CC-BY-4.0 International
-- **Cryptographic Provenance:** Verify all **825 published artifacts** anytime via [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).
+- **Cryptographic Provenance:** Verify all **853 published artifacts** anytime via [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).

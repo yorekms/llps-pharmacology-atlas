@@ -1,0 +1,7 @@
+study_slug,target_id,ligand_name,het_code,pdb_chain,pdb_resi,n_seeds,vina_mean_kcal_mol,vina_sd_kcal_mol,vina_best_kcal_mol,heavy_atoms,ligand_efficiency_kcal_ha,min_heavy_atom_dist_A,polar_contacts_3p5A,top_contact_residues_4p2A,holo_sdf_ready
+study21_nav16_r1617q_vsd_ais,8FHD_Nav16_VSD4,NBI-921352,N92,X,900,5,-7.872,0.456,-8.406,36,-0.219,3.013,9,S:GLU1551;S:TYR1555;S:ARG1623;S:GLU1542;S:ARG1620;S:MET1600,True
+study21_nav16_r1617q_vsd_ais,8FHD_Nav16_VSD4,Relutrigine,RLT,Y,901,5,-6.563,0.07,-6.643,24,-0.273,3.023,7,S:TYR1555;S:ARG1623;S:GLU1542;S:GLU1551;S:ARG1620;S:ASN1552,True
+study21_nav16_r1617q_vsd_ais,8FHD_Nav16_VSD4,Cenobamate,CNB,Z,902,5,-6.19,0.007,-6.201,18,-0.344,2.988,7,S:TYR1555;S:LEU1554;S:GLU1542;S:ASN1558;S:GLU1551;S:ASN1552,True
+study21_nav16_r1617q_vsd_ais,8FHD_Nav16_VSD4,GS967,GS9,W,903,5,-5.914,0.035,-5.962,19,-0.311,3.062,4,S:TYR1555;S:GLU1551;S:GLU1542;S:ARG1620;S:ARG1623;S:ASN1552,True
+study21_nav16_r1617q_vsd_ais,8FHD_Nav16_VSD4,Phenytoin,PHT,V,904,5,-7.097,0.01,-7.107,19,-0.374,3.037,2,S:TYR1555;S:ARG1620;S:GLU1551;S:ASN1558;S:GLN1546;S:MET1600,True
+study21_nav16_r1617q_vsd_ais,8FHD_Nav16_VSD4,Lidocaine,LDC,U,905,5,-5.375,0.027,-5.405,17,-0.316,3.394,1,S:TYR1555;S:GLU1542;S:ASN1558;S:GLU1551;S:LEU1554;S:ARG1623,True
