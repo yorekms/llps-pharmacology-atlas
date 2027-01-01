@@ -682,6 +682,9 @@ def main() -> None:
         "study19_fus_als_g3bp1_sg": (24, 720.0, 12, 180.0),
         "study20_bioelectric_vsd_coupling": (12, 360.0, 12, 300.0),
         "study21_nav16_r1617q_vsd_ais": (18, 540.0, 12, 300.0),
+        "study22_rab7a_c5orf51_endosomal_r01": (24, 720.0, 12, 180.0),
+        "study23_cachd1_cav3_ihka_epilepsy": (24, 720.0, 12, 180.0),
+        "study24_tlr4_myddosome_pip2_sepsis": (24, 720.0, 12, 180.0),
     }
     cg_slabs = 189
     cg_ns = 2079.0

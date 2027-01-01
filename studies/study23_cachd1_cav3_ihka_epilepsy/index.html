@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 23 · CACHD1 × CaV3.1/CaV3.2 T-Type IHKA Epilepsy Atlas — CACHD1 × CaV3.1 / CaV3.2 T-Type Channel IHKA &amp; Absence Epilepsy Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 23 · CACHD1 × CaV3.1/CaV3.2 T-Type IHKA Epilepsy Atlas</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-amber">Study 23 · CACHD1 × CaV3.1/CaV3.2 T-Type IHKA Epilepsy Atlas</span>
+        <span class="badge badge-emerald">Completed (36/36 GPU Runs = 900 ns · 12 All-Atom 9AYG/9EQ6 MD + 24 Exact-λ_D CG)</span>
+        <span class="badge badge-sky">Temporal Lobe Epilepsy (IHKA 5R01NS120702-05 Survival Cohort) &amp; Childhood/Stargazer Absence Epilepsy</span>
+        <span class="badge badge-violet">Completed 2027-01-01</span>
+      </div>
+      <h1>CACHD1 × CaV3.1 / CaV3.2 T-Type Channel IHKA &amp; Absence Epilepsy Atlas</h1>
+      <p class="lead">Across 36 explicit GPU trajectories (900.0 ns MD, 0 errors), cationic CaV3.2 I–II (+15.91e, λ = 0.466) phase-separates de novo ~160× stronger than CaV3.1 I–II (Kp = 1,231 slab / 354 disp, Vd = +6.11 mV vs. CaV3.1 Kp = 7.67), recruiting anionic CACHD1 C-tail (−8.98e) 47× selectively (Kp = 132.8, r = +0.975) until abolished by CaMKII 6pS (−12×, Vd flips +2.66 → −0.97 mV) or 300 mM salt (−40×). All-atom MD (n = 3) proves gain-of-function M1549V rigidifies 9AYG CaV3.2 DIII globally by −3.91 Å (p = 0.0048**, g = −3.71; DIII-S6 gate p_Welch = 0.033*), while 27-image Voronoi unwrapping resolves rhombic-dodecahedral PBC wrap jumps in 9EQ6 rep1/rep3 to prove rigid lock-and-key CACHD1–FZD5 docking (31.4 contacts, ChA RMSD 3.49 vs. 3.57 Å, p = 0.87 NS), and all 6 T-type AEDs avoid lysosomal trapping (0×) with Valproate (−1e) and TTA-P2 freely accessing the +2 mV core.</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: Isoform-Selective I–II Gating-Brake LLPS · 9AYG CaV3.2 DIII M1549V GoF &amp; Voronoi-Audited 9EQ6 CACHD1–FZD5 MD (n = 3) · 6 T-Type AEDs</span>
+        <span class="study-meta-pill">Origin: 3-GPU CUDA Fleet (Rig3 · Patel_Lab_AA · Patel_Lab_AI · 27.95 GPU-hr)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=cachd1_cav3_ihka">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300–350 DPI Figures (6)</a>
+        <a class="btn" href="#videos-section">Watch 3D MD Movies (1)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+      
+      <div class="callout" style="margin:1.1rem 0 0;border-left-color:#38bdf8;">
+        <div class="callout-title">Companion Epilepsy &amp; Channelopathy Studies: Study 21 (Nav1.6 R1617Q) &amp; Study 22 (RAB7A / C5orf51 R01)</div>
+        <p style="margin:0 0 0.65rem;">Anchored directly to NIH 5R01NS120702-05 empirical mouse findings (100% vs. 50% Cachd1 KO IHKA survival, log-rank p = 0.0549; −30.8% Cachd1 KO;Stargazer absence seizure reduction, Welch p = 0.020, Hedges&#x27; g = 1.50), Study 23 resolves CACHD1&#x27;s dual-domain architecture—a rigid extracellular FZD5 dock (9EQ6) paired with an anionic C-tail (−8.98e) that selectively co-condenses 47× stronger with CaV3.2 I–II than CaV3.1 I–II.</p>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="../study22_rab7a_c5orf51_endosomal_r01/index.html">Open Study 22 (RAB7A/C5orf51) →</a> <a class="btn btn-sm btn-emerald" href="../study21_nav16_r1617q_vsd_ais/index.html">Open Study 21 (Nav1.6 R1617Q) ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card ">
+            <div class="kpi-value">~160× / 47×</div>
+            <div class="kpi-label">CaV3.2 Isoform Selectivity</div>
+            <div class="kpi-sub">CaV3.2 Kp=1231 vs CaV3.1 7.7; CACHD1 133 vs 2.8</div>
+          </div>
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">−3.91 Å**</div>
+            <div class="kpi-label">9AYG M1549V GoF Lock</div>
+            <div class="kpi-sub">n=3 zero overlap (p=0.0048, g=−3.71; S6 p_W=0.033*)</div>
+          </div>
+          <div class="kpi-card k-teal">
+            <div class="kpi-value">100% Fixed</div>
+            <div class="kpi-label">9EQ6 Voronoi PBC Audit</div>
+            <div class="kpi-sub">31.4 A–B contacts, rigid ECD (ChA p=0.87 NS)</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">0× Lyso</div>
+            <div class="kpi-label">6 Clinical T-Type AEDs</div>
+            <div class="kpi-sub">Valproate (−1e) &amp; TTA-P2 free access; Z944 TM pore</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>In NIH 5R01NS120702-05, knocking out the α2δ-like auxiliary subunit CACHD1 cuts Stargazer absence seizures by 30.8% (7.57 vs. 10.94%, Welch p = 0.020, Hedges&#x27; g = 1.50) and achieved 100% survival (6/6) vs. 50% WT survival (3/6, log-rank p = 0.0549) in a 21-day intrahippocampal kainic acid (IHKA) temporal lobe epilepsy pilot—where hippocampal CA1/DG neurons strongly upregulate CaV3.2 (CACNA1H) while thalamocortical relay neurons express CaV3.1 (CACNA1G). How does CACHD1 differentiate CaV3.2 from CaV3.1 across its extracellular CACHE domain vs. intracellular C-tail, how does the clinical DIII-S6 M1549V gain-of-function mutation lock CaV3.2 open, and how do clinical T-type antiepileptics (Ethosuximide, Zonisamide, Z944, TTA-P2, Valproate, Cenobamate) permeate CaV3.2–CACHD1 nanodomains?</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>In Suite P25A (18 × 30 ns exact-λ_D CALVADOS-2 CG), CaV3.2 I–II WT (+15.91e, λ = 0.4659) nucleates dense +6.11 mV droplets de novo from both slab (Kp = 1,231.1, c_dil = 0.133 mg/mL, f_core40 = 0.9439) and disp (Kp = 354.3, f_core40 = 0.8928, Q4 c_dil = 0.23 vs. 0.27 mg/mL exact equilibrium convergence), ~160× stronger than CaV3.1 I–II WT (+4.25e, λ = 0.4381, Kp = 7.67, 111× higher c_dil = 14.76 mg/mL, Vd = +0.96 mV). CaMKII 6pS phosphorylation of CaV3.2 (Q → +4.20e) tightly converges across slab/disp (Kp = 51.9 vs. 61.1, 26× solubilization, Vd → +1.99 mV). Anionic CACHD1 C-tail (−8.98e) co-condenses with CaV3.2 I–II at Kp = 132.8, r = +0.975, f_core40 = 0.8985, Vd = +2.66 mV—47.1× stronger than CaV3.1 I–II (Kp = 2.82, Vd = −0.93 mV), 39× &gt; CaV3.2 II–III, 72× &gt; cationic AKAP5, and 91× &gt; CaV3.1 C-tail—dropped 11.8× by 6pS (with Donnan sign flip +2.66 → −0.97 mV) and dissolved 40× at 300 mM high salt (Vd collapses +8.98 [60 mM] → +2.66 → +0.21 mV, f_core40 0.932 → 0.630). In Suite P25B (12 × 15 ns explicit-water MD, uniform n = 3, zero covalent tears max Cα–Cα ≤ 4.13 Å), 9AYG CaV3.2 DIII M1549V GoF uniformly rigidifies Domain III by −3.914 Å (−42.5%, 9.210 ± 0.679 → 5.296 ± 0.120 Å, Student p = 0.0048**, Welch p = 0.0258*, g = −3.71), locking Rg at exact cryo-EM compactness (22.87 vs. 23.04 Å) and clamping DIII-S6 gate (−2.24 Å, p_Welch = 0.0333*, g = −2.64), DIII-S5 (−2.17 Å, p = 0.0355*), and S4/S4–S5 (−5.03 Å, p = 0.0395*). Crucially, exact 27-image Voronoi unwrapping resolves rhombic-dodecahedral fractional-round PBC wrap teleports in 9EQ6 rep1/rep3 (raw 83.6/45.0 Å → true 19.29 ± 0.53 Å Latch 2, 31.4 ± 5.4 A–B contacts, ChA RMSD 3.49 Bound vs. 3.57 Å Apo, p = 0.87 NS), proving CACHD1 ECD is a pre-organized rigid Wnt/FZD5 dock. In Suite P25C (6 × 30 ns), all 6 AEDs have 0× lysosomal trapping (Q = 0 or −1e), with TTA-P2 (Kp = 0.951, peak 0.979) and anionic Valproate (−1e, Kp = 0.931, f40 = 0.398; boosting CaV3.2 f40 to 0.922) freely entering the +2.1 mV core while bulky Z944/Ulixacaltamide (Kp = 0.761, p = 0.0009***) exhibits mild intracellular steric depletion while directly targeting the TM DIII-S6 pore vestibule.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Lysosomotropic Basic Amine CNS Drugs (400–353,000× pH 4.8 Organelle Trapping)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Neutral/Anionic T-Type AEDs (Valproate −1e, TTA-P2, Z944, Ethosuximide — 0× Lysosomal Sink)</h3>
+            <p style="margin-bottom:0;">All 6 T-type/focal AEDs lack basic amines (Q = 0 or −1e), guaranteeing rapid acute-slice kinetics without vesicle sequestration; anionic Valproate (−1e) gains an electrostatic boost into the +2.1 mV CaV3.2–CACHD1 core while stabilizing the gating-brake coacervate (CaV3.2 f_core40 = 0.922).</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Full-Length CACHD1 Deletion (Confounding Extracellular Wnt/FZD5 Circuit Wiring vs. CaV3 Modulation)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">CACHD1 ΔC-Tail Selective Uncoupling Strategy (Preserving Rigid 9EQ6 ECD)</h3>
+            <p style="margin-bottom:0;">Because Voronoi-audited 9EQ6 ECD is a rigid lock-and-key FZD5 scaffold (p = 0.87 NS) while CACHD1&#x27;s 47× CaV3.2 selectivity resides in its −8.98e intracellular C-tail, targeting the C-tail decouples hyperexcitable CaV3.2 hubs without perturbing extracellular Wnt/FZD5 developmental signaling.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Mouse vs. Human CACHD1 KO Strain Heterogeneity &amp; Single-Point CAE Mutant Finite-Size Audit: Two independent Cachd1 KO mouse lines in 5R01NS120702-05 show divergent intrinsic-excitability directions (KO strain 1 slower/broader spikes vs. KO strain 2 higher rheobase/faster narrow spikes), underscoring the need to distinguish truncated ECD-retaining alleles from full nulls. Methodologically, while CaV3.2 vs. CaV3.1 (~160×), CaMKII 6pS (26×), CACHD1 selectivity (47×), and 300 mM salt dissolution (40×) are thermodynamically converged, single-point CAE mutants C456S and R788C shed ~50 mg/mL satellite oligomers in Q4 of n = 1 runs and are transparently flagged for n = 3 and all-atom brake-folding verification.</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>CACNA1H (CaV3.2) p.M1549V (Gain-of-Function DIII-S6 Gate Mutation) — Directly simulated in 9AYG (n = 3): −3.914 Å global rigidification (p = 0.0048**, g = −3.71), locking Rg at cryo-EM (22.87 Å) and rigidifying DIII-S6 (p_Welch = 0.033*).</li>
+<li>CACNA1H Childhood Absence Epilepsy (CAE) I–II Gating-Brake Variants (p.C456S, p.R788C) — Simulated in P25A_05/06 (c_dil rises 38–59×; flagged for n = 3/all-atom disulfide &amp; helix-brake follow-up).</li>
+<li>CACHD1 Deletion / Truncation Models (5R01NS120702-05) — Removes the −8.98e C-tail driving 47× CaV3.2 coacervation, matching −30.8% Stargazer absence reduction (p = 0.020) and 100% vs. 50% IHKA survival.</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">All 36/36 GPU trajectories (900.0 ns combined MD, 27.95 GPU-hr, 0 errors) were audited strictly on CPU (CUDA_VISIBLE_DEVICES=&#x27;&#x27;). Exact 27-image Voronoi minimum-image reconstruction diagnosed and resolved a rhombic-dodecahedral fractional-round PBC wrap artifact in P25B_01/03 (9EQ6 rep1/rep3), proving zero complex dissociation across all 3 replicates (max intra-segment Cα–Cα ≤ 4.13 Å across all 12 MD runs). Suite P25C disambiguated runner r_coloc (protein scaffold integrity 0.82–0.95) from true drug spatial correlation r(CaV3.2, Drug), and Suite P25A verified unclipped c_dil_raw, f_core40, and slab/disp Q4 convergence.</p>
+    </div>
+
+    
+      <div class="section-head" id="apps-section">
+        <div>
+          <h2>Interactive Client-Side Dashboards &amp; Compound Explorers (1 Apps)</h2>
+          <p>Zero-dependency standalone interactive apps running live in your browser directly from GitHub Pages.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · 23 KB</span>
+                  <a class="btn btn-sm btn-primary" href="apps/cachd1_cav3_ihka_epilepsy_cockpit.html" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>cachd1 cav3 ihka epilepsy cockpit</h3>
+                <p style="margin-bottom:0;">CACHD1 × CaV3.1/CaV3.2 IHKA &amp; Absence Epilepsy Interactive Cockpit: explore ~160× CaV3.2 vs. CaV3.1 gating-brake LLPS, 47× CACHD1 C-tail selectivity, interactive 60→300 mM salt-Donnan &amp; CaMKII 6pS sliders, 9AYG M1549V rigidification, interactive Before/After 9EQ6 Voronoi PBC audit toggle, and 6 clinical T-type AEDs.</p>
+              </div></div>
+
+    
+      <div class="section-head" id="videos-section">
+        <div>
+          <h2>All-Atom 3D Molecular Dynamics Cinema (1 Movies)</h2>
+          <p>Play directly inline (H.264 1080p) or download for presentations and lab meetings.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="videos/Sim_P25_CACHD1_CaV32_M1549V_and_Voronoi_Cinema.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · 286 KB</span>
+                    <a class="btn btn-sm" href="videos/Sim_P25_CACHD1_CaV32_M1549V_and_Voronoi_Cinema.mp4" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">Sim P25 CACHD1 CaV32 M1549V and Voronoi Cinema</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Full-HD 1080p split-screen multiscale cinema (100% real Sim_P25 trajectory telemetry): Left = 9AYG CaV3.2 DIII M1549V GoF rigidification (−3.91 Å**, p = 0.0048**, g = −3.71) &amp; 9EQ6 Voronoi PBC resolution; Right = Suite P25A CaV3.2–CACHD1 47× coacervation &amp; 60 → 300 mM electrostatic salt kill-switch.</span>
+                </div>
+              </article></div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300–350 DPI Scientific Figures (6 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_P25A_CaV32_vs_CaV31_GatingBrake_LLPS_and_Switches.png", "Fig1 P25A Cav32 Vs Cav31 Gatingbrake Llps And Switches", "Isoform-Specific T-Type Gating-Brake Phase Separation (Suite P25A, Exact-\u03bb_D = 0.7785 nm): (A) Equilibrated mass density profiles demonstrating slab/disp overlap of CaV3.2 I\u2013II WT (~165 mg/mL core, +6.11 mV) vs. weak CaV3.1 I\u2013II (14.76 mg/mL dilute baseline). (B) Log-scale unclipped c_dil_raw \u00b1 5-block SEM and f_core40 across all 9 homotypic runs highlighting the 111\u00d7 isoform gap and 26\u00d7 CaMKII 6pS solubilization (with honest n = 1 satellite-oligomer footnote on CAE C456S/R788C). (C) Frame-by-frame f_core40(t) slab vs. disp convergence audit (Q4 c_dil 0.27 vs. 0.23 mg/mL WT; 5.91 vs. 5.08 mg/mL 6pS). (D) Sequence charge Q(pH 7.4) vs. stickiness \u03bb map explaining cationic CaV3.2 (+15.91e, \u03bb = 0.466) complex coacervation with anionic CACHD1 (\u22128.98e).")'>
+              <img src="figures/Fig1_P25A_CaV32_vs_CaV31_GatingBrake_LLPS_and_Switches.png" alt="Fig1 P25A Cav32 Vs Cav31 Gatingbrake Llps And Switches" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 P25A Cav32 Vs Cav31 Gatingbrake Llps And Switches</strong>
+              <span>Isoform-Specific T-Type Gating-Brake Phase Separation (Suite P25A, Exact-λ_D = 0.7785 nm): (A) Equilibrated mass density profiles demonstrating slab/disp overlap of CaV3.2 I–II WT (~165 mg/mL core, +6.11 mV) vs. weak CaV3.1 I–II (14.76 mg/mL dilute baseline). (B) Log-scale unclipped c_dil_raw ± 5-block SEM and f_core40 across all 9 homotypic runs highlighting the 111× isoform gap and 26× CaMKII 6pS solubilization (with honest n = 1 satellite-oligomer footnote on CAE C456S/R788C). (C) Frame-by-frame f_core40(t) slab vs. disp convergence audit (Q4 c_dil 0.27 vs. 0.23 mg/mL WT; 5.91 vs. 5.08 mg/mL 6pS). (D) Sequence charge Q(pH 7.4) vs. stickiness λ map explaining cationic CaV3.2 (+15.91e, λ = 0.466) complex coacervation with anionic CACHD1 (−8.98e).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_P25A_CACHD1_Isoform_Selectivity_and_Salt_Donnan_Sweep.png", "Fig2 P25A Cachd1 Isoform Selectivity And Salt Donnan Sweep", "CACHD1 C-Tail Isoform Selectivity & Electrostatic Salt Kill-Switch (Suite P25A): (A) CACHD1_CT spatial recruitment profiles across CaV3.2 (60/150/300 mM, WT vs. 6pS) and CaV3.1. (B) Log-scale unclipped Kp proving 47.1\u00d7 CaV3.2 vs. CaV3.1 selectivity (132.8 vs. 2.82), 11.8\u00d7 6pS suppression, and weak/repulsive negative controls (CaV3.2 II\u2013III 3.39, AKAP5 1.85, CaV3.1 CT 1.45). (C) Exact-Debye salt sweep (60 mM \u03bb_D = 1.231 nm \u2192 150 mM \u2192 300 mM \u03bb_D = 0.551 nm) collapsing V_Donnan (+8.98 \u2192 +0.21 mV), f_core40 (0.932 \u2192 0.630), and r_coloc (0.971 \u2192 0.626). (D) Complete 18-run electrostatic\u2013thermodynamic landscape showing the CaMKII 6pS Donnan sign flip (+2.66 \u2192 \u22120.97 mV).")'>
+              <img src="figures/Fig2_P25A_CACHD1_Isoform_Selectivity_and_Salt_Donnan_Sweep.png" alt="Fig2 P25A Cachd1 Isoform Selectivity And Salt Donnan Sweep" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 P25A Cachd1 Isoform Selectivity And Salt Donnan Sweep</strong>
+              <span>CACHD1 C-Tail Isoform Selectivity &amp; Electrostatic Salt Kill-Switch (Suite P25A): (A) CACHD1_CT spatial recruitment profiles across CaV3.2 (60/150/300 mM, WT vs. 6pS) and CaV3.1. (B) Log-scale unclipped Kp proving 47.1× CaV3.2 vs. CaV3.1 selectivity (132.8 vs. 2.82), 11.8× 6pS suppression, and weak/repulsive negative controls (CaV3.2 II–III 3.39, AKAP5 1.85, CaV3.1 CT 1.45). (C) Exact-Debye salt sweep (60 mM λ_D = 1.231 nm → 150 mM → 300 mM λ_D = 0.551 nm) collapsing V_Donnan (+8.98 → +0.21 mV), f_core40 (0.932 → 0.630), and r_coloc (0.971 → 0.626). (D) Complete 18-run electrostatic–thermodynamic landscape showing the CaMKII 6pS Donnan sign flip (+2.66 → −0.97 mV).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_P25B_9AYG_CaV32_DIII_M1549V_GoF_Rigidification.png", "Fig3 P25B 9Ayg Cav32 Diii M1549V Gof Rigidification", "All-Atom 9AYG Human CaV3.2 DIII M1549V GoF Rigidification (Suite P25B, 15 ns Explicit-Water MD, n = 3): (A) Backbone RMSD trajectories (all 3 reps + mean \u00b1 SEM) proving zero-overlap \u22123.91 \u00c5 (\u221242.5%) rigidification (9.21 \u00b1 0.68 vs. 5.30 \u00b1 0.12 \u00c5, p_stud = 0.0048**, p_Welch = 0.0258*, g = \u22123.71). (B) Per-residue cryo-EM deviation across DIII (1388\u20131564) highlighting M1549V inside DIII-S6. (C) Motif-resolved replicate audit confirming significant locking of DIII-S6 gate (\u22122.24 \u00c5, p_Welch = 0.033*), DIII-S5 (\u22122.17 \u00c5*), and S4/S4\u2013S5 (\u22125.03 \u00c5*). (D) Radius of gyration Rg(t) proving \u03b2-branched Val1549 locks DIII dead-on cryo-EM compactness (22.87 vs. 23.04 \u00c5) whereas WT swells to 24.20 \u00c5.")'>
+              <img src="figures/Fig3_P25B_9AYG_CaV32_DIII_M1549V_GoF_Rigidification.png" alt="Fig3 P25B 9Ayg Cav32 Diii M1549V Gof Rigidification" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 P25B 9Ayg Cav32 Diii M1549V Gof Rigidification</strong>
+              <span>All-Atom 9AYG Human CaV3.2 DIII M1549V GoF Rigidification (Suite P25B, 15 ns Explicit-Water MD, n = 3): (A) Backbone RMSD trajectories (all 3 reps + mean ± SEM) proving zero-overlap −3.91 Å (−42.5%) rigidification (9.21 ± 0.68 vs. 5.30 ± 0.12 Å, p_stud = 0.0048**, p_Welch = 0.0258*, g = −3.71). (B) Per-residue cryo-EM deviation across DIII (1388–1564) highlighting M1549V inside DIII-S6. (C) Motif-resolved replicate audit confirming significant locking of DIII-S6 gate (−2.24 Å, p_Welch = 0.033*), DIII-S5 (−2.17 Å*), and S4/S4–S5 (−5.03 Å*). (D) Radius of gyration Rg(t) proving β-branched Val1549 locks DIII dead-on cryo-EM compactness (22.87 vs. 23.04 Å) whereas WT swells to 24.20 Å.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_P25B_9EQ6_CACHD1_FZD5_Voronoi_Audit_and_Dynamics.png", "Fig4 P25B 9Eq6 Cachd1 Fzd5 Voronoi Audit And Dynamics", "Critical 9EQ6 Human CACHD1\u2013FZD5 ECD Voronoi PBC Audit & Rigid Docking Dynamics (Suite P25B, 15 ns, n = 3): (A) Before vs. after 27-image Voronoi unwrapping of interface Latch 2 (A:890\u2013B:90), eliminating artificial 45\u201384 \u00c5 dodecahedral wrap teleports in rep1/rep3 to recover rock-solid 18.4\u201320.2 \u00c5 docking. (B) Minimum-image A\u2013B COM separation (37.4\u201339.4 \u00c5) and persistent contact counts (31.4 \u00b1 5.4 \u2264 8.0 \u00c5) confirming zero dissociation. (C) Per-residue Chain-A CACHD1 ECD RMSF highlighting 16 persistent FZD5 contact residues (helix 960\u2013983). (D) Voronoi-corrected Apo vs. FZD5-Bound audit (ChA RMSD 3.57 vs. 3.49 \u00c5, p = 0.87 NS; hinge 42.6\u00b0 vs. 45.1\u00b0, p = 0.50 NS) establishing CACHD1 ECD as a rigid lock-and-key dock.")'>
+              <img src="figures/Fig4_P25B_9EQ6_CACHD1_FZD5_Voronoi_Audit_and_Dynamics.png" alt="Fig4 P25B 9Eq6 Cachd1 Fzd5 Voronoi Audit And Dynamics" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 P25B 9Eq6 Cachd1 Fzd5 Voronoi Audit And Dynamics</strong>
+              <span>Critical 9EQ6 Human CACHD1–FZD5 ECD Voronoi PBC Audit &amp; Rigid Docking Dynamics (Suite P25B, 15 ns, n = 3): (A) Before vs. after 27-image Voronoi unwrapping of interface Latch 2 (A:890–B:90), eliminating artificial 45–84 Å dodecahedral wrap teleports in rep1/rep3 to recover rock-solid 18.4–20.2 Å docking. (B) Minimum-image A–B COM separation (37.4–39.4 Å) and persistent contact counts (31.4 ± 5.4 ≤ 8.0 Å) confirming zero dissociation. (C) Per-residue Chain-A CACHD1 ECD RMSF highlighting 16 persistent FZD5 contact residues (helix 960–983). (D) Voronoi-corrected Apo vs. FZD5-Bound audit (ChA RMSD 3.57 vs. 3.49 Å, p = 0.87 NS; hinge 42.6° vs. 45.1°, p = 0.50 NS) establishing CACHD1 ECD as a rigid lock-and-key dock.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P25C_TType_AED_Partitioning_and_Condensate_Integrity.png", "Fig5 P25C Ttype Aed Partitioning And Condensate Integrity", "Clinical T-Type AED Partitioning & Condensate Integrity Audit (Suite P25C, 6 \u00d7 30 ns Exact-\u03bb_D CG): (A) Normalized spatial drug penetration profiles across CaV3.2\u2013CACHD1 condensates. (B) Drug Kp_center \u00b1 5-block SEM (marking bulky Z944 p = 0.0009*** and Ethosuximide p = 0.026* steric depletion vs. free access for TTA-P2 0.951 & anionic Valproate 0.931) overlaid with disambiguated protein integrity r(CaV3.2, CACHD1) = 0.82\u20130.95 vs. true drug correlation. (C) Transfer free energy \u0394G vs. CaV3.2 core retention f_core40 showing anionic Valproate (\u22121e) stabilizes CaV3.2 to f40 = 0.922. (D) Actionable IHKA & Stargazer slice pharmacology decision matrix highlighting 0\u00d7 lysosomal trapping across all 6 AEDs.")'>
+              <img src="figures/Fig5_P25C_TType_AED_Partitioning_and_Condensate_Integrity.png" alt="Fig5 P25C Ttype Aed Partitioning And Condensate Integrity" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P25C Ttype Aed Partitioning And Condensate Integrity</strong>
+              <span>Clinical T-Type AED Partitioning &amp; Condensate Integrity Audit (Suite P25C, 6 × 30 ns Exact-λ_D CG): (A) Normalized spatial drug penetration profiles across CaV3.2–CACHD1 condensates. (B) Drug Kp_center ± 5-block SEM (marking bulky Z944 p = 0.0009*** and Ethosuximide p = 0.026* steric depletion vs. free access for TTA-P2 0.951 &amp; anionic Valproate 0.931) overlaid with disambiguated protein integrity r(CaV3.2, CACHD1) = 0.82–0.95 vs. true drug correlation. (C) Transfer free energy ΔG vs. CaV3.2 core retention f_core40 showing anionic Valproate (−1e) stabilizes CaV3.2 to f40 = 0.922. (D) Actionable IHKA &amp; Stargazer slice pharmacology decision matrix highlighting 0× lysosomal trapping across all 6 AEDs.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_Master_IHKA_Stargazer_Synthesis_and_36_Job_QC.png", "Fig6 Master Ihka Stargazer Synthesis And 36 Job Qc", "Master 5R01NS120702-05 Translational Synthesis & 36-Job QC Scorecard: (A) All-atom Hedges' g \u00b1 95% CI forest plot contrasting massive 9AYG M1549V gate rigidification (g = \u22123.71 / \u22122.64) against rigid 9EQ6 lock-and-key ECD null (g = \u22120.11). (B) End-to-end mechanistic chain bridging IHKA survival (100% vs. 50%) and Stargazer absence reduction (\u221230.8%, p = 0.020) through P25A\u2013C to falsifiable patch-clamp/FRAP tests. (C) 36/36 GPU execution profile (27.95 GPU-hr, 900 ns, 0 errors, 0 covalent tears, 2/2 dodecahedral wraps resolved).")'>
+              <img src="figures/Fig6_Master_IHKA_Stargazer_Synthesis_and_36_Job_QC.png" alt="Fig6 Master Ihka Stargazer Synthesis And 36 Job Qc" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Master Ihka Stargazer Synthesis And 36 Job Qc</strong>
+              <span>Master 5R01NS120702-05 Translational Synthesis &amp; 36-Job QC Scorecard: (A) All-atom Hedges&#x27; g ± 95% CI forest plot contrasting massive 9AYG M1549V gate rigidification (g = −3.71 / −2.64) against rigid 9EQ6 lock-and-key ECD null (g = −0.11). (B) End-to-end mechanistic chain bridging IHKA survival (100% vs. 50%) and Stargazer absence reduction (−30.8%, p = 0.020) through P25A–C to falsifiable patch-clamp/FRAP tests. (C) 36/36 GPU execution profile (27.95 GPU-hr, 900 ns, 0 errors, 0 covalent tears, 2/2 dodecahedral wraps resolved).</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (2 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study23_cachd1_cav3_ihka_epilepsy">Open All 2 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 117 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study23_cachd1_cav3_ihka_epilepsy__9AYG_Human_CaV32_DIII_M1549V_Gate">Open in 3D Studio ↗</a>
+                </div>
+                <h3>9AYG HUMAN CAV32 DIII M1549V GATE</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/9AYG_Human_CaV32_DIII_M1549V_Gate.pdb" download>Download 9AYG_Human_CaV32_DIII_M1549V_Gate.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 289 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study23_cachd1_cav3_ihka_epilepsy__9EQ6_Human_CACHD1_FZD5_ECD_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>9EQ6 HUMAN CACHD1 FZD5 ECD COMPLEX</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/9EQ6_Human_CACHD1_FZD5_ECD_Complex.pdb" download>Download 9EQ6_Human_CACHD1_FZD5_ECD_Complex.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (1)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>Sim P25 Comprehensive Technical Analysis and IHKA Synthesis</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Sim_P25_Comprehensive_Technical_Analysis_and_IHKA_Synthesis.md</span></td>
+            <td>31 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Sim_P25_Comprehensive_Technical_Analysis_and_IHKA_Synthesis.md", "Sim P25 Comprehensive Technical Analysis and IHKA Synthesis")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Sim_P25_Comprehensive_Technical_Analysis_and_IHKA_Synthesis.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (4)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_extract_and_audit_p25.py" download style="color:#bae6fd;">01_extract_and_audit_p25.py</a> <a class="study-meta-pill" href="scripts/02_generate_figures_p25.py" download style="color:#bae6fd;">02_generate_figures_p25.py</a> <a class="study-meta-pill" href="scripts/03_build_executive_deck_p25.py" download style="color:#bae6fd;">03_build_executive_deck_p25.py</a> <a class="study-meta-pill" href="scripts/run_p25_cachd1_cav3_campaign.py" download style="color:#bae6fd;">run_p25_cachd1_cav3_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (9 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P25_CACHD1_CAV3_SUMMARY.csv</code></td>
+            <td>36</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P25_CACHD1_CAV3_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>p25_manifest.json</code></td>
+            <td>JSON</td>
+            <td>42 KB</td>
+            <td><a class="btn btn-sm" href="data/p25_manifest.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table1_Master_36_Jobs_Verified_Audit.csv</code></td>
+            <td>36</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/Table1_Master_36_Jobs_Verified_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table2_P25A_CG_PhaseSeparation_and_Convergence_Audit.csv</code></td>
+            <td>18</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/Table2_P25A_CG_PhaseSeparation_and_Convergence_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table3_P25B_AllAtom_PerReplicate_Voronoi_Audit.csv</code></td>
+            <td>12</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table3_P25B_AllAtom_PerReplicate_Voronoi_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table4_P25B_AllAtom_Statistical_Tests_9AYG_and_9EQ6.csv</code></td>
+            <td>21</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/Table4_P25B_AllAtom_Statistical_Tests_9AYG_and_9EQ6.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table5_P25B_PerResidue_9AYG_and_9EQ6_Profiles.csv</code></td>
+            <td>508</td>
+            <td>36 KB</td>
+            <td><a class="btn btn-sm" href="data/Table5_P25B_PerResidue_9AYG_and_9EQ6_Profiles.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table6_P25C_TType_AED_Partitioning_and_Integrity_Audit.csv</code></td>
+            <td>6</td>
+            <td>3 KB</td>
+            <td><a class="btn btn-sm" href="data/Table6_P25C_TType_AED_Partitioning_and_Integrity_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table7_IHKA_and_Stargazer_Translational_Synthesis.csv</code></td>
+            <td>4</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/Table7_IHKA_and_Stargazer_Translational_Synthesis.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>

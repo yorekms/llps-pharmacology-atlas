@@ -1,0 +1,1424 @@
+{
+  "project": "Sim_P25_CACHD1_CaV3_IHKA_Epilepsy_Atlas",
+  "description": "CACHD1 x CaV3.1/CaV3.2 T-Type Calcium Channel IHKA Epilepsy Condensate Atlas (36 jobs)",
+  "debye_calibration": "exact_physical_310.15K_0.7785nm_at_150mM",
+  "total_jobs": 36,
+  "jobs": [
+    {
+      "job_id": "P25A_01_CaV32_I_II_WT_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV32_WT",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25001
+      }
+    },
+    {
+      "job_id": "P25A_02_CaV32_I_II_WT_disp",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV32_WT",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25002
+      }
+    },
+    {
+      "job_id": "P25A_03_CaV32_I_II_6pS_CaMKII_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_6pS",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRpLRLYARWQpRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGpPRRPGPEPGACDTRLVRAGAPPpPPpPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGpTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV32_6pS",
+        "scaffold_species": "CaV32_6pS",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25003
+      }
+    },
+    {
+      "job_id": "P25A_04_CaV32_I_II_6pS_CaMKII_disp",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_6pS",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRpLRLYARWQpRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGpPRRPGPEPGACDTRLVRAGAPPpPPpPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGpTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV32_6pS",
+        "scaffold_species": "CaV32_6pS",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25004
+      }
+    },
+    {
+      "job_id": "P25A_05_CaV32_CAE_C456S_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_C456S",
+            "sequence": "HLSNDSTLASFSEPGSSYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV32_C456S",
+        "scaffold_species": "CaV32_C456S",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25005
+      }
+    },
+    {
+      "job_id": "P25A_06_CaV32_CAE_R788C_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_R788C",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRC",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV32_R788C",
+        "scaffold_species": "CaV32_R788C",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25006
+      }
+    },
+    {
+      "job_id": "P25A_07_CaV32_WT_plus_CACHD1_Ctail_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25007
+      }
+    },
+    {
+      "job_id": "P25A_08_CaV32_WT_plus_CACHD1_Ctail_disp",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25008
+      }
+    },
+    {
+      "job_id": "P25A_09_CaV32_6pS_plus_CACHD1_Ctail_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_6pS",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRpLRLYARWQpRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGpPRRPGPEPGACDTRLVRAGAPPpPPpPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGpTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV32_6pS",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25009
+      }
+    },
+    {
+      "job_id": "P25A_10_CaV32_II_III_plus_CACHD1_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_II_III",
+            "sequence": "AEGDANRSDTDEDKTSVHFEEDFHKLRELQTTELKMCSLAVTPNGHLEGRGSLSPPLIMCTAATPMPTPKSSPFLDAAPSLPDSRRGSSSSGDPPLGDQKPPASLRSSPCAPWGPSGAWSSRRSSWSSLGRAPSLKRRGQCGERESLLSGEGKGSTDDEAEDGRAAPGPRATPLRRAESLDPRPLRPAALPPTKCRDRDGQVVALPSDFFLRIDSHREDAAELDDDSEDSCCLRLHKVLEP",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV32_II_III",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25010
+      }
+    },
+    {
+      "job_id": "P25A_11_CaV32_plus_AKAP5_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "AKAP5",
+            "sequence": "METTISEIHVENKDEKRSAEGSPGAERQKEKASMLCFKRRKKAAKALKPKAGSEAADVARKCPQEAGASDQPEPTRGAWASLKRLVTRRKRSESSKQQKPLEGEMQPAINAEDADLSKKKAKSRLKIPCIKFPRGPKRSNHSKIIEDSDCSIKVQEEAEILDIQTQTPLNDQATKAKSTQDLSEGISRKDGDEVCESNVS",
+            "n_molecules": 18
+          }
+        ],
+        "focal_species": "AKAP5",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25011
+      }
+    },
+    {
+      "job_id": "P25A_12_CaV31_I_II_WT_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV31_WT",
+            "sequence": "ASTLASFSEPGSCYEELLKYLVYILRKAARRLAQVSRAAGVRVGLLSSPAPLGGQETQPSSSCSRSHRRLSVHHLVHHHHHHHHHYHLGNGTLRAPRASPEIQDRDANGSRRLMLPPPSTPALSGAPPGGAESVHSFYHADCHLEPVRCQAPPPRSPSEASGRTVGSGKVYPTVHTSPPPETLKEKALVEVAASSGPPTLTSLNIPPGPYSSMHKLLETQSTGACQSSCKISSPCLKADSGACGPDSCPYCARAGAGEVELADREMPDSDSEAVYEFTQDAQHSDLRDPHSRRQRSLGPDAEPSSVLAFWRLICDTFRKIVDSKY",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV31_WT",
+        "scaffold_species": "CaV31_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25012
+      }
+    },
+    {
+      "job_id": "P25A_13_CaV31_I_II_WT_disp",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV31_WT",
+            "sequence": "ASTLASFSEPGSCYEELLKYLVYILRKAARRLAQVSRAAGVRVGLLSSPAPLGGQETQPSSSCSRSHRRLSVHHLVHHHHHHHHHYHLGNGTLRAPRASPEIQDRDANGSRRLMLPPPSTPALSGAPPGGAESVHSFYHADCHLEPVRCQAPPPRSPSEASGRTVGSGKVYPTVHTSPPPETLKEKALVEVAASSGPPTLTSLNIPPGPYSSMHKLLETQSTGACQSSCKISSPCLKADSGACGPDSCPYCARAGAGEVELADREMPDSDSEAVYEFTQDAQHSDLRDPHSRRQRSLGPDAEPSSVLAFWRLICDTFRKIVDSKY",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV31_WT",
+        "scaffold_species": "CaV31_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25013
+      }
+    },
+    {
+      "job_id": "P25A_14_CaV31_I_II_6pS_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV31_6pS",
+            "sequence": "ASTLASFSEPGSCYEELLKYLVYILRKAARRLAQVSRAAGVRVGLLSpPAPLGGQETQPSSSCSRSHRRLpVHHLVHHHHHHHHHYHLGNGTLRAPRApPEIQDRDANGSRRLMLPPPSTPALSGAPPGGAESVHSFYHADCHLEPVRCQAPPPRpPpEASGRTVGSGKVYPTVHTpPPPETLKEKALVEVAASSGPPTLTSLNIPPGPYSSMHKLLETQSTGACQSSCKISSPCLKADSGACGPDSCPYCARAGAGEVELADREMPDSDSEAVYEFTQDAQHSDLRDPHSRRQRSLGPDAEPSSVLAFWRLICDTFRKIVDSKY",
+            "n_molecules": 28
+          }
+        ],
+        "focal_species": "CaV31_6pS",
+        "scaffold_species": "CaV31_6pS",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25014
+      }
+    },
+    {
+      "job_id": "P25A_15_CaV31_WT_plus_CACHD1_Ctail_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV31_WT",
+            "sequence": "ASTLASFSEPGSCYEELLKYLVYILRKAARRLAQVSRAAGVRVGLLSSPAPLGGQETQPSSSCSRSHRRLSVHHLVHHHHHHHHHYHLGNGTLRAPRASPEIQDRDANGSRRLMLPPPSTPALSGAPPGGAESVHSFYHADCHLEPVRCQAPPPRSPSEASGRTVGSGKVYPTVHTSPPPETLKEKALVEVAASSGPPTLTSLNIPPGPYSSMHKLLETQSTGACQSSCKISSPCLKADSGACGPDSCPYCARAGAGEVELADREMPDSDSEAVYEFTQDAQHSDLRDPHSRRQRSLGPDAEPSSVLAFWRLICDTFRKIVDSKY",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV31_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25015
+      }
+    },
+    {
+      "job_id": "P25A_16_CaV31_Ctail_plus_CACHD1_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV31_CT",
+            "sequence": "SPDSPKPGALHPAAHARSASHFSLEHPTDRQLFDTISLLIQGSLEWELKLMDELAGPGGQPSAFPSAPSLGGSDPQIPLAEMEALSLTSEIVSEPSCSLALTDDSLPDDMHTLLLSALESNMQPHPTELPGPDLLTVRKSGVSRTHSLPNDSYMCRHGSTAEGPLGHRGWGLPKAQSGSVLSVHSQPADTSYILQLPKDAPHLLQPHSAPTWGTIPKLPPPGRSPLAQRPLRRQAAIRTDSLDVQGLGSREDLLAEVSGPSPPLARAYSFWGQSSTQAQQHSRSHSKISKHMTPPAPCPGP",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV31_CT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25016
+      }
+    },
+    {
+      "job_id": "P25A_17_CaV32_CACHD1_60mM_Hypotonic_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.06,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25017
+      }
+    },
+    {
+      "job_id": "P25A_18_CaV32_CACHD1_300mM_HighSalt_slab",
+      "suite": "P25A_CACHD1_CaV3_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "CACHD1_CT",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.3,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25018
+      }
+    },
+    {
+      "job_id": "P25B_01_9EQ6_CACHD1_FZD5_Bound_rep1",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9EQ6.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            750,
+            1080
+          ],
+          "B": [
+            32,
+            153
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25101,
+        "region1_res": [
+          870,
+          910
+        ],
+        "region2_res": [
+          945,
+          985
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            883
+          ],
+          [
+            "A",
+            960
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            890
+          ],
+          [
+            "B",
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_02_9EQ6_CACHD1_FZD5_Bound_rep2",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9EQ6.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            750,
+            1080
+          ],
+          "B": [
+            32,
+            153
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25102,
+        "region1_res": [
+          870,
+          910
+        ],
+        "region2_res": [
+          945,
+          985
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            883
+          ],
+          [
+            "A",
+            960
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            890
+          ],
+          [
+            "B",
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_03_9EQ6_CACHD1_FZD5_Bound_rep3",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9EQ6.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "res_range": {
+          "A": [
+            750,
+            1080
+          ],
+          "B": [
+            32,
+            153
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25103,
+        "region1_res": [
+          870,
+          910
+        ],
+        "region2_res": [
+          945,
+          985
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            883
+          ],
+          [
+            "A",
+            960
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            890
+          ],
+          [
+            "B",
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_04_9EQ6_CACHD1_Apo_rep1",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9EQ6.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            750,
+            1080
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25111,
+        "region1_res": [
+          870,
+          910
+        ],
+        "region2_res": [
+          945,
+          985
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            883
+          ],
+          [
+            "A",
+            960
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            820
+          ],
+          [
+            "A",
+            960
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_05_9EQ6_CACHD1_Apo_rep2",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9EQ6.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            750,
+            1080
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25112,
+        "region1_res": [
+          870,
+          910
+        ],
+        "region2_res": [
+          945,
+          985
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            883
+          ],
+          [
+            "A",
+            960
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            820
+          ],
+          [
+            "A",
+            960
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_06_9EQ6_CACHD1_Apo_rep3",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9EQ6.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            750,
+            1080
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25113,
+        "region1_res": [
+          870,
+          910
+        ],
+        "region2_res": [
+          945,
+          985
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            883
+          ],
+          [
+            "A",
+            960
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            820
+          ],
+          [
+            "A",
+            960
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_07_9AYG_CaV32_DIII_WT_rep1",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9AYG.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            1388,
+            1564
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25121,
+        "region1_res": [
+          1530,
+          1560
+        ],
+        "region2_res": [
+          1460,
+          1500
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1420
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_08_9AYG_CaV32_DIII_WT_rep2",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9AYG.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            1388,
+            1564
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25122,
+        "region1_res": [
+          1530,
+          1560
+        ],
+        "region2_res": [
+          1460,
+          1500
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1420
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_09_9AYG_CaV32_DIII_WT_rep3",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9AYG.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            1388,
+            1564
+          ]
+        },
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25123,
+        "region1_res": [
+          1530,
+          1560
+        ],
+        "region2_res": [
+          1460,
+          1500
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1420
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_10_9AYG_CaV32_DIII_M1549V_GoF_rep1",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9AYG.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            1388,
+            1564
+          ]
+        },
+        "mutations": {
+          "A": [
+            "MET-1549-VAL"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25131,
+        "region1_res": [
+          1530,
+          1560
+        ],
+        "region2_res": [
+          1460,
+          1500
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1420
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_11_9AYG_CaV32_DIII_M1549V_GoF_rep2",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9AYG.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            1388,
+            1564
+          ]
+        },
+        "mutations": {
+          "A": [
+            "MET-1549-VAL"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25132,
+        "region1_res": [
+          1530,
+          1560
+        ],
+        "region2_res": [
+          1460,
+          1500
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1420
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25B_12_9AYG_CaV32_DIII_M1549V_GoF_rep3",
+      "suite": "P25B_CACHD1_CaV32_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9AYG.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "res_range": {
+          "A": [
+            1388,
+            1564
+          ]
+        },
+        "mutations": {
+          "A": [
+            "MET-1549-VAL"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 25133,
+        "region1_res": [
+          1530,
+          1560
+        ],
+        "region2_res": [
+          1460,
+          1500
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1420
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            1549
+          ],
+          [
+            "A",
+            1500
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P25C_01_CaV32_CACHD1_Ethosuximide_0e",
+      "suite": "P25C_TType_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          },
+          {
+            "name": "Ethosuximide_0e",
+            "sequence": "ee",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Ethosuximide_0e",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25201
+      }
+    },
+    {
+      "job_id": "P25C_02_CaV32_CACHD1_Zonisamide_0e",
+      "suite": "P25C_TType_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          },
+          {
+            "name": "Zonisamide_0e",
+            "sequence": "zz",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Zonisamide_0e",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25202
+      }
+    },
+    {
+      "job_id": "P25C_03_CaV32_CACHD1_Z944_Ulixacaltamide_0e",
+      "suite": "P25C_TType_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          },
+          {
+            "name": "Z944_Ulixacaltamide_0e",
+            "sequence": "uu",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Z944_Ulixacaltamide_0e",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25203
+      }
+    },
+    {
+      "job_id": "P25C_04_CaV32_CACHD1_TTA_P2_0e",
+      "suite": "P25C_TType_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          },
+          {
+            "name": "TTA_P2_0e",
+            "sequence": "tt",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "TTA_P2_0e",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25204
+      }
+    },
+    {
+      "job_id": "P25C_05_CaV32_CACHD1_Cenobamate_0e",
+      "suite": "P25C_TType_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          },
+          {
+            "name": "Cenobamate_0e",
+            "sequence": "cc",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Cenobamate_0e",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25205
+      }
+    },
+    {
+      "job_id": "P25C_06_CaV32_CACHD1_Valproate_minus1e",
+      "suite": "P25C_TType_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "CaV32_WT",
+            "sequence": "HLSNDSTLASFSEPGSCYEELLKYVGHIFRKVKRRSLRLYARWQSRWRKKVDPSAVQGQGPGHRQRRAGRHTASVHHLVYHHHHHHHHHYHFSHGSPRRPGPEPGACDTRLVRAGAPPSPPSPGRGPPDAESVHSIYHADCHIEGPQERARVAHAAATAAASLRLATGLGTMNYPTILPSGVGSGKGSTSPGPKGKWAGGPPGTGGHGPLSLNSPDPYEKIPHVVGEHGLGQAPGHLSGLSVPCPLPSPPAGTLTCELKSCPYCTRALEDPEGELSGSESGDSDGRGVYEFTQDVRHGDRWDPTRPPRATDTPGPGPGSPQRRAQQRAAPGEPGWMGRLWVTFSGKLRR",
+            "n_molecules": 24
+          },
+          {
+            "name": "CACHD1_CT",
+            "sequence": "QIHRRSHQHMSPLAAQEMSVRMSNLENDRDERDDDSHEDRGIISNTRFIAAVIERHAHSPERRRRYWGRSGTESDHGYSTMSPQEDSENPPCNNDPLSAGVDVGNHDEDLDLDTPPQTAALLSHKFHHYRSHHPTLHHSHHLQAAVTVHTVDAEC",
+            "n_molecules": 24
+          },
+          {
+            "name": "Valproate_minus1e",
+            "sequence": "vv",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Valproate_minus1e",
+        "scaffold_species": "CaV32_WT",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 25206
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 /* ============================================================================
    Phase-Steering & Condensate Voltage Cockpit — Live Physics & Canvas Engine
    Exact Henderson–Hasselbalch + Diprotic de Duve + Donnan Boltzmann (T = 310 K)
-   Harmonized Sequential Presets Across All 20 Completed Studies (Studies 1–20)
+   Harmonized Sequential Presets Across All 24 Completed Studies (Studies 1–24)
    ============================================================================ */
 
 (function () {
@@ -226,6 +226,36 @@
       parent:   { mode: 'base',    pka1: 7.9, pka2: 6.0, clogp: 2.4, ph: 7.4, lyso: 2.5, psi: -15.13 },
       redesign: { mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.1, ph: 7.4, lyso: 2.5, psi: -15.13 },
     },
+    rab7_c5orf51_r01: {
+      label: 'Study 22: RAB7A / C5orf51 Endosomal Sorting & Aim 3 Rescue',
+      wave: 'Study 22 · 9X2L C5orf51 Switch-I Clamp (2.21×**), GluN2B 4.0–4.8× PSD-95 Surge & Aim 3 Drugs',
+      parentName: 'Chloroquine (+2e Lysosomal Blocker, 353,000× pH-4.8 Sink Trap!)',
+      redesignName: 'Rapamycin / Perampanel (Q = 0 — 1× Lysosomal Sink, Barrier-Free |ΔG| ≤ 0.22 kJ/mol!)',
+      noteParent: 'Diprotic Chloroquine (pKa 10.1/8.1, Q = +2) piles up 353,465× inside acidic pH 4.8 endolysosomes, while monocationic Memantine/Ketamine trap 121–371×—confounding RAB7A/C5orf51 lysosomal-flux assays.',
+      noteRedesign: 'Neutral Aim 3 interventions (Rapamycin Kp = 1.063, r = +0.866; Perampanel Kp = 1.031; CID1067700 Kp = 1.011) pay ZERO lysosomal trapping penalty (1×) and access both PSD-95 and RAB7A–C5orf51–RILP cores barrier-free!',
+      parent:   { mode: 'dibase',  pka1: 10.1, pka2: 8.1, clogp: 4.6, ph: 7.4, lyso: 4.0, psi: -1.93 },
+      redesign: { mode: 'neutral', pka1: 4.5,  pka2: 4.0, clogp: 4.3, ph: 7.4, lyso: 4.0, psi: -1.93 },
+    },
+    cachd1_cav3_ihka: {
+      label: 'Study 23: CACHD1 × CaV3.2 (+9 mV) & T-Type AEDs',
+      wave: 'Study 23 · CaV3.2 I–II Brake (+6.1/+9.0 mV), 47× CACHD1 Coacervation & 9AYG M1549V Lock',
+      parentName: 'Basic Amine T-Type Probe (pKa 8.8, Repelled by +9.0 mV CaV3.2 & Vesicle-Sunk)',
+      redesignName: 'Valproate (−1e) / TTA-P2 (Q = 0) — 0× Lysosomal Sink & Donnan-Favorable Brake Access!',
+      noteParent: 'Cationic basic-amine probes get trapped in acidic synaptic vesicles and electrostatically repelled by the +6.1 to +9.0 mV CaV3.2 I–II + CACHD1 gating-brake core during hypotonic/ictal bursts.',
+      noteRedesign: 'Anionic Valproate (−1e, Kp = 1.053) and neutral TTA-P2/Ethosuximide/Zonisamide (Q = 0, Kp = 0.99–1.05) bypass acidic vesicle traps completely (0× sink) and access the CaV3.2+CACHD1 hub cleanly without disrupting integrity!',
+      parent:   { mode: 'base', pka1: 8.8, pka2: 6.0, clogp: 3.4, ph: 7.4, lyso: 2.5, psi: 8.98 },
+      redesign: { mode: 'acid', pka1: 4.8, pka2: 4.5, clogp: 2.7, ph: 7.4, lyso: 2.5, psi: 8.98 },
+    },
+    tlr4_myddosome_sepsis: {
+      label: 'Study 24: TLR4 Myddosome (−7.1 mV Sepsis) & Atorvastatin',
+      wave: 'Study 24 · TIRAP–PIP2 Tether (9.3× Acidotic Sepsis Switch), 2Z5V L265P & 2Y92 S180L',
+      parentName: 'Basic Macrophage Amine / Dianionic Eritoran (−2e Repelled by −7.1 mV PIP2 Core)',
+      redesignName: 'Atorvastatin (−1e, Kp = 1.22*) / TAK-242 (Q = 0) — 0× Macrophage Lysosome Trap!',
+      noteParent: 'At 60 mM acidotic sepsis, anionic PIP2 (−12e) drives a 9.3× Donnan surge (−7.07 mV) that excludes dianionic Eritoran-Core (−2e, Kp = 0.891) while basic amines drain into expanded macrophage phagolysosomes.',
+      noteRedesign: 'Amphiphilic Atorvastatin (−1e, λ = 0.69) escapes macrophage lysosomal trapping completely (0×) and selectively enriches +22% inside PIP2-nucleated Myddosomes (Kp = 1.220*, p = 0.049*), alongside neutral TAK-242 (Kp = 1.069)!',
+      parent:   { mode: 'base', pka1: 8.9, pka2: 6.0, clogp: 3.6, ph: 6.8, lyso: 4.0, psi: -7.07 },
+      redesign: { mode: 'acid', pka1: 4.5, pka2: 4.5, clogp: 4.4, ph: 6.8, lyso: 4.0, psi: -7.07 },
+    },
   };
 
   function calcPhysics(st) {
@@ -308,9 +338,9 @@
       cvKin: document.getElementById('cv-kinetics'),
     };
 
-    // Build preset buttons in strict Study 1 -> Study 21 order
+    // Build preset buttons in strict Study 1 -> Study 24 order
     const presetBadge = document.getElementById('cockpit-preset-badge');
-    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Presets Across All 21 Studies (Parent vs. Redesign)`;
+    if (presetBadge) presetBadge.textContent = `${Object.keys(PRESETS).length} Clinical Presets Across All 24 Studies (Parent vs. Redesign)`;
     els.presetBar.innerHTML = Object.entries(PRESETS).map(([k, pr]) =>
       `<button class="preset-btn ${k === activeKey ? 'active' : ''}" data-preset="${k}" title="${pr.wave}">${pr.label}</button>`
     ).join('');

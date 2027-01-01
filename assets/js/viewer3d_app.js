@@ -1,5 +1,5 @@
 /* ============================================================================
-   Unified 3Dmol.js WebGL Studio (All Studies 1–20 + Plug-and-Play Extensions)
+   Unified 3Dmol.js WebGL Studio (All Studies 1–24 + Extensions)
    Automatically consumes window.ATLAS_DATA.pdbs in strict Study order
    ============================================================================ */
 

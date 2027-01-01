@@ -1,0 +1,1526 @@
+{
+  "project": "Sim_P24_RAB7A_C5orf51_Endosomal_R01_Atlas",
+  "description": "RAB7A / C5orf51 Endosomal Glutamate-Receptor Sorting & Synaptic Retention R01 Atlas (36 jobs)",
+  "debye_calibration": "exact_physical_310.15K_0.7785nm_at_150mM",
+  "total_jobs": 36,
+  "jobs": [
+    {
+      "job_id": "P24A_01_PSD95_Starg_GluA1_WT_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "Stargazin",
+            "sequence": "IDRHKQLRATARATDYLQASAITRIPSYRYRYQRRSRSSSRSTEPSHSRDASPVGIKGFNTLPSTEISMYTLSRDPLKAATTPTATYNSDRDNSFLQVHNCIQKENKDSLHSNTANRRTTPV",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "GluA1",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24001
+      }
+    },
+    {
+      "job_id": "P24A_02_PSD95_Starg_GluA1_WT_disp",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "Stargazin",
+            "sequence": "IDRHKQLRATARATDYLQASAITRIPSYRYRYQRRSRSSSRSTEPSHSRDASPVGIKGFNTLPSTEISMYTLSRDPLKAATTPTATYNSDRDNSFLQVHNCIQKENKDSLHSNTANRRTTPV",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "GluA1",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24002
+      }
+    },
+    {
+      "job_id": "P24A_03_PSD95_Starg_GluA1_pS831_pS845_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "Stargazin",
+            "sequence": "IDRHKQLRATARATDYLQASAITRIPSYRYRYQRRSRSSSRSTEPSHSRDASPVGIKGFNTLPSTEISMYTLSRDPLKAATTPTATYNSDRDNSFLQVHNCIQKENKDSLHSNTANRRTTPV",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1_2pS",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQpINEAIRTSTLPRNpGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "GluA1_2pS",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24003
+      }
+    },
+    {
+      "job_id": "P24A_04_PSD95_Starg_GluA1_pS831_pS845_disp",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "Stargazin",
+            "sequence": "IDRHKQLRATARATDYLQASAITRIPSYRYRYQRRSRSSSRSTEPSHSRDASPVGIKGFNTLPSTEISMYTLSRDPLKAATTPTATYNSDRDNSFLQVHNCIQKENKDSLHSNTANRRTTPV",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1_2pS",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQpINEAIRTSTLPRNpGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "GluA1_2pS",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24004
+      }
+    },
+    {
+      "job_id": "P24A_05_PSD95_Starg_GluA2_WT_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "Stargazin",
+            "sequence": "IDRHKQLRATARATDYLQASAITRIPSYRYRYQRRSRSSSRSTEPSHSRDASPVGIKGFNTLPSTEISMYTLSRDPLKAATTPTATYNSDRDNSFLQVHNCIQKENKDSLHSNTANRRTTPV",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA2",
+            "sequence": "EFCYKSRAEAKRMKVAKNAQNINPSSSQNSQNFATYKEGYNVYGIESVKI",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "GluA2",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24005
+      }
+    },
+    {
+      "job_id": "P24A_06_PSD95_GluN2B_WT_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "GluN2B",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 20
+          }
+        ],
+        "focal_species": "GluN2B",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24006
+      }
+    },
+    {
+      "job_id": "P24A_07_PSD95_GluN2B_WT_disp",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "GluN2B",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 20
+          }
+        ],
+        "focal_species": "GluN2B",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24007
+      }
+    },
+    {
+      "job_id": "P24A_08_PSD95_GluN2B_pS1303_CaMKII_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "GluN2B_pS",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHpYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 20
+          }
+        ],
+        "focal_species": "GluN2B_pS",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24008
+      }
+    },
+    {
+      "job_id": "P24A_09_GluA1_PSD95_Intact_RAB7_C5orf51_RILP_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 18
+          },
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 14
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 10
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 10
+          }
+        ],
+        "focal_species": "GluA1",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24009
+      }
+    },
+    {
+      "job_id": "P24A_10_GluA1_PSD95_Intact_RAB7_C5orf51_RILP_disp",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 18
+          },
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 14
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 10
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 10
+          }
+        ],
+        "focal_species": "GluA1",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24010
+      }
+    },
+    {
+      "job_id": "P24A_11_GluA1_PSD95_DeltaC5orf51_RAB7_RILP_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 18
+          },
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 14
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 10
+          }
+        ],
+        "focal_species": "GluA1",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24011
+      }
+    },
+    {
+      "job_id": "P24A_12_GluA1_PSD95_DeltaC5orf51_RAB7_RILP_disp",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 18
+          },
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 14
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 10
+          }
+        ],
+        "focal_species": "GluA1",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24012
+      }
+    },
+    {
+      "job_id": "P24A_13_GluA1_PSD95_Rab7cKO_SNX27_Recycling_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 18
+          },
+          {
+            "name": "SNX27",
+            "sequence": "MADEDGEGIHPSAPHRNGGGGGGGGSGLHCAGNGGGGGGGPRVVRIVKSESGYGFNVRGQVSEGGQLRSINGELYAPLQHVSAVLPGGAADRAGVRKGDRILEVNHVNVEGATHKQVVDLIRAGEKELILTVLSVPPHEADNLDPSDDSLGQSFYDYTEKQAVPISVPRYKHVEQNGEKFVVYNVYMAGRQLCSKRYREFAILHQNLKREFANFTFPRLPGKWPFSLSEQQLDARRRGLE",
+            "n_molecules": 14
+          }
+        ],
+        "focal_species": "GluA1",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24013
+      }
+    },
+    {
+      "job_id": "P24A_14_GluN2B_PSD95_Intact_RAB7_C5orf51_RILP_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluN2B",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 14
+          },
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 14
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 10
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 10
+          }
+        ],
+        "focal_species": "GluN2B",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24014
+      }
+    },
+    {
+      "job_id": "P24A_15_GluN2B_PSD95_DeltaC5orf51_RAB7_RILP_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluN2B",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 14
+          },
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 14
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 10
+          }
+        ],
+        "focal_species": "GluN2B",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24015
+      }
+    },
+    {
+      "job_id": "P24A_16_GluN2B_PSD95_Rab7cKO_SNX27_Recycling_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 18
+          },
+          {
+            "name": "GluN2B",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 14
+          },
+          {
+            "name": "SNX27",
+            "sequence": "MADEDGEGIHPSAPHRNGGGGGGGGSGLHCAGNGGGGGGGPRVVRIVKSESGYGFNVRGQVSEGGQLRSINGELYAPLQHVSAVLPGGAADRAGVRKGDRILEVNHVNVEGATHKQVVDLIRAGEKELILTVLSVPPHEADNLDPSDDSLGQSFYDYTEKQAVPISVPRYKHVEQNGEKFVVYNVYMAGRQLCSKRYREFAILHQNLKREFANFTFPRLPGKWPFSLSEQQLDARRRGLE",
+            "n_molecules": 14
+          }
+        ],
+        "focal_species": "GluN2B",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24016
+      }
+    },
+    {
+      "job_id": "P24A_17_RAB7A_C5orf51_RILP_Complex_150mM_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 20
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 16
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 14
+          }
+        ],
+        "focal_species": "C5orf51",
+        "scaffold_species": "RAB7A",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24017
+      }
+    },
+    {
+      "job_id": "P24A_18_RAB7A_C5orf51_RILP_HighSalt300mM_slab",
+      "suite": "P24A_Rab7_Sorting_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 20
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 16
+          },
+          {
+            "name": "RILP",
+            "sequence": "MEPRRAAPGVPGWGSREAAGSASAAELVYHLAGALGTELQDLARRFGPEAAAGLVPLVVRALELLEQAAVGPAPDSLQVSAQPAEQELRRLREENERLRRELRAGPQEERALLRQLKEVTDRQRDELRAHNRDLRQRGQETEALQEQLQRLLLVNAELRHKLAAMQTQLRAAQDRERERQQPGEAATPQAKERARGQAGRPGHQHGQEPEWATAGAGAPGNPEDPAEAAQQLGRPSEAGQ",
+            "n_molecules": 14
+          }
+        ],
+        "focal_species": "C5orf51",
+        "scaffold_species": "RAB7A",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.3,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24018
+      }
+    },
+    {
+      "job_id": "P24B_01_9X2L_RAB7A_plus_C5orf51_Intact_rep1",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9X2L.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24101,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            22
+          ],
+          [
+            "A",
+            67
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_02_9X2L_RAB7A_plus_C5orf51_Intact_rep2",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9X2L.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24102,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            22
+          ],
+          [
+            "A",
+            67
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_03_9X2L_RAB7A_plus_C5orf51_Intact_rep3",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9X2L.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24103,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            22
+          ],
+          [
+            "A",
+            67
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_04_9X2L_RAB7A_DeltaC5orf51_Only_rep1",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9X2L.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24111,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            22
+          ],
+          [
+            "A",
+            67
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_05_9X2L_RAB7A_DeltaC5orf51_Only_rep2",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9X2L.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24112,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            22
+          ],
+          [
+            "A",
+            67
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_06_9X2L_RAB7A_DeltaC5orf51_Only_rep3",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "9X2L.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24113,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            22
+          ],
+          [
+            "A",
+            67
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            33
+          ],
+          [
+            "A",
+            70
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_07_1YHN_RAB7A_WT_RILP_rep1",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "1YHN.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-67-GLN"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24121,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            45
+          ],
+          [
+            "B",
+            272
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            70
+          ],
+          [
+            "B",
+            265
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_08_1YHN_RAB7A_WT_RILP_rep2",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "1YHN.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-67-GLN"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24122,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            45
+          ],
+          [
+            "B",
+            272
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            70
+          ],
+          [
+            "B",
+            265
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_09_1YHN_RAB7A_WT_RILP_rep3",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "1YHN.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-67-GLN"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24123,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            45
+          ],
+          [
+            "B",
+            272
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            70
+          ],
+          [
+            "B",
+            265
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_10_1YHN_RAB7A_T22N_LoF_RILP_rep1",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "1YHN.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-67-GLN",
+            "THR-22-ASN"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24131,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            45
+          ],
+          [
+            "B",
+            272
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            70
+          ],
+          [
+            "B",
+            265
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_11_1YHN_RAB7A_T22N_LoF_RILP_rep2",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "1YHN.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-67-GLN",
+            "THR-22-ASN"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24132,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            45
+          ],
+          [
+            "B",
+            272
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            70
+          ],
+          [
+            "B",
+            265
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24B_12_1YHN_RAB7A_T22N_LoF_RILP_rep3",
+      "suite": "P24B_Rab7_C5orf51_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "1YHN.pdb",
+        "keep_chains": [
+          "A",
+          "B"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-67-GLN",
+            "THR-22-ASN"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 24133,
+        "region1_res": [
+          30,
+          44
+        ],
+        "region2_res": [
+          63,
+          78
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            45
+          ],
+          [
+            "B",
+            272
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            70
+          ],
+          [
+            "B",
+            265
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P24C_01_PSD95_GluA1_Perampanel_0e",
+      "suite": "P24C_Rab7_R01_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "GluA1",
+            "sequence": "IEFCYKSRSESKRMKGFCLIPQQSINEAIRTSTLPRNSGAGASSGGSGENGRVVSHDFPKSMQSIPCMSHSSGMPLGATGL",
+            "n_molecules": 24
+          },
+          {
+            "name": "Perampanel",
+            "sequence": "aa",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Perampanel",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24201
+      }
+    },
+    {
+      "job_id": "P24C_02_PSD95_GluN2B_Memantine_plus1e",
+      "suite": "P24C_Rab7_R01_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "GluN2B",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 20
+          },
+          {
+            "name": "Memantine",
+            "sequence": "mm",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Memantine",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24202
+      }
+    },
+    {
+      "job_id": "P24C_03_PSD95_GluN2B_Ketamine_plus1e",
+      "suite": "P24C_Rab7_R01_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "PSD95",
+            "sequence": "YLKVAKPSNAYLSDSYAPPDITTSYSQHLDNEISHSSYLGTDYPTAMTPTSPRRYSPVAKDLLGEEDIPREPRRIVIHRGSTGLGFNIVGGEDGEGIFISFILAGGPADLSGELRKGDQILSVNGVDLRNASHEQAAIALKNAGQTVTIIAQYKPEEYSRFEAKIHDLREQLMNSSLGSGTASLRSNPKRG",
+            "n_molecules": 24
+          },
+          {
+            "name": "GluN2B",
+            "sequence": "IRCEACKKAGNLYDISEDNSLQELDQPAAPVAVTSNASTTKYPQSPTNSKAQKKNRNKLRRQHSYDTFVDLQKEEAALAPRSVSLKDKGRFMDGSPYAHMFEMSAGESTFANNKSSVPTAGHHHHNNPGGGYMLSKSLYPDRVTQNPFIPTFGDDQCLLHGSKSYFFRQPTVAGASKARPDFRALVTNKPVVSALHGAVPARFQKDICIGNQSNPCVPNNKNPRAFNGSSNGHVYEKLSSIESDV",
+            "n_molecules": 20
+          },
+          {
+            "name": "Ketamine",
+            "sequence": "kk",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Ketamine",
+        "scaffold_species": "PSD95",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24203
+      }
+    },
+    {
+      "job_id": "P24C_04_RAB7A_C5orf51_CID1067700_0e",
+      "suite": "P24C_Rab7_R01_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 20
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 16
+          },
+          {
+            "name": "CID1067700",
+            "sequence": "dd",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "CID1067700",
+        "scaffold_species": "RAB7A",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24204
+      }
+    },
+    {
+      "job_id": "P24C_05_RAB7A_C5orf51_Rapamycin_0e",
+      "suite": "P24C_Rab7_R01_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 20
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 16
+          },
+          {
+            "name": "Rapamycin",
+            "sequence": "zz",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Rapamycin",
+        "scaffold_species": "RAB7A",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24205
+      }
+    },
+    {
+      "job_id": "P24C_06_RAB7A_C5orf51_Chloroquine_plus2e",
+      "suite": "P24C_Rab7_R01_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "RAB7A",
+            "sequence": "MTSRKKVLLKVIILGDSGVGKTSLMNQYVNKKFSNQYKATIGADFLTKEVMVDDRLVTMQIWDTAGQERFQSLGVAFYRGADCCVLVFDVTAPNTFKTLDSWRDEFLIQASPRDPENFPFVVLGNKIDLENRQVATKRAQAWCYSKNNIPYFETSAKEAINVEQAFQTIARNALKQETEVELYNEFPEPIKLDKNDRAKASAESCSC",
+            "n_molecules": 20
+          },
+          {
+            "name": "C5orf51",
+            "sequence": "MAAAVSSVVRRVEELGDLAQAHIQQLSEAAGEDDHFLIRASAALEKLKLLCGEEKECSNPSNLLELYTQAILDMTYFEENKLVDEDFPEDSSSQKVKELISFLSEPEILVKENNMHPKHCNLLGDELLECLSWRRGALLYMYCHSLTKRREWLLRKSSLLKKYLLDGISYLLQMLNYRCPIQLNEGVSFQDLDTAKLLSAGIFSDIHLLAMMYSGEMCYWGSKYCADQQPENHEVDTSVSGAGCTTYKEPLDFREVGEKILKKYVSVCEGPLKEQEWNTTNAKQILNFFHHRCN",
+            "n_molecules": 16
+          },
+          {
+            "name": "Chloroquine",
+            "sequence": "qq",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Chloroquine",
+        "scaffold_species": "RAB7A",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 24206
+      }
+    }
+  ]
+}

@@ -1,0 +1,1509 @@
+{
+  "project": "Sim_P26_TLR4_Myddosome_PIP2_Sepsis_Atlas",
+  "description": "TLR4 Myddosome (MYD88/TIRAP/TICAM2) x PIP2 Membrane Wetting & Sepsis Drug Atlas (36 jobs)",
+  "debye_calibration": "exact_physical_310.15K_0.7785nm_at_150mM",
+  "total_jobs": 36,
+  "jobs": [
+    {
+      "job_id": "P26A_01_TIRAP_WT_MYD88_WT_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26001
+      }
+    },
+    {
+      "job_id": "P26A_02_TIRAP_WT_MYD88_WT_disp",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26002
+      }
+    },
+    {
+      "job_id": "P26A_03_TIRAP_MYD88_plus_PIP2_Nucleation_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26003
+      }
+    },
+    {
+      "job_id": "P26A_04_TIRAP_MYD88_plus_PIP2_Nucleation_disp",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26004
+      }
+    },
+    {
+      "job_id": "P26A_05_TIRAP_S180L_SepsisProt_MYD88_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP_S180L",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLLGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP_S180L",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26005
+      }
+    },
+    {
+      "job_id": "P26A_06_TIRAP_S180L_SepsisProt_MYD88_disp",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP_S180L",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLLGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP_S180L",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26006
+      }
+    },
+    {
+      "job_id": "P26A_07_TIRAP_PolybasicKillSwitch_MYD88_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP_PBKill",
+            "sequence": "MASSTSLPAPGSQPQQPLGQMADWFQQTLLQQPQQQPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP_PBKill",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26007
+      }
+    },
+    {
+      "job_id": "P26A_08_TIRAP_MYD88_L265P_Hyperactive_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88_L265P",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRPIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88_L265P",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26008
+      }
+    },
+    {
+      "job_id": "P26A_09_TIRAP_MYD88_L265P_Hyperactive_disp",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88_L265P",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRPIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88_L265P",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26009
+      }
+    },
+    {
+      "job_id": "P26A_10_TIRAP_MYD88_R196C_BBloop_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88_R196C",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDCDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88_R196C",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26010
+      }
+    },
+    {
+      "job_id": "P26A_11_TICAM2_TRAM_MYD88_Endosome_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TICAM2",
+            "sequence": "MGIGKSKINSCPLSLSWGKRHSVDTSPGYHESDSKKSEDLSLCNVAEHSNTTEGPTGKQEGAQSVEEMFEEEAEEEVFLKFVILHAEDDTDEALRVQNLLQDDFGIKPGIIFAEMPCGRQHLQNLDDAVNGSAWTILLLTENFLRDTWCNFQFYTSLMNSVNRQHKYNSVIPMRPLNNPLPRERTPFALQTINALEEESRGFPTQVERIFQESVYKTQQTIWKETRNMVQRQFIA",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TICAM2",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26011
+      }
+    },
+    {
+      "job_id": "P26A_12_TICAM2_TRAM_MYD88_Endosome_disp",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TICAM2",
+            "sequence": "MGIGKSKINSCPLSLSWGKRHSVDTSPGYHESDSKKSEDLSLCNVAEHSNTTEGPTGKQEGAQSVEEMFEEEAEEEVFLKFVILHAEDDTDEALRVQNLLQDDFGIKPGIIFAEMPCGRQHLQNLDDAVNGSAWTILLLTENFLRDTWCNFQFYTSLMNSVNRQHKYNSVIPMRPLNNPLPRERTPFALQTINALEEESRGFPTQVERIFQESVYKTQQTIWKETRNMVQRQFIA",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TICAM2",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "disp",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26012
+      }
+    },
+    {
+      "job_id": "P26A_13_Full_TLR4_Triad_TIRAP_MYD88_TICAM2_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 18
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 18
+          },
+          {
+            "name": "TICAM2",
+            "sequence": "MGIGKSKINSCPLSLSWGKRHSVDTSPGYHESDSKKSEDLSLCNVAEHSNTTEGPTGKQEGAQSVEEMFEEEAEEEVFLKFVILHAEDDTDEALRVQNLLQDDFGIKPGIIFAEMPCGRQHLQNLDDAVNGSAWTILLLTENFLRDTWCNFQFYTSLMNSVNRQHKYNSVIPMRPLNNPLPRERTPFALQTINALEEESRGFPTQVERIFQESVYKTQQTIWKETRNMVQRQFIA",
+            "n_molecules": 18
+          }
+        ],
+        "focal_species": "TICAM2",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26013
+      }
+    },
+    {
+      "job_id": "P26A_14_TIRAP_MYD88_PIP2_60mM_AcidoticSepsis_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.06,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26014
+      }
+    },
+    {
+      "job_id": "P26A_15_TIRAP_MYD88_PIP2_300mM_HighSalt_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.3,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26015
+      }
+    },
+    {
+      "job_id": "P26A_16_TIRAP_MYD88_PIP2_plus_TAK242_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "TAK242",
+            "sequence": "tt",
+            "n_molecules": 150
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26016
+      }
+    },
+    {
+      "job_id": "P26A_17_TIRAP_MYD88_PIP2_plus_Cromolyn_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "Cromolyn",
+            "sequence": "rr",
+            "n_molecules": 150
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26017
+      }
+    },
+    {
+      "job_id": "P26A_18_TIRAP_MYD88_PIP2_plus_Dexamethasone_slab",
+      "suite": "P26A_TLR4_Myddosome_CG",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "Dexamethasone",
+            "sequence": "dd",
+            "n_molecules": 150
+          }
+        ],
+        "focal_species": "MYD88",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26018
+      }
+    },
+    {
+      "job_id": "P26B_01_2Z5V_MYD88_TIR_WT_rep1",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Z5V.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26101,
+        "region1_res": [
+          35,
+          55
+        ],
+        "region2_res": [
+          98,
+          118
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            42
+          ],
+          [
+            "A",
+            105
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            105
+          ],
+          [
+            "A",
+            130
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_02_2Z5V_MYD88_TIR_WT_rep2",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Z5V.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26102,
+        "region1_res": [
+          35,
+          55
+        ],
+        "region2_res": [
+          98,
+          118
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            42
+          ],
+          [
+            "A",
+            105
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            105
+          ],
+          [
+            "A",
+            130
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_03_2Z5V_MYD88_TIR_WT_rep3",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Z5V.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26103,
+        "region1_res": [
+          35,
+          55
+        ],
+        "region2_res": [
+          98,
+          118
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            42
+          ],
+          [
+            "A",
+            105
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            105
+          ],
+          [
+            "A",
+            130
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_04_2Z5V_MYD88_TIR_L265P_rep1",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Z5V.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-105-PRO"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26111,
+        "region1_res": [
+          35,
+          55
+        ],
+        "region2_res": [
+          98,
+          118
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            42
+          ],
+          [
+            "A",
+            105
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            105
+          ],
+          [
+            "A",
+            130
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_05_2Z5V_MYD88_TIR_L265P_rep2",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Z5V.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-105-PRO"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26112,
+        "region1_res": [
+          35,
+          55
+        ],
+        "region2_res": [
+          98,
+          118
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            42
+          ],
+          [
+            "A",
+            105
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            105
+          ],
+          [
+            "A",
+            130
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_06_2Z5V_MYD88_TIR_L265P_rep3",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Z5V.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "LEU-105-PRO"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26113,
+        "region1_res": [
+          35,
+          55
+        ],
+        "region2_res": [
+          98,
+          118
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            42
+          ],
+          [
+            "A",
+            105
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            105
+          ],
+          [
+            "A",
+            130
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_07_2Y92_TIRAP_TIR_WT_rep1",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Y92.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26121,
+        "region1_res": [
+          172,
+          192
+        ],
+        "region2_res": [
+          193,
+          210
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            180
+          ],
+          [
+            "A",
+            196
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            125
+          ],
+          [
+            "A",
+            180
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_08_2Y92_TIRAP_TIR_WT_rep2",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Y92.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26122,
+        "region1_res": [
+          172,
+          192
+        ],
+        "region2_res": [
+          193,
+          210
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            180
+          ],
+          [
+            "A",
+            196
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            125
+          ],
+          [
+            "A",
+            180
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_09_2Y92_TIRAP_TIR_WT_rep3",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Y92.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {},
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26123,
+        "region1_res": [
+          172,
+          192
+        ],
+        "region2_res": [
+          193,
+          210
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            180
+          ],
+          [
+            "A",
+            196
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            125
+          ],
+          [
+            "A",
+            180
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_10_2Y92_TIRAP_TIR_S180L_rep1",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Y92.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "SER-180-LEU"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26131,
+        "region1_res": [
+          172,
+          192
+        ],
+        "region2_res": [
+          193,
+          210
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            180
+          ],
+          [
+            "A",
+            196
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            125
+          ],
+          [
+            "A",
+            180
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_11_2Y92_TIRAP_TIR_S180L_rep2",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Y92.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "SER-180-LEU"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26132,
+        "region1_res": [
+          172,
+          192
+        ],
+        "region2_res": [
+          193,
+          210
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            180
+          ],
+          [
+            "A",
+            196
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            125
+          ],
+          [
+            "A",
+            180
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26B_12_2Y92_TIRAP_TIR_S180L_rep3",
+      "suite": "P26B_TLR4_Myddosome_MD",
+      "engine": "amber14_explicit_md",
+      "params": {
+        "pdb_file": "2Y92.pdb",
+        "keep_chains": [
+          "A"
+        ],
+        "mutations": {
+          "A": [
+            "SER-180-LEU"
+          ]
+        },
+        "temperature_K": 310.15,
+        "ionic_M": 0.15,
+        "steps": 7500000,
+        "save_every": 50000,
+        "seed": 26133,
+        "region1_res": [
+          172,
+          192
+        ],
+        "region2_res": [
+          193,
+          210
+        ],
+        "latch1_pair": [
+          [
+            "A",
+            180
+          ],
+          [
+            "A",
+            196
+          ]
+        ],
+        "latch2_pair": [
+          [
+            "A",
+            125
+          ],
+          [
+            "A",
+            180
+          ]
+        ]
+      }
+    },
+    {
+      "job_id": "P26C_01_Myddosome_TAK242_0e",
+      "suite": "P26C_Sepsis_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "TAK242_0e",
+            "sequence": "tt",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "TAK242_0e",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26201
+      }
+    },
+    {
+      "job_id": "P26C_02_Myddosome_Cromolyn_minus2e",
+      "suite": "P26C_Sepsis_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "Cromolyn_minus2e",
+            "sequence": "rr",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Cromolyn_minus2e",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26202
+      }
+    },
+    {
+      "job_id": "P26C_03_Myddosome_Dexamethasone_0e",
+      "suite": "P26C_Sepsis_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "Dexamethasone_0e",
+            "sequence": "dd",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Dexamethasone_0e",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26203
+      }
+    },
+    {
+      "job_id": "P26C_04_Myddosome_Atorvastatin_minus1e",
+      "suite": "P26C_Sepsis_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "Atorvastatin_minus1e",
+            "sequence": "aa",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Atorvastatin_minus1e",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26204
+      }
+    },
+    {
+      "job_id": "P26C_05_Myddosome_EritoranCore_minus2e",
+      "suite": "P26C_Sepsis_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "EritoranCore_minus2e",
+            "sequence": "ee",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "EritoranCore_minus2e",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26205
+      }
+    },
+    {
+      "job_id": "P26C_06_Myddosome_Hydrocortisone_0e",
+      "suite": "P26C_Sepsis_Drugs",
+      "engine": "calvados2_slab_cg",
+      "params": {
+        "components": [
+          {
+            "name": "TIRAP",
+            "sequence": "MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS",
+            "n_molecules": 24
+          },
+          {
+            "name": "MYD88",
+            "sequence": "EEDCQKYILKQQQEEAEKPLQVAAVDSSVPRTAELAGITTLDDPLGHMPERFDAFICYCPSDIQFVQEMIRQLEQTNYRLKLCVSDRDVLPGTCVWSIASELIEKRCRRMVVVVSDDYLQSKECDFQTKFALSLSPGAHQKRLIPIKYKAMKKEFPSILRFITVCDYTNPCTKSWFWTRLAKALSLP",
+            "n_molecules": 24
+          },
+          {
+            "name": "PIP2_Patch",
+            "sequence": "EDDDEDDDEDDD",
+            "n_molecules": 36
+          },
+          {
+            "name": "Hydrocortisone_0e",
+            "sequence": "hh",
+            "n_molecules": 60
+          }
+        ],
+        "focal_species": "Hydrocortisone_0e",
+        "scaffold_species": "TIRAP",
+        "temperature_K": 310.15,
+        "pH": 7.4,
+        "ionic_M": 0.15,
+        "init_geometry": "slab",
+        "box_nm": [
+          18.0,
+          18.0,
+          92.0
+        ],
+        "steps": 3000000,
+        "save_every": 30000,
+        "seed": 26206
+      }
+    }
+  ]
+}

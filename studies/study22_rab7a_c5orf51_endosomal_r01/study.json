@@ -1,0 +1,89 @@
+{
+  "slug": "study22_rab7a_c5orf51_endosomal_r01",
+  "order": 22,
+  "wave_badge": "Study 22 · RAB7A / C5orf51 Endosomal Glutamate-Receptor Sorting (R01)",
+  "accent": "teal",
+  "title": "RAB7A / C5orf51 Endosomal Glutamate-Receptor Sorting & Synaptic Retention R01 Atlas",
+  "subtitle": "All-Atom 9X2L C5orf51–RAB7A & 1YHN RAB7A–RILP MD (n = 3) · Exact-Debye PSD-95 vs. Late-Endosomal Sorting Tug-of-War & Aim 3 Pharmacology",
+  "patient_scale": "Human Temporal Lobe Epilepsy (TLE NeuN+ Transcriptomics) & Forebrain Excitatory CaMKIIα-Cre × Rab7-fl/fl Seizure Model",
+  "status": "Completed (36/36 GPU Runs = 900 ns · 12 All-Atom 9X2L/1YHN MD + 24 Exact-λ_D CG)",
+  "completed_date": "2026-12-31",
+  "origin_machine": "3-GPU CUDA Fleet (Rig3 · Patel_Lab_AA · Patel_Lab_AI · 19.97 GPU-hr)",
+  "cockpit_preset": "rab7_c5orf51_r01",
+  "md_summary": {
+    "cg_runs": 24,
+    "cg_ns": 720.0,
+    "aa_runs": 12,
+    "aa_ns": 180.0
+  },
+  "related_study": {
+    "title": "Companion Epilepsy & Synaptic Excitability Studies: Study 21 (Nav1.6 R1617Q) & Study 23 (CACHD1 × CaV3.2 IHKA)",
+    "note": "While Study 21 resolves intrinsic AIS sodium-channel fast-inactivation failure (Nav1.6 p.R1617Q) and Study 23 resolves T-type CaV3.2–CACHD1 gating-brake coacervation, Study 22 proves how losing late-endosomal RAB7A or its GEF subunit C5orf51 triggers a 2.21× Switch-I explosion and floods GluN2B (4.0–4.8×) and GluA1 (2.1–2.5×) back into PSD-95 synapses—explaining compressed high-drive CA1 plateau ISI (13.59 vs. 18.10 ms) in Rab7 cKO mice.",
+    "href": "../study21_nav16_r1617q_vsd_ais/index.html",
+    "button_label": "Open Study 21 (Nav1.6 R1617Q) →",
+    "secondary_href": "../study23_cachd1_cav3_ihka_epilepsy/index.html",
+    "secondary_label": "Open Study 23 (CACHD1 × CaV3) ↗"
+  },
+  "summary_one_liner": "Across 36 explicit GPU trajectories (900.0 ns MD, 0 errors) anchored to NIH R01 preliminary data, deleting C5orf51 from human 9X2L C5orf51–RAB7A unleashes a coordinate-invariant 2.21× (p = 0.0015**, g = +5.09; 1.83× strict RAB7A-aligned) Switch-I RMSF explosion and −2.65 Å* catalytic pocket collapse, while GDP-locked T22N distorts active 1YHN RAB7A–RILP by +1.42 Å** (p = 0.0023**, g = +4.50). In exact-Debye sorting slabs, anionic C5orf51 (−13.0e) drives a salt-resistant hydrophobic RAB7A–C5orf51–RILP sink (+46% at 300 mM) whose deletion surges GluN2B 4.0–4.8× and GluA1 2.1–2.5× back into PSD-95—explaining CA1 Rab7 cKO late-ISI compression and prioritizing neutral Rapamycin (r = +0.866, 0× lyso sink) & Perampanel/Memantine over 353,000× lysosomotropic Chloroquine.",
+  "clinical_puzzle": "Cross-species transcriptomics across 8,203 genes identifies RAB7A and its MON1–CCZ1–C5orf51 GEF complex subunit C5orf51 as 1 of only 21 shared decreases across human temporal lobe epilepsy (TLE) NeuN+ nuclei (log2FC = −1.21, q = 0.041), mouse hippocampus (q = 0.035), and rat dentate gyrus (q = 0.003). Forebrain CaMKIIα-Cre × Rab7-fl/fl knockout mice develop spontaneous seizures by 3–4 weeks and exhibit a paradoxical CA1 pyramidal firing dissociation: elevated rheobase (87 vs. 67 pA) and delayed ramp latency (1207 vs. 814 ms), YET elevated high-drive firing with compressed late plateau inter-spike interval (13.59 vs. 18.10 ms). How does C5orf51 physically stabilize neuronal RAB7A, which glutamate receptor subunits surge at PSD-95 when endosomal sorting fails, and which Aim 3 blockers or trafficking rescues avoid acidic-lysosome trapping?",
+  "physics_breakthrough": "In Suite P24B (12 × 15 ns = 180 ns explicit-water Amber14/TIP3P-FB/150 mM KCl MD, uniform n = 3, zero PBC tears max Cα–Cα ≤ 4.135 Å), C5orf51 forms 30 persistent crystal contacts (≥50% @ ≤8.0 Å) stapling 9/15 RAB7A Switch-I residues (30–44), 7 N-terminal β1 residues (4–10), and 5 Interswitch residues (45–48, 60); motif burial predicts ΔRMSF stabilization with r = +0.86. Deleting C5orf51 triggers a 2.21× (+120.5%, 0.751 → 1.656 Å, Student p = 0.00146**, Welch p = 0.00151**, Hedges' g = +5.09) Switch-I explosion on full alignment and 1.83× (+82.7%, 0.907 → 1.656 Å, p = 0.00154**, g = +5.02) on strict RAB7A-only alignment, alongside +51.4% RAB7A RMSD (p = 0.0052**), +25.4% Interswitch RMSF (p = 0.0152*), unchanged Switch-II control (p = 0.31 NS), and −2.653 Å* catalytic pocket (T22–Q67) collapse (16.88 → 14.23 Å, p = 0.0479*). In 1YHN RAB7A–RILP (n = 3), active WT locks T22–Q67 tight at 13.56 ± 0.04 Å whereas GDP-locked T22N forces N22–Q67 apart by +1.418 Å (14.98 ± 0.20 Å, Student p = 0.00234**, Welch p = 0.0170*, g = +4.50) and widens Switch-II–RILP Latch 2 spread 8×. In Suite P24A (18 × 30 ns exact-λ_D = 0.7785 nm CALVADOS-2 CG), anionic C5orf51 (−12.98e) drives a −1.93 mV hydrophobic RAB7A–C5orf51–RILP sink (r = +0.822) that strengthens +46% at 300 mM high salt (Kp 1.96 → 2.87×). In segregated dual-phase slabs (dz = 20.7–34.5 nm), intact RAB7A–C5orf51–RILP strips cationic GluN2B (+9.0e) out of PSD-95 (Kp = 0.530, r = −0.493); ΔC5orf51 rebounds GluN2B 3.97× (Kp = 2.106, r = +0.394, ΔΔG = −3.56 kJ/mol) and Rab7 cKO/SNX27 surges GluN2B 4.79× (Kp = 2.541, r = +0.776, 35.1% in PSD-95, ΔΔG = −4.04 kJ/mol), with GluA1 surging 2.53× / 2.11× and baseline retention ranking GluN2B WT (1.97/3.19) > GluA1 WT (1.49/1.52) > GluA2 WT (0.56/0.71). In Suite P24C (6 × 30 ns), disambiguating runner protein-integrity r_coloc from drug z-profiles proves all 6 Aim 3 drugs cross condensates barrier-free (Kp_peak = 0.92–1.08, |ΔG_peak| ≤ 0.22 kJ/mol < 0.09 RT), separating neutral Rapamycin (r = +0.866, 1× lyso) & Perampanel (1× lyso) from 353,000× lysosomotropic diprotic Chloroquine (+2e, r drops to +0.396).",
+  "kpis": [
+    {
+      "value": "2.21×**",
+      "label": "Switch-I Explosion (ΔC5)",
+      "sub": "9X2L n=3: 0.75→1.66 Å (p=0.0015, g=+5.09)",
+      "color": "rose"
+    },
+    {
+      "value": "+1.42 Å**",
+      "label": "1YHN T22N Pocket Shift",
+      "sub": "13.56→14.98 Å (p=0.0023, g=+4.50) vs −2.65 Å* ΔC5",
+      "color": "violet"
+    },
+    {
+      "value": "4.0–4.8×",
+      "label": "GluN2B PSD-95 Surge",
+      "sub": "Kp 0.53→2.11 (ΔC5) → 2.54 (cKO, r=+0.78)",
+      "color": "amber"
+    },
+    {
+      "value": "≤0.22 kJ/mol",
+      "label": "Aim 3 Barrier-Free Drugs",
+      "sub": "Rapamycin (r=+0.87, 0× lyso) vs 353k× Chloroquine",
+      "color": "emerald"
+    }
+  ],
+  "redesign_highlights": [
+    {
+      "parent": "Chloroquine (+2e Diprotic Lysosomal Blocker — 353,000× pH 4.8 Trapping & RAB7A–C5orf51 Disruption)",
+      "redesign": "Neutral Rapamycin (Q = 0, Kp = 1.05, 1× Lyso) + AAV9-CaMKIIα-Rab7a / C5orf51 Rescue",
+      "mechanism": "Diprotic Chloroquine alkalinizes endolysosomes at 353,000× trapping and degrades RAB7A–C5orf51 integrity (r drops 0.87 → 0.40), whereas neutral Rapamycin preserves peak sorting complex integrity (r = +0.866) with zero organelle trapping—making it the cleanest pharmacological autophagy rescue partner for Aim 3."
+    },
+    {
+      "parent": "Unselective Cationic / High-Trap Ionotropic Antagonists",
+      "redesign": "GluN2B-Priority NMDAR (Memantine / Ifenprodil) + Neutral Perampanel (AMPAR, Q = 0, 1× Lyso)",
+      "mechanism": "Because GluN2B surges 4.0–4.8× (> GluA1 2.1–2.5× > GluA2) into PSD-95 upon C5orf51/Rab7 loss, slow NMDAR plateau currents directly explain CA1 Rab7 cKO compressed late ISI (13.59 vs. 18.10 ms); pairing Memantine (+1e, Kp = 1.08)/Ifenprodil with zero-trap neutral Perampanel (Kp = 1.05) cleanly dissects NMDAR vs. AMPAR contributions in Aim 3 slices."
+    }
+  ],
+  "rodent_trap": "Mouse vs. Human RAB7A/C5orf51 Conservation & Slab vs. Dispersed Sorting Kinetics: Human and mouse RAB7A (100% identical across residues 1–180) and C5orf51 Switch-I contacts are deeply conserved—validating CaMKIIα-Cre × Rab7-fl/fl CA1 slice physiology—while our P24A slab vs. disp audit proves that pre-formed dual-phase slabs (dz = 17–35 nm) are required on 30 ns timescales to cleanly resolve separate synaptic (PSD-95) and late-endosomal (RAB7A–C5orf51) compartments that otherwise co-nucleate (dz < 6 nm) in homogeneous disp runs.",
+  "gnomad_variants": [
+    "C5orf51 Downregulation in Human TLE NeuN+ Nuclei (log2FC = −1.210, q = 0.0408) — 1 of 21 shared cross-species epilepsy decreases; simulated via ΔC5orf51 in 9X2L (2.21× Switch-I surge, −2.65 Å* pocket collapse) and P24A (3.97× GluN2B surge).",
+    "RAB7A p.T22N (Dominant-Negative GDP-Locked LoF) — Simulated in 1YHN (n = 3): +1.418 Å** active-pocket distortion (p = 0.0023**, g = +4.50) and 8× wider RILP effector Latch 2 variance.",
+    "GRIN2B (GluN2B) CaMKII pS1303 & GRIA1 (GluA1) pS831/pS845 Phospho-Switches — Directly attenuate baseline PSD-95 retention (GluN2B 1.97 → 0.60; GluA1 1.49 → 1.03) via negative charge addition."
+  ],
+  "epistemic_note": "All 36/36 GPU trajectories (900.0 ns combined MD, 19.97 GPU-hr, 0 errors) were audited strictly on CPU (CUDA_VISIBLE_DEVICES=''). Suite P24B (12 × 15 ns Amber14/TIP3P-FB/150 mM KCl, uniform n = 3) passed zero-tear per-segment triclinic unwrapping (max intra-segment Cα–Cα = 4.062–4.135 Å) and verified coordinate-frame invariance (Switch-I surge persists on both full-complex [2.21×, p = 0.0015**] and strict RAB7A-only [1.83×, p = 0.0015**] alignments). Suite P24C caught and resolved a runner metric bug in 3-component drug runs where r_coloc measured protein scaffold–client integrity rather than drug correlation; all true drug Kp_peak, ΔG_peak, and pH-4.8 lysosomal trapping metrics are extracted directly from species_z_profiles.npz.",
+  "figure_captions": {
+    "Fig1_P24B_9X2L_C5orf51_Stabilizes_RAB7A_SwitchI_and_Pocket.png": "Headline Aim 2 All-Atom Discovery (Suite P24B, 9X2L Human C5orf51–RAB7A, 15 ns Explicit-Water MD, n = 3): (A) Per-residue RAB7A-aligned RMSF with 30 persistent crystal C5orf51 contacts (≥50% @ ≤8.0 Å) clamping 9/15 Switch-I residues (30–44), 7 N-term β1 residues (4–10), and Interswitch F45–48. (B) Coordinate-frame & motif specificity audit proving 2.21× (p = 0.0015**, g = +5.09) full-align and 1.83× (p = 0.0015**, g = +5.02) strict RAB7A-align Switch-I explosion alongside +51% RAB7A RMSD (p = 0.0052**) and unchanged Switch-II control (p = 0.31 NS). (C) Catalytic pocket P-loop T22–Switch-II Q67 (Latch 1) collapses −2.65 Å* (16.88 → 14.23 Å, p = 0.048*, g = −1.84) upon ΔC5orf51. (D) Structure–function correlation showing C5orf51 contact burial predicts ΔRMSF suppression with r = +0.86.",
+    "Fig2_P24B_1YHN_RAB7A_RILP_WT_vs_T22N_Effector_Coupling.png": "All-Atom Effector Coupling & Unified Allosteric State Map (Suite P24B, 1YHN Human RAB7A–RILP, 15 ns, n = 3): (A) Unified catalytic-pocket T22/N22–Q67 comparison across all 12 MD runs contrasting C5orf51 GEF-open stabilization (16.88 Å) against active WT RAB7A–RILP lock (13.56 ± 0.04 Å) and GDP-locked T22N LoF distortion (+1.42 Å**, 14.98 ± 0.20 Å, Student p = 0.0023**, Welch p = 0.017*, g = +4.50). (B) Full-complex and RAB7A-only Kabsch RMSD trajectories (+18% core instability in T22N). (C) Switch-II F70–RILP K265 effector Latch 2 drops from razor-tight 30.41 ± 0.10 Å (WT) to 28.80 ± 0.77 Å (T22N, 8× wider spread, g = −1.35). (D) Per-residue RAB7A RMSF comparing WT vs. T22N.",
+    "Fig3_P24A_GluN2B_and_GluA1_PSD95_vs_RAB7_C5orf51_TugOfWar.png": "Mesoscale Synaptic PSD-95 vs. Late-Endosomal Sorting Tug-of-War (Suite P24A, 18 × 30 ns Exact-λ_D = 0.7785 nm CG): (A) Spatial concentration profiles demonstrating that intact anionic RAB7A–C5orf51 (−13.0e)–RILP demixes 20.7 nm from PSD-95 and strips cationic GluN2B (+9.0e, Kp = 0.53, r = −0.49), whereas ΔC5orf51 rebounds GluN2B 3.97× (Kp = 2.11, r = +0.39) and Rab7 cKO/SNX27 surges GluN2B 4.79× (Kp = 2.54, r = +0.78). (B) Synaptic PSD-95 Kp bar chart comparing GluN2B (4.0–4.8× surge) and GluA1 (2.1–2.5× surge). (C) Domain occupancy reversal (GluN2B PSD-95 fraction 13.2% → 27.7% → 35.1%) coupled with anionic-to-cationic Donnan flip (−1.08 → +0.38/+0.67 mV). (D) Methodological slab (dz = 17–35 nm demixed) vs. disp (dz < 6 nm co-nucleated) convergence audit.",
+    "Fig4_P24A_Phospho_Subunit_Specificity_and_Hydrophobic_RAB7_Core.png": "Subunit Specificity, Kinase Phospho-Release & Salt-Resistant Hydrophobic Sorting Core (Suite P24A): (A) Baseline PSD-95 retention orders GluN2B WT (Kp = 1.97 / peak 3.19) > GluA1 WT (1.49 / 1.52) > GluA2 WT (0.56 / 0.71), with CaMKII pS1303 (GluN2B → 0.60) and PKA/CaMKII pS831/pS845 (GluA1 → 1.03) attenuating retention. (B) Intrinsic RAB7A–C5orf51–RILP co-condensation (r = +0.822) strengthens +46% at 300 mM high salt (Kp 1.96 → 2.87×, λ_D = 0.551 nm), proving hydrophobic/aromatic core stability. (C) Complete 18-run electrostatic–thermodynamic phase map. (D) Multi-species spatial correlation matrix from raw NPZ profiles.",
+    "Fig5_P24C_R01_Aim3_Pharmacology_Partitioning_and_Lysosomal_Audit.png": "R01 Aim 3 Blocker & Rescue Pharmacology Audit (Suite P24C, 6 × 30 ns Exact-λ_D CG): (A) Normalized spatial drug penetration profiles across synaptic and endosomal condensates. (B) Barrier-free access (Kp_peak = 0.92–1.08, |ΔG_peak| ≤ 0.22 kJ/mol < 0.09 RT) paired with disambiguated scaffold–client integrity r(Scaff, Client), peaking for Rapamycin (r = +0.866) and plunging for Chloroquine (r = +0.396). (C) de Duve pH-4.8 lysosomal-sink liability map separating zero-sink neutral leads (Rapamycin, Perampanel, CID1067700 = 1×) and monobasic NMDAR probes (Memantine 398×, Ketamine 222×) from 353,000× diprotic Chloroquine. (D) Actionable Aim 3 experimental decision matrix.",
+    "Fig6_R01_Multiscale_Synthesis_Aim1_to_Aim3_and_QC_Scorecard.png": "Master NIH R01 Synthesis & 36/36 GPU QC Scorecard: (A) All-atom Hedges' g ± 95% CI forest plot uniting 9X2L ΔC5orf51 (g = +5.09/+5.02 Switch-I, −1.84 pocket collapse) and 1YHN T22N (g = +4.50 pocket distortion). (B) End-to-end mechanistic chain linking human TLE genomics, atomistic Switch-I clamping, 4.0–4.8× GluN2B synaptic retention, and Rab7 cKO CA1 high-drive late-ISI compression (13.59 vs. 18.10 ms). (C) Complete 36-job GPU execution profile (19.97 GPU-hr, 900 ns, 0 errors, 0 PBC tears)."
+  },
+  "app_captions": {
+    "rab7a_c5orf51_endosomal_r01_cockpit.html": "RAB7A / C5orf51 Endosomal Sorting & NIH R01 Aim 2–3 Interactive Cockpit: interactively compare 9X2L Switch-I clamping (2.21× explosion), 1YHN WT vs. T22N pocket mechanics (+1.42 Å**), GluN2B/GluA1/GluA2 PSD-95 vs. RAB7–C5orf51 tug-of-war sliders, 150→300 mM hydrophobic salt strengthening, and Aim 3 drug partitioning vs. 353,000× lysosomal trapping."
+  },
+  "video_captions": {
+    "Sim_P24_RAB7A_C5orf51_Sorting_and_SwitchI_Cinema.mp4": "Full-HD 1080p split-screen multiscale cinema (100% real Sim_P24 trajectory telemetry): Left = 9X2L Explicit-Water MD showing C5orf51 clamping RAB7A Switch-I (0.75 vs. 1.66 Å, p = 0.0015**) and T22–Q67 catalytic pocket collapse (−2.65 Å*); Right = Suite P24A exact-Debye GluN2B spatial redistribution surging 4.0–4.8× from the anionic RAB7A–C5orf51 sink into PSD-95 upon ΔC5orf51 and Rab7 cKO."
+  }
+}

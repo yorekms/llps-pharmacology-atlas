@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Study 23 (Sim_P25) · CACHD1 × CaV3.1/CaV3.2 IHKA Epilepsy Cockpit</title>
+<style>
+:root{--bg:#060c18;--card:#0e1729;--card2:#122038;--ink:#e2e8f0;--muted:#94a3b8;--border:#243554;--sky:#38bdf8;--teal:#14b8a6;--rose:#fb7185;--amber:#fbbf24;--violet:#a78bfa;--emerald:#34d399;}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#0f1e3a 0%,var(--bg) 55%);color:var(--ink);font-family:'Inter',system-ui,-apple-system,sans-serif;line-height:1.5}
+.top{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:rgba(6,12,24,.92);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+.top a{color:var(--sky);text-decoration:none;font-weight:600;font-size:.88rem;padding:6px 12px;border:1px solid var(--border);border-radius:8px}.top a:hover{background:#162542}
+.wrap{max-width:1360px;margin:0 auto;padding:22px 20px 56px}
+.hero{background:linear-gradient(135deg,#0f1d38,#091224);border:1px solid var(--border);border-radius:16px;padding:22px 26px;margin-bottom:20px}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.75rem;font-weight:700;background:rgba(56,189,248,.14);color:var(--sky);border:1px solid rgba(56,189,248,.35);margin-right:6px}
+h1{margin:10px 0 8px;font-size:1.65rem;color:#f8fafc}h2{margin:0 0 10px;font-size:1.12rem;color:#f8fafc}h3{margin:0 0 8px;font-size:.98rem;color:var(--sky)}
+p.sub{margin:0;color:var(--muted);font-size:.94rem}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 16px}
+.tab{background:var(--card);color:var(--muted);border:1px solid var(--border);padding:9px 15px;border-radius:10px;cursor:pointer;font-weight:700;font-size:.88rem;transition:.15s}
+.tab.active,.tab:hover{background:#162a4c;color:#fff;border-color:var(--sky)}
+.pane{display:none}.pane.active{display:block}
+.grid2{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}@media(max-width:960px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}@media(max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:12px 14px}
+.kpi .v{font-size:1.35rem;font-weight:800;color:#fff}.kpi .l{font-size:.78rem;color:var(--sky);font-weight:700}.kpi .s{font-size:.74rem;color:var(--muted)}
+canvas{width:100%;height:330px;background:#050b16;border:1px solid var(--border);border-radius:10px;display:block}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.btn{background:#152544;color:#e2e8f0;border:1px solid var(--border);padding:6px 12px;border-radius:8px;cursor:pointer;font-size:.82rem;font-weight:600}
+.btn.on,.btn:hover{background:#0284c7;color:#fff;border-color:#38bdf8}
+label.sl{display:flex;flex-direction:column;font-size:.8rem;color:var(--muted);gap:4px;min-width:190px;flex:1}
+input[type=range]{accent-color:var(--sky)}
+table{width:100%;border-collapse:collapse;font-size:.82rem;margin-top:8px}
+th,td{padding:7px 9px;border-bottom:1px solid #1d2c48;text-align:left}th{color:var(--sky);font-size:.76rem;text-transform:uppercase;background:#0b1425}
+tr:hover td{background:rgba(56,189,248,.06)}
+.pill{display:inline-block;padding:2px 7px;border-radius:6px;font-size:.74rem;font-weight:700}
+.p-ok{background:rgba(52,211,153,.15);color:var(--emerald)}.p-warn{background:rgba(251,113,133,.15);color:var(--rose)}.p-mid{background:rgba(251,191,36,.15);color:var(--amber)}
+</style></head><body>
+<div class="top"><div><strong>Study 23 · Sim_P25 CACHD1 × CaV3.1/CaV3.2 IHKA Cockpit</strong></div>
+<div style="display:flex;gap:8px;"><a href="../index.html">← Study 23 Walkthrough</a><a href="../../../viewer3d.html?wave=study23_cachd1_cav3_ihka_epilepsy">3D 9AYG / 9EQ6 Studio</a><a href="../../../index.html">Atlas Hub</a></div></div>
+<div class="wrap">
+<div class="hero">
+  <span class="badge">Study 23 · Sim_P25</span><span class="badge">36/36 GPU Runs = 900 ns MD</span><span class="badge">NIH 5R01NS120702-05</span>
+  <h1>CACHD1 × CaV3.1 / CaV3.2 T-Type Channel IHKA &amp; Absence Epilepsy Cockpit</h1>
+  <p class="sub">Interactive explorer of real Sim_P25 telemetry: ~160× CaV3.2 vs. CaV3.1 gating-brake LLPS, 47× CACHD1 C-tail selectivity &amp; 60→300 mM salt-Donnan kill-switch, 9AYG M1549V GoF gate locking (−3.91 Å**), interactive 9EQ6 Voronoi PBC audit, and 6 zero-lysosomal-sink T-type AEDs.</p>
+</div>
+<div class="kpis">
+  <div class="kpi"><div class="v" style="color:var(--sky)">~160× / 47×</div><div class="l">CaV3.2 Isoform Selectivity</div><div class="s">CaV3.2 Kp=1231 (+6.1 mV) · CACHD1 Kp=133 vs 2.8</div></div>
+  <div class="kpi"><div class="v" style="color:var(--rose)">−3.91 Å (p=0.0048**)</div><div class="l">9AYG M1549V GoF Lock</div><div class="s">5.30 vs 9.21 Å (g=−3.71); DIII-S6 p_W=0.033*</div></div>
+  <div class="kpi"><div class="v" style="color:var(--teal)">100% Resolved</div><div class="l">9EQ6 Voronoi PBC Audit</div><div class="s">31.4 A–B contacts, rigid ECD (ChA p=0.87 NS)</div></div>
+  <div class="kpi"><div class="v" style="color:var(--amber)">0× Lyso Sink</div><div class="l">6 Clinical T-Type AEDs</div><div class="s">Valproate (−1e) &amp; TTA-P2 free; Z944 TM pore</div></div>
+</div>
+<div class="tabs">
+  <button class="tab active" onclick="showTab(0,this)">1. CACHD1 Selectivity &amp; Salt-Donnan Switch</button>
+  <button class="tab" onclick="showTab(1,this)">2. 9AYG M1549V Rigidification &amp; 9EQ6 Voronoi Audit</button>
+  <button class="tab" onclick="showTab(2,this)">3. 6 T-Type AEDs &amp; 5R01NS120702 Bridge</button>
+</div>
+<div id="pane0" class="pane active"><div class="grid2">
+  <div class="card"><h2>CACHD1 C-Tail (−8.98e) Recruitment Profiles Across Conditions</h2>
+    <div class="ctrl">
+      <button class="btn on" id="c150" onclick="setC('c150',this)">CaV3.2 WT 150 mM (Kp=133)</button>
+      <button class="btn" id="c60" onclick="setC('c60',this)">60 mM Hypotonic (Vd=+8.98 mV)</button>
+      <button class="btn" id="c6ps" onclick="setC('c6ps',this)">CaV3.2 6pS (−12×, Vd=−0.97 mV)</button>
+      <button class="btn" id="c300" onclick="setC('c300',this)">300 mM Salt (−40×, Vd=+0.21)</button>
+      <button class="btn" id="cv31" onclick="setC('cv31',this)">CaV3.1 WT (−47×, Kp=2.82)</button>
+    </div>
+    <canvas id="cv0" width="760" height="330"></canvas>
+  </div>
+  <div class="card"><h2>Electrostatic Complex Coacervation Law (Suite P25A)</h2>
+    <table><thead><tr><th>System</th><th>Kp_raw</th><th>f_core40</th><th>r_coloc</th><th>Core V_d</th></tr></thead><tbody>
+      <tr><td>CaV3.2 I–II WT (slab / disp)</td><td><strong>1,231 / 354</strong></td><td>0.944 / 0.893</td><td>1.000</td><td>+6.11 / +5.90 mV</td></tr>
+      <tr><td>CaV3.2 I–II 6pS (slab / disp)</td><td><strong>51.9 / 61.1</strong></td><td>0.898 / 0.836</td><td>1.000</td><td>+1.99 / +1.61 mV</td></tr>
+      <tr><td>CaV3.1 I–II WT (slab / disp)</td><td>7.67 / 16.6</td><td>0.758 / 0.806</td><td>1.000</td><td>+0.96 / +1.25 mV</td></tr>
+      <tr><td>CaV3.2 + CACHD1 (150 mM)</td><td><span class="pill p-ok">132.8</span></td><td>0.899</td><td>+0.975</td><td>+2.66 mV</td></tr>
+      <tr><td>CaV3.2 + CACHD1 (60 mM)</td><td><span class="pill p-ok">25.8</span></td><td><strong>0.932</strong></td><td>+0.971</td><td><strong>+8.98 mV</strong></td></tr>
+      <tr><td>CaV3.2 6pS + CACHD1</td><td><span class="pill p-mid">11.25 (−12×)</span></td><td>0.756</td><td>+0.879</td><td><strong>−0.97 mV</strong></td></tr>
+      <tr><td>CaV3.1 + CACHD1</td><td><span class="pill p-warn">2.82 (−47×)</span></td><td>0.578</td><td>+0.816</td><td>−0.93 mV</td></tr>
+      <tr><td>CaV3.2 + CACHD1 (300 mM)</td><td><span class="pill p-warn">3.31 (−40×)</span></td><td>0.630</td><td>+0.626</td><td>+0.21 mV</td></tr>
+    </tbody></table>
+  </div>
+</div></div>
+<div id="pane1" class="pane"><div class="grid2">
+  <div class="card"><h2 id="mdTitle">9AYG CaV3.2 DIII: WT vs. M1549V GoF Backbone RMSD (0–15 ns, n = 3)</h2>
+    <div class="ctrl">
+      <button class="btn on" id="mAYG" onclick="setMD('ayg',this)">9AYG CaV3.2 M1549V (−3.91 Å**)</button>
+      <button class="btn" id="mEQ6" onclick="setMD('eq6',this)">9EQ6 Voronoi PBC Audit (Before vs. After)</button>
+    </div>
+    <canvas id="cv1" width="760" height="330"></canvas>
+  </div>
+  <div class="card"><h2>All-Atom Statistical Audit (Suite P25B, Uniform n = 3)</h2>
+    <table><thead><tr><th>System / Observable</th><th>Control</th><th>Mutant/Bound</th><th>Effect</th><th>p / g</th></tr></thead><tbody>
+      <tr><td>9AYG Global RMSD</td><td>9.21 Å</td><td>5.30 Å</td><td><span class="pill p-warn">−3.91 Å (−42.5%)</span></td><td>p=0.0048**, g=−3.71</td></tr>
+      <tr><td>9AYG DIII-S6 Gate</td><td>6.18 Å</td><td>3.94 Å</td><td><span class="pill p-warn">−2.24 Å Lock</span></td><td>p_W=0.033*, g=−2.64</td></tr>
+      <tr><td>9AYG DIII-S5 Helix</td><td>5.93 Å</td><td>3.76 Å</td><td><span class="pill p-mid">−2.17 Å</span></td><td>p=0.036*, g=−2.04</td></tr>
+      <tr><td>9AYG S4/S4–S5 Linker</td><td>15.17 Å</td><td>10.14 Å</td><td><span class="pill p-mid">−5.03 Å</span></td><td>p=0.040*, g=−1.97</td></tr>
+      <tr><td>9EQ6 Voronoi Latch 2</td><td>83.6 Å (Bug)</td><td>19.29 Å (True)</td><td><span class="pill p-ok">31.4 Contacts</span></td><td>0 Dissociation</td></tr>
+      <tr><td>9EQ6 ChA RMSD (Apo/Bnd)</td><td>3.57 Å</td><td>3.49 Å</td><td><span class="pill p-ok">Rigid ECD Dock</span></td><td>p=0.87 NS</td></tr>
+    </tbody></table>
+  </div>
+</div></div>
+<div id="pane2" class="pane"><div class="grid2">
+  <div class="card"><h2>Suite P25C: 6 Clinical T-Type AEDs (Kp vs. CaV3.2 Core Stability)</h2>
+    <canvas id="cv2" width="760" height="330"></canvas>
+  </div>
+  <div class="card"><h2>Verified T-Type AED Table &amp; 5R01NS120702-05 Phenotypes</h2>
+    <p class="sub" style="margin-bottom:8px;"><strong>IHKA Survival:</strong> 100% (6/6) Cachd1 KO vs 50% (3/6) C57BL/6J (log-rank p=0.0549). <strong>Stargazer Absence:</strong> −30.8% (7.57 vs 10.94%, Welch p=0.020, g=1.50).</p>
+    <table><thead><tr><th>AED</th><th>Q</th><th>Kp_ctr</th><th>ΔG (kJ)</th><th>r_prot</th><th>CaV3.2 f40</th></tr></thead><tbody id="tbAed"></tbody></table>
+  </div>
+</div></div>
+</div>
+<script>
+const D = {"t_ns":[0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.3,8.4,8.5,8.6,8.7,8.8,8.9,9.0,9.1,9.2,9.3,9.4,9.5,9.6,9.7,9.8,9.9,10.0,10.1,10.2,10.3,10.4,10.5,10.6,10.7,10.8,10.9,11.0,11.1,11.2,11.3,11.4,11.5,11.6,11.7,11.8,11.9,12.0,12.1,12.2,12.3,12.4,12.5,12.6,12.7,12.8,12.9,13.0,13.1,13.2,13.3,13.4,13.5,13.6,13.7,13.8,13.9,14.0,14.1,14.2,14.3,14.4,14.5,14.6,14.7,14.8,14.9,15.0],"ayg_wt":[0.0,1.56,1.67,1.74,2.15,2.28,2.54,2.93,3.21,3.41,3.33,3.65,3.73,4.12,4.33,4.62,4.86,5.11,5.2,5.13,5.23,5.39,5.61,5.41,5.45,5.4,5.31,5.3,5.48,5.53,5.3,5.09,5.25,5.19,5.02,5.05,5.34,5.33,5.65,5.38,5.04,4.93,5.15,5.28,5.36,5.46,5.82,5.52,5.63,5.88,5.6,5.82,5.82,5.78,5.74,5.99,6.13,6.19,6.34,6.24,6.55,6.51,6.62,7.05,7.1,7.3,7.33,7.58,7.74,7.46,7.7,7.58,7.83,7.84,8.02,8.18,7.87,7.97,8.03,8.57,8.61,8.54,8.46,8.18,8.1,7.63,7.92,7.87,8.52,8.08,8.49,9.01,8.96,9.59,9.8,9.78,9.88,9.71,9.82,9.8,9.47,9.39,8.9,8.66,8.65,9.04,9.14,9.25,9.32,9.28,9.33,9.35,9.6,9.59,9.69,9.55,9.53,9.6,9.69,9.75,9.72,9.7,9.82,9.93,9.92,9.71,9.69,9.26,9.31,9.26,9.17,9.34,9.44,9.42,9.9,10.2,10.11,10.01,10.08,9.89,9.4,9.12,9.16,8.93,9.27,8.93,9.35,9.35,9.4,9.44,9.56],"ayg_mv":[0.0,1.36,1.58,1.64,2.01,2.3,2.36,2.3,2.38,2.18,2.62,2.78,3.01,2.94,3.22,3.36,3.32,3.56,3.95,3.77,4.04,4.03,3.75,3.68,3.76,3.54,3.69,3.71,3.74,3.86,4.04,4.07,3.99,4.52,4.77,4.56,4.49,4.84,5.01,5.33,5.56,5.81,5.5,5.77,5.62,5.5,5.7,5.5,4.87,4.99,4.63,4.92,4.82,4.83,4.62,4.71,4.63,4.9,4.78,4.55,4.4,4.61,5.01,5.24,5.5,5.21,4.77,4.74,4.82,5.01,5.03,5.38,5.2,5.03,5.24,4.83,4.98,4.79,4.58,4.62,4.63,4.71,4.66,4.46,4.35,4.24,4.26,4.44,4.7,4.58,4.63,4.16,4.28,3.76,3.95,3.78,3.93,4.22,4.09,3.96,4.13,4.51,4.79,4.23,4.18,4.46,4.47,4.81,4.94,4.69,4.58,4.76,4.92,4.92,4.64,4.39,4.53,4.76,5.07,5.47,5.33,5.78,5.52,5.67,5.74,5.44,5.41,5.44,5.71,5.86,5.86,6.0,6.11,6.34,6.36,6.56,6.81,7.31,6.8,6.85,7.07,7.27,7.29,7.42,7.25,7.3,7.17,7.0,7.14,6.92,6.88],"eq6_nai":[17.88,19.03,19.76,19.63,19.64,19.59,20.1,20.03,20.31,20.37,20.76,20.91,19.15,19.71,20.74,19.5,19.29,21.0,19.46,20.29,20.27,20.93,20.26,20.32,87.67,87.94,86.77,19.54,86.36,20.03,20.34,85.97,86.79,20.53,19.66,85.39,86.17,86.27,86.14,86.19,85.66,85.6,86.17,86.79,84.7,85.99,86.0,85.56,85.71,86.54,86.78,87.43,87.02,86.26,85.12,86.02,85.59,85.69,85.58,85.07,85.34,85.73,19.96,19.05,19.03,19.56,19.67,85.0,19.85,84.63,19.81,20.09,18.64,19.29,19.81,19.63,20.45,86.13,86.18,20.71,20.27,86.04,86.14,86.32,86.66,87.64,87.72,86.93,87.61,87.66,88.05,88.4,87.91,87.78,87.99,86.72,85.99,86.61,87.03,86.51,86.24,85.73,86.34,86.41,86.32,86.61,87.59,86.48,85.84,86.48,85.29,85.26,86.56,86.34,86.82,86.9,85.92,87.34,87.45,87.28,87.68,87.44,86.51,87.55,87.07,88.17,87.89,88.02,87.83,87.98,88.38,87.72,88.65,87.69,88.56,87.77,87.83,87.89,87.22,87.1,87.26,87.1,87.45,86.97,86.94,87.43,87.49,87.61,87.11,86.85,86.78],"eq6_vor":[17.88,19.03,19.76,19.63,19.64,19.59,20.1,20.03,20.31,20.37,20.76,20.91,19.15,19.71,20.74,19.5,19.29,21.0,19.46,20.29,20.27,20.93,20.26,20.32,20.43,20.67,20.65,19.54,21.08,20.03,20.34,21.09,20.58,20.53,19.66,20.77,20.28,19.72,19.37,19.24,20.28,19.74,20.31,19.42,20.75,20.42,19.75,19.59,20.18,20.51,20.47,20.66,20.62,20.33,20.67,20.28,20.5,20.28,20.31,20.69,20.57,19.95,19.96,19.05,19.03,19.56,19.67,20.27,19.85,20.29,19.81,20.09,18.64,19.29,19.81,19.63,20.45,19.95,20.43,20.71,20.27,20.65,20.05,20.5,20.43,19.79,19.99,20.21,20.37,20.26,20.08,20.27,19.76,19.59,19.74,20.95,21.09,21.08,20.61,20.46,20.86,21.09,20.69,20.64,20.84,20.6,19.38,19.81,20.59,19.56,19.95,20.66,20.59,20.57,19.42,20.29,20.76,20.68,20.12,19.76,19.98,19.64,20.11,20.17,20.49,20.31,20.36,20.38,19.89,20.23,19.69,20.4,19.94,20.11,20.27,20.32,20.26,20.04,20.31,19.41,19.84,19.78,20.27,20.15,20.1,19.69,19.98,19.83,19.87,19.93,19.41],"z_nm":[-48.0,-46.8,-45.6,-44.3,-43.1,-41.9,-40.7,-39.5,-38.3,-37.0,-35.8,-34.6,-33.4,-32.2,-31.0,-29.8,-28.5,-27.3,-26.1,-24.9,-23.7,-22.5,-21.3,-20.0,-18.8,-17.6,-16.4,-15.2,-14.0,-12.8,-11.5,-10.3,-9.1,-7.9,-6.7,-5.5,-4.3,-3.0,-1.8,-0.6,0.6,1.8,3.0,4.3,5.5,6.7,7.9,9.1,10.3,11.5,12.8,14.0,15.2,16.4,17.6,18.8,20.0,21.3,22.5,23.7,24.9,26.1,27.3,28.5,29.8,31.0,32.2,33.4,34.6,35.8,37.0,38.3,39.5,40.7,41.9,43.1,44.3,45.6,46.8,48.0],"c1_60":[4.47,3.68,2.72,1.25,0.73,1.59,1.59,1.68,1.94,2.8,2.58,4.22,5.09,6.7,5.61,3.46,2.77,1.1,1.82,1.46,2.05,3.27,3.04,3.9,6.36,10.35,15.05,19.46,29.65,43.17,58.45,73.52,84.6,95.05,87.64,84.21,78.73,78.84,74.55,68.43,68.94,72.22,68.7,67.99,67.38,68.8,70.06,69.99,60.27,55.82,42.1,24.48,12.97,5.7,2.63,1.39,1.14,0.83,1.08,1.21,1.38,1.19,0.92,0.75,0.56,0.51,1.84,1.56,1.51,1.54,1.74,2.58,3.84,4.47,3.9,3.9,3.95,4.16,3.74,4.72],"c1_150":[0.0,0.0,0.0,0.0,0.0,0.12,0.15,0.13,0.73,0.78,1.3,2.48,2.86,5.83,6.58,7.02,9.39,9.61,11.27,12.74,14.45,15.97,17.23,18.47,19.82,24.14,34.49,40.72,50.12,55.24,64.9,69.75,71.7,74.95,67.72,64.95,61.8,61.78,60.5,57.22,56.57,58.43,70.85,77.59,80.66,74.85,68.34,57.93,46.66,37.24,26.09,21.24,18.09,14.45,10.13,9.38,10.11,9.17,7.82,6.52,4.97,2.58,1.63,1.21,0.39,0.09,0.09,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"c1_300":[13.45,14.14,14.76,13.39,13.07,9.88,10.5,9.1,9.65,10.2,10.92,11.02,10.17,7.57,6.22,6.88,10.23,13.52,14.61,14.85,14.77,12.34,13.43,14.69,20.89,26.62,34.9,42.49,46.82,47.22,49.93,45.6,42.41,42.12,48.86,48.88,49.4,51.75,49.36,41.3,36.66,38.2,36.0,36.34,33.33,27.21,23.24,19.95,21.01,22.9,23.16,23.43,23.84,24.88,24.07,24.05,23.84,23.1,24.21,21.21,20.11,18.7,17.39,15.79,13.85,14.1,15.61,17.5,18.49,19.73,18.73,17.75,15.51,12.26,10.06,7.52,8.73,8.17,10.14,11.31],"c1_6ps":[0.44,0.37,0.4,0.25,0.34,1.06,1.98,2.48,3.8,3.83,7.35,9.6,11.71,11.1,12.28,14.53,16.6,20.91,24.01,24.36,25.37,26.53,25.56,27.34,29.86,40.87,48.35,52.03,50.84,48.81,46.6,45.55,44.58,45.07,45.61,47.57,52.62,57.11,60.56,64.04,62.73,59.93,50.9,39.18,34.84,28.37,25.93,32.81,39.66,39.68,36.33,34.9,28.94,23.86,17.93,16.77,13.65,13.28,10.65,9.82,9.63,9.48,8.56,8.64,7.38,7.5,8.04,8.7,8.43,7.6,6.06,6.08,3.96,4.0,3.54,2.7,2.69,2.1,1.81,0.68],"c1_v31":[14.11,13.59,12.98,14.57,16.32,16.83,16.83,14.29,12.47,11.19,9.95,6.93,6.9,6.58,6.82,7.84,10.08,11.71,15.71,19.15,23.47,26.76,41.47,47.81,49.65,50.28,49.24,41.98,38.59,31.05,28.97,30.5,29.98,29.05,31.21,38.54,42.15,48.67,53.36,55.3,53.97,51.05,49.0,47.58,47.37,35.87,27.5,23.21,15.85,13.8,11.5,11.35,10.95,13.77,14.64,16.46,14.89,12.83,10.62,10.56,14.04,16.31,16.26,15.08,15.69,15.27,18.44,18.63,17.29,17.99,19.54,21.38,24.65,23.27,22.73,21.58,18.52,17.52,16.59,14.33],"aeds":[{"name":"Ethosuximide","q":0.0,"kp":0.8451,"p":0.02571,"f40":0.3743,"dg":0.434,"r_prot":0.8947,"cav_f40":0.8367,"lyso":1.0},{"name":"Zonisamide","q":0.0,"kp":0.9135,"p":0.2964,"f40":0.3865,"dg":0.2334,"r_prot":0.8196,"cav_f40":0.7511,"lyso":1.0},{"name":"Z944 (Ulixacaltamide)","q":0.0,"kp":0.7606,"p":0.0009,"f40":0.363,"dg":0.7055,"r_prot":0.8944,"cav_f40":0.8956,"lyso":1.0},{"name":"TTA-P2","q":0.0,"kp":0.9505,"p":0.64207,"f40":0.3975,"dg":0.1309,"r_prot":0.8967,"cav_f40":0.8099,"lyso":1.0},{"name":"Cenobamate","q":0.0,"kp":0.8948,"p":0.43063,"f40":0.3808,"dg":0.2867,"r_prot":0.946,"cav_f40":0.6447,"lyso":1.0},{"name":"Valproate (-1e)","q":-1.0,"kp":0.9309,"p":0.41858,"f40":0.3977,"dg":0.1846,"r_prot":0.8984,"cav_f40":0.9223,"lyso":0.003}]};
+let cMode='c150', mdMode='ayg';
+function showTab(i,btn){document.querySelectorAll('.pane').forEach((p,idx)=>p.classList.toggle('active',idx===i));document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));btn.classList.add('active');drawAll();}
+function setC(m,btn){cMode=m;['c150','c60','c6ps','c300','cv31'].forEach(id=>document.getElementById(id).classList.remove('on'));btn.classList.add('on');draw0();}
+function setMD(m,btn){mdMode=m;['mAYG','mEQ6'].forEach(id=>document.getElementById(id).classList.remove('on'));btn.classList.add('on');document.getElementById('mdTitle').textContent=m==='ayg'?'9AYG CaV3.2 DIII: WT vs. M1549V GoF Backbone RMSD (0–15 ns, n = 3)':'9EQ6 CACHD1–FZD5 Latch 2: Runner Fractional-Round Bug vs. 27-Image Voronoi Fix';draw1();}
+function draw0(){
+  const cv=document.getElementById('cv0'),ctx=cv.getContext('2d'),W=cv.width,H=cv.height,P={l:52,r:18,t:24,b:38};
+  ctx.clearRect(0,0,W,H);
+  const zs=D.z_nm, ymax=102, X=v=>P.l+(v+46)/92*(W-P.l-P.r), Y=v=>H-P.b-(v/ymax)*(H-P.t-P.b);
+  ctx.fillStyle='rgba(20,184,166,0.12)';ctx.fillRect(X(-7.4),P.t,X(7.4)-X(-7.4),H-P.t-P.b);
+  function ln(arr,col,lw=2.2,dash=[]){ctx.save();ctx.setLineDash(dash);ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=lw;arr.forEach((v,i)=>{if(i===0)ctx.moveTo(X(zs[i]),Y(v));else ctx.lineTo(X(zs[i]),Y(v));});ctx.stroke();ctx.restore();}
+  ln(D.c1_150,'#334155',1.5,[4,4]);
+  const mp={c150:[D.c1_150,'#38bdf8','CaV3.2 WT + CACHD1 150 mM (Kp=132.8, r=+0.975, Vd=+2.66 mV)'],c60:[D.c1_60,'#14b8a6','60 mM Hypotonic (f40=0.932, Vd=+8.98 mV)'],c6ps:[D.c1_6ps,'#fbbf24','CaV3.2 6pS + CACHD1 (Kp=11.3 [−12×], Vd flips to −0.97 mV)'],c300:[D.c1_300,'#fb7185','300 mM High-Salt Kill-Switch (Kp=3.31 [−40×], Vd=+0.21 mV)'],cv31:[D.c1_v31,'#a78bfa','CaV3.1 WT + CACHD1 (Kp=2.82 [−47×], Vd=−0.93 mV)']};
+  const [arr,col,lbl]=mp[cMode];ln(arr,col,2.8);
+  ctx.fillStyle='#f8fafc';ctx.font='bold 12px Inter';ctx.fillText(lbl,P.l+8,16);
+  ctx.fillStyle='#94a3b8';ctx.fillText('Slab Coordinate Relative to Scaffold Center z (nm) · Dashed reference = CaV3.2 WT 150 mM',P.l+20,H-10);
+}
+function draw1(){
+  const cv=document.getElementById('cv1'),ctx=cv.getContext('2d'),W=cv.width,H=cv.height,P={l:52,r:18,t:24,b:38};
+  ctx.clearRect(0,0,W,H);
+  const ts=D.t_ns, ymax=mdMode==='ayg'?12:102;
+  const X=v=>P.l+(v/15)*(W-P.l-P.r), Y=v=>H-P.b-(v/ymax)*(H-P.t-P.b);
+  ctx.strokeStyle='#243554';for(let k=0;k<=4;k++){const yv=ymax*k/4;ctx.beginPath();ctx.moveTo(P.l,Y(yv));ctx.lineTo(W-P.r,Y(yv));ctx.stroke();ctx.fillStyle='#94a3b8';ctx.font='11px Inter';ctx.fillText(yv.toFixed(0)+' Å',10,Y(yv)+4);}
+  function ln(arr,col,dash=[]){ctx.save();ctx.setLineDash(dash);ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=2.4;arr.forEach((v,i)=>{if(i===0)ctx.moveTo(X(ts[i]),Y(v));else ctx.lineTo(X(ts[i]),Y(v));});ctx.stroke();ctx.restore();}
+  if(mdMode==='ayg'){ln(D.ayg_wt,'#38bdf8');ln(D.ayg_mv,'#fb7185');ctx.fillStyle='#f8fafc';ctx.font='bold 12px Inter';ctx.fillText('WT (Blue: 9.21 ± 0.68 Å) vs. M1549V GoF (Rose: 5.30 ± 0.12 Å, −3.91 Å, p=0.0048**, g=−3.71)',P.l+8,16);}
+  else{ln(D.eq6_nai,'#fb7185',[5,4]);ln(D.eq6_vor,'#14b8a6');ctx.fillStyle='#f8fafc';ctx.font='bold 12px Inter';ctx.fillText('Runner Naive Wrap Bug (Dashed Rose: Fake 84 Å) vs. Exact 27-Image Voronoi (Teal: Rock-Solid 19.3 Å!)',P.l+8,16);}
+  ctx.fillStyle='#94a3b8';ctx.fillText('Explicit-Water MD Time (ns, Amber14 / TIP3P-FB / 150 mM KCl)',W/2-170,H-10);
+}
+function draw2(){
+  const cv=document.getElementById('cv2'),ctx=cv.getContext('2d'),W=cv.width,H=cv.height,P={l:56,r:24,t:24,b:44};
+  ctx.clearRect(0,0,W,H);
+  const bw=(W-P.l-P.r)/D.aeds.length;
+  const Y=v=>H-P.b-(v/1.2)*(H-P.t-P.b);
+  ctx.strokeStyle='#475569';ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(P.l,Y(1.0));ctx.lineTo(W-P.r,Y(1.0));ctx.stroke();ctx.setLineDash([]);
+  D.aeds.forEach((a,i)=>{
+    const x=P.l+i*bw+16, w=bw-32, y=Y(a.kp);
+    ctx.fillStyle=a.kp<0.8?'#fb7185':(a.q<0?'#34d399':'#38bdf8');
+    ctx.fillRect(x,y,w,H-P.b-y);
+    ctx.fillStyle='#fff';ctx.font='bold 11px Inter';ctx.fillText(a.kp.toFixed(2)+(a.p<0.001?'***':(a.p<0.05?'*':'')),x+w/2-18,y-6);
+    ctx.fillStyle='#cbd5e1';ctx.font='10.5px Inter';ctx.fillText(a.name.split(' ')[0],x+4,H-24);
+  });
+  ctx.fillStyle='#f8fafc';ctx.font='bold 12px Inter';ctx.fillText('Drug Partition Coefficient Kp (Core/Dilute) · Dashed line = Kp 1.0 · All 6 AEDs have 0× lysosomal trapping',P.l+8,16);
+}
+document.getElementById('tbAed').innerHTML=D.aeds.map(a=>`<tr><td><strong>${a.name}</strong></td><td>${a.q>=0?'+':''}${a.q}</td><td>${a.kp.toFixed(3)}</td><td>${a.dg>=0?'+':''}${a.dg.toFixed(2)}</td><td>${a.r_prot.toFixed(3)}</td><td><strong>${a.cav_f40.toFixed(3)}</strong></td></tr>`).join('');
+function drawAll(){draw0();draw1();draw2();}drawAll();
+</script></body></html>
