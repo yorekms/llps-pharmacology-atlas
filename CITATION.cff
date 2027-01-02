@@ -1,21 +1,37 @@
 cff-version: 1.2.0
-title: "Pragmatic LLPS & IDR Pharmacology Atlas: Six-Wave Biomolecular Condensate Simulation & Phase-Steering Research Hub"
-message: "If you use these datasets, 3D docking complexes, CALVADOS-2 trajectories, or interactive simulators, please cite this repository."
-type: dataset
+title: "Pragmatic LLPS & IDR Pharmacology Atlas: Open Multiscale Condensate Electrostatics, Bioelectric Channel Coupling & Phase-Steering Drug Design Hub"
+message: "If you use these multiscale OpenMM trajectories, Boltz-2 co-folded PPIs, AutoDock Vina ensembles, or interactive phase-steering simulators in your research or grant proposals, please cite this repository."
+type: software
 authors:
   - family-names: Yorek
     given-names: Matthew S.
-version: 1.0.0
-date-released: 2026-12-29
-license: MIT
-url: "https://yorekms.github.io/llps-pharmacology-atlas/"
+    name-suffix: M.S.
 repository-code: "https://github.com/yorekms/llps-pharmacology-atlas"
+url: "https://yorekms.github.io/llps-pharmacology-atlas/"
+abstract: >-
+  An open, SHA-256 verified multiscale computational biophysics and pharmacology hub
+  spanning 25 completed clinical and mechanistic studies (19.74 microseconds of explicit
+  OpenMM CALVADOS-2 coarse-grained and Amber14/TIP3P-FB all-atom molecular dynamics,
+  5,907 AutoDock Vina docking runs, 86 crystal/cryo-EM and Boltz-2 co-folded 3D PDB
+  complexes, 39 interactive WebGL/canvas simulators, 32 full-HD 1080p MD movies, and
+  178 publication 300-350 DPI figures). Covers the 80 nm CA1 excitatory dendritic spine
+  crowding & Mg2+-nucleotide sorting atlas, SCN8A (Nav1.6) p.R1617Q bioelectric DIV S4
+  coupling, RAB7A/C5orf51 endosomal glutamate-receptor sorting, CACHD1 x CaV3.1/CaV3.2
+  epilepsy, TLR4 Myddosome x PIP2 acidotic sepsis, ALS6 FUS/G3BP1 stress granules, and
+  6-wave clinical phase-steering drug redesign validated against 1,097 human FDA drugs.
 keywords:
   - biomolecular condensates
   - liquid-liquid phase separation
-  - intrinsically disordered regions
-  - CALVADOS-2
   - Donnan potential
-  - lysosomal trapping
-  - drug design
-  - pharmacology
+  - condensate pharmacology
+  - dendritic spine
+  - SCN8A Nav1.6
+  - RAB7A C5orf51
+  - CACHD1 CaV3.2
+  - TLR4 Myddosome
+  - molecular dynamics
+  - OpenMM
+  - Boltz-2
+license: MIT
+version: "2027.01.25"
+date-released: "2027-01-01"

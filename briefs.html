@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIH R01 &amp; Manuscript Executive Briefs — Pragmatic LLPS &amp; IDR Pharmacology Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="assets/js/hub_data.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+  <style>
+    .brief-card {
+      background: linear-gradient(155deg, #141f35, #0f172a);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--sky);
+      border-radius: 16px;
+      padding: 1.45rem 1.55rem;
+      margin-bottom: 1.45rem;
+      box-shadow: var(--shadow);
+    }
+    .brief-card.b-teal    { border-top-color: var(--teal); }
+    .brief-card.b-emerald { border-top-color: var(--emerald); }
+    .brief-card.b-amber   { border-top-color: var(--amber); }
+    .brief-card.b-rose    { border-top-color: var(--rose); }
+    .brief-card.b-violet  { border-top-color: var(--violet); }
+    .brief-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 1.25rem;
+      align-items: start;
+      margin-top: 0.9rem;
+    }
+    @media (max-width: 960px) { .brief-grid { grid-template-columns: 1fr; } }
+    .brief-fig {
+      background: #ffffff;
+      border: 1px solid var(--border-bright);
+      border-radius: 12px;
+      padding: 0.55rem;
+      cursor: zoom-in;
+    }
+    .brief-fig img { width: 100%; height: auto; display: block; border-radius: 7px; }
+    .brief-fig-cap {
+      margin-top: 0.45rem;
+      font-size: 0.77rem;
+      color: #334155;
+      line-height: 1.4;
+      padding: 0 0.2rem;
+    }
+    .brief-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin: 0.75rem 0;
+    }
+    .bm-box {
+      background: rgba(7, 13, 25, 0.7);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.55rem 0.65rem;
+    }
+    .bm-val { font-family: var(--font-mono); font-size: 0.96rem; font-weight: 800; color: #f8fafc; }
+    .bm-lbl { font-size: 0.70rem; color: #94a3b8; margin-top: 0.12rem; }
+    .cite-box {
+      background: #050a14;
+      border: 1px solid var(--border-bright);
+      border-radius: 11px;
+      padding: 0.9rem 1.05rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: #bae6fd;
+      white-space: pre-wrap;
+      overflow-x: auto;
+    }
+    /* Clean 1-Brief-Per-Page Print / Save-as-PDF Stylesheet */
+    @media print {
+      body { background: #ffffff !important; color: #0f172a !important; }
+      header, footer, .no-print, .btn-row { display: none !important; }
+      .container { max-width: 100% !important; padding: 0 !important; }
+      .brief-card {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-after: page;
+        page-break-after: always;
+        margin: 0 0 1rem !important;
+      }
+      .brief-card h2, .brief-card h3, .bm-val { color: #0f172a !important; }
+      .brief-card p, .brief-card li, .bm-lbl { color: #334155 !important; }
+      .bm-box { background: #f8fafc !important; border-color: #cbd5e1 !important; }
+      .brief-grid { grid-template-columns: 1.05fr 1fr !important; }
+    }
+  </style>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <section class="hero no-print">
+      <div class="badge-row">
+        <span class="badge badge-emerald">5 Collaborator &amp; NIH R01 Executive Briefs</span>
+        <span class="badge badge-sky">1-Click Print / Save as 1-Page-Per-Track PDF</span>
+        <span class="badge badge-violet">Pure-White 1:1 All-Atom Nanodomain Cover Art</span>
+        <span class="badge badge-amber">CITATION.cff + BibTeX Included</span>
+      </div>
+      <h1>NIH R01, Manuscript &amp; Collaborator Executive Briefs</h1>
+      <p class="lead">
+        Self-contained translational summaries for our five flagship research tracks—pairing verified multiscale metrics,
+        pure-white-background <strong>1:1</strong> all-atom nanodomain cover art, testable wet-lab predictions, and direct links
+        to every interactive 3D studio, CSV table, and Markdown report. Click <strong>Print / Save PDF</strong> to export crisp 1-page handouts for grant meetings or manuscripts.
+      </p>
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save All 5 Briefs as PDF</button>
+        <a class="btn btn-emerald" href="#brief-spine">1. 80 nm CA1 Spine</a>
+        <a class="btn" href="#brief-rab7">2. RAB7A / C5orf51 R01</a>
+        <a class="btn" href="#brief-cachd1">3. CACHD1 × CaV3 IHKA</a>
+        <a class="btn" href="#brief-scn8a">4. SCN8A p.R1617Q</a>
+        <a class="btn" href="#brief-tlr4">5. TLR4 Myddosome</a>
+        <a class="btn" href="#citation-section">Cite Repository (BibTeX)</a>
+      </div>
+    </section>
+
+    <!-- BRIEF 1: 80 nm CA1 DENDRITIC SPINE -->
+    <article class="brief-card b-teal" id="brief-spine" style="margin-top:1.5rem;">
+      <div class="badge-row" style="justify-content:space-between;">
+        <span class="badge badge-teal">Brief 1 · Flagship CA1 80 nm Spine Manuscript (Johannes &amp; Colton Collaboration)</span>
+        <span class="badge badge-emerald">Studies 18 &amp; 25 Complete · Sim_P28 Active on 3-GPU Fleet</span>
+      </div>
+      <h2 style="margin:0.45rem 0 0.25rem;color:#f8fafc;">80 nm CA1 Excitatory Dendritic Spine: Crowding Ladder, Mg²⁺-Nucleotide Donnan Sorting &amp; 42 °C Seizure Phase Inversion</h2>
+      <div class="brief-grid">
+        <div>
+          <p style="margin-top:0;font-size:0.9rem;color:#cbd5e1;">
+            Across <strong>36 GPU trajectories (990 ns, 0 errors)</strong> spanning an additive 8→11→14→18-protein CA1 spine ladder, explicit Mg²⁺-chelated nucleotide speciation,
+            and <em>n</em> = 3 explicit-water <code>3LL8</code> PP2B–AKAP79 MD (97.5k atoms), physiological crowding (<strong>108.6 mg/mL</strong>, <em>D</em><sub>eff</sub>/<em>D</em><sub>0</sub> = 0.72)
+            buffers basal PSD-95 electrostatics (−1.79 → −0.13 mV) and creates an emergent spatial nucleotide gradient across the 80 nm spine.
+          </p>
+          <div class="brief-metrics">
+            <div class="bm-box"><div class="bm-val">−22.4%** / −31.9%*</div><div class="bm-lbl">PSD Core [GTP]/[GDP] Rest / 42 °C (0.68:1)</div></div>
+            <div class="bm-box"><div class="bm-val">+40.7% (14.1:1)</div><div class="bm-lbl">LTP AKAP5–AC5 Rim GTP Flip &amp; cAMP Kp 1.32</div></div>
+            <div class="bm-box"><div class="bm-val">AKAP5 ÷393×</div><div class="bm-lbl">42 °C Seizure Ejection vs CaMKII +23.5× Trap</div></div>
+          </div>
+          <ul style="font-size:0.86rem;color:#cbd5e1;padding-left:1.15rem;margin:0.5rem 0 0;">
+            <li><strong>Emergent Fueling vs. Starvation:</strong> Polyanionic PSD-95 excludes divalent Mg·GTP²⁻ (Kp = 0.864) and enriches Mg·GDP¹⁻ (1.107, <em>p</em> = 0.0031**), whereas the LTP AKAP5–AC5 rim flips +40.7% in favor of Mg·GTP²⁻ (1.82× Core) and concentrates cAMP¹⁻ (Kp = 1.322) right at PKA-RIIβ.</li>
+            <li><strong>42 °C Febrile Seizure Double-Hit:</strong> Hyperthermia + 3 mM Mg²⁺ ejects AKAP5 (÷393×) and AC5_IDR (÷11.3×) while co-trapping CaMKIIα_pT286 (+23.5×) + PP2B (+3.37×) in a GTP-starved core (0.68:1).</li>
+            <li><strong>Handoff to Sim_P28:</strong> Exact PSD-core vs. AKAP5-rim Mg·GTP/Mg·GDP/cAMP partition factors are exported in <code>Sim_P27_to_Sim_P28_CA1_80nm_Spine_Parameter_Handoff.json</code>.</li>
+          </ul>
+          <div class="btn-row no-print">
+            <a class="btn btn-sm btn-primary" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/index.html">Open Study 25 →</a>
+            <a class="btn btn-sm btn-emerald" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_1to1_3d_assembly_studio.html" target="_blank" rel="noopener">Orbitable 1:1 80 nm Spine 3D WebGL ↗</a>
+            <a class="btn btn-sm" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_whitebg_pdb_and_4d_studio.html" target="_blank" rel="noopener">White-BG PDB &amp; 4D 3LL8 Studio ↗</a>
+            <a class="btn btn-sm" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Sim_P27_to_Sim_P28_CA1_80nm_Spine_Parameter_Handoff.json" download>Sim_P28 Handoff JSON</a>
+          </div>
+        </div>
+        <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig6_WhiteBG_80nm_CA1_Spine_1to1_AllAtom_PDB_LTP_vs_42C_Seizure.png', 'Study 25 · 1:1 80 nm CA1 Spine LTP vs 42 C Seizure', 'All-heavy-atom 0.25 A SSAO model inside an 80 nm CA1 postsynaptic spine')">
+          <img src="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig6_WhiteBG_80nm_CA1_Spine_1to1_AllAtom_PDB_LTP_vs_42C_Seizure.png" alt="1:1 80 nm CA1 Spine LTP vs 42 C Seizure" loading="lazy" />
+          <div class="brief-fig-cap"><strong>Fig 6 (Study 25):</strong> True 1:1 all-heavy-atom 80 nm CA1 spine comparing LTP Burst 37 °C rim fueling (Left) vs. 42 °C febrile seizure phase inversion &amp; 0.68:1 GTP starvation (Right).</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- BRIEF 2: RAB7A / C5orf51 ENDOSOMAL SORTING R01 -->
+    <article class="brief-card b-emerald" id="brief-rab7">
+      <div class="badge-row" style="justify-content:space-between;">
+        <span class="badge badge-emerald">Brief 2 · NIH R01 Grant Track (Aims 1–3 · Rab7 cKO CA1 Epileptogenesis)</span>
+        <span class="badge badge-sky">Study 22 (Sim_P24) · 36/36 GPU Runs = 900 ns</span>
+      </div>
+      <h2 style="margin:0.45rem 0 0.25rem;color:#f8fafc;">RAB7A / C5orf51 Endosomal Glutamate-Receptor Sorting, Switch-I Allosteric Clamping &amp; Aim 3 Rescue Pharmacology</h2>
+      <div class="brief-grid">
+        <div>
+          <p style="margin-top:0;font-size:0.9rem;color:#cbd5e1;">
+            Directly anchors Aims 2 and 3 of <code>Rab7_R01</code> with atomic crystal dynamics (<em>n</em> = 3 explicit-water <code>9X2L</code> C5orf51–RAB7A and <code>1YHN</code> RAB7A–RILP MD)
+            plus 24 exact-λ<sub>D</sub> CG sorting tug-of-war simulations explaining how losing C5orf51 or Rab7 traps GluN2B/GluA1 inside PSD-95 to drive CA1 hyperexcitability.
+          </p>
+          <div class="brief-metrics">
+            <div class="bm-box"><div class="bm-val">2.21×** (g=+5.09)</div><div class="bm-lbl">ΔC5orf51 Switch-I Explosion (p=0.0015**)</div></div>
+            <div class="bm-box"><div class="bm-val">4.0× – 4.8×</div><div class="bm-lbl">GluN2B PSD-95 Surge (ΔC5orf51 / Rab7 cKO)</div></div>
+            <div class="bm-box"><div class="bm-val">1× vs 353,000×</div><div class="bm-lbl">Rapamycin (Q=0) vs Chloroquine (+2e) Trap</div></div>
+          </div>
+          <ul style="font-size:0.86rem;color:#cbd5e1;padding-left:1.15rem;margin:0.5rem 0 0;">
+            <li><strong>Aim 2 Structural Proof:</strong> Deleting C5orf51 from <code>9X2L</code> explodes RAB7A Switch-I RMSF from 0.75 ± 0.09 Å to 1.66 ± 0.08 Å across 3/3 replicates and collapses the T22–Q67 catalytic latch −2.65 Å*; GDP-locked <code>1YHN</code> T22N widens the cleft +1.42 Å** (<em>p</em> = 0.0023**).</li>
+            <li><strong>Aim 2 Surface Retention Proof:</strong> Intact RAB7A–C5orf51–RILP strips GluN2B out of PSD-95 (Kp = 0.53, <em>r</em> = −0.493); ΔC5orf51 and Rab7 cKO drive 4.0× and 4.8× GluN2B surges onto PSD-95 (<em>r</em> = +0.776).</li>
+            <li><strong>Aim 3 Pharmacological Clarity:</strong> Neutral Rapamycin (Kp = 1.06, <em>r</em> = +0.866) and Perampanel (Q = 0) pay zero lysosomal trapping penalty (1×) vs. Chloroquine's 353,465× pH-4.8 endolysosomal trap.</li>
+          </ul>
+          <div class="btn-row no-print">
+            <a class="btn btn-sm btn-primary" href="studies/study22_rab7a_c5orf51_endosomal_r01/index.html">Open Study 22 →</a>
+            <a class="btn btn-sm btn-emerald" href="studies/study22_rab7a_c5orf51_endosomal_r01/apps/rab7a_9x2l_1yhn_allatom_4d_studio.html" target="_blank" rel="noopener">9X2L / 1YHN 4D Trajectory Studio ↗</a>
+            <a class="btn btn-sm" href="viewer3d.html?wave=study22_rab7a_c5orf51_endosomal_r01&print=1">Pure-White 3D PDBs →</a>
+          </div>
+        </div>
+        <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study22_rab7a_c5orf51_endosomal_r01/figures/Fig7_WhiteBG_1to1_RAB7A_C5orf51_Endosome_vs_PSD95_Sorting.png', 'Study 22 · 1:1 RAB7A/C5orf51 Endosome vs PSD-95 Sorting', 'Pure-white 0.25 A SSAO model of intact RAB7A-C5orf51 clearance vs Delta-C5orf51 GluN2B PSD-95 surge')">
+          <img src="studies/study22_rab7a_c5orf51_endosomal_r01/figures/Fig7_WhiteBG_1to1_RAB7A_C5orf51_Endosome_vs_PSD95_Sorting.png" alt="1:1 RAB7A C5orf51 Endosome vs PSD-95 Sorting" loading="lazy" />
+          <div class="brief-fig-cap"><strong>Fig 7 (Study 22):</strong> True 1:1 all-atom postsynaptic PSD (3KG2 GluA1 + Boltz-2 PSD-95 PDZ2–GluN2B) vs. late-endosomal 9X2L C5orf51–RAB7A &amp; 1YHN RILP sorting complex.</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- BRIEF 3: SCN8A (Nav1.6) p.R1617Q -->
+    <article class="brief-card b-amber" id="brief-scn8a">
+      <div class="badge-row" style="justify-content:space-between;">
+        <span class="badge badge-amber">Brief 3 · SCN8A (Nav1.6) p.R1617Q DEE &amp; Layer 4–5 Mouse Model</span>
+        <span class="badge badge-emerald">Studies 7 &amp; 21 · 1,460 ns Explicit MD + 3,367 Vina Runs</span>
+      </div>
+      <h2 style="margin:0.45rem 0 0.25rem;color:#f8fafc;">Human Nav1.6 (8FHD) p.R1617Q DIV S4 Bioelectric Coupling Inversion &amp; Barrier-Free Precision AED Rescue</h2>
+      <div class="brief-grid">
+        <div>
+          <p style="margin-top:0;font-size:0.9rem;color:#cbd5e1;">
+            Unites full-length 620 ns Nav1.6 WT + 9 clinical mutant pore simulations (Study 7, ROC-AUC = 1.000 across 35 drugs) with Study 21's 2×3 factorial
+            explicit-POPC PME embedded Human Nav1.6 (<code>8FHD</code>) DIV S1–S4 voltage-sensor coupling and 2D-PM AIS condensate atlas—directly explaining
+            ramp-current persistent sodium bursts in our lab's <em>Scn8a</em><sup>R1617Q/+</sup> Layer 4–5 cortical patch-clamp mouse model.
+          </p>
+          <div class="brief-metrics">
+            <div class="bm-box"><div class="bm-val">+3.40 Å* (4.8×)</div><div class="bm-lbl">WT DIV S4 Inward Stroke Under −40e AIS</div></div>
+            <div class="bm-box"><div class="bm-val">+4.63 Å** Inv.</div><div class="bm-lbl">p.R1617Q Genotype × Condensate Break</div></div>
+            <div class="bm-box"><div class="bm-val">|ΔG| ≤ 0.23</div><div class="bm-lbl">kJ/mol Barrier-Free Relutrigine / Cenobamate</div></div>
+          </div>
+          <ul style="font-size:0.86rem;color:#cbd5e1;padding-left:1.15rem;margin:0.5rem 0 0;">
+            <li><strong>Headline Bioelectric Mechanism:</strong> An intracellular −40e anionic AIS battery pulls WT DIV S4 +3.40 Å* (Cζ) / +4.02 Å* (Cα) inward across the F1561 charge-transfer plug; p.R1617Q already retracts +2.26 Å** at baseline (−1.12 e***) and inverts condensate coupling.</li>
+            <li><strong>Kinase &amp; PIP2 AIS Control:</strong> CK2 deepens Nav1.6–AnkG Donnan voltage to −15.13 mV, PKA 4pS cuts FGF14 retention 20.9× (Kp: 446.5 → 21.3), and PIP2 amplifies the AIS triad to Kp = 2,410× (abolished by 300 mM salt).</li>
+            <li><strong>Translational Rescue:</strong> Neutral open/inactivated-pore I<sub>NaP</sub> blockers (Relutrigine, Cenobamate, GS967) traverse −15.1 mV AIS brushes barrier-free (&lt;0.09 RT) and bypass the broken DIV S4 sensor.</li>
+          </ul>
+          <div class="btn-row no-print">
+            <a class="btn btn-sm btn-primary" href="studies/study21_nav16_r1617q_vsd_ais/index.html">Open Study 21 →</a>
+            <a class="btn btn-sm btn-emerald" href="scn8a-atlas.html">SCN8A 35-Drug Portal →</a>
+            <a class="btn btn-sm" href="viewer3d.html?wave=study21_nav16_r1617q_vsd_ais&print=1">Pure-White 8FHD 3D PDBs →</a>
+          </div>
+        </div>
+        <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study21_nav16_r1617q_vsd_ais/figures/Fig7_WhiteBG_1to1_Nav16_R1617Q_AIS_Nanodomain_Assembly.png', 'Study 21 · 1:1 Nav1.6 p.R1617Q AIS Nanodomain', 'Pure-white 0.25 A SSAO model of full-length 8FHD Nav1.6 WT vs p.R1617Q in a PIP2 AIS bilayer')">
+          <img src="studies/study21_nav16_r1617q_vsd_ais/figures/Fig7_WhiteBG_1to1_Nav16_R1617Q_AIS_Nanodomain_Assembly.png" alt="1:1 Nav1.6 R1617Q AIS Nanodomain" loading="lazy" />
+          <div class="brief-fig-cap"><strong>Fig 7 (Study 21):</strong> True 1:1 all-atom full-length 8FHD Nav1.6 + Boltz-2 CTD–FGF14 + CK2-AnkG AIS brush comparing WT bioelectric DIV S4 coupling (Left) vs. p.R1617Q inversion &amp; Q=0 AED rescue (Right).</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- BRIEF 4: CACHD1 x CaV3.1 / CaV3.2 IHKA R01 -->
+    <article class="brief-card b-violet" id="brief-cachd1">
+      <div class="badge-row" style="justify-content:space-between;">
+        <span class="badge badge-violet">Brief 4 · NIH 5R01NS120702-05 (IHKA TLE &amp; Absence Epilepsy)</span>
+        <span class="badge badge-emerald">Study 23 (Sim_P25) · 36/36 GPU Runs = 900 ns</span>
+      </div>
+      <h2 style="margin:0.45rem 0 0.25rem;color:#f8fafc;">CACHD1 × CaV3.1 / CaV3.2 Isoform-Selective Coacervation, 9AYG M1549V Gate Locking &amp; Zero-Sink T-Type AEDs</h2>
+      <div class="brief-grid">
+        <div>
+          <p style="margin-top:0;font-size:0.9rem;color:#cbd5e1;">
+            Resolves why CaV3.2 uniquely drives thalamocortical burst pathology in IHKA and absence epilepsy: CaV3.2's I–II gating-brake linker phase-separates
+            <strong>~160× stronger</strong> than CaV3.1 and selectively recruits the CACHD1 C-tail <strong>47× stronger</strong>—while all-atom MD proves <code>9AYG</code> M1549V
+            hydrophobically locks the DIII-S6 inactivation gate (−3.91 Å**, <em>p</em> = 0.0048**, <em>g</em> = −3.71).
+          </p>
+          <div class="brief-metrics">
+            <div class="bm-box"><div class="bm-val">~160× / 47×</div><div class="bm-lbl">CaV3.2 vs CaV3.1 LLPS &amp; CACHD1 Selectivity</div></div>
+            <div class="bm-box"><div class="bm-val">−3.91 Å** (g=−3.7)</div><div class="bm-lbl">9AYG M1549V DIII-S6 Hydrophobic Lock</div></div>
+            <div class="bm-box"><div class="bm-val">31.4 Contacts</div><div class="bm-lbl">Exact 27-Image Voronoi 9EQ6 Audit</div></div>
+          </div>
+          <ul style="font-size:0.86rem;color:#cbd5e1;padding-left:1.15rem;margin:0.5rem 0 0;">
+            <li><strong>Kinase &amp; CAE Control:</strong> CaMKII 6pS phosphorylation and CAE mutants (C456S, R788C) solubilize the CaV3.2 brake (<em>c</em><sub>dil</sub> rises 26–59×) and cut CACHD1 recruitment 12× while flipping Donnan voltage (+2.66 → −0.97 mV).</li>
+            <li><strong>Exact Voronoi PBC Audit:</strong> Full 27-image triclinic reconstruction of <code>9EQ6</code> CACHD1–FZD5 proved zero dissociation (31.4 ± 5.4 persistent A–B contacts, Latch 2 = 19.29 Å).</li>
+            <li><strong>Clinical T-Type AEDs:</strong> All 6 clinical T-type drugs (Valproate −1e, TTA-P2, Ethosuximide, Zonisamide, Cenobamate, Z944) pay 0× lysosomal sink penalty, with Valproate and TTA-P2 showing highest brake-core access.</li>
+          </ul>
+          <div class="btn-row no-print">
+            <a class="btn btn-sm btn-primary" href="studies/study23_cachd1_cav3_ihka_epilepsy/index.html">Open Study 23 →</a>
+            <a class="btn btn-sm btn-emerald" href="studies/study23_cachd1_cav3_ihka_epilepsy/apps/cachd1_9ayg_9eq6_allatom_4d_studio.html" target="_blank" rel="noopener">9AYG / 9EQ6 4D Trajectory Studio ↗</a>
+            <a class="btn btn-sm" href="viewer3d.html?wave=study23_cachd1_cav3_ihka_epilepsy&print=1">Pure-White 3D PDBs →</a>
+          </div>
+        </div>
+        <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study23_cachd1_cav3_ihka_epilepsy/figures/Fig6_Master_IHKA_Stargazer_Synthesis_and_36_Job_QC.png', 'Study 23 · CACHD1 x CaV3 IHKA Synthesis', 'Isoform-specific CaV3.2 gating-brake LLPS, CACHD1 selectivity, 9AYG M1549V rigidification & clinical AED partitioning')">
+          <img src="studies/study23_cachd1_cav3_ihka_epilepsy/figures/Fig6_Master_IHKA_Stargazer_Synthesis_and_36_Job_QC.png" alt="CACHD1 CaV3 IHKA Synthesis" loading="lazy" />
+          <div class="brief-fig-cap"><strong>Fig 6 (Study 23):</strong> Thalamocortical IHKA &amp; Stargazer master synthesis uniting CaV3.2 vs. CaV3.1 gating-brake LLPS, 47× CACHD1 selectivity, 9AYG M1549V S6 lock, and testable patch-clamp predictions.</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- BRIEF 5: TLR4 MYDDOSOME x PIP2 SEPSIS -->
+    <article class="brief-card b-rose" id="brief-tlr4">
+      <div class="badge-row" style="justify-content:space-between;">
+        <span class="badge badge-rose">Brief 5 · TLR4 Myddosome × PIP2 &amp; Acidotic Sepsis (Kagan Signaling Architecture)</span>
+        <span class="badge badge-emerald">Study 24 (Sim_P26) · 36/36 GPU Runs = 900 ns</span>
+      </div>
+      <h2 style="margin:0.45rem 0 0.25rem;color:#f8fafc;">TIRAP–PIP2 Sorting Tether, 9.3× Acidotic Sepsis Donnan Switch, MYD88 L265P Pre-Organization &amp; Atorvastatin Enrichment</h2>
+      <div class="brief-grid">
+        <div>
+          <p style="margin-top:0;font-size:0.9rem;color:#cbd5e1;">
+            Connects Jonathan Kagan's sorting-signaling adaptor architecture directly to membrane polymer physics and explicit-water TIR domain dynamics
+            (<em>n</em> = 3 <code>2Z5V</code> MYD88 WT/L265P &amp; <code>2Y92</code> TIRAP WT/S180L MD, 1.58–2.99 Å RMSD) plus <code>3MOP</code> helical Myddosome tower assembly.
+          </p>
+          <div class="brief-metrics">
+            <div class="bm-box"><div class="bm-val">9.3× (−7.07 mV)</div><div class="bm-lbl">60 mM Acidotic Sepsis PIP2 Surge (r=+0.89)</div></div>
+            <div class="bm-box"><div class="bm-val">−21.8%* / −23.8%**</div><div class="bm-lbl">MYD88 L265P CD/AA-Loop Pre-Organization</div></div>
+            <div class="bm-box"><div class="bm-val">+22%* (p=0.049*)</div><div class="bm-lbl">Atorvastatin (−1e) Core Enrichment</div></div>
+          </div>
+          <ul style="font-size:0.86rem;color:#cbd5e1;padding-left:1.15rem;margin:0.5rem 0 0;">
+            <li><strong>PIP2 Sorting Proof:</strong> Neutralizing TIRAP's N-terminal polybasic motif inverts <em>r</em>(TIRAP, PIP2) from +0.77 to −0.16, while 60 mM acidotic sepsis amplifies the PIP2 Donnan field 9.3× to super-nucleate TIRAP + MYD88 + TICAM2.</li>
+            <li><strong>Bidirectional Genetics:</strong> Waldenström MYD88 L265P boosts recruitment (Kp = 3.81) and rigidifies the BCD/AA interfaces, BB-loop R196C abolishes assembly (Kp = 1.03, <em>r</em> = 0.13), and sepsis-protective TIRAP S180L stabilizes the TIR core while opening the DD rim (+0.54 Å*).</li>
+            <li><strong>Sepsis Drug Sorting:</strong> Amphiphilic Atorvastatin (−1e, Kp = 1.220*) enriches inside the Myddosome with 0× phagolysosomal loss, Dexamethasone decouples TIRAP–MYD88 (<em>r</em> = 0.18), and dianionic Eritoran (−2e) is repelled (Kp = 0.89).</li>
+          </ul>
+          <div class="btn-row no-print">
+            <a class="btn btn-sm btn-primary" href="studies/study24_tlr4_myddosome_pip2_sepsis/index.html">Open Study 24 →</a>
+            <a class="btn btn-sm btn-emerald" href="studies/study24_tlr4_myddosome_pip2_sepsis/apps/myddosome_2z5v_2y92_allatom_4d_studio.html" target="_blank" rel="noopener">2Z5V / 2Y92 4D Trajectory Studio ↗</a>
+            <a class="btn btn-sm" href="viewer3d.html?wave=study24_tlr4_myddosome_pip2_sepsis&print=1">Pure-White 3MOP/TIR 3D PDBs →</a>
+          </div>
+        </div>
+        <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study24_tlr4_myddosome_pip2_sepsis/figures/Fig7_WhiteBG_1to1_TLR4_Myddosome_PIP2_Acidotic_Sepsis.png', 'Study 24 · 1:1 TLR4 Myddosome x PIP2 Acidotic Sepsis', 'Pure-white 0.25 A SSAO model of 3MOP helical Myddosome tower + TIRAP/MYD88 on a PIP2 plasma membrane')">
+          <img src="studies/study24_tlr4_myddosome_pip2_sepsis/figures/Fig7_WhiteBG_1to1_TLR4_Myddosome_PIP2_Acidotic_Sepsis.png" alt="1:1 TLR4 Myddosome PIP2 Acidotic Sepsis" loading="lazy" />
+          <div class="brief-fig-cap"><strong>Fig 7 (Study 24):</strong> True 1:1 all-atom 3MOP 14-subunit helical Myddosome tower + 2Y92 TIRAP + 2Z5V MYD88 on a PIP2 membrane comparing 150 mM WT (Left) vs. 60 mM acidotic sepsis &amp; L265P (Right).</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CITATION & BIBTEX SECTION -->
+    <section class="card no-print" id="citation-section" style="margin-top:2rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.6rem;margin-bottom:0.65rem;">
+        <div>
+          <span class="badge badge-sky">Open Science Provenance &amp; Academic Citation</span>
+          <h3 style="margin:0.3rem 0 0;">How to Cite the Pragmatic LLPS &amp; IDR Pharmacology Atlas</h3>
+        </div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm btn-emerald" id="btn-copy-bib">Copy BibTeX</button>
+          <a class="btn btn-sm" href="CITATION.cff" download>Download CITATION.cff</a>
+          <a class="btn btn-sm" href="MANIFEST_SHA256.json" target="_blank">SHA-256 Manifest</a>
+        </div>
+      </div>
+      <div class="cite-box" id="bibtex-block">@software{Yorek_2027_LLPS_Pharmacology_Atlas,
+  author       = {Yorek, Matthew S.},
+  title        = {Pragmatic LLPS \& IDR Pharmacology Atlas: Open Multiscale Condensate Electrostatics, Bioelectric Channel Coupling \& Phase-Steering Drug Design Hub},
+  year         = {2027},
+  version      = {2027.01.25},
+  url          = {https://yorekms.github.io/llps-pharmacology-atlas/},
+  repository   = {https://github.com/yorekms/llps-pharmacology-atlas},
+  note         = {25 completed multiscale studies, 19.74 us OpenMM MD, 86 WebGL 3D PDBs, 39 interactive studios, 32 1080p MD movies, SHA-256 verified}
+}</div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('briefs', '');
+      AtlasUI.initLightbox();
+      AtlasUI.initFooter('');
+
+      const copyBtn = document.getElementById('btn-copy-bib');
+      if (copyBtn) {
+        copyBtn.onclick = async () => {
+          const txt = document.getElementById('bibtex-block').textContent;
+          try {
+            await navigator.clipboard.writeText(txt);
+            copyBtn.textContent = 'Copied BibTeX!';
+            setTimeout(() => { copyBtn.textContent = 'Copy BibTeX'; }, 1800);
+          } catch (_) {
+            copyBtn.textContent = 'Select & Copy Below';
+          }
+        };
+      }
+    });
+  </script>
+</body>
+</html>

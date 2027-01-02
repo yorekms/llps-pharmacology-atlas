@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2027-01-02T00:23:21+00:00",
-  "file_count": 892,
-  "total_bytes": 495756867,
+  "generated_at": "2027-01-02T00:39:38+00:00",
+  "file_count": 896,
+  "total_bytes": 515373752,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -2360,6 +2360,11 @@
       "sha256": "c0d1050a10b08b05a1a3b37c4584374ac84e82bbdac22f52a0a66f9720c83a6d"
     },
     {
+      "path": "studies/study21_nav16_r1617q_vsd_ais/figures/Fig7_WhiteBG_1to1_Nav16_R1617Q_AIS_Nanodomain_Assembly.png",
+      "bytes": 5694120,
+      "sha256": "964ae429da4a43f382b3bb2d9f06997fb10187833c699133325b681d12095e3f"
+    },
+    {
       "path": "studies/study21_nav16_r1617q_vsd_ais/pdbs/8FHD_Nav16_DIV_VSD4_6AED_Pareto_Complex.pdb",
       "bytes": 100120,
       "sha256": "4652b0e191af81049d6ac6ca3dbe74e026eff73a51de9ce1564772f0ea3d4e31"
@@ -2416,8 +2421,8 @@
     },
     {
       "path": "studies/study21_nav16_r1617q_vsd_ais/study.json",
-      "bytes": 20058,
-      "sha256": "dc767e3f0a6751ac81bb47c82292cc8380d18287a83eceab3a207e1a9ca67625"
+      "bytes": 20590,
+      "sha256": "52e2272666585c5d223ca29581bb9ee9f2200ec8d90d936875e96e82ca6125e2"
     },
     {
       "path": "studies/study21_nav16_r1617q_vsd_ais/videos/01_AllAtom_8FHD_Nav16_WT_vs_R1617Q_DIV_S4_Coupling_1080p.mp4",
@@ -2525,6 +2530,11 @@
       "sha256": "babed53ac25b10a8b787c88dab93958fcea74a013fd17c34c3f8e50e889564aa"
     },
     {
+      "path": "studies/study22_rab7a_c5orf51_endosomal_r01/figures/Fig7_WhiteBG_1to1_RAB7A_C5orf51_Endosome_vs_PSD95_Sorting.png",
+      "bytes": 7948203,
+      "sha256": "b4e8feae336eb2c0cfd44d4733acdcd7c665cbd3c95f01ce9647dc08ec266ff3"
+    },
+    {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/pdbs/1YHN_Human_RAB7A_RILP_Effector_Complex.pdb",
       "bytes": 173865,
       "sha256": "ab6cf7b54fcc50153fa87f226427ae695b4b439bb60799c05c55c60d9966db39"
@@ -2566,8 +2576,8 @@
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/study.json",
-      "bytes": 15910,
-      "sha256": "d93f50b52a5b068857250efd6f35b923dee23236eb9af692b0000ee1e06b5512"
+      "bytes": 16428,
+      "sha256": "757df770287bee24ab49a187b0f8d26d8cca7dfbaf38a746feb7b0f67cb5ab20"
     },
     {
       "path": "studies/study22_rab7a_c5orf51_endosomal_r01/videos/02_AllAtom_9X2L_SwitchI_and_1YHN_T22N_3D_Trajectory_1080p.mp4",
@@ -2830,6 +2840,11 @@
       "sha256": "66740bcca9607ec689b6760b88904ee8e46775b97a1157d0a0356effb5186327"
     },
     {
+      "path": "studies/study24_tlr4_myddosome_pip2_sepsis/figures/Fig7_WhiteBG_1to1_TLR4_Myddosome_PIP2_Acidotic_Sepsis.png",
+      "bytes": 5947671,
+      "sha256": "a9784760ecd92864a68683f3c08f9867c5138aa177bfc23f588e777b3be27179"
+    },
+    {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/pdbs/2Y92_Human_TIRAP_TIR_S180L.pdb",
       "bytes": 90606,
       "sha256": "7b804710108c52f6ac7356a9bf7cd6237719e65c38a2d7a39302ce4b04f8501f"
@@ -2881,8 +2896,8 @@
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/study.json",
-      "bytes": 15964,
-      "sha256": "b797aecf118af14f24f2a98ba84ae9145c002c79c9cf207e8b37dbe9abe8140f"
+      "bytes": 16441,
+      "sha256": "73f1a37fc7ab746f83dae638cef0994024af264943cd22ad9eecaeb44f6b9cde"
     },
     {
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/videos/02_AllAtom_2Z5V_L265P_and_2Y92_S180L_TIR_3D_1080p.mp4",
@@ -2893,6 +2908,11 @@
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/videos/Sim_P26_TLR4_Myddosome_PIP2_Sepsis_Cinema.mp4",
       "bytes": 363016,
       "sha256": "db658ad82e459e6cef2131e6229450901ab83b0408b20580691eb0a77f8d871b"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_1to1_3d_assembly_studio.html",
+      "bytes": 25838,
+      "sha256": "dc6b478f53ccd4db4316d15d177efa7f9f70f36148f684afc47b71c504fdca9b"
     },
     {
       "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_crowding_mgnucleotide_cockpit.html",
@@ -3076,8 +3096,8 @@
     },
     {
       "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/study.json",
-      "bytes": 14341,
-      "sha256": "201b0d37a317bca0f020e67a08dd25c9b4871b06a7a337590b98ef65b521c777"
+      "bytes": 13867,
+      "sha256": "bd4b07cef051580181f54dfb1ab51c6795b4a84654eabc47c5f43190dfba6f40"
     },
     {
       "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/videos/01_WhiteBG_80nm_CA1_Spine_LTP_vs_Seizure_MgGTP_1080p.mp4",

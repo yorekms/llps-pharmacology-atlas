@@ -100,6 +100,7 @@
       const items = [
         { id: 'home',     label: 'Atlas Hub',          href: p + 'index.html' },
         { id: 'overview', label: 'Master Synthesis',   href: p + 'overview.html' },
+        { id: 'briefs',   label: 'Grant Briefs',       href: p + 'briefs.html' },
         { id: 'sims',     label: 'Simulators & Cinema', href: p + 'simulations.html' },
         { id: 'scn8a',    label: 'SCN8A Atlas',        href: p + 'scn8a-atlas.html' },
         { id: 'cockpit',  label: 'Cockpit',            href: p + 'cockpit.html' },
@@ -394,6 +395,7 @@
           <p style="margin:0;">
             <a href="${p}index.html">Atlas Hub</a> ·
             <a href="${p}overview.html">25-Study Master Synthesis</a> ·
+            <a href="${p}briefs.html">NIH R01 &amp; Grant Briefs</a> ·
             <a href="${p}simulations.html">Simulators &amp; Cinema</a> ·
             <a href="${p}cockpit.html">Phase-Steering Cockpit</a> ·
             <a href="${p}viewer3d.html">3D Molecular Studio</a> ·

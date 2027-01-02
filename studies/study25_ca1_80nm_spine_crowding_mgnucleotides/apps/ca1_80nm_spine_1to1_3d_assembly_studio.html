@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive 1:1 80 nm CA1 Dendritic Spine 3D WebGL Assembly — LTP vs. 42 °C Seizure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/3dmol@2.4.2/build/3Dmol-min.js"></script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --panel: #f8fafc;
+      --border: #cbd5e1;
+      --ink: #0f172a;
+      --muted: #475569;
+      --teal: #0f766e;
+      --crimson: #b91c1c;
+      --blue: #1d4ed8;
+    }
+    body.dark-mode {
+      --bg: #070d19;
+      --panel: #0f172a;
+      --border: #223250;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      padding: 0.72rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--panel);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .hdr-title { font-size: 1.05rem; font-weight: 800; color: var(--ink); margin: 0; }
+    .hdr-sub { font-size: 0.77rem; color: var(--muted); margin: 0.12rem 0 0; }
+    .btn {
+      padding: 0.42rem 0.78rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { border-color: #0284c7; }
+    .btn-ltp { background: #0f766e; color: #fff; border-color: #0f766e; }
+    .btn-sz  { background: #b91c1c; color: #fff; border-color: #b91c1c; }
+    .btn-pri { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+    .layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 350px 1fr;
+      min-height: calc(100vh - 70px);
+    }
+    @media (max-width: 960px) { .layout { grid-template-columns: 1fr; } }
+    aside {
+      border-right: 1px solid var(--border);
+      background: var(--panel);
+      padding: 0.95rem 1rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .sec-lbl {
+      font-size: 0.71rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.38rem;
+    }
+    .state-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.45rem; }
+    .state-btn {
+      padding: 0.62rem 0.6rem;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .state-btn strong { display: block; font-size: 0.81rem; }
+    .state-btn span { display: block; font-size: 0.71rem; color: var(--muted); margin-top: 0.12rem; }
+    .state-btn.active-ltp { border-color: #0f766e; background: rgba(15, 118, 110, 0.12); }
+    .state-btn.active-sz  { border-color: #b91c1c; background: rgba(185, 28, 28, 0.12); }
+    .prot-list { display: flex; flex-direction: column; gap: 0.35rem; }
+    .prot-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      width: 100%;
+      padding: 0.48rem 0.62rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      cursor: pointer;
+      text-align: left;
+      font-size: 0.78rem;
+      transition: all 0.14s;
+    }
+    .prot-btn:hover { border-color: #0284c7; }
+    .swatch { width: 13px; height: 13px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(15, 23, 42, 0.4); }
+    .prot-meta { font-size: 0.69rem; color: var(--muted); display: block; font-family: 'JetBrains Mono', monospace; }
+    .toggle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.38rem; }
+    .stage-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+    }
+    #spine-canvas {
+      flex: 1;
+      width: 100%;
+      min-height: 620px;
+      position: relative;
+      background: var(--bg);
+    }
+    .hud-bar {
+      padding: 0.68rem 1.1rem;
+      border-top: 1px solid var(--border);
+      background: var(--panel);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      font-size: 0.80rem;
+    }
+    .kpi-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    #loading-banner {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 20;
+      padding: 0.48rem 0.85rem;
+      border-radius: 9px;
+      background: rgba(15, 23, 42, 0.90);
+      color: #f8fafc;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 class="hdr-title">Interactive 1:1 80 nm CA1 Dendritic Spine — Orbitable All-Atom 3D WebGL Assembly</h1>
+      <p class="hdr-sub">Six real crystal &amp; Boltz-2 spine complexes positioned at true 1:1 nanometer scale (800 Å dome) · Sim_P27 LTP Burst vs. 42 °C Febrile Seizure</p>
+    </div>
+    <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
+      <button class="btn" id="btn-theme">Dark Mode</button>
+      <button class="btn btn-pri" id="btn-png">Export 300-DPI PNG</button>
+      <a class="btn" href="ca1_80nm_spine_whitebg_pdb_and_4d_studio.html">Single-PDB &amp; 4D 3LL8 Studio</a>
+      <a class="btn" href="../index.html">← Study 25</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <div>
+        <div class="sec-lbl">1. Switch Live 80 nm Spine Biophysical State</div>
+        <div class="state-grid">
+          <button class="state-btn active-ltp" id="btn-state-ltp">
+            <strong>LTP Burst (37 °C)</strong>
+            <span>+40.7% Rim GTP (14.1:1) · −2.27 mV Core · cAMP Kp 1.32</span>
+          </button>
+          <button class="state-btn" id="btn-state-sz">
+            <strong>42 °C Seizure (+3 mM)</strong>
+            <span>AKAP5 ÷393× · AC5 ÷11.3× · CaMKII+PP2B Trap · 0.68:1 GTP</span>
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-lbl">2. Click Any 1:1 Spine Complex to Fly Camera</div>
+        <div class="prot-list" id="prot-list"></div>
+      </div>
+
+      <div>
+        <div class="sec-lbl">3. Visual Layers &amp; Representation</div>
+        <div class="toggle-grid">
+          <button class="btn" id="btn-style">Style: Goodsell Spheres</button>
+          <button class="btn" id="btn-mem">80 nm Dome: ON</button>
+          <button class="btn" id="btn-nuc">Mg·GTP/GDP: ON</button>
+          <button class="btn" id="btn-shell">Donnan Shells: ON</button>
+          <button class="btn" id="btn-lbl">3D Labels: ON</button>
+          <button class="btn" id="btn-spin">Spin: OFF</button>
+        </div>
+        <button class="btn" id="btn-reset" style="width:100%;justify-content:center;margin-top:0.42rem;">Reset Full 80 nm Spine Camera</button>
+      </div>
+
+      <div style="font-size:0.75rem;color:var(--muted);line-height:1.48;border-top:1px solid var(--border);padding-top:0.7rem;">
+        <strong>True 1:1 Scale Provenance:</strong> Every protein uses exact atomic coordinates (1 nm = 10 Å) placed inside a 400 Å-radius (80 nm diameter) CA1 spine head above the z = 0 PSD bilayer. Nucleotide clouds reflect <code>Sim_P27B</code> Donnan partition ratios; protein relocations reflect <code>Sim_P27A</code> 18-protein LTP vs. 42 °C Seizure phase inversion.
+      </div>
+    </aside>
+
+    <section class="stage-wrap">
+      <div id="loading-banner">Loading 6 atomic CA1 spine PDB complexes (1:1 scale)...</div>
+      <div id="spine-canvas"></div>
+      <div class="hud-bar" id="hud-bar">
+        <strong id="hud-state-title" style="color:#0f766e;">STATE: LTP BURST (37 °C, 1 mM Mg²⁺)</strong>
+        <div style="display:flex;gap:0.45rem;flex-wrap:wrap;" id="hud-kpis">
+          <span class="kpi-pill">PSD Core V_D: −2.27 mV</span>
+          <span class="kpi-pill">Rim [GTP]/[GDP]: 14.1:1 (+40.7%)</span>
+          <span class="kpi-pill">Rim cAMP Kp: 1.322</span>
+          <span class="kpi-pill">Crowding: 108.6 mg/mL (D_eff/D_0 = 0.72)</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const COMPLEXES = [
+        {
+          id: 'psd95_glun2b',
+          name: 'PSD-95 PDZ2 + GluN2B ESDV (Boltz-2)',
+          pdb: '../../study22_rab7a_c5orf51_endosomal_r01/pdbs/Boltz2_Human_PSD95_PDZ2_GluN2B_ESDV_Synaptic_Retention.pdb',
+          color: '#475569',
+          meta: 'PSD core anchor · 64 pairs, 6 salt bridges',
+          posLTP: [0, 0, 38],
+          posSZ:  [0, 0, 38],
+        },
+        {
+          id: 'camkii',
+          name: 'CaMKIIα Kinase + Thr286 (2VZ6)',
+          pdb: '../pdbs/2VZ6_Human_CaMKIIa_Kinase_Thr286_Autoregulatory_Gate.pdb',
+          color: '#16a34a',
+          meta: 'LTP shell (Kp 0.27) -> Seizure Core Trap (+23.5×, Kp 6.32)',
+          posLTP: [-165, 45, 225],
+          posSZ:  [-28, 35, 92],
+        },
+        {
+          id: 'pp2b',
+          name: 'PP2B Calcineurin + AKAP79 (3LL8)',
+          pdb: '../pdbs/3LL8_Human_PP2B_Calcineurin_AKAP79_PxIxIT_WT.pdb',
+          color: '#0284c7',
+          meta: 'PxIxIT β14 dock -> +3.37× Seizure Core Trap (Kp 3.87)',
+          posLTP: [-135, -55, 130],
+          posSZ:  [55, -25, 108],
+        },
+        {
+          id: 'ac5_gas',
+          name: 'Gαs·Mg·GTP + AC5/AC2 Cyclase (1CJU)',
+          pdb: '../pdbs/1CJU_Gas_MgGTP_Adenylyl_Cyclase_AC5_AC2_Complex.pdb',
+          color: '#0d9488',
+          meta: 'LTP Rim (+40.7% GTP) -> Ejected ÷11.3× (AKAP5 ÷393×) at 42 °C',
+          posLTP: [-225, 20, 120],
+          posSZ:  [-68, 25, 365],
+        },
+        {
+          id: 'syngap_hras',
+          name: 'SynGAP1 / GAP + HRas GTPase (1WQ1)',
+          pdb: '../pdbs/1WQ1_HRas_Catalytic_GAP_SynGAP1_PSD_Core_Complex.pdb',
+          color: '#d97706',
+          meta: 'PSD core (HRas Kp 28.5) operating in GTP-depleted core',
+          posLTP: [82, 35, 95],
+          posSZ:  [95, 55, 155],
+        },
+        {
+          id: 'pde2a',
+          name: 'Human PDE2A Dual Esterase (4HTX)',
+          pdb: '../pdbs/4HTX_Human_PDE2A_Catalytic_cGMP_cAMP_DualEsterase.pdb',
+          color: '#9333ea',
+          meta: 'Recruited in LTP (Kp 3.41) -> Drops ÷6.8× in 42 °C Seizure',
+          posLTP: [-72, -30, 88],
+          posSZ:  [195, -55, 230],
+        },
+      ];
+
+      let viewer = null;
+      let rawPdbs = {};
+      let modelsById = {};
+      let state = 'ltp'; // 'ltp' | 'sz'
+      let darkMode = false;
+      let goodsellSpheres = true;
+      let showMembrane = true;
+      let showNucleotides = true;
+      let showShells = true;
+      let showLabels = true;
+      let spinning = false;
+
+      const elCanvas = document.getElementById('spine-canvas');
+      const elLoading = document.getElementById('loading-banner');
+      const elProtList = document.getElementById('prot-list');
+
+      // Deterministic pseudo-random helper for nucleotide clouds
+      function makeRng(seed) {
+        let s = seed >>> 0;
+        return () => {
+          s = (1664525 * s + 1013904223) >>> 0;
+          return s / 4294967296;
+        };
+      }
+
+      function buildProteinList() {
+        elProtList.innerHTML = COMPLEXES.map(c => `
+          <button class="prot-btn" data-id="${c.id}">
+            <span class="swatch" style="background:${c.color};"></span>
+            <div style="min-width:0;">
+              <strong style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${c.name}</strong>
+              <span class="prot-meta">${c.meta}</span>
+            </div>
+          </button>
+        `).join('');
+        elProtList.querySelectorAll('.prot-btn').forEach(btn => {
+          btn.onclick = () => {
+            const m = modelsById[btn.dataset.id];
+            if (viewer && m) {
+              viewer.zoomTo({ model: m }, 450);
+              viewer.zoom(1.15, 450);
+              viewer.render();
+            }
+          };
+        });
+      }
+
+      function centerAndShiftPdb(pdbText, targetXYZ) {
+        const lines = pdbText.split('\n');
+        let sx = 0, sy = 0, sz = 0, cnt = 0;
+        for (const ln of lines) {
+          if (ln.startsWith('ATOM  ') || ln.startsWith('HETATM')) {
+            const x = parseFloat(ln.slice(30, 38));
+            const y = parseFloat(ln.slice(38, 46));
+            const z = parseFloat(ln.slice(46, 54));
+            if (!isNaN(x) && !isNaN(y) && !isNaN(z)) {
+              sx += x; sy += y; sz += z; cnt++;
+            }
+          }
+        }
+        if (!cnt) return pdbText;
+        const dx = targetXYZ[0] - sx / cnt;
+        const dy = targetXYZ[1] - sy / cnt;
+        const dz = targetXYZ[2] - sz / cnt;
+
+        const out = [];
+        for (const ln of lines) {
+          if (ln.startsWith('ATOM  ') || ln.startsWith('HETATM')) {
+            const x = parseFloat(ln.slice(30, 38)) + dx;
+            const y = parseFloat(ln.slice(38, 46)) + dy;
+            const z = parseFloat(ln.slice(46, 54)) + dz;
+            if (!isNaN(x) && !isNaN(y) && !isNaN(z)) {
+              const xs = x.toFixed(3).padStart(8, ' ');
+              const ys = y.toFixed(3).padStart(8, ' ');
+              const zs = z.toFixed(3).padStart(8, ' ');
+              out.push(ln.slice(0, 30) + xs + ys + zs + ln.slice(54));
+              continue;
+            }
+          }
+          if (ln.startsWith('TER') || ln.startsWith('END')) out.push(ln);
+        }
+        return out.join('\n');
+      }
+
+      function rebuildScene(preserveView) {
+        if (!viewer) return;
+        const prevView = preserveView ? viewer.getView() : null;
+        viewer.spin(false);
+        viewer.clear();
+        viewer.setBackgroundColor(darkMode ? '#070d19' : '#ffffff', 1.0);
+        modelsById = {};
+
+        // 1. Add all 6 crystal / Boltz-2 complexes at true 1:1 coordinates (10 A = 1 nm)
+        for (const c of COMPLEXES) {
+          const raw = rawPdbs[c.id];
+          if (!raw) continue;
+          const target = state === 'ltp' ? c.posLTP : c.posSZ;
+          const shifted = centerAndShiftPdb(raw, target);
+          const m = viewer.addModel(shifted, 'pdb');
+          modelsById[c.id] = m;
+          if (goodsellSpheres) {
+            m.setStyle({}, { sphere: { scale: 0.92, color: c.color } });
+          } else {
+            m.setStyle({}, { cartoon: { color: c.color, thickness: 0.45 } });
+          }
+          if (showLabels) {
+            const shortLbl = {
+              psd95_glun2b: 'PSD-95 + GluN2B',
+              camkii: '2VZ6 CaMKIIα',
+              pp2b: '3LL8 PP2B–AKAP79',
+              ac5_gas: '1CJU Gαs–AC5',
+              syngap_hras: '1WQ1 SynGAP–HRas',
+              pde2a: '4HTX PDE2A',
+            }[c.id] || c.name.split(' (')[0];
+            viewer.addLabel(shortLbl, {
+              position: { x: target[0], y: target[1], z: target[2] + 42 },
+              backgroundColor: darkMode ? '#0f172a' : '#ffffff',
+              borderColor: c.color,
+              borderThickness: 1.4,
+              fontColor: darkMode ? '#f8fafc' : '#0f172a',
+              fontSize: 11,
+              inFront: true,
+            });
+          }
+        }
+
+        // 2. True 1:1 80 nm (R = 400 A) CA1 Postsynaptic Spine Head + PSD Bilayer + 27 nm Neck
+        if (showMembrane) {
+          // PSD bilayer slab at z = 0 (diameter 62 nm = 620 A, thickness 4.5 nm = 45 A)
+          viewer.addCylinder({
+            start: { x: 0, y: 0, z: -22 },
+            end:   { x: 0, y: 0, z: 22 },
+            radius: 310,
+            color: '#d97706',
+            opacity: darkMode ? 0.22 : 0.16,
+          });
+          // 80 nm Spine Head Dome wireframe/translucent boundary (radius 395 A, centered at z = 190 A)
+          viewer.addSphere({
+            center: { x: 0, y: 0, z: 185 },
+            radius: 390,
+            color: darkMode ? '#38bdf8' : '#475569',
+            wireframe: true,
+            opacity: darkMode ? 0.24 : 0.28,
+          });
+          // 27 nm (radius 135 A) Spine Neck projecting upward toward dendrite
+          viewer.addCylinder({
+            start: { x: 0, y: 0, z: 455 },
+            end:   { x: 0, y: 0, z: 580 },
+            radius: 135,
+            color: darkMode ? '#38bdf8' : '#475569',
+            wireframe: true,
+            opacity: 0.28,
+          });
+        }
+
+        // 3. Donnan Electrostatic Condensate Shells (Core PSD-95 vs Perisynaptic AKAP5-AC5 Rim)
+        if (showShells) {
+          // PSD-95 Core condensate
+          viewer.addSphere({
+            center: { x: 10, y: 5, z: 95 },
+            radius: 155,
+            color: state === 'ltp' ? '#2563eb' : '#dc2626',
+            opacity: state === 'ltp' ? 0.14 : 0.18,
+          });
+          // Perisynaptic AKAP5-AC5 Rim condensate (intact in LTP; ejected toward neck in 42 C Seizure)
+          viewer.addSphere({
+            center: state === 'ltp' ? { x: -205, y: 15, z: 125 } : { x: -65, y: 20, z: 365 },
+            radius: state === 'ltp' ? 115 : 85,
+            color: state === 'ltp' ? '#0d9488' : '#f59e0b',
+            opacity: 0.16,
+          });
+        }
+
+        // 4. 3D Mg·GTP2- (Emerald), Mg·GDP1- (Crimson) & cAMP1- (Cyan) Nucleotide Clouds
+        if (showNucleotides) {
+          const rng = makeRng(state === 'ltp' ? 2701 : 2742);
+          // Mg·GTP2- (enriched at LTP AKAP5-AC5 rim 14.1:1; depleted from 42 C seizure core 0.68:1)
+          const nGtp = 34;
+          for (let i = 0; i < nGtp; i++) {
+            let x, y, z;
+            if (state === 'ltp' && i < 20) {
+              // Rim fueling around 1CJU AC5-Gas
+              x = -215 + (rng() - 0.5) * 160;
+              y = (rng() - 0.5) * 140;
+              z = 125 + (rng() - 0.5) * 140;
+            } else {
+              // Bulk / outer corona (excluded from PSD core)
+              const th = rng() * Math.PI * 2;
+              const r = 175 + rng() * 140;
+              x = Math.cos(th) * r;
+              y = Math.sin(th) * r * 0.7;
+              z = 120 + rng() * 220;
+            }
+            viewer.addSphere({ center: { x, y, z }, radius: 7.5, color: '#10b981', opacity: 0.92 });
+          }
+
+          // Mg·GDP1- (enriched inside polyanionic PSD core, especially during 42 C seizure!)
+          const nGdp = state === 'ltp' ? 18 : 30;
+          for (let i = 0; i < nGdp; i++) {
+            const x = 10 + (rng() - 0.5) * 200;
+            const y = (rng() - 0.5) * 160;
+            const z = 50 + rng() * 115;
+            viewer.addSphere({ center: { x, y, z }, radius: 7.2, color: '#e11d48', opacity: 0.92 });
+          }
+
+          // cAMP1- (concentrated Kp = 1.32 right at LTP AKAP5-AC5 rim; sparse in 42 C seizure)
+          const nCamp = state === 'ltp' ? 22 : 8;
+          for (let i = 0; i < nCamp; i++) {
+            const cx = state === 'ltp' ? -195 : -60;
+            const cz = state === 'ltp' ? 130 : 350;
+            viewer.addSphere({
+              center: { x: cx + (rng() - 0.5) * 140, y: (rng() - 0.5) * 110, z: cz + (rng() - 0.5) * 120 },
+              radius: 6.2,
+              color: '#06b6d4',
+              opacity: 0.95,
+            });
+          }
+        }
+
+        if (prevView) {
+          viewer.setView(prevView);
+        } else {
+          // Side-elevation cross-section of the 80 nm spine dome (PSD bilayer horizontal at bottom, neck upward)
+          viewer.rotate(-82, 'x', 0);
+          viewer.rotate(12, 'y', 0);
+          viewer.zoomTo({}, 0);
+          viewer.zoom(1.22, 0);
+        }
+        if (spinning) viewer.spin('y');
+        viewer.render();
+        syncHud();
+      }
+
+      function syncHud() {
+        const isLtp = state === 'ltp';
+        document.getElementById('btn-state-ltp').className = 'state-btn' + (isLtp ? ' active-ltp' : '');
+        document.getElementById('btn-state-sz').className  = 'state-btn' + (!isLtp ? ' active-sz' : '');
+        const t = document.getElementById('hud-state-title');
+        t.textContent = isLtp
+          ? 'STATE: LTP BURST (37 °C, 1 mM Mg²⁺) — AKAP5–AC5 Rim Fueling & −2.27 mV Core'
+          : 'STATE: 42 °C FEBRILE SEIZURE (+3 mM Mg²⁺) — AKAP5/AC5 Ejected · CaMKII+PP2B Trap · 0.68:1 GTP';
+        t.style.color = isLtp ? '#0f766e' : '#b91c1c';
+        document.getElementById('hud-kpis').innerHTML = isLtp
+          ? `<span class="kpi-pill">PSD Core V_D: −2.27 mV</span>
+             <span class="kpi-pill">Rim [GTP]/[GDP]: 14.1:1 (+40.7%)</span>
+             <span class="kpi-pill">Rim cAMP Kp: 1.322</span>
+             <span class="kpi-pill">PDE2A Kp: 3.41 · CaMKII Shell</span>`
+          : `<span class="kpi-pill">PSD Core V_D: −0.42 mV</span>
+             <span class="kpi-pill">Core [GTP]/[GDP]: 0.68:1 (−31.9%*)</span>
+             <span class="kpi-pill">AKAP5 ÷393× · AC5 ÷11.3×</span>
+             <span class="kpi-pill">CaMKII_pT286 +23.5× · PP2B +3.4×</span>`;
+
+        document.getElementById('btn-style').textContent = goodsellSpheres ? 'Style: Goodsell Spheres' : 'Style: Cartoon';
+        document.getElementById('btn-mem').textContent   = showMembrane ? '80 nm Dome: ON' : '80 nm Dome: OFF';
+        document.getElementById('btn-nuc').textContent   = showNucleotides ? 'Mg·GTP/GDP: ON' : 'Mg·GTP/GDP: OFF';
+        document.getElementById('btn-shell').textContent = showShells ? 'Donnan Shells: ON' : 'Donnan Shells: OFF';
+        document.getElementById('btn-lbl').textContent   = showLabels ? '3D Labels: ON' : '3D Labels: OFF';
+        document.getElementById('btn-spin').textContent  = spinning ? 'Spin: ON' : 'Spin: OFF';
+        document.getElementById('btn-theme').textContent = darkMode ? 'White Print Mode' : 'Dark Mode';
+      }
+
+      function exportPng() {
+        if (!viewer) return;
+        viewer.render();
+        const img = new Image();
+        img.onload = () => {
+          const c = document.createElement('canvas');
+          c.width = 2400; c.height = 1600;
+          const ctx = c.getContext('2d');
+          ctx.fillStyle = darkMode ? '#070d19' : '#ffffff';
+          ctx.fillRect(0, 0, c.width, c.height);
+          const sc = Math.min(2280 / img.width, 1340 / img.height);
+          ctx.drawImage(img, (2400 - img.width * sc) / 2, 135 + (1340 - img.height * sc) / 2, img.width * sc, img.height * sc);
+          ctx.fillStyle = darkMode ? '#f8fafc' : '#0f172a';
+          ctx.font = 'bold 40px Inter, sans-serif';
+          ctx.fillText(`1:1 80 nm CA1 Dendritic Spine 3D Assembly — ${state === 'ltp' ? 'LTP Burst (37 °C)' : '42 °C Febrile Seizure (+3 mM Mg2+)'}`, 56, 72);
+          ctx.fillStyle = darkMode ? '#94a3b8' : '#475569';
+          ctx.font = '600 24px Inter, sans-serif';
+          ctx.fillText('Sim_P27 / Study 25 · 6 Real Crystal & Boltz-2 Complexes (10 Å = 1 nm) · Pragmatic LLPS Pharmacology Atlas', 56, 112);
+          const a = document.createElement('a');
+          a.download = `CA1_80nm_Spine_1to1_3D_${state}_300dpi.png`;
+          a.href = c.toDataURL('image/png');
+          a.click();
+        };
+        img.src = viewer.pngURI();
+      }
+
+      async function boot() {
+        buildProteinList();
+        viewer = window.$3Dmol.createViewer(elCanvas, { backgroundColor: '#ffffff', antialias: true });
+        if (window.ResizeObserver) {
+          new ResizeObserver(() => { viewer.resize(); viewer.render(); }).observe(elCanvas);
+        }
+        await Promise.all(COMPLEXES.map(async (c) => {
+          try {
+            const r = await fetch(c.pdb);
+            if (r.ok) rawPdbs[c.id] = await r.text();
+          } catch (e) { console.error(c.id, e); }
+        }));
+        elLoading.style.display = 'none';
+        rebuildScene(false);
+      }
+
+      document.getElementById('btn-state-ltp').onclick = () => { state = 'ltp'; rebuildScene(true); };
+      document.getElementById('btn-state-sz').onclick  = () => { state = 'sz';  rebuildScene(true); };
+      document.getElementById('btn-style').onclick = () => { goodsellSpheres = !goodsellSpheres; rebuildScene(true); };
+      document.getElementById('btn-mem').onclick   = () => { showMembrane = !showMembrane; rebuildScene(true); };
+      document.getElementById('btn-nuc').onclick   = () => { showNucleotides = !showNucleotides; rebuildScene(true); };
+      document.getElementById('btn-shell').onclick = () => { showShells = !showShells; rebuildScene(true); };
+      document.getElementById('btn-lbl').onclick   = () => { showLabels = !showLabels; rebuildScene(true); };
+      document.getElementById('btn-spin').onclick  = () => {
+        spinning = !spinning;
+        if (viewer) viewer.spin(spinning ? 'y' : false);
+        syncHud();
+      };
+      document.getElementById('btn-reset').onclick = () => {
+        if (viewer) {
+          rebuildScene(false);
+        }
+      };
+      document.getElementById('btn-theme').onclick = () => {
+        darkMode = !darkMode;
+        document.body.classList.toggle('dark-mode', darkMode);
+        rebuildScene(true);
+      };
+      document.getElementById('btn-png').onclick = exportPng;
+
+      window.addEventListener('DOMContentLoaded', boot);
+    })();
+  </script>
+</body>
+</html>
