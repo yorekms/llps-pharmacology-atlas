@@ -172,6 +172,27 @@
       font-weight: 700;
       font-family: 'JetBrains Mono', monospace;
     }
+    .story-bar {
+      padding: 0.65rem 1.1rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--panel);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+    .story-copy { flex: 1; min-width: 260px; }
+    .story-step-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.70rem;
+      font-weight: 800;
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .story-title { font-size: 0.88rem; font-weight: 800; color: var(--ink); margin: 0.1rem 0; }
+    .story-desc { font-size: 0.78rem; color: var(--muted); margin: 0; }
   </style>
 </head>
 <body>
@@ -228,6 +249,18 @@
     </aside>
 
     <section class="stage-wrap">
+      <div class="story-bar" id="story-bar">
+        <div class="story-copy">
+          <div class="story-step-tag" id="story-step-tag">Guided 3D Story Tour · Step 1 / 4</div>
+          <div class="story-title" id="story-title">Overview: True 1:1 80 nm CA1 Postsynaptic Spine Head &amp; −2.27 mV LTP PSD-95 Core</div>
+          <p class="story-desc" id="story-desc">All 6 real crystal &amp; Boltz-2 complexes sit at exact 1:1 nanometer scale inside an 800 Å spine head above the z = 0 PSD bilayer. Click Next to fly through LTP fueling vs. 42 °C seizure inversion.</p>
+        </div>
+        <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+          <button class="btn" id="btn-story-prev">◀ Prev</button>
+          <button class="btn btn-pri" id="btn-story-next">Next Step ▶</button>
+          <button class="btn btn-ltp" id="btn-story-play">▶ Auto-Play Tour</button>
+        </div>
+      </div>
       <div id="loading-banner">Loading 6 atomic CA1 spine PDB complexes (1:1 scale)...</div>
       <div id="spine-canvas"></div>
       <div class="hud-bar" id="hud-bar">
@@ -627,6 +660,67 @@
         rebuildScene(true);
       };
       document.getElementById('btn-png').onclick = exportPng;
+
+      // 4-Step Guided 3D Story Tour (MolViewStories-style narrative camera flight)
+      const STORY_STEPS = [
+        {
+          state: 'ltp',
+          focus: null,
+          title: 'Overview: True 1:1 80 nm CA1 Postsynaptic Spine Head & −2.27 mV LTP PSD-95 Core',
+          desc: 'All 6 crystal & Boltz-2 complexes are positioned at 10 Å = 1 nm inside an 800 Å spine dome. Physiological 108.6 mg/mL crowding buffers basal V_D while LTP drives a dense −2.27 mV PSD core (blue shell) recruiting PDE2A & SynGAP–HRas.',
+        },
+        {
+          state: 'ltp',
+          focus: 'ac5_gas',
+          title: 'Step 2: Perisynaptic AKAP5–AC5–Gαs Rim Fueling (+40.7% Mg·GTP²⁻, 14.1:1)',
+          desc: 'Zoomed directly onto 1CJU Gαs·Mg·GTP + Adenylyl Cyclase AC5/AC2 at the perisynaptic rim: Donnan sorting flips +40.7% in favor of Mg·GTP²⁻ (emerald spheres, 1.82× Core) while concentrating cAMP¹⁻ (cyan, Kp = 1.32) right at PKA.',
+        },
+        {
+          state: 'sz',
+          focus: null,
+          title: 'Step 3: 42 °C Febrile Seizure (+3 mM Mg²⁺) Triggers Full Spine Phase Inversion',
+          desc: 'Watch 1CJU AC5–Gαs eject toward the 27 nm spine neck (AKAP5 ÷393×, AC5 ÷11.3×) while 2VZ6 CaMKIIα_pT286 (+23.5×) and 3LL8 PP2B (+3.37×) collapse into a 0.68:1 GTP-starved PSD core (crimson Mg·GDP¹⁻ enrichment, −31.9%*).',
+        },
+        {
+          state: 'sz',
+          focus: 'pp2b',
+          title: 'Step 4: Close-Up on Seizure Core Trap — 3LL8 PP2B–AKAP79 PxIxIT & 2VZ6 CaMKIIα',
+          desc: 'Inside the 42 °C seizure core, 3LL8 Calcineurin (PP2B) and 2VZ6 CaMKIIα co-condense densely at the PSD-95 anchor—coupling kinase/phosphatase trapping directly to local GTP starvation.',
+        },
+      ];
+      let storyIdx = 0;
+      let tourTimer = null;
+
+      function runStoryStep(idx) {
+        storyIdx = (idx + STORY_STEPS.length) % STORY_STEPS.length;
+        const st = STORY_STEPS[storyIdx];
+        document.getElementById('story-step-tag').textContent = `Guided 3D Story Tour · Step ${storyIdx + 1} / ${STORY_STEPS.length}`;
+        document.getElementById('story-title').textContent = st.title;
+        document.getElementById('story-desc').textContent = st.desc;
+        const needRebuild = state !== st.state || !st.focus;
+        state = st.state;
+        if (needRebuild) rebuildScene(false);
+        if (st.focus && modelsById[st.focus] && viewer) {
+          viewer.zoomTo({ model: modelsById[st.focus] }, 650);
+          viewer.zoom(1.18, 650);
+          viewer.render();
+        }
+      }
+
+      document.getElementById('btn-story-prev').onclick = () => runStoryStep(storyIdx - 1);
+      document.getElementById('btn-story-next').onclick = () => runStoryStep(storyIdx + 1);
+      document.getElementById('btn-story-play').onclick = () => {
+        const b = document.getElementById('btn-story-play');
+        if (tourTimer) {
+          clearInterval(tourTimer);
+          tourTimer = null;
+          b.textContent = '▶ Auto-Play Tour';
+        } else {
+          runStoryStep(0);
+          b.textContent = '⏸ Stop Tour';
+          tourTimer = setInterval(() => runStoryStep(storyIdx + 1), 4500);
+        }
+      };
 
       window.addEventListener('DOMContentLoaded', boot);
     })();

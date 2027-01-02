@@ -100,25 +100,26 @@
   <main class="container">
     <section class="hero no-print">
       <div class="badge-row">
-        <span class="badge badge-emerald">5 Collaborator &amp; NIH R01 Executive Briefs</span>
+        <span class="badge badge-emerald">6 Federated Collaborator &amp; NIH R01 Executive Briefs</span>
         <span class="badge badge-sky">1-Click Print / Save as 1-Page-Per-Track PDF</span>
-        <span class="badge badge-violet">Pure-White 1:1 All-Atom Nanodomain Cover Art</span>
+        <span class="badge badge-violet">4-Repo Open Biophysics Ecosystem (&gt;21.2 &mu;s MD)</span>
         <span class="badge badge-amber">CITATION.cff + BibTeX Included</span>
       </div>
       <h1>NIH R01, Manuscript &amp; Collaborator Executive Briefs</h1>
       <p class="lead">
-        Self-contained translational summaries for our five flagship research tracks—pairing verified multiscale metrics,
+        Self-contained translational summaries spanning all four federated <code>yorekms</code> GitHub Pages hubs—pairing verified multiscale metrics,
         pure-white-background <strong>1:1</strong> all-atom nanodomain cover art, testable wet-lab predictions, and direct links
-        to every interactive 3D studio, CSV table, and Markdown report. Click <strong>Print / Save PDF</strong> to export crisp 1-page handouts for grant meetings or manuscripts.
+        to every interactive 3D studio, foundational companion hub, CSV table, and Markdown report.
       </p>
       <div class="btn-row">
-        <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save All 5 Briefs as PDF</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save All 6 Briefs as PDF</button>
         <a class="btn btn-emerald" href="#brief-spine">1. 80 nm CA1 Spine</a>
         <a class="btn" href="#brief-rab7">2. RAB7A / C5orf51 R01</a>
-        <a class="btn" href="#brief-cachd1">3. CACHD1 × CaV3 IHKA</a>
-        <a class="btn" href="#brief-scn8a">4. SCN8A p.R1617Q</a>
+        <a class="btn" href="#brief-scn8a">3. SCN8A p.R1617Q</a>
+        <a class="btn" href="#brief-cachd1">4. CACHD1 × CaV3 IHKA</a>
         <a class="btn" href="#brief-tlr4">5. TLR4 Myddosome</a>
-        <a class="btn" href="#citation-section">Cite Repository (BibTeX)</a>
+        <a class="btn" href="#brief-trpm8">6. TRPM8 Oscillator</a>
+        <a class="btn" href="#citation-section">BibTeX</a>
       </div>
     </section>
 
@@ -151,6 +152,7 @@
             <a class="btn btn-sm btn-emerald" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_1to1_3d_assembly_studio.html" target="_blank" rel="noopener">Orbitable 1:1 80 nm Spine 3D WebGL ↗</a>
             <a class="btn btn-sm" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_whitebg_pdb_and_4d_studio.html" target="_blank" rel="noopener">White-BG PDB &amp; 4D 3LL8 Studio ↗</a>
             <a class="btn btn-sm" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Sim_P27_to_Sim_P28_CA1_80nm_Spine_Parameter_Handoff.json" download>Sim_P28 Handoff JSON</a>
+            <a class="btn btn-sm" href="https://yorekms.github.io/condensate-pharmacology/pde4-spine-signalosome.html" target="_blank" rel="noopener">Foundational PDE4D5 Signalosome ↗</a>
           </div>
         </div>
         <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig6_WhiteBG_80nm_CA1_Spine_1to1_AllAtom_PDB_LTP_vs_42C_Seizure.png', 'Study 25 · 1:1 80 nm CA1 Spine LTP vs 42 C Seizure', 'All-heavy-atom 0.25 A SSAO model inside an 80 nm CA1 postsynaptic spine')">
@@ -187,6 +189,7 @@
             <a class="btn btn-sm btn-primary" href="studies/study22_rab7a_c5orf51_endosomal_r01/index.html">Open Study 22 →</a>
             <a class="btn btn-sm btn-emerald" href="studies/study22_rab7a_c5orf51_endosomal_r01/apps/rab7a_9x2l_1yhn_allatom_4d_studio.html" target="_blank" rel="noopener">9X2L / 1YHN 4D Trajectory Studio ↗</a>
             <a class="btn btn-sm" href="viewer3d.html?wave=study22_rab7a_c5orf51_endosomal_r01&print=1">Pure-White 3D PDBs →</a>
+            <a class="btn btn-sm" href="https://yorekms.github.io/seizure-transcriptomics-workbench/" target="_blank" rel="noopener">Seizure Transcriptomics Workbench ↗</a>
           </div>
         </div>
         <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study22_rab7a_c5orf51_endosomal_r01/figures/Fig7_WhiteBG_1to1_RAB7A_C5orf51_Endosome_vs_PSD95_Sorting.png', 'Study 22 · 1:1 RAB7A/C5orf51 Endosome vs PSD-95 Sorting', 'Pure-white 0.25 A SSAO model of intact RAB7A-C5orf51 clearance vs Delta-C5orf51 GluN2B PSD-95 surge')">
@@ -297,12 +300,37 @@
             <a class="btn btn-sm btn-primary" href="studies/study24_tlr4_myddosome_pip2_sepsis/index.html">Open Study 24 →</a>
             <a class="btn btn-sm btn-emerald" href="studies/study24_tlr4_myddosome_pip2_sepsis/apps/myddosome_2z5v_2y92_allatom_4d_studio.html" target="_blank" rel="noopener">2Z5V / 2Y92 4D Trajectory Studio ↗</a>
             <a class="btn btn-sm" href="viewer3d.html?wave=study24_tlr4_myddosome_pip2_sepsis&print=1">Pure-White 3MOP/TIR 3D PDBs →</a>
+            <a class="btn btn-sm" href="https://yorekms.github.io/condensate-pharmacology/tlr4-myddosome/" target="_blank" rel="noopener">Foundational 1.0 μs Polymer Myddosome ↗</a>
           </div>
         </div>
         <div class="brief-fig" onclick="AtlasUI.openLightbox('studies/study24_tlr4_myddosome_pip2_sepsis/figures/Fig7_WhiteBG_1to1_TLR4_Myddosome_PIP2_Acidotic_Sepsis.png', 'Study 24 · 1:1 TLR4 Myddosome x PIP2 Acidotic Sepsis', 'Pure-white 0.25 A SSAO model of 3MOP helical Myddosome tower + TIRAP/MYD88 on a PIP2 plasma membrane')">
           <img src="studies/study24_tlr4_myddosome_pip2_sepsis/figures/Fig7_WhiteBG_1to1_TLR4_Myddosome_PIP2_Acidotic_Sepsis.png" alt="1:1 TLR4 Myddosome PIP2 Acidotic Sepsis" loading="lazy" />
           <div class="brief-fig-cap"><strong>Fig 7 (Study 24):</strong> True 1:1 all-atom 3MOP 14-subunit helical Myddosome tower + 2Y92 TIRAP + 2Z5V MYD88 on a PIP2 membrane comparing 150 mM WT (Left) vs. 60 mM acidotic sepsis &amp; L265P (Right).</div>
         </div>
+      </div>
+    </article>
+
+    <!-- BRIEF 6: TRPM8 OSMOSENSATION & COLD-METABOLIC OSCILLATOR (FEDERATED REPO) -->
+    <article class="brief-card b-amber" id="brief-trpm8">
+      <div class="badge-row" style="justify-content:space-between;">
+        <span class="badge badge-amber">Brief 6 · Federated Companion Hub (yorekms/trpm8-osmo-cold)</span>
+        <span class="badge badge-emerald">480 ns n=3 Cryo-EM Explicit-Water MD + 5-ODE Relaxation Oscillator</span>
+      </div>
+      <h2 style="margin:0.45rem 0 0.25rem;color:#f8fafc;">TRPM8 Osmosensation &amp; Cold-Metabolic 5-ODE Relaxation Oscillator</h2>
+      <p style="margin:0.4rem 0 0.7rem;font-size:0.9rem;color:#cbd5e1;">
+        Unites <strong>480 ns (<em>n</em> = 3) explicit-water cryo-EM molecular dynamics</strong> of the cold/menthol/osmosensitive TRPM8 tetramer with a live
+        <strong>5-ODE electro-metabolic relaxation oscillator</strong> coupling PIP<sub>2</sub> depletion, intracellular Ca<sup>2+</sup>/ATP dynamics,
+        and membrane/LLPS scaffold state to explain peripheral cold-thermoreceptor bursting and dry-eye / ocular osmosensation physiology.
+      </p>
+      <div class="brief-metrics">
+        <div class="bm-box"><div class="bm-val">480 ns (n=3)</div><div class="bm-lbl">Explicit-Water Cryo-EM TRPM8 MD</div></div>
+        <div class="bm-box"><div class="bm-val">5-ODE Live</div><div class="bm-lbl">PIP2 / Ca2+ / Thermal Bursting Engine</div></div>
+        <div class="bm-box"><div class="bm-val">173 MB Repo</div><div class="bm-lbl">Dedicated Interactive GitHub Pages Hub</div></div>
+      </div>
+      <div class="btn-row no-print">
+        <a class="btn btn-sm btn-primary" href="https://yorekms.github.io/trpm8-osmo-cold/" target="_blank" rel="noopener">Launch TRPM8 Oscillator Hub ↗</a>
+        <a class="btn btn-sm btn-emerald" href="https://yorekms.github.io/condensate-pharmacology/preprints.html" target="_blank" rel="noopener">Foundational Papers 1 &amp; 2 (93,793-Protein Atlas) ↗</a>
+        <a class="btn btn-sm" href="https://github.com/yorekms/trpm8-osmo-cold" target="_blank" rel="noopener">TRPM8 GitHub Repo ↗</a>
       </div>
     </article>
 

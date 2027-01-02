@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live IDR Sequence &amp; Drug Partitioning Biophysics Calculator — LLPS Pharmacology Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="assets/js/hub_data.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+  <style>
+    .tab-row { display:flex; gap:0.55rem; flex-wrap:wrap; margin:1.2rem 0 1rem; }
+    .tab-btn {
+      padding:0.58rem 1.15rem; border-radius:10px; border:1px solid var(--border-bright);
+      background:var(--panel); color:#cbd5e1; font-size:0.86rem; font-weight:800; cursor:pointer;
+      transition:all 0.16s ease;
+    }
+    .tab-btn.active { background:linear-gradient(135deg,#0284c7,#10b981); border-color:#38bdf8; color:#fff; }
+    .tab-panel { display:none; }
+    .tab-panel.active { display:block; }
+    .seq-box {
+      width:100%; min-height:112px; background:#050a14; color:#e2e8f0; border:1px solid var(--border-bright);
+      border-radius:10px; padding:0.75rem; font-family:var(--font-mono); font-size:0.82rem; resize:vertical;
+      line-height:1.5;
+    }
+    .seq-box:focus { outline:none; border-color:var(--sky); }
+    .track-canvas {
+      width:100%; height:220px; background:#050a14; border:1px solid var(--border-bright);
+      border-radius:12px; display:block;
+    }
+    .ex-chip {
+      padding:0.32rem 0.65rem; border-radius:7px; border:1px solid var(--border-bright);
+      background:var(--panel); color:#bae6fd; font-size:0.75rem; font-weight:700; cursor:pointer;
+    }
+    .ex-chip:hover { border-color:var(--sky); background:rgba(56,189,248,0.16); color:#fff; }
+  </style>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <section class="hero" style="padding:1.65rem 1.9rem;">
+      <div class="badge-row">
+        <span class="badge badge-emerald">Zero-Server Client-Side Biophysics Engine</span>
+        <span class="badge badge-sky">Calibrated to CALVADOS-2 NCPR Law (R² = 0.966)</span>
+        <span class="badge badge-violet">Benchmarked Against 1,097 Human FDA IV Drugs</span>
+      </div>
+      <h1>Live IDR Sequence &amp; Drug Partitioning Biophysics Calculator</h1>
+      <p class="lead" style="margin-bottom:0;">
+        Paste <strong>any disordered protein sequence</strong> to compute its charge grammar (NCPR, FCR, aromatic stickers), predicted Donnan voltage (&psi;<sub>core</sub>),
+        and live kinase phosphorylation flip—or score <strong>any small-molecule drug or SMILES</strong> across acidic lysosomes and six signature cellular condensates simultaneously.
+      </p>
+    </section>
+
+    <div class="tab-row">
+      <button type="button" class="tab-btn active" data-tab="panel-idr">1. Paste Any Protein IDR Sequence (Donnan &amp; Phospho-Switch)</button>
+      <button type="button" class="tab-btn" data-tab="panel-drug">2. Score Any Drug / SMILES (Condensate &amp; Lysosome Scorecard)</button>
+    </div>
+
+    <!-- ==================== TAB 1: PROTEIN IDR CALCULATOR ==================== -->
+    <section id="panel-idr" class="tab-panel active">
+      <div class="cockpit-grid">
+        <div class="card" style="padding:1rem 1.15rem;">
+          <h3 style="margin-top:0;">Input Disordered Region (FASTA / Raw 1-Letter AA)</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:0.35rem;margin-bottom:0.65rem;" id="idr-presets"></div>
+          <textarea id="idr-seq-input" class="seq-box" spellcheck="false"></textarea>
+
+          <div class="slider-group" style="margin-top:0.8rem;">
+            <div class="slider-row"><span>Simulated Phosphosites (+pS/pT/pY, &minus;2e each)</span><span class="slider-val" id="idr-val-phos">0 sites</span></div>
+            <input type="range" id="idr-sl-phos" min="0" max="12" step="1" value="0" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-row"><span>Cytosolic pH (7.4 Healthy → 6.4 Acidosis / Tumor)</span><span class="slider-val" id="idr-val-ph">7.4</span></div>
+            <input type="range" id="idr-sl-ph" min="6.0" max="7.8" step="0.1" value="7.4" />
+          </div>
+
+          <div class="slider-group" style="margin-bottom:0;">
+            <div class="slider-row"><span>Ionic Strength (60 mM Sepsis ↔ 300 mM High Salt)</span><span class="slider-val" id="idr-val-salt">150 mM</span></div>
+            <input type="range" id="idr-sl-salt" min="50" max="320" step="10" value="150" />
+          </div>
+
+          <div class="btn-row" style="margin-top:0.85rem;">
+            <a class="btn btn-sm btn-emerald" href="https://colab.research.google.com/github/KULL-Centre/_2023_Tesei_IDRome/blob/main/IDRome_colab.ipynb" target="_blank" rel="noopener">Run Full CALVADOS-2 in Colab ↗</a>
+            <button type="button" class="btn btn-sm" id="btn-copy-idr-json">Copy JSON Summary</button>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:1rem;">
+          <div class="kpi-grid" style="margin:0;grid-template-columns:repeat(3,minmax(0,1fr));" id="idr-kpis"></div>
+
+          <div class="card" style="padding:1rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.5rem;">
+              <strong style="color:#f8fafc;font-size:0.92rem;">Per-Residue Sliding-Window Charge (NCPR, w=7) &amp; Aromatic Sticker Track</strong>
+              <span style="font-size:0.74rem;color:#94a3b8;">
+                <span style="color:#38bdf8;">■ Cationic (+K/R/H+)</span> ·
+                <span style="color:#fb7185;">■ Anionic (−D/E/pS)</span> ·
+                <span style="color:#f59e0b;">▲ Aromatic (F/Y/W)</span>
+              </span>
+            </div>
+            <canvas id="cv-idr-track" class="track-canvas" width="840" height="220"></canvas>
+          </div>
+
+          <div class="callout" id="idr-verdict" style="margin:0;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: DRUG SCORECARD CALCULATOR ==================== -->
+    <section id="panel-drug" class="tab-panel">
+      <div class="cockpit-grid">
+        <div class="card" style="padding:1rem 1.15rem;">
+          <h3 style="margin-top:0;">Drug Physicochemical Input (or Paste SMILES)</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:0.35rem;margin-bottom:0.65rem;" id="drug-presets"></div>
+
+          <div style="display:flex;gap:0.45rem;margin-bottom:0.65rem;">
+            <input id="drug-smiles" class="input-ctrl" type="text" placeholder="Optional: paste SMILES to auto-estimate charge &amp; cLogP..." style="flex:1;font-family:var(--font-mono);font-size:0.78rem;" />
+            <button type="button" class="btn btn-sm btn-primary" id="btn-parse-smiles">Estimate</button>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-row"><span>Compound Name</span></div>
+            <input id="drug-name" class="input-ctrl" type="text" value="Fluoxetine (Parent SSRI)" style="width:100%;" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-row"><span>Ionization Class</span><span class="slider-val" id="d-val-mode">base</span></div>
+            <select id="d-mode" class="input-ctrl" style="width:100%;">
+              <option value="base">Mono-Base (SSRIs, TKIs, Beta-Blockers)</option>
+              <option value="dibase">Di-Base (HCQ, Chloroquine, Mitoxantrone)</option>
+              <option value="neutral">Neutral Q = 0 (Relutrigine, Rapamycin, IMAT_MOD1)</option>
+              <option value="zwitterion">Zwitterion (Cetirizine, Azelastine-Zwitt)</option>
+              <option value="acid">Mono-Acid (Atorvastatin, Valproate, ARBs)</option>
+              <option value="diacid">Di-Acid (Cromolyn, Eritoran-Core)</option>
+            </select>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-row"><span>Primary pK<sub>a1</sub></span><span class="slider-val" id="d-val-pka1">9.8</span></div>
+            <input type="range" id="d-sl-pka1" min="2.0" max="10.8" step="0.1" value="9.8" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-row"><span>Secondary pK<sub>a2</sub> (Di-Base / Di-Acid)</span><span class="slider-val" id="d-val-pka2">6.0</span></div>
+            <input type="range" id="d-sl-pka2" min="2.0" max="9.5" step="0.1" value="6.0" />
+          </div>
+
+          <div class="slider-group" style="margin-bottom:0;">
+            <div class="slider-row"><span>Lipophilicity (cLogP)</span><span class="slider-val" id="d-val-clogp">4.1</span></div>
+            <input type="range" id="d-sl-clogp" min="-2.5" max="8.0" step="0.1" value="4.1" />
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:1rem;">
+          <div class="kpi-grid" style="margin:0;grid-template-columns:repeat(4,minmax(0,1fr));" id="drug-kpis"></div>
+
+          <div class="card" style="padding:1rem;">
+            <strong style="color:#f8fafc;font-size:0.93rem;display:block;margin-bottom:0.55rem;">Simultaneous Partitioning Across 6 Signature Cellular Condensates (Boltzmann Donnan + Hydrophobic Coupling)</strong>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Cellular Condensate Hub</th><th>Donnan &psi;<sub>core</sub></th><th>Predicted K<sub>p</sub></th><th>&Delta;G (kJ/mol)</th><th>Partitioning Verdict</th></tr>
+                </thead>
+                <tbody id="drug-cond-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="callout c-emerald" id="drug-verdict" style="margin:0;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('calc', '');
+      AtlasUI.initFooter('');
+
+      // Tab switcher
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.onclick = () => {
+          document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+          document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === btn.dataset.tab));
+        };
+      });
+
+      // ==================== TAB 1: IDR SEQUENCE ENGINE ====================
+      const IDR_EXAMPLES = [
+        { name: 'Nav1.6 II–III AIS (Study 21)', phos: 4, seq: 'MSAPDSESEDSGESDTEEDKPRKRRKSSVTVPIAVGESDFENLNTEEFSSESDMEESKEKLNATSSSEGSTVDIGAPAEGEQPEVEPEESLEPEACFTEDCVRKFKCCQISIEEGKGKLWWNLRKTCYKIVEHNWFETFIVFMILLSSGALAFEDIYIEQRKTIKTMLEYADKVFTYIFILEMLLKWVAYGFQVYFTNAWCWLDFLIVDVSLVSLTANALGYSELGAIKSLRTLRALRPLRALSRFEGMRVVVNALLGAIPSIMNVLLVCLIFWLIFSIMGVNLFAGKFYYCINTTTSERFDISEVNNKSECESLMHTGQVRWLNVKVNYDNVGLGYLSLLQVATFKGWMDIMYAAVDSREKEEQPQYEVNLYMYLYFVIFIIFGSFFTLNLFIGVIIDNFNQQKKKFGGQDIFMTEEQKKYYNAMKKLGSKKPQKPIPRPLNKIQGIVFDFVTQQAFDIVIMMLICLNMVTMMVETDTQSKQMENILYWINLVFVIFFTCECVLKMFALRHYYFTIGWNIFDFVVVILSIVGMFLADIIEKYFVSPTLFRVIRLARIGRILRLIKGAKGIRTLLFALMMSLPALFNIGLLLFLVMFIFSIFGMSNFAYVKHEAGIDDMFNFETFGNSMICLFQITTSAGWDGLLLPILNRPPDCSLDKEHPGSGFKGDCGNPSVGIFFFVSYIIISFLIVVNMYIAIILENFSVATEESADPLSEDDFETFYEIWEKFDPDATQFIEYCKLADFADALEHPLRVPKPNTIELIAMDLPMVSGDRIHCLDILFAFTKRVLGDSGELDILRQQMEERFVASNPSKVSYEPITTTLRRKQEEVSAVVLQRAYRGHLARRGFICKKTTSNKLENGGTHREKKESTPSTASLPSYDSVTKPEKEKQQRAEEGRRERAKRQKEVRESKC' },
+        { name: 'CaV3.2 I–II Brake (Study 23)', phos: 0, seq: 'KRRKRRKKRRRRSGSGSPQRRKRRKQQQPPARRAARRRRRRRSGSGRRKKRRKRRKRRKQQPPGGSRRKRRKRRKRRKSSGGRRKKRR' },
+        { name: 'Synapsin-1 C-IDR (Study 1/16)', phos: 0, seq: 'GPAGPTRQASQAGPVPRTGPPTTQQPRPSGPGPAGRPKPQLAQKPSQDVPPPATAAAGGPPHPQLNKSQSLTNAFNLPEPAPPRPSLSQDEVKAETIRSLRKSFASLFSD' },
+        { name: 'TIRAP Polybasic (Study 24)', phos: 0, seq: 'MASSTSLPAPGSRPKKPLGKMADWFRQTLLKKPKKRPNSPESTSSDASQPTSQDSPLPPSLSSVTSPSLPPTHASDSGSSRWSKDYDVCVCHSEEDLVAAQDLVSYLEGSTASLRCFLQLRDATPGGAIVSELCQALSSSHCRVLLITPGFLQDPWCKYQMLQALTEAPGAEGCTIPLLSGLSRAAYPPELRFMYYVDGRGPDGGFRQVKEAVMRYLQTLS' },
+        { name: 'PSD-95 / GluN2B Anionic (Study 25)', phos: 0, seq: 'DEEEEDDDDEEEEDDDGGSGGSDEEEEDDDESDVGHVYEKLSSIESDVEEEDDDDEEESDDDEEEEDDSGGSDEEEEDDDESDV' },
+        { name: 'FUS LC + RGG (Study 19)', phos: 0, seq: 'MASNDYTQQATQSYGAYPTQPGQGYSQQSSQPYGQQSYSGYSQSTDTSGYGQSSYSSYGQSQNTGYGTQSTPQGYGSTGGYGSSQSSQSSYGQQSSYPGYGQQPAPSSTSGSYGSSSQSSSYGQPQSGSYSQQPSYGGQQQSYGQQQSYNPPQGYGQQNQYNSSSGGGGGGGGGGNYGQDQSSMSSGGGSGGGYGNQDQSGGGGSGGYGQQDRGGRGRGGSGGGGGGGGGGYNRSSGGYEPRGRGGGRGGRGGMGGSDRGGFNKFGGPRDQGSRHDSEQDNSDNNTIFVQGLGENVTIESVADYFKQIGIIKTNKKTGQPMINLYTDRETGKLKGEATVSFDDPPSAKAAIDWFDGKEFSGNPIKVSFATRRADFNRGGGNGRGGRGRGGPMGRGGYGGGGSGGGGRGGFPSGGGGGGGQQRAGDWKCPNPTCENMNFSWRNECNQCKAPKPDGPGGGPGGSHMGGNYGDDRRGGRGGYDRGGYRGRGGDRGGFRGGRGGGDRGGFGPGKMDSRGEHRQDRRERPY' },
+      ];
+
+      const elIdrPresets = document.getElementById('idr-presets');
+      const elSeq = document.getElementById('idr-seq-input');
+      const slPhos = document.getElementById('idr-sl-phos');
+      const slPh = document.getElementById('idr-sl-ph');
+      const slSalt = document.getElementById('idr-sl-salt');
+      let lastIdrSummary = {};
+
+      elIdrPresets.innerHTML = IDR_EXAMPLES.map((ex, i) =>
+        `<button type="button" class="ex-chip" data-idx="${i}">${ex.name}</button>`
+      ).join('');
+      elIdrPresets.querySelectorAll('.ex-chip').forEach(btn => {
+        btn.onclick = () => {
+          const ex = IDR_EXAMPLES[Number(btn.dataset.idx)];
+          elSeq.value = ex.seq;
+          slPhos.value = String(ex.phos);
+          updateIdr();
+        };
+      });
+
+      function cleanSeq(raw) {
+        return raw.split('\n').filter(l => !l.trim().startsWith('>')).join('').toUpperCase().replace(/[^ACDEFGHIKLMNPQRSTVWY]/g, '');
+      }
+
+      function updateIdr() {
+        const seq = cleanSeq(elSeq.value);
+        const nPhos = Number(slPhos.value);
+        const ph = Number(slPh.value);
+        const salt = Number(slSalt.value);
+        document.getElementById('idr-val-phos').textContent = `${nPhos} site${nPhos === 1 ? '' : 's'} (${nPhos ? '-' + (2 * nPhos) + 'e' : '0e'})`;
+        document.getElementById('idr-val-ph').textContent = ph.toFixed(1);
+        document.getElementById('idr-val-salt').textContent = `${salt} mM`;
+
+        if (!seq.length) return;
+        const L = seq.length;
+        const fHis = 1.0 / (1.0 + Math.pow(10, ph - 6.3));
+        const qPerRes = new Array(L);
+        let pos = 0, neg = 0, aro = 0, arg = 0, lys = 0, stCount = 0;
+
+        for (let i = 0; i < L; i++) {
+          const a = seq[i];
+          let q = 0;
+          if (a === 'K') { q = 1; pos++; lys++; }
+          else if (a === 'R') { q = 1; pos++; arg++; }
+          else if (a === 'H') { q = fHis; pos += fHis; }
+          else if (a === 'D' || a === 'E') { q = -1; neg++; }
+          if (a === 'F' || a === 'Y' || a === 'W') aro++;
+          if (a === 'S' || a === 'T' || a === 'Y') stCount++;
+          qPerRes[i] = q;
+        }
+        // Apply simulated phosphosites evenly across S/T/Y residues
+        let remPhos = Math.min(nPhos, Math.max(stCount, nPhos));
+        if (remPhos > 0) {
+          const styIdx = [];
+          for (let i = 0; i < L; i++) if (seq[i] === 'S' || seq[i] === 'T' || seq[i] === 'Y') styIdx.push(i);
+          for (let k = 0; k < remPhos; k++) {
+            const idx = styIdx.length ? styIdx[Math.floor((k + 0.5) * styIdx.length / remPhos) % styIdx.length] : Math.floor((k + 0.5) * L / remPhos);
+            qPerRes[idx] -= 2.0;
+          }
+        }
+
+        const netQ = qPerRes.reduce((s, v) => s + v, 0);
+        const ncpr = netQ / L;
+        const fcr = (pos + neg + 2 * remPhos) / L;
+        const aroPct = 100.0 * aro / L;
+
+        // Empirical CALVADOS-2 NCPR Donnan law (R^2 = 0.966 at 150 mM) with Debye ionic scaling sqrt(150 / salt)
+        const saltScale = Math.sqrt(150.0 / salt);
+        const psiCore = Math.max(-22.0, Math.min(20.0, 96.5 * ncpr * saltScale));
+        const lambdaD = (0.7785 * saltScale).toFixed(3);
+
+        // Sliding window NCPR (w=7)
+        const win = [];
+        const hw = 3;
+        for (let i = 0; i < L; i++) {
+          let s = 0, c = 0;
+          for (let j = Math.max(0, i - hw); j <= Math.min(L - 1, i + hw); j++) { s += qPerRes[j]; c++; }
+          win.push(s / c);
+        }
+
+        lastIdrSummary = {
+          length_aa: L,
+          net_charge_e: Number(netQ.toFixed(2)),
+          ncpr: Number(ncpr.toFixed(4)),
+          fcr: Number(fcr.toFixed(4)),
+          aromatic_pct: Number(aroPct.toFixed(2)),
+          arg_to_lys_ratio: lys > 0 ? Number((arg / lys).toFixed(2)) : arg,
+          phosphosites_added: remPhos,
+          ph: ph,
+          ionic_strength_mM: salt,
+          debye_length_nm: Number(lambdaD),
+          predicted_donnan_psi_core_mV: Number(psiCore.toFixed(2)),
+        };
+
+        document.getElementById('idr-kpis').innerHTML = [
+          { val: `${psiCore >= 0 ? '+' : ''}${psiCore.toFixed(2)} mV`, lbl: 'Predicted Donnan ψ_core', sub: `NCPR law × √(150/${salt} mM), λ_D=${lambdaD} nm`, cls: psiCore >= 0 ? 'k-emerald' : 'k-rose' },
+          { val: `${netQ >= 0 ? '+' : ''}${netQ.toFixed(1)} e`, lbl: `Net Charge (${L} aa)`, sub: `NCPR = ${ncpr >= 0 ? '+' : ''}${ncpr.toFixed(3)} · FCR = ${fcr.toFixed(3)}`, cls: '' },
+          { val: `${aroPct.toFixed(1)}% Aro`, lbl: 'Sticker Grammar', sub: `Arg ${arg} / Lys ${lys} (R/K = ${lys ? (arg/lys).toFixed(2) : '∞'}) · ${stCount} S/T/Y`, cls: 'k-amber' },
+        ].map(k => `
+          <div class="kpi-card ${k.cls}">
+            <div class="kpi-value">${k.val}</div>
+            <div class="kpi-label">${k.lbl}</div>
+            <div class="kpi-sub">${k.sub}</div>
+          </div>
+        `).join('');
+
+        // Draw sequence charge & aromatic track
+        const cv = document.getElementById('cv-idr-track');
+        const ctx = cv.getContext('2d');
+        const W = cv.width, H = cv.height;
+        ctx.fillStyle = '#050a14';
+        ctx.fillRect(0, 0, W, H);
+        const padL = 46, padR = 16, padT = 18, padB = 34;
+        const pw = W - padL - padR, phH = H - padT - padB;
+        const midY = padT + phH * 0.5;
+
+        // Grid
+        ctx.strokeStyle = '#1e293b'; ctx.lineWidth = 1;
+        for (const frac of [0.0, 0.25, 0.5, 0.75, 1.0]) {
+          const yy = padT + phH * frac;
+          ctx.beginPath(); ctx.moveTo(padL, yy); ctx.lineTo(W - padR, yy); ctx.stroke();
+        }
+        ctx.strokeStyle = '#475569';
+        ctx.beginPath(); ctx.moveTo(padL, midY); ctx.lineTo(W - padR, midY); ctx.stroke();
+
+        // Bars
+        const bw = Math.max(1.2, pw / L);
+        for (let i = 0; i < L; i++) {
+          const x = padL + (i / L) * pw;
+          const v = Math.max(-1, Math.min(1, win[i]));
+          const bh = Math.abs(v) * (phH * 0.46);
+          ctx.fillStyle = v >= 0 ? '#38bdf8' : '#fb7185';
+          ctx.fillRect(x, v >= 0 ? midY - bh : midY, bw + 0.4, bh);
+          if (seq[i] === 'F' || seq[i] === 'Y' || seq[i] === 'W') {
+            ctx.fillStyle = '#f59e0b';
+            ctx.fillRect(x, H - padB + 4, Math.max(2, bw), 8);
+          }
+        }
+        ctx.fillStyle = '#94a3b8'; ctx.font = '600 11px JetBrains Mono, monospace';
+        ctx.fillText('+1', 12, padT + 6);
+        ctx.fillText('0', 18, midY + 4);
+        ctx.fillText('-1', 12, padT + phH);
+        ctx.fillText(`Residue 1 → ${L} (Gold ticks = F/Y/W aromatic stickers)`, padL, H - 8);
+
+        const polarity = psiCore > 2.5
+          ? 'Strongly Cationic Condensate (recruits anionic drugs/nucleotides like MTX-Glu5, Valproate, Atorvastatin; repels basic amines).'
+          : (psiCore < -2.5
+            ? 'Strongly Anionic Condensate (concentrates cationic amines/Ca2+/K+; excludes polyanionic Mg·GTP2− and dianionic drugs like Eritoran).'
+            : 'Near-Neutral / Ampholytic Condensate (hydrophobic & aromatic F/Y/W + R/K π-cation stickers dominate; low electrostatic barrier for Q = 0 drugs).');
+        document.getElementById('idr-verdict').innerHTML = `
+          <div class="callout-title">Predicted Phase-Partitioning Regime</div>
+          <p style="margin:0;">${polarity} Adding <strong>${nPhos} phosphosites</strong> shifts &psi;<sub>core</sub> by <strong>${(96.5 * (-2 * remPhos / L) * saltScale).toFixed(2)} mV</strong> at ${salt} mM salt.</p>
+        `;
+      }
+
+      elSeq.value = IDR_EXAMPLES[0].seq;
+      slPhos.value = String(IDR_EXAMPLES[0].phos);
+      elSeq.oninput = updateIdr;
+      slPhos.oninput = updateIdr;
+      slPh.oninput = updateIdr;
+      slSalt.oninput = updateIdr;
+      document.getElementById('btn-copy-idr-json').onclick = async () => {
+        try {
+          await navigator.clipboard.writeText(JSON.stringify(lastIdrSummary, null, 2));
+          document.getElementById('btn-copy-idr-json').textContent = 'Copied JSON!';
+          setTimeout(() => { document.getElementById('btn-copy-idr-json').textContent = 'Copy JSON Summary'; }, 1600);
+        } catch (_) {}
+      };
+      updateIdr();
+
+      // ==================== TAB 2: DRUG SCORECARD ENGINE ====================
+      const DRUG_EXAMPLES = [
+        { name: 'Fluoxetine (Parent SSRI)', mode: 'base', pka1: 9.8, pka2: 6.0, clogp: 4.1, smiles: 'CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F' },
+        { name: 'Hydroxychloroquine (Di-Base)', mode: 'dibase', pka1: 9.7, pka2: 8.3, clogp: 3.8, smiles: 'CCN(CCO)CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl' },
+        { name: '(S)-HCQ_M7_3F_Morph3One (Redesign)', mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.1, smiles: 'O=C1COCCN1CCCC(C)NC2=C3C=CC(=CC3=NC=C2)Cl' },
+        { name: 'Relutrigine / PRAX-562 (Q=0 AED)', mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 3.2, smiles: 'FC(F)(F)OC1=CC=C(NC(=O)C2=CN=CC=C2)C=C1' },
+        { name: 'Atorvastatin (−1e Sepsis Lead)', mode: 'acid', pka1: 4.5, pka2: 4.5, clogp: 4.4, smiles: 'CC(C)C1=C(C(=C(N1CCC(CC(CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4' },
+        { name: 'Rapamycin (Aim 3 Q=0 Rescue)', mode: 'neutral', pka1: 4.0, pka2: 4.0, clogp: 4.3, smiles: '' },
+      ];
+
+      const CONDENSATE_HUBS = [
+        { name: 'SRRM2 Nuclear Speckle (Study 6)', psi: +12.0 },
+        { name: 'Synapsin-1 Presynaptic Cluster (Study 1/16)', psi: +7.24 },
+        { name: 'CaV3.2 I–II Gating Brake (Study 23)', psi: +6.11 },
+        { name: 'CA1 80 nm PSD-95 LTP Core (Study 25)', psi: -2.27 },
+        { name: 'TLR4 Myddosome 60 mM Sepsis PIP2 (Study 24)', psi: -7.07 },
+        { name: 'CK2-Phosphorylated Nav1.6–AnkG AIS (Study 21)', psi: -15.13 },
+      ];
+
+      const elDrugPresets = document.getElementById('drug-presets');
+      const dName = document.getElementById('drug-name');
+      const dSmiles = document.getElementById('drug-smiles');
+      const dMode = document.getElementById('d-mode');
+      const dPka1 = document.getElementById('d-sl-pka1');
+      const dPka2 = document.getElementById('d-sl-pka2');
+      const dClogp = document.getElementById('d-sl-clogp');
+
+      elDrugPresets.innerHTML = DRUG_EXAMPLES.map((d, i) =>
+        `<button type="button" class="ex-chip" data-idx="${i}">${d.name.split(' (')[0]}</button>`
+      ).join('');
+      elDrugPresets.querySelectorAll('.ex-chip').forEach(btn => {
+        btn.onclick = () => {
+          const ex = DRUG_EXAMPLES[Number(btn.dataset.idx)];
+          dName.value = ex.name;
+          dSmiles.value = ex.smiles;
+          dMode.value = ex.mode;
+          dPka1.value = String(ex.pka1);
+          dPka2.value = String(ex.pka2);
+          dClogp.value = String(ex.clogp);
+          updateDrug();
+        };
+      });
+
+      // Lightweight client-side SMILES ionization & lipophilicity estimator
+      document.getElementById('btn-parse-smiles').onclick = () => {
+        const sm = dSmiles.value.trim();
+        if (!sm) return;
+        const nAcid = (sm.match(/C\(=O\)O(?![A-Za-z0-9])/g) || []).length + (sm.match(/C\(=O\)\[O-\]/g) || []).length;
+        const nAmide = (sm.match(/C\(=O\)N|NC\(=O\)/g) || []).length;
+        const nN = (sm.match(/N(?!a)/g) || []).length;
+        const basicN = Math.max(0, nN - nAmide);
+        const nC = (sm.match(/C(?!l)/g) || []).length + (sm.match(/c/g) || []).length;
+        const nO = (sm.match(/O/g) || []).length + (sm.match(/o/g) || []).length;
+        const nHal = (sm.match(/Cl|Br|F/g) || []).length;
+        const estLogP = Math.max(-2.0, Math.min(7.5, 0.34 * nC - 0.58 * nO - 0.42 * nN + 0.35 * nHal - 0.4));
+
+        if (nAcid >= 2) { dMode.value = 'diacid'; dPka1.value = '4.2'; dPka2.value = '4.6'; }
+        else if (nAcid === 1 && basicN >= 1) { dMode.value = 'zwitterion'; dPka1.value = '8.4'; dPka2.value = '3.5'; }
+        else if (nAcid === 1) { dMode.value = 'acid'; dPka1.value = '4.5'; }
+        else if (basicN >= 2) { dMode.value = 'dibase'; dPka1.value = '9.5'; dPka2.value = '8.0'; }
+        else if (basicN === 1) { dMode.value = 'base'; dPka1.value = '9.1'; }
+        else { dMode.value = 'neutral'; dPka1.value = '4.0'; }
+
+        dClogp.value = estLogP.toFixed(1);
+        dName.value = `SMILES Estimate (${nC}C, ${nN}N, ${nO}O)`;
+        updateDrug();
+      };
+
+      function updateDrug() {
+        const mode = dMode.value;
+        const pka1 = Number(dPka1.value);
+        const pka2 = Number(dPka2.value);
+        const clogp = Number(dClogp.value);
+        document.getElementById('d-val-mode').textContent = mode;
+        document.getElementById('d-val-pka1').textContent = pka1.toFixed(1);
+        document.getElementById('d-val-pka2').textContent = pka2.toFixed(1);
+        document.getElementById('d-val-clogp').textContent = clogp.toFixed(1);
+
+        const phC = 7.4, phL = 4.8, kMv = 61.50;
+        let q = 0.0, kHh = 1.0;
+        if (mode === 'base') {
+          q = 1 / (1 + Math.pow(10, phC - pka1));
+          kHh = (1 + Math.pow(10, pka1 - phL)) / (1 + Math.pow(10, pka1 - phC));
+        } else if (mode === 'dibase') {
+          q = 1 / (1 + Math.pow(10, phC - pka1)) + 1 / (1 + Math.pow(10, phC - pka2));
+          kHh = (1 + Math.pow(10, pka1 - phL) + Math.pow(10, pka1 + pka2 - 2 * phL)) /
+                (1 + Math.pow(10, pka1 - phC) + Math.pow(10, pka1 + pka2 - 2 * phC));
+        } else if (mode === 'neutral') {
+          q = 0.0; kHh = 1.0;
+        } else if (mode === 'zwitterion') {
+          q = 1 / (1 + Math.pow(10, phC - 8.3)) - 1 / (1 + Math.pow(10, 3.0 - phC));
+          kHh = (1 + Math.pow(10, 3.0 - phL)) / (1 + Math.pow(10, 3.0 - phC));
+        } else if (mode === 'acid') {
+          q = -1 / (1 + Math.pow(10, pka1 - phC));
+          kHh = (1 + Math.pow(10, phL - pka1)) / (1 + Math.pow(10, phC - pka1));
+        } else if (mode === 'diacid') {
+          q = -(1 / (1 + Math.pow(10, pka1 - phC)) + 1 / (1 + Math.pow(10, pka2 - phC)));
+          kHh = 0.01;
+        }
+
+        const effLp = Math.max(-2.5, Math.min(clogp, 7.2));
+        const kMem = Math.pow(10, Math.max(-0.25, -0.25 + 0.16 * effLp + 0.30));
+        const kpLyso = kHh * kMem;
+        const logKpLyso = Math.log10(Math.max(1e-4, kpLyso));
+
+        // Compare against Lombardo 1,097 FDA IV drugs if available
+        let pctStr = 'N/A';
+        const fda = window.ATLAS_DATA && window.ATLAS_DATA.lombardo_all_fda;
+        if (fda && fda.length) {
+          const below = fda.filter(r => r.KpAcid <= logKpLyso).length;
+          pctStr = `${Math.round(100 * below / fda.length)}th pct`;
+        }
+
+        document.getElementById('drug-kpis').innerHTML = [
+          { val: `${q >= 0 ? '+' : ''}${q.toFixed(2)} e`, lbl: 'Cytosol Charge (pH 7.4)', sub: mode.toUpperCase(), cls: q > 0.5 ? 'k-rose' : (q < -0.5 ? 'k-emerald' : '') },
+          { val: kpLyso >= 1000 ? `${Math.round(kpLyso).toLocaleString()}×` : `${kpLyso.toFixed(1)}×`, lbl: 'pH 4.8 Lysosome Trap', sub: `de Duve K_HH = ${kHh >= 100 ? Math.round(kHh).toLocaleString() : kHh.toFixed(2)}×`, cls: kpLyso > 50 ? 'k-rose' : 'k-emerald' },
+          { val: pctStr, lbl: 'vs. 1,097 FDA IV Drugs', sub: `log10(Kp_Acid) = ${logKpLyso.toFixed(2)}`, cls: 'k-amber' },
+          { val: Math.abs(q) < 0.15 ? 'Zero-Sink Q=0' : (q > 0.5 && pka1 > 7.5 ? 'High Sink Risk' : 'Electro-Steered'), lbl: 'Design Class', sub: `cLogP = ${clogp.toFixed(1)}`, cls: 'k-violet' },
+        ].map(k => `
+          <div class="kpi-card ${k.cls}">
+            <div class="kpi-value">${k.val}</div>
+            <div class="kpi-label">${k.lbl}</div>
+            <div class="kpi-sub">${k.sub}</div>
+          </div>
+        `).join('');
+
+        // 6-condensate table
+        const RT = 2.578; // kJ/mol at 310.15 K
+        document.getElementById('drug-cond-tbody').innerHTML = CONDENSATE_HUBS.map(h => {
+          const logKp = -0.18 + 0.08 * effLp + 0.35 - q * (h.psi / kMv);
+          const kp = Math.pow(10, Math.max(-2.0, Math.min(4.0, logKp)));
+          const dg = -RT * Math.log(kp);
+          const verdict = kp >= 2.0 ? '<span class="badge badge-emerald">Enriched</span>'
+            : (kp <= 0.75 ? '<span class="badge badge-rose">Donnan Excluded</span>' : '<span class="badge badge-sky">Barrier-Free (~1×)</span>');
+          return `
+            <tr>
+              <td><strong>${h.name}</strong></td>
+              <td style="font-family:var(--font-mono);">${h.psi >= 0 ? '+' : ''}${h.psi.toFixed(2)} mV</td>
+              <td style="font-family:var(--font-mono);font-weight:700;">${kp.toFixed(2)}×</td>
+              <td style="font-family:var(--font-mono);">${dg >= 0 ? '+' : ''}${dg.toFixed(2)}</td>
+              <td>${verdict}</td>
+            </tr>
+          `;
+        }).join('');
+
+        let rec = '';
+        if (kpLyso > 200) {
+          rec = `<strong>High Acidic-Organelle Trapping Alert (${Math.round(kpLyso).toLocaleString()}×):</strong> Expect multi-week loading/washout hysteresis and age-dependent lysosome expansion liability. If the target has a buried Asp/Glu salt bridge (SERT, D2R, &beta;1-AR), tune primary pK<sub>a</sub> into the <strong>Goldilocks 6.5–6.8 window</strong> (e.g., 3,3-difluoropiperidine or morpholine). If the amine exits into solvent (kinases, TLR7/8, ion-channel pores), neutralize completely to <strong>Q = 0</strong> (cyclic urea / morpholin-3-one) for 14–11,376× trapping elimination.`;
+        } else if (Math.abs(q) < 0.15) {
+          rec = `<strong>Optimal Zero-Sink Profile (Q = 0):</strong> Bypasses both acidic pH 4.8 lysosomal/vesicular trapping and ±15 mV condensate Donnan barriers (|&Delta;G<sub>elec</sub>| &lt; 0.25 kJ/mol)—ideal for phosphorylated AIS Nav1.6 brushes, crowded PSD-95 spines, and macrophage Myddosomes.`;
+        } else if (q < -0.5) {
+          rec = `<strong>Anionic Phase-Steering Profile (Q = ${q.toFixed(1)}e):</strong> Completely escapes acidic lysosomal sinks (0× trap) and selectively enriches inside cationic Arg-rich hubs (SRRM2, SYN1, CaV3.2 brake), while being partially excluded from hyper-anionic PIP<sub>2</sub>/CK2 membranes unless balanced by amphiphilic &lambda; (like Atorvastatin).`;
+        } else {
+          rec = `<strong>Goldilocks Intermediate-Basicity Regime:</strong> Balanced pK<sub>a</sub> keeps lysosomal sequestration modest (${kpLyso.toFixed(1)}×) while preserving pocket H-bonding/salt-bridge capability.`;
+        }
+        document.getElementById('drug-verdict').innerHTML = `<div class="callout-title">3D Pocket Rulebook Guidance for ${dName.value}</div><p style="margin:0;">${rec}</p>`;
+      }
+
+      [dName, dMode, dPka1, dPka2, dClogp].forEach(el => el.addEventListener('input', updateDrug));
+      dMode.addEventListener('change', updateDrug);
+      updateDrug();
+    });
+  </script>
+</body>
+</html>

@@ -11,7 +11,7 @@
   <script src="https://cdn.jsdelivr.net/npm/3dmol@2.4.2/build/3Dmol-min.js" defer></script>
   <script src="assets/js/hub_data.js" defer></script>
   <script src="assets/js/studio_common.js" defer></script>
-  <script src="assets/js/viewer3d_app.js?v=3" defer></script>
+  <script src="assets/js/viewer3d_app.js?v=4" defer></script>
 </head>
 <body>
   <header id="site-topbar" class="topbar"></header>
@@ -48,17 +48,24 @@
             <button class="btn btn-sm btn-emerald" id="btn-v3d-print" title="Switch to pure-white Goodsell publication background">White Print Mode</button>
             <button class="btn btn-sm" id="btn-v3d-style" title="Toggle between Cartoon + Pocket Sticks and Goodsell All-Atom Spacefill">Style: Cartoon</button>
             <button class="btn btn-sm" id="btn-v3d-conf" title="Toggle Experimental B-Factor / Boltz-2 Provenance &amp; pLDDT Coloring">Color: Chains</button>
+            <button class="btn btn-sm" id="btn-v3d-muts" title="Highlight clinical disease mutations &amp; regulatory phosphosites">Mutants/Sites: OFF</button>
+            <button class="btn btn-sm" id="btn-v3d-ruler" title="Click any two atoms on the 3D canvas to measure exact Å distance">Å Ruler: OFF</button>
             <button class="btn btn-sm" id="btn-v3d-zoom">Zoom Pocket</button>
             <button class="btn btn-sm" id="btn-v3d-full">Full Receptor</button>
             <button class="btn btn-sm" id="btn-v3d-surf">Surface</button>
             <button class="btn btn-sm" id="btn-v3d-spin">Spin</button>
-            <button class="btn btn-sm btn-primary" id="btn-v3d-png" title="Export 300-DPI publication PNG snapshot with legend">Export 300-DPI PNG</button>
-            <a class="btn btn-sm" id="btn-v3d-dl" download>Download .pdb</a>
-            <a class="btn btn-sm" id="btn-v3d-study">Open Study →</a>
+            <button class="btn btn-sm" id="btn-v3d-share" title="Copy URL preserving exact PDB, camera angle, print mode &amp; style">Copy View Link</button>
+            <button class="btn btn-sm btn-primary" id="btn-v3d-png" title="Export 300-DPI publication PNG snapshot with legend">300-DPI PNG</button>
+            <a class="btn btn-sm" id="btn-v3d-dl" download>.pdb</a>
+            <a class="btn btn-sm" id="btn-v3d-study">Study →</a>
           </div>
         </div>
 
         <div id="v3d-prov-bar" class="prov-bar"></div>
+        <div id="v3d-pick-bar" class="prov-bar" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;padding:0.42rem 0.78rem;margin-bottom:0.6rem;">
+          <span id="v3d-pick-text" style="font-family:var(--font-mono);font-size:0.75rem;">Click any atom on the 3D structure to inspect residue &amp; B-factor (enable Å Ruler above for 2-click distance measurements).</span>
+          <button type="button" class="btn btn-sm" id="btn-v3d-clear-ruler" style="display:none;padding:0.2rem 0.55rem;font-size:0.72rem;">Clear Rulers</button>
+        </div>
 
         <div id="v3d-canvas" class="viewer-canvas"></div>
 

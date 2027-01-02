@@ -29,9 +29,78 @@
     });
   }
 
+  const FEDERATED_PILLARS = [
+    {
+      kind: 'Companion Hub',
+      badgeCls: 'badge-teal',
+      title: 'Foundational Flagship · Postsynaptic PDE4D5 / AKAP5 / PKA 80 nm Spine Signalosome',
+      sub: 'yorekms/condensate-pharmacology · 1:1 cAMP channeling, Acrodysostosis-2 & original white-BG Goodsell all-atom studio',
+      hay: 'pde4 pde4d5 akap5 pka camp spine signalosome acrodysostosis goodsell condensate-pharmacology foundational',
+      href: 'https://yorekms.github.io/condensate-pharmacology/pde4-spine-signalosome.html',
+      ext: true,
+    },
+    {
+      kind: 'Companion Hub',
+      badgeCls: 'badge-emerald',
+      title: 'Foundational Flagship · TLR4–TIRAP–TRAM–MyD88 Polymer Physics & Neonatal Sepsis Myddosome',
+      sub: 'yorekms/condensate-pharmacology · 1.0 μs CALVADOS-2 MD, Packet 1 vs Packet 2 bifurcation & 3D spacefill studio',
+      hay: 'tlr4 tirap tram myd88 myddosome neonatal sepsis packet 1 packet 2 polymer physics condensate-pharmacology',
+      href: 'https://yorekms.github.io/condensate-pharmacology/tlr4-myddosome/',
+      ext: true,
+    },
+    {
+      kind: 'Companion Hub',
+      badgeCls: 'badge-amber',
+      title: 'Foundational Flagship · TRPM8 Osmosensation & Cold-Metabolic 5-ODE Relaxation Oscillator',
+      sub: 'yorekms/trpm8-osmo-cold · 480 ns n=3 explicit-water cryo-EM MD coupled to live 5-ODE PIP2/Ca2+/thermal bursting',
+      hay: 'trpm8 osmosensation cold metabolic relaxation oscillator 5-ode pip2 ca2+ menthol cryo-em md',
+      href: 'https://yorekms.github.io/trpm8-osmo-cold/',
+      ext: true,
+    },
+    {
+      kind: 'Companion Hub',
+      badgeCls: 'badge-violet',
+      title: 'Companion Hub · Seizure Transcriptomics Workbench (Rab-Associated Pathway & Neuronal Forecasting)',
+      sub: 'yorekms/seizure-transcriptomics-workbench · Rab7 / SCN8A seizure gene networks & pathway perturbation workbench',
+      hay: 'seizure transcriptomics workbench rab7 rab scn8a epilepsy pathway analysis neuronal forecasting',
+      href: 'https://yorekms.github.io/seizure-transcriptomics-workbench/',
+      ext: true,
+    },
+    {
+      kind: 'Companion Hub',
+      badgeCls: 'badge-sky',
+      title: 'Foundational Preprints · Paper 1 (93,793-Protein IDR/LLPS Cell Atlas v3.1) & Paper 2 (61-Drug Phase-Steering)',
+      sub: 'yorekms/condensate-pharmacology · Proteome-wide IDR modulatability & phase-partitioned allosteric pharmacology',
+      hay: 'paper 1 paper 2 preprints 93793 proteome idr cell atlas v3.1 phase-partitioned allosteric pharmacology',
+      href: 'https://yorekms.github.io/condensate-pharmacology/preprints.html',
+      ext: true,
+    },
+    {
+      kind: 'Tool',
+      badgeCls: 'badge-emerald',
+      title: 'Live IDR Sequence & Drug Partitioning Biophysics Calculator',
+      sub: 'Paste any IDR sequence (NCPR, FCR, predicted Donnan voltage + phospho-switch) or score any drug vs 1,097 FDA drugs',
+      hay: 'calculator sequence ncpr fcr donnan voltage drug scorecard smiles pka clogp phosphorylation colab',
+      href: '__PREFIX__calculator.html',
+      ext: false,
+    },
+    {
+      kind: 'Briefs',
+      badgeCls: 'badge-rose',
+      title: 'NIH R01 & Manuscript Executive Briefs (Printable 1-Page PDF Handouts + BibTeX)',
+      sub: '6 flagship tracks: 80 nm CA1 Spine, RAB7A R01, SCN8A R1617Q, CACHD1/CaV3, TLR4 Myddosome & TRPM8 Oscillator',
+      hay: 'grant briefs r01 manuscript pdf citation bibtex cff johannes colton kagan trpm8 rab7 scn8a',
+      href: '__PREFIX__briefs.html',
+      ext: false,
+    },
+  ];
+
   function buildSearchIndex(D, prefix) {
     const p = prefix || '';
     const items = [];
+    for (const fp of FEDERATED_PILLARS) {
+      items.push({ ...fp, href: fp.href.replace('__PREFIX__', p) });
+    }
     if (!D) return items;
 
     for (const st of (D.studies || [])) {
@@ -99,10 +168,11 @@
       if (!navEl) return;
       const items = [
         { id: 'home',     label: 'Atlas Hub',          href: p + 'index.html' },
-        { id: 'overview', label: 'Master Synthesis',   href: p + 'overview.html' },
+        { id: 'overview', label: 'Synthesis',          href: p + 'overview.html' },
         { id: 'briefs',   label: 'Grant Briefs',       href: p + 'briefs.html' },
-        { id: 'sims',     label: 'Simulators & Cinema', href: p + 'simulations.html' },
-        { id: 'scn8a',    label: 'SCN8A Atlas',        href: p + 'scn8a-atlas.html' },
+        { id: 'calc',     label: 'Calculator',         href: p + 'calculator.html' },
+        { id: 'sims',     label: 'Cinema',             href: p + 'simulations.html' },
+        { id: 'scn8a',    label: 'SCN8A',              href: p + 'scn8a-atlas.html' },
         { id: 'cockpit',  label: 'Cockpit',            href: p + 'cockpit.html' },
         { id: 'viewer3d', label: '3D Studio',          href: p + 'viewer3d.html' },
         { id: 'gallery',  label: 'Figures',            href: p + 'gallery.html' },
@@ -396,6 +466,7 @@
             <a href="${p}index.html">Atlas Hub</a> ·
             <a href="${p}overview.html">25-Study Master Synthesis</a> ·
             <a href="${p}briefs.html">NIH R01 &amp; Grant Briefs</a> ·
+            <a href="${p}calculator.html">IDR &amp; Drug Calculator</a> ·
             <a href="${p}simulations.html">Simulators &amp; Cinema</a> ·
             <a href="${p}cockpit.html">Phase-Steering Cockpit</a> ·
             <a href="${p}viewer3d.html">3D Molecular Studio</a> ·

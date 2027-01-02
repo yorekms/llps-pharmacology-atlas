@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2027-01-02T00:39:38+00:00",
+  "generated_at": "2027-01-02T00:59:28+00:00",
   "file_count": 896,
-  "total_bytes": 515373752,
+  "total_bytes": 515378580,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -2911,8 +2911,8 @@
     },
     {
       "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_1to1_3d_assembly_studio.html",
-      "bytes": 25838,
-      "sha256": "dc6b478f53ccd4db4316d15d177efa7f9f70f36148f684afc47b71c504fdca9b"
+      "bytes": 30666,
+      "sha256": "2ea5ce4a0897d3a2d235df47084f5470e9378685dc4fb22f391a5a17cd873056"
     },
     {
       "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_crowding_mgnucleotide_cockpit.html",
