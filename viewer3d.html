@@ -11,7 +11,7 @@
   <script src="https://cdn.jsdelivr.net/npm/3dmol@2.4.2/build/3Dmol-min.js" defer></script>
   <script src="assets/js/hub_data.js" defer></script>
   <script src="assets/js/studio_common.js" defer></script>
-  <script src="assets/js/viewer3d_app.js?v=2" defer></script>
+  <script src="assets/js/viewer3d_app.js?v=3" defer></script>
 </head>
 <body>
   <header id="site-topbar" class="topbar"></header>
@@ -38,26 +38,32 @@
         <div id="v3d-struct-list"></div>
       </aside>
 
-      <div class="card" style="padding:1rem;">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;flex-wrap:wrap;margin-bottom:0.7rem;">
+      <div class="card" id="v3d-stage-card" style="padding:1rem;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;flex-wrap:wrap;margin-bottom:0.6rem;">
           <div>
             <strong id="v3d-active-title" style="font-size:1.02rem;color:#f8fafc;">Loading 3D Studio...</strong>
             <div id="v3d-active-sub" style="font-size:0.78rem;color:#94a3b8;font-family:var(--font-mono);"></div>
           </div>
           <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+            <button class="btn btn-sm btn-emerald" id="btn-v3d-print" title="Switch to pure-white Goodsell publication background">White Print Mode</button>
+            <button class="btn btn-sm" id="btn-v3d-style" title="Toggle between Cartoon + Pocket Sticks and Goodsell All-Atom Spacefill">Style: Cartoon</button>
+            <button class="btn btn-sm" id="btn-v3d-conf" title="Toggle Experimental B-Factor / Boltz-2 Provenance &amp; pLDDT Coloring">Color: Chains</button>
             <button class="btn btn-sm" id="btn-v3d-zoom">Zoom Pocket</button>
             <button class="btn btn-sm" id="btn-v3d-full">Full Receptor</button>
-            <button class="btn btn-sm" id="btn-v3d-surf">Toggle Surface</button>
+            <button class="btn btn-sm" id="btn-v3d-surf">Surface</button>
             <button class="btn btn-sm" id="btn-v3d-spin">Spin</button>
-            <a class="btn btn-sm btn-primary" id="btn-v3d-dl" download>Download .pdb</a>
+            <button class="btn btn-sm btn-primary" id="btn-v3d-png" title="Export 300-DPI publication PNG snapshot with legend">Export 300-DPI PNG</button>
+            <a class="btn btn-sm" id="btn-v3d-dl" download>Download .pdb</a>
             <a class="btn btn-sm" id="btn-v3d-study">Open Study →</a>
           </div>
         </div>
 
+        <div id="v3d-prov-bar" class="prov-bar"></div>
+
         <div id="v3d-canvas" class="viewer-canvas"></div>
 
         <div style="margin-top:0.85rem;">
-          <div class="kpi-label" style="margin-bottom:0.45rem;">Superposed Ligand Layers (Click to Show / Hide)</div>
+          <div class="kpi-label" style="margin-bottom:0.45rem;">Superposed Ligand, Metal &amp; PPI Interface Layers (Click to Show / Hide)</div>
           <div id="v3d-ligands" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0.45rem;"></div>
         </div>
       </div>

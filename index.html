@@ -36,13 +36,14 @@
         interactive physics simulators, 3D docking &amp; all-atom MD studios, downloadable CSVs, and wet-lab falsification protocols.
       </p>
       <div class="btn-row">
-        <a class="btn btn-primary" href="simulations.html">Explore Simulators &amp; 1080p MD Cinema →</a>
+        <a class="btn btn-primary" href="overview.html">25-Study Master Synthesis →</a>
+        <a class="btn btn-emerald" href="simulations.html">Simulators &amp; 1080p Cinema</a>
         <a class="btn" href="scn8a-atlas.html">SCN8A 35-Drug Atlas</a>
-        <a class="btn btn-emerald" href="cockpit.html">Interactive Phase-Steering Cockpit</a>
+        <a class="btn" href="cockpit.html">Phase-Steering Cockpit</a>
         <a class="btn" id="btn-hero-3d" href="viewer3d.html">Explore 86 3D Complexes (WebGL)</a>
         <a class="btn" id="btn-hero-figs" href="gallery.html">Browse 175 High-Res Figures</a>
-        <a class="btn" href="data-explorer.html">Interactive Charts &amp; Data Explorer</a>
-        <button class="btn" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Read Capstone Synthesis</button>
+        <a class="btn" href="data-explorer.html">Charts &amp; Data Explorer</a>
+        <button class="btn" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Capstone Synthesis</button>
       </div>
     </section>
 
@@ -154,8 +155,19 @@
     <div class="section-head" id="studies">
       <div>
         <h2 id="studies-heading">All 25 Completed Multiscale Studies (Studies 1–6 [Waves 1–6] + Studies 7–25)</h2>
-        <p>Each study has its own dedicated educational walkthrough page, interactive simulator preset, 300–350 DPI figures, 3D complexes, CSV datasets, and reproducible scripts.</p>
+        <p>Filter by research program or search by gene/drug/PDB—every study links to its walkthrough, interactive simulator, 300–350 DPI figures, 3D complexes, and open CSV datasets.</p>
       </div>
+      <a class="btn btn-sm btn-primary" href="overview.html">Open Master Compendium Table →</a>
+    </div>
+
+    <div class="filter-pill-bar" id="home-program-pills">
+      <button type="button" class="filter-pill active" data-prog="all">All 25 Studies</button>
+      <button type="button" class="filter-pill" data-prog="spine">80 nm Spine &amp; Plasticity</button>
+      <button type="button" class="filter-pill" data-prog="epilepsy">Epilepsy &amp; Channels</button>
+      <button type="button" class="filter-pill" data-prog="immunity">Innate Immunity &amp; Autoimmune</button>
+      <button type="button" class="filter-pill" data-prog="neuro">ALS, Aging &amp; Organelles</button>
+      <button type="button" class="filter-pill" data-prog="pharma">Oncology, CV &amp; Waves 1–6</button>
+      <input id="home-study-search" class="input-ctrl" type="search" placeholder="Filter studies (e.g., SCN8A, CaMKII, TLR4, FUS, HCQ)..." style="margin-left:auto;min-width:250px;" />
     </div>
 
     <section class="grid-2" id="studies-grid"></section>
@@ -250,43 +262,98 @@
         </div>
       `).join('');
 
-      // Render Study Cards
-      const grid = document.getElementById('studies-grid');
-      const cardsHtml = D.studies.map(st => {
-        const ac = st.accent || 'sky';
-        const badgeCls = ['sky','emerald','amber','violet','rose','teal'].includes(ac) ? `badge-${ac}` : 'badge-sky';
-        const pdbBtn = st.pdbs.length
-          ? `<a class="btn btn-sm" href="viewer3d.html?wave=${st.slug}">3D Viewer (${st.pdbs.length})</a>`
-          : '';
-        return `
-          <article class="study-card accent-${ac}">
-            <div>
-              <div class="badge-row" style="justify-content:space-between;margin-bottom:0.55rem;">
-                <span class="badge ${badgeCls}">${st.wave_badge}</span>
-                <span class="badge badge-emerald">${st.status}</span>
-              </div>
-              <h3 style="margin:0 0 0.4rem;font-size:1.12rem;color:#f8fafc;">${st.title}</h3>
-              <p style="margin:0 0 0.7rem;font-size:0.88rem;color:#cbd5e1;">${st.summary_one_liner}</p>
-              <div class="study-meta-strip">
-                <span class="study-meta-pill">${st.patient_scale}</span>
-                <span class="study-meta-pill">${st.figures.length} Figures</span>
-                <span class="study-meta-pill">${st.data.length} Tables</span>
-                <span class="study-meta-pill">${st.pdbs.length} 3D PDBs</span>
-                ${st.videos && st.videos.length ? `<span class="study-meta-pill">${st.videos.length} HD Movies</span>` : ''}
-                ${st.apps && st.apps.length ? `<span class="study-meta-pill">${st.apps.length} Web Apps</span>` : ''}
-                <span class="study-meta-pill">${st.reports.length} Reports/SOPs</span>
-              </div>
-            </div>
-            <div class="btn-row" style="margin-top:0.5rem;">
-              <a class="btn btn-sm btn-primary" href="studies/${st.slug}/index.html">Open Study Walkthrough →</a>
-              <a class="btn btn-sm" href="cockpit.html?preset=${st.cockpit_preset || 'hcq_mtx'}">Simulate Live</a>
-              ${pdbBtn}
-            </div>
-          </article>
-        `;
-      }).join('');
+      // Render Study Cards with Thematic Program Filters + Live Search
+      const PROGRAM_MAP = {
+        wave01_synaptic_neuropsych:                  ['spine', 'pharma'],
+        wave02_cardiovascular_statins:               ['pharma'],
+        wave03_nuclear_receptor_oncology:            ['pharma'],
+        wave04_tki_cmgc_kinases:                     ['pharma'],
+        wave05_channelome_arrhythmia:                ['epilepsy', 'pharma'],
+        wave06_airway_autoimmune:                    ['immunity', 'pharma'],
+        study07_scn8a_nav16_channelopathy:           ['epilepsy'],
+        study08_nlrp3_inflammasome:                  ['immunity'],
+        study09_cgas_sting_savi:                     ['immunity'],
+        study10_tau_tdp43_aging:                     ['neuro'],
+        study11_npm1c_aml_cbody:                     ['pharma'],
+        study12_prkar1a_flc_ar_polyq:                ['pharma'],
+        study13_bioelectric_batteries:               ['epilepsy'],
+        study14_larp1_mato_omm:                      ['neuro'],
+        study15_channelome_phospho:                  ['epilepsy'],
+        study16_anesthetics_synaptic_gnomad:         ['spine'],
+        study17_kcnh1_v643m_epilepsy:                ['epilepsy'],
+        study18_simp2_signaling_atlas:               ['spine'],
+        study19_fus_als_g3bp1_sg:                    ['neuro'],
+        study20_bioelectric_vsd_coupling:            ['epilepsy'],
+        study21_nav16_r1617q_vsd_ais:                ['epilepsy'],
+        study22_rab7a_c5orf51_endosomal_r01:         ['spine', 'epilepsy'],
+        study23_cachd1_cav3_ihka_epilepsy:           ['epilepsy'],
+        study24_tlr4_myddosome_pip2_sepsis:          ['immunity'],
+        study25_ca1_80nm_spine_crowding_mgnucleotides: ['spine']
+      };
 
-      grid.innerHTML = cardsHtml;
+      const grid = document.getElementById('studies-grid');
+      const pillBar = document.getElementById('home-program-pills');
+      const homeSearch = document.getElementById('home-study-search');
+      let activeProg = 'all';
+
+      function renderStudies() {
+        const q = (homeSearch && homeSearch.value || '').trim().toLowerCase();
+        const filtered = D.studies.filter(st => {
+          const progs = PROGRAM_MAP[st.slug] || ['pharma'];
+          if (activeProg !== 'all' && !progs.includes(activeProg)) return false;
+          if (q) {
+            const hay = `${st.wave_badge} ${st.title} ${st.subtitle} ${st.summary_one_liner} ${st.patient_scale}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        grid.innerHTML = filtered.map(st => {
+          const ac = st.accent || 'sky';
+          const badgeCls = ['sky','emerald','amber','violet','rose','teal'].includes(ac) ? `badge-${ac}` : 'badge-sky';
+          const pdbBtn = st.pdbs.length
+            ? `<a class="btn btn-sm" href="viewer3d.html?wave=${st.slug}">3D Viewer (${st.pdbs.length})</a>`
+            : '';
+          return `
+            <article class="study-card accent-${ac}">
+              <div>
+                <div class="badge-row" style="justify-content:space-between;margin-bottom:0.55rem;">
+                  <span class="badge ${badgeCls}">${st.wave_badge}</span>
+                  <span class="badge badge-emerald">${st.status}</span>
+                </div>
+                <h3 style="margin:0 0 0.4rem;font-size:1.12rem;color:#f8fafc;">${st.title}</h3>
+                <p style="margin:0 0 0.7rem;font-size:0.88rem;color:#cbd5e1;">${st.summary_one_liner}</p>
+                <div class="study-meta-strip">
+                  <span class="study-meta-pill">${st.patient_scale}</span>
+                  <span class="study-meta-pill">${st.figures.length} Figures</span>
+                  <span class="study-meta-pill">${st.data.length} Tables</span>
+                  <span class="study-meta-pill">${st.pdbs.length} 3D PDBs</span>
+                  ${st.videos && st.videos.length ? `<span class="study-meta-pill">${st.videos.length} HD Movies</span>` : ''}
+                  ${st.apps && st.apps.length ? `<span class="study-meta-pill">${st.apps.length} Web Apps</span>` : ''}
+                  <span class="study-meta-pill">${st.reports.length} Reports/SOPs</span>
+                </div>
+              </div>
+              <div class="btn-row" style="margin-top:0.5rem;">
+                <a class="btn btn-sm btn-primary" href="studies/${st.slug}/index.html">Open Study Walkthrough →</a>
+                <a class="btn btn-sm" href="cockpit.html?preset=${st.cockpit_preset || 'hcq_mtx'}">Simulate Live</a>
+                ${pdbBtn}
+              </div>
+            </article>
+          `;
+        }).join('') || '<div class="card"><p style="margin:0;color:#94a3b8;">No matching studies. Clear the search box or switch program filter.</p></div>';
+      }
+
+      if (pillBar) {
+        pillBar.querySelectorAll('.filter-pill').forEach(btn => {
+          btn.onclick = () => {
+            activeProg = btn.dataset.prog;
+            pillBar.querySelectorAll('.filter-pill').forEach(b => b.classList.toggle('active', b === btn));
+            renderStudies();
+          };
+        });
+      }
+      if (homeSearch) homeSearch.oninput = renderStudies;
+      renderStudies();
     });
   </script>
 </body>

@@ -177,6 +177,7 @@
             caption: vd.caption,
             size_str: vd.size_str,
             src: vd.path,
+            poster: vd.poster || '',
             studyHref: `studies/${st.slug}/index.html`
           });
         });
@@ -234,7 +235,7 @@
         document.getElementById('videos-grid').innerHTML = allVids.map(v => `
           <article class="card" data-suite="${v.suite}" style="padding:0.95rem;">
             <div class="vid-frame">
-              <video controls preload="none" playsinline>
+              <video controls preload="none" playsinline${v.poster ? ` poster="${v.poster}"` : ''}>
                 <source src="${v.src}" type="video/mp4" />
               </video>
             </div>

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>25-Study Master Synthesis — Pragmatic LLPS &amp; IDR Pharmacology Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/studio.css" />
+  <script src="assets/js/hub_data.js" defer></script>
+  <script src="assets/js/studio_common.js" defer></script>
+  <style>
+    .prog-card {
+      background: linear-gradient(155deg, #141f35, #0f172a);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--sky);
+      border-radius: 15px;
+      padding: 1.25rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .prog-card.p-emerald { border-top-color: var(--emerald); }
+    .prog-card.p-amber { border-top-color: var(--amber); }
+    .prog-card.p-violet { border-top-color: var(--violet); }
+    .prog-card.p-rose { border-top-color: var(--rose); }
+    .prog-card.p-teal { border-top-color: var(--teal); }
+    .prog-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+      margin: 0.35rem 0;
+    }
+    .prog-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.24rem 0.56rem;
+      border-radius: 7px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border-bright);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      text-decoration: none !important;
+    }
+    .prog-chip:hover { border-color: var(--sky); color: #fff; background: rgba(56, 189, 248, 0.16); }
+    .pipeline-banner {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.10), rgba(56, 189, 248, 0.10));
+      border: 1px dashed rgba(56, 189, 248, 0.55);
+      border-radius: 12px;
+      padding: 0.75rem 0.95rem;
+      font-size: 0.81rem;
+      color: #bae6fd;
+    }
+    .law-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 0.95rem;
+    }
+    .law-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--sky);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+    }
+    .law-num {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--sky);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .law-card h3 { margin: 0.25rem 0 0.45rem; font-size: 0.97rem; color: #f8fafc; }
+    .law-card p { margin: 0; font-size: 0.84rem; color: #cbd5e1; }
+    .comp-tbl td { font-size: 0.80rem; }
+  </style>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <!-- EXECUTIVE HERO -->
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-emerald" id="ov-badge-studies">25 Completed Multiscale Studies</span>
+        <span class="badge badge-sky" id="ov-badge-md">19.74 &mu;s Explicit OpenMM MD (967 Runs)</span>
+        <span class="badge badge-violet" id="ov-badge-pdbs">86 WebGL 3D PDBs · 6 Boltz-2 Co-Folded PPIs</span>
+        <span class="badge badge-amber" id="ov-badge-assets">175 Plates · 38 Studios · 32 HD Movies · 892 SHA-256 Files</span>
+      </div>
+      <h1>Master Synthesis: Five Flagship Programs &amp; Universal Biophysical Laws Across All 25 Studies</h1>
+      <p class="lead">
+        A single executive map uniting every simulation campaign, crystal/cryo-EM structure, <strong>Boltz-2</strong> co-folded protein–protein interface,
+        and clinical drug redesign in the Pragmatic LLPS &amp; IDR Pharmacology Atlas—designed for collaborators, NIH R01 reviewers, and rapid cross-study discovery.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#flagship-programs">Jump to 5 Flagship Programs ↓</a>
+        <a class="btn btn-emerald" href="#master-compendium">Searchable 25-Study Compendium Table ↓</a>
+        <a class="btn" href="viewer3d.html?print=1">Open 86-PDB Pure-White Print Studio ↗</a>
+        <a class="btn" href="simulations.html">Open 38 Studios &amp; 32 HD Movies →</a>
+        <button type="button" class="btn" id="btn-ov-search">Global Search (Ctrl+K)</button>
+      </div>
+    </section>
+
+    <!-- LIVE KPI STRIP -->
+    <section class="kpi-grid" id="ov-kpis"></section>
+
+    <!-- SECTION 1: FIVE FLAGSHIP PROGRAMS -->
+    <div class="section-head" id="flagship-programs">
+      <div>
+        <h2>1. Five Flagship Research Programs</h2>
+        <p>Every study grouped by biological domain, translational target, and shared multiscale simulation engine.</p>
+      </div>
+    </div>
+
+    <section class="grid-2">
+      <!-- Program I: 80 nm CA1 Dendritic Spine -->
+      <article class="prog-card p-teal">
+        <div>
+          <div class="badge-row" style="justify-content:space-between;margin-bottom:0.45rem;">
+            <span class="badge badge-teal">Program I · Flagship Spine &amp; Synaptic Plasticity</span>
+            <span class="badge badge-emerald">5 Studies + Sim_P28 Active</span>
+          </div>
+          <h3 style="margin:0.15rem 0 0.45rem;font-size:1.15rem;color:#f8fafc;">80 nm CA1 Excitatory Dendritic Spine, Endosomal Sorting &amp; Synaptic Plasticity</h3>
+          <p style="margin:0 0 0.6rem;font-size:0.87rem;color:#cbd5e1;">
+            Integrates explicit <strong>108.6 mg/mL</strong> 18-protein CA1 spine crowding, exact <strong>Mg²⁺</strong>-chelated <strong>GMP/GDP/GTP/cAMP</strong> Donnan sorting
+            (<strong>−22.4%**</strong> basal &amp; <strong>−31.9%*</strong> <strong>42 °C</strong> seizure PSD GTP depletion vs. <strong>+40.7%</strong> LTP <strong>AKAP5–AC5</strong> rim fueling),
+            <strong>1,667×</strong> Facilitated-Sink cAMP firewalls, <strong>RAB7A/C5orf51</strong> <strong>9X2L</strong> Switch-I clamping (<strong>2.21×**</strong>) driving <strong>4.0–4.8×</strong> <strong>GluN2B</strong> retention in <strong>PSD-95</strong>,
+            and bidirectional excitatory vs. inhibitory anesthetic bifurcation.
+          </p>
+          <div class="prog-list">
+            <a class="prog-chip" href="studies/wave01_synaptic_neuropsych/index.html">Study 1 · SYN1 / PSD-95 / SSRIs</a>
+            <a class="prog-chip" href="studies/study16_anesthetics_synaptic_gnomad/index.html">Study 16 · Synaptic Anesthetics</a>
+            <a class="prog-chip" href="studies/study18_simp2_signaling_atlas/index.html">Study 18 · 80 nm cAMP Firewall</a>
+            <a class="prog-chip" href="studies/study22_rab7a_c5orf51_endosomal_r01/index.html">Study 22 · RAB7A / C5orf51 R01</a>
+            <a class="prog-chip" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/index.html">Study 25 · 80 nm Spine &amp; Mg·GTP</a>
+          </div>
+        </div>
+        <div class="pipeline-banner">
+          <strong>Active GPU Pipeline Slot — <code>Sim_P28</code> (Running on 3-GPU Fleet):</strong>
+          Closed-Loop <strong>80 nm</strong> CA1 Spine Phase 2 integrating <strong>Study 25</strong>'s verified <strong>Sim_P27_to_Sim_P28_CA1_80nm_Spine_Parameter_Handoff.json</strong>
+          (<strong>Mg·GTP</strong>/<strong>Mg·GDP</strong>/<strong>cAMP</strong> core-vs-rim partition factors &amp; <strong>42 °C</strong> seizure phase inversion) — ready to slot in as <strong>Study 26</strong>.
+        </div>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_whitebg_pdb_and_4d_studio.html" target="_blank" rel="noopener">Pure-White CA1 Spine PDB Studio ↗</a>
+          <a class="btn btn-sm" href="https://yorekms.github.io/condensate-pharmacology/pde4-spine-signalosome.html" target="_blank" rel="noopener">PDE4D5 Signalosome Hub ↗</a>
+        </div>
+      </article>
+
+      <!-- Program II: Precision Epilepsy & Bioelectric Channelopathies -->
+      <article class="prog-card p-amber">
+        <div>
+          <div class="badge-row" style="justify-content:space-between;margin-bottom:0.45rem;">
+            <span class="badge badge-amber">Program II · Precision Epilepsy &amp; Bioelectricity</span>
+            <span class="badge badge-emerald">8 Completed Studies</span>
+          </div>
+          <h3 style="margin:0.15rem 0 0.45rem;font-size:1.15rem;color:#f8fafc;">Ion Channelopathies (<strong>SCN8A</strong>, <strong>KCNH1</strong>, <strong>CaV3.2/CACHD1</strong>) &amp; Bioelectric Batteries</h3>
+          <p style="margin:0 0 0.6rem;font-size:0.87rem;color:#cbd5e1;">
+            Establishes that inner-leaflet condensates generate <strong>±28–43 mV</strong> (<strong>85.8 mV</strong> swing) PME Donnan batteries that mechanically stroke embedded <strong>S4</strong> voltage sensors:
+            <strong>−40e</strong> pulls WT Human <strong>Nav1.6</strong> (<strong>8FHD</strong>) <strong>DIV S4</strong> <strong>+3.40 Å*</strong> inward across <strong>F1561</strong>, whereas epilepsy <strong>p.R1617Q</strong> breaks &amp; inverts coupling (<strong>+4.63 Å**</strong>).
+            Unites <strong>620 ns</strong> <strong>SCN8A</strong> WT + 9 DEE mutants (<strong>3,367</strong> Vina runs, <strong>ROC 1.000</strong>), <strong>KCNH1 p.V643M</strong> ictal pH 6.4 sulfur-imidazolium clamp (<strong>96.1%</strong>),
+            and <strong>CACHD1 × CaV3.2</strong> <strong>47×</strong> selectivity + <strong>9AYG M1549V</strong> gate locking (<strong>−3.91 Å**</strong>).
+          </p>
+          <div class="prog-list">
+            <a class="prog-chip" href="studies/wave05_channelome_arrhythmia/index.html">Study 5 · Channelome &amp; CFTR</a>
+            <a class="prog-chip" href="studies/study07_scn8a_nav16_channelopathy/index.html">Study 7 · SCN8A 35-Drug Atlas</a>
+            <a class="prog-chip" href="studies/study13_bioelectric_batteries/index.html">Study 13 · Batteries v1 (85.8 mV)</a>
+            <a class="prog-chip" href="studies/study15_channelome_phospho/index.html">Study 15 · PKA Switchboard</a>
+            <a class="prog-chip" href="studies/study17_kcnh1_v643m_epilepsy/index.html">Study 17 · KCNH1 p.V643M</a>
+            <a class="prog-chip" href="studies/study20_bioelectric_vsd_coupling/index.html">Study 20 · 4G7V VSD Coupling</a>
+            <a class="prog-chip" href="studies/study21_nav16_r1617q_vsd_ais/index.html">Study 21 · 8FHD Nav1.6 R1617Q</a>
+            <a class="prog-chip" href="studies/study23_cachd1_cav3_ihka_epilepsy/index.html">Study 23 · CACHD1 × CaV3 IHKA</a>
+          </div>
+        </div>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="scn8a-atlas.html">SCN8A 35-Drug Portal →</a>
+          <a class="btn btn-sm" href="studies/study21_nav16_r1617q_vsd_ais/index.html">Nav1.6 p.R1617Q Study →</a>
+          <a class="btn btn-sm" href="studies/study23_cachd1_cav3_ihka_epilepsy/index.html">CACHD1 × CaV3 Study →</a>
+        </div>
+      </article>
+
+      <!-- Program III: Innate Immunity & Autoimmunity -->
+      <article class="prog-card p-emerald">
+        <div>
+          <div class="badge-row" style="justify-content:space-between;margin-bottom:0.45rem;">
+            <span class="badge badge-emerald">Program III · Innate Immunity &amp; Sepsis</span>
+            <span class="badge badge-emerald">4 Completed Studies</span>
+          </div>
+          <h3 style="margin:0.15rem 0 0.45rem;font-size:1.15rem;color:#f8fafc;">TLR4 Myddosome × <strong>PIP2</strong>, <strong>NLRP3</strong> Inflammasome, <strong>cGAS–STING</strong> &amp; Autoimmune Phase-Steering</h3>
+          <p style="margin:0 0 0.6rem;font-size:0.87rem;color:#cbd5e1;">
+            Maps how membrane electrostatics and ionic stress gate innate-immune oligomers: <strong>60 mM</strong> acidotic sepsis amplifies the <strong>TIRAP–PIP2</strong> Myddosome Donnan potential <strong>9.3×</strong> (<strong>−7.07 mV</strong>,
+            enriching <strong>Atorvastatin</strong> <strong>+22%*</strong> while excluding dianionic <strong>Eritoran</strong>), <strong>MYD88 L265P</strong> rigidifies <strong>2Z5V</strong> CD/AA-loops (<strong>−21.8%*</strong>/<strong>−23.8%**</strong>), <strong>60 mM K+</strong> efflux ignites <strong>>500×</strong>
+            <strong>NLRP3</strong> <strong>FISNA-IDR</strong> condensation, <strong>≥50 bp</strong> dsDNA switches <strong>cGAS</strong> with an <strong>18.0 mV</strong> dipole flip vs. <strong>NLRP3</strong>, and <strong>(S)-HCQ_M7_3F_Morph3One</strong> cuts retinal trapping <strong>11,376×</strong>.
+          </p>
+          <div class="prog-list">
+            <a class="prog-chip" href="studies/wave06_airway_autoimmune/index.html">Study 6 · Airway &amp; HCQ / MTX-Glu5</a>
+            <a class="prog-chip" href="studies/study08_nlrp3_inflammasome/index.html">Study 8 · NLRP3 Inflammasome</a>
+            <a class="prog-chip" href="studies/study09_cgas_sting_savi/index.html">Study 9 · cGAS–STING SAVI</a>
+            <a class="prog-chip" href="studies/study24_tlr4_myddosome_pip2_sepsis/index.html">Study 24 · TLR4 Myddosome Sepsis</a>
+          </div>
+        </div>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="studies/study24_tlr4_myddosome_pip2_sepsis/index.html">TLR4 Myddosome Study →</a>
+          <a class="btn btn-sm" href="https://yorekms.github.io/condensate-pharmacology/tlr4-myddosome/" target="_blank" rel="noopener">Foundational Myddosome Studio ↗</a>
+        </div>
+      </article>
+
+      <!-- Program IV: ALS, Amyloid Aging & Mitochondrial Contact Sites -->
+      <article class="prog-card p-violet">
+        <div>
+          <div class="badge-row" style="justify-content:space-between;margin-bottom:0.45rem;">
+            <span class="badge badge-violet">Program IV · Neurodegeneration &amp; Organelles</span>
+            <span class="badge badge-emerald">3 Completed Studies</span>
+          </div>
+          <h3 style="margin:0.15rem 0 0.45rem;font-size:1.15rem;color:#f8fafc;">ALS6 <strong>FUS/Kapβ2</strong>, <strong>G3BP1</strong> Stress Granules, <strong>Tau/TDP-43</strong> Aging &amp; <strong>LARP1</strong> OMM MATOs</h3>
+          <p style="margin:0 0 0.6rem;font-size:0.87rem;color:#cbd5e1;">
+            Quantifies liquid-to-solid condensate pathology and rescue mechanics: ALS6 <strong>FUS R521C+P525L</strong> loses <strong>45.5%</strong> <strong>4FDD</strong> <strong>Kapβ2</strong> PY-NLS contacts (<strong>p=0.0005</strong>),
+            neutral amphiphilic <strong>Lipoamide</strong> dissolves <strong>G3BP1+RNA</strong> stress granules <strong>−24.2%*</strong> (<strong>p=0.0145*</strong>), <strong>CK1 pS409/pS410</strong> acts as a <strong>−58.3%</strong> liquid brake on <strong>TDP-43</strong>
+            while <strong>I308P</strong> unzips <strong>5O3L</strong> Tau PHF6 (<strong>p=0.00122</strong>), and <strong>5'TOP</strong> mRNA nucleates <strong>2.08×</strong> <strong>LARP1</strong> mitochondrial MATOs dissolved by <strong>mTORC1 6pS</strong> alongside <strong>4BEJ</strong> <strong>DRP1</strong> encephalopathy mapping.
+          </p>
+          <div class="prog-list">
+            <a class="prog-chip" href="studies/study10_tau_tdp43_aging/index.html">Study 10 · Tau &amp; TDP-43 Aging</a>
+            <a class="prog-chip" href="studies/study14_larp1_mato_omm/index.html">Study 14 · LARP1 MATOs &amp; DRP1</a>
+            <a class="prog-chip" href="studies/study19_fus_als_g3bp1_sg/index.html">Study 19 · FUS ALS6 &amp; G3BP1 SG</a>
+          </div>
+        </div>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="studies/study19_fus_als_g3bp1_sg/index.html">FUS / G3BP1 ALS Study →</a>
+          <a class="btn btn-sm" href="studies/study10_tau_tdp43_aging/index.html">Tau / TDP-43 Study →</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Program V Full Width -->
+    <article class="prog-card p-rose" style="margin-top:1.1rem;">
+      <div>
+        <div class="badge-row" style="justify-content:space-between;margin-bottom:0.45rem;">
+          <span class="badge badge-rose">Program V · Clinical Phase-Steering Pharmacology, Oncology &amp; Ancestry PGx</span>
+          <span class="badge badge-emerald">5 Completed Studies · 1,097 FDA Drugs · 2,540 n=5 Vina Runs</span>
+        </div>
+        <h3 style="margin:0.15rem 0 0.45rem;font-size:1.15rem;color:#f8fafc;">6-Wave Clinical Phase-Steering (<strong>V_d,ss</strong>), <strong>NPM1c+</strong> AML C-Bodies, <strong>PRKAR1A/FLC</strong>, <strong>AR-PolyQ</strong> &amp; <strong>DYRK1A</strong> Kinases</h3>
+        <p style="margin:0 0 0.65rem;font-size:0.87rem;color:#cbd5e1;">
+          Proves across <strong>1,097</strong> empirical human IV drugs (<strong>Lombardo</strong>) that condensate/acidic-organelle partitioning beats <strong>cLogP</strong> in <strong>6/6</strong> clinical waves (<strong>ρ = 0.503 vs 0.305, p = 1.64×10⁻⁷¹</strong>).
+          Delivers zero-penalty <strong>Q = 0</strong> kinase/oncology redesigns (<strong>Imatinib_M7_CyclicUrea</strong>, <strong>IMAT_MOD1</strong> <strong>2.4–3.8×</strong> C-body/speckle escape, <strong>Abemaciclib_33diF_Pip</strong> <strong>69×</strong> selectivity),
+          <strong>NPM1c+</strong> <strong>1,091×</strong> AML nuclear C-bodies &amp; <strong>4GQ6</strong> Menin resistance mutants (<strong>M327I</strong>/<strong>G331R</strong>), <strong>4WB7</strong> FLC <strong>2.59×</strong> J-domain propeller, <strong>19Q→46Q</strong> ancestry <strong>AR-PolyQ</strong> scaling,
+          and <strong>11</strong> documented rodent-to-human IDR translation traps.
+        </p>
+        <div class="prog-list">
+          <a class="prog-chip" href="studies/wave02_cardiovascular_statins/index.html">Study 2 · CV &amp; Statin Sinks</a>
+          <a class="prog-chip" href="studies/wave03_nuclear_receptor_oncology/index.html">Study 3 · ER+ / AR Oncology</a>
+          <a class="prog-chip" href="studies/wave04_tki_cmgc_kinases/index.html">Study 4 · TKIs &amp; DYRK1A 13-His</a>
+          <a class="prog-chip" href="studies/study11_npm1c_aml_cbody/index.html">Study 11 · NPM1c+ AML C-Bodies</a>
+          <a class="prog-chip" href="studies/study12_prkar1a_flc_ar_polyq/index.html">Study 12 · PRKAR1A / FLC / AR-PolyQ</a>
+        </div>
+      </div>
+      <div class="btn-row" style="margin:0;">
+        <a class="btn btn-sm btn-primary" href="cockpit.html">26-Preset Phase-Steering Cockpit →</a>
+        <a class="btn btn-sm" href="data-explorer.html">1,097-Drug Interactive Explorer →</a>
+        <button type="button" class="btn btn-sm" onclick="AtlasUI.openReport('studies/capstone/reports/CAPSTONE_6WAVE_MASTER_SYNTHESIS.md', 'Capstone 6-Wave Master Synthesis')">Read 6-Wave Capstone Synthesis</button>
+      </div>
+    </article>
+
+    <!-- SECTION 2: FIVE UNIVERSAL BIOPHYSICAL LAWS -->
+    <div class="section-head" id="universal-laws">
+      <div>
+        <h2>2. Five Cross-Program Biophysical Laws &amp; Design Rules</h2>
+        <p>Quantitative principles replicated across independent CALVADOS-2, explicit-water PME all-atom MD, and human clinical pharmacokinetic cohorts.</p>
+      </div>
+    </div>
+
+    <section class="law-grid">
+      <div class="law-card">
+        <div class="law-num">Law 1 · Condensate Electrostatics</div>
+        <h3>Universal Donnan NCPR Voltage (<strong>R² = 0.966</strong>)</h3>
+        <p>Membraneless condensates carry <strong>−18 mV</strong> to <strong>+14 mV</strong> Donnan potentials set directly by net charge per residue (<strong>NCPR</strong>) and tunable on demand by phosphorylation (<strong>CK2</strong>, <strong>PKA</strong>, <strong>CaMKII</strong>) or ionic/pH stress (<strong>60 ↔ 300 mM</strong>).</p>
+      </div>
+      <div class="law-card" style="border-left-color:var(--rose);">
+        <div class="law-num" style="color:var(--rose);">Law 2 · Acidic Organelle Sink</div>
+        <h3>De Duve Protonation Trap (<strong>1×</strong> to <strong>353,000×</strong>)</h3>
+        <p>Monobasic (<strong>pK_a 8.5–10</strong>) and dibasic amines (<strong>Chloroquine</strong>/<strong>HCQ</strong>) sequester quadratically inside <strong>pH 4.8</strong> lysosomes &amp; synaptic vesicles, explaining multi-week SSRI/antipsychotic hysteresis and retinal/lung toxicity.</p>
+      </div>
+      <div class="law-card" style="border-left-color:var(--emerald);">
+        <div class="law-num" style="color:var(--emerald);">Law 3 · 3D Pocket Rulebook</div>
+        <h3>Goldilocks <strong>pK_a 6.5–6.8</strong> vs. True <strong>Q = 0</strong></h3>
+        <p>Buried-Asp GPCRs/transporters (<strong>SERT</strong>, <strong>D2R</strong>, <strong>β1-AR</strong>) require Goldilocks <strong>pK_a 6.5–6.8</strong> to preserve <strong>2.8 Å</strong> salt bridges while cutting trapping <strong>3–8×</strong>; solvent-exit kinases, <strong>TLR7/8</strong>, and ion-channel pores tolerate true <strong>Q = 0</strong> with <strong>0%</strong> sink loss.</p>
+      </div>
+      <div class="law-card" style="border-left-color:var(--amber);">
+        <div class="law-num" style="color:var(--amber);">Law 4 · Bioelectric Coupling</div>
+        <h3>Condensate-to-VSD Mechanical Gating</h3>
+        <p>Inner-leaflet condensates generate <strong>72–86 mV</strong> transmembrane swings in explicit POPC PME bilayers, directly pulling WT <strong>Nav1.6</strong> (<strong>8FHD</strong>) <strong>DIV S4</strong> <strong>+3.40 Å*</strong> across <strong>F1561</strong>—a coupling broken &amp; inverted by epilepsy <strong>p.R1617Q</strong> (<strong>+4.63 Å**</strong>).</p>
+      </div>
+      <div class="law-card" style="border-left-color:var(--teal);">
+        <div class="law-num" style="color:var(--teal);">Law 5 · Crowded Spine Metabolites</div>
+        <h3><strong>Mg²⁺</strong>-Nucleotide Sorting &amp; <strong>42 °C</strong> Inversion</h3>
+        <p>At physiological <strong>108.6 mg/mL</strong> spine crowding, the polyanionic PSD core depletes <strong>Mg·GTP²⁻</strong> vs. <strong>Mg·GDP¹⁻</strong> (<strong>−22.4%**</strong> rest, <strong>0.68:1</strong> at <strong>42 °C*</strong>) while the LTP <strong>AKAP5–AC5</strong> rim flips <strong>+40.7%</strong> (<strong>14.1:1</strong>) and concentrates <strong>cAMP¹⁻</strong> right at PKA.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: MASTER 25-STUDY COMPENDIUM TABLE -->
+    <div class="section-head" id="master-compendium">
+      <div>
+        <h2>3. Complete 25-Study Master Compendium (Searchable &amp; Exportable)</h2>
+        <p>Filter by program or keyword, inspect all <strong>25</strong> completed studies side by side, or download the compendium as CSV.</p>
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm btn-emerald" id="btn-export-compendium">Download 25-Study CSV</button>
+      </div>
+    </div>
+
+    <div class="filter-pill-bar" id="ov-table-filters">
+      <button type="button" class="filter-pill active" data-prog="all">All 25 Studies</button>
+      <button type="button" class="filter-pill" data-prog="Program I">Program I · 80 nm Spine &amp; Plasticity</button>
+      <button type="button" class="filter-pill" data-prog="Program II">Program II · Epilepsy &amp; Bioelectricity</button>
+      <button type="button" class="filter-pill" data-prog="Program III">Program III · Innate Immunity</button>
+      <button type="button" class="filter-pill" data-prog="Program IV">Program IV · ALS, Aging &amp; Organelles</button>
+      <button type="button" class="filter-pill" data-prog="Program V">Program V · Clinical Pharma &amp; Oncology</button>
+      <input id="ov-table-search" class="input-ctrl" type="search" placeholder="Filter table (gene, PDB, drug, voltage)..." style="margin-left:auto;min-width:240px;" />
+    </div>
+
+    <div class="card" style="padding:0.9rem;">
+      <div class="table-wrap" style="max-height:680px;overflow-y:auto;">
+        <table class="data-table comp-tbl">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Program</th>
+              <th>Study &amp; Targets</th>
+              <th>Clinical / Biological Scale</th>
+              <th>Assets</th>
+              <th>Headline Discovery</th>
+              <th>Quick Launch</th>
+            </tr>
+          </thead>
+          <tbody id="ov-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('overview', '');
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('');
+
+      const btnOvSearch = document.getElementById('btn-ov-search');
+      if (btnOvSearch) btnOvSearch.onclick = () => AtlasUI.openSearch && AtlasUI.openSearch();
+
+      const D = window.ATLAS_DATA;
+      if (!D) return;
+
+      const nStudies = D.kpis.registered_studies || D.studies.length;
+      const cgSlabs = D.kpis.total_completed_slabs_with_n3 || 626;
+      const aaRuns = D.kpis.total_allatom_runs || 341;
+      const totRuns = D.kpis.total_combined_md_runs || (cgSlabs + aaRuns);
+      const totUs = ((D.kpis.total_combined_md_ns || 19739) / 1000).toFixed(2);
+      const nPdbs = D.kpis.total_pdbs || D.pdbs.length;
+      const nBoltz = (D.pdbs || []).filter(p => p.provenance === 'boltz2').length;
+      const nFigs = D.kpis.total_figures || D.figures.length;
+      const nVids = D.kpis.total_videos || 32;
+      const nApps = D.kpis.total_apps || 34;
+      const nFiles = D.kpis.manifest_file_count || 892;
+
+      const setTxt = (id, t) => { const e = document.getElementById(id); if (e) e.textContent = t; };
+      setTxt('ov-badge-studies', `${nStudies} Completed Multiscale Studies`);
+      setTxt('ov-badge-md', `${totUs} μs Explicit OpenMM MD (${totRuns} Runs)`);
+      setTxt('ov-badge-pdbs', `${nPdbs} WebGL 3D PDBs · ${nBoltz} Boltz-2 Co-Folded PPIs`);
+      setTxt('ov-badge-assets', `${nFigs} Plates · ${nApps + 4} Studios · ${nVids} HD Movies · ${nFiles} SHA-256 Files`);
+
+      const kpis = [
+        { val: `${nStudies} Studies`, lbl: '5 Flagship Programs', sub: 'Waves 1–6 + Studies 7–25 (+ Sim_P28 active)', cls: 'k-emerald' },
+        { val: `${totUs} μs`, lbl: 'Explicit GPU MD', sub: `${cgSlabs} CALVADOS-2 + ${aaRuns} All-Atom runs`, cls: '' },
+        { val: `${nPdbs} PDBs`, lbl: '3D Complexes (WebGL)', sub: `${nPdbs - nBoltz} Experimental + ${nBoltz} Boltz-2 PPIs`, cls: 'k-violet' },
+        { val: '5,907 Runs', lbl: 'AutoDock Vina Audits', sub: '2,540 n=5 LLPS/PPI + 3,367 SCN8A (ROC 1.0)', cls: 'k-amber' },
+        { val: `${nApps + 4} / ${nVids}`, lbl: 'Studios & 1080p Movies', sub: 'Pure-White Print & 4D MD interactive suites', cls: 'k-teal' },
+        { val: `${nFiles}`, lbl: 'SHA-256 Verified Files', sub: `${nFigs} audited 300–350 DPI plates (${D.kpis.manifest_total_mb || 495.76} MB)`, cls: 'k-rose' },
+      ];
+      document.getElementById('ov-kpis').innerHTML = kpis.map(k => `
+        <div class="kpi-card ${k.cls}">
+          <div class="kpi-value">${k.val}</div>
+          <div class="kpi-label">${k.lbl}</div>
+          <div class="kpi-sub">${k.sub}</div>
+        </div>
+      `).join('');
+
+      const PROG_OF_SLUG = {
+        wave01_synaptic_neuropsych:                  'Program I · Spine & Plasticity',
+        study16_anesthetics_synaptic_gnomad:         'Program I · Spine & Plasticity',
+        study18_simp2_signaling_atlas:               'Program I · Spine & Plasticity',
+        study22_rab7a_c5orf51_endosomal_r01:         'Program I · Spine & Plasticity',
+        study25_ca1_80nm_spine_crowding_mgnucleotides: 'Program I · Spine & Plasticity',
+        wave05_channelome_arrhythmia:                'Program II · Epilepsy & Bioelectricity',
+        study07_scn8a_nav16_channelopathy:           'Program II · Epilepsy & Bioelectricity',
+        study13_bioelectric_batteries:               'Program II · Epilepsy & Bioelectricity',
+        study15_channelome_phospho:                  'Program II · Epilepsy & Bioelectricity',
+        study17_kcnh1_v643m_epilepsy:                'Program II · Epilepsy & Bioelectricity',
+        study20_bioelectric_vsd_coupling:            'Program II · Epilepsy & Bioelectricity',
+        study21_nav16_r1617q_vsd_ais:                'Program II · Epilepsy & Bioelectricity',
+        study23_cachd1_cav3_ihka_epilepsy:           'Program II · Epilepsy & Bioelectricity',
+        wave06_airway_autoimmune:                    'Program III · Innate Immunity',
+        study08_nlrp3_inflammasome:                  'Program III · Innate Immunity',
+        study09_cgas_sting_savi:                     'Program III · Innate Immunity',
+        study24_tlr4_myddosome_pip2_sepsis:          'Program III · Innate Immunity',
+        study10_tau_tdp43_aging:                     'Program IV · ALS, Aging & Organelles',
+        study14_larp1_mato_omm:                      'Program IV · ALS, Aging & Organelles',
+        study19_fus_als_g3bp1_sg:                    'Program IV · ALS, Aging & Organelles',
+        wave02_cardiovascular_statins:               'Program V · Clinical Pharma & Oncology',
+        wave03_nuclear_receptor_oncology:            'Program V · Clinical Pharma & Oncology',
+        wave04_tki_cmgc_kinases:                     'Program V · Clinical Pharma & Oncology',
+        study11_npm1c_aml_cbody:                     'Program V · Clinical Pharma & Oncology',
+        study12_prkar1a_flc_ar_polyq:                'Program V · Clinical Pharma & Oncology',
+      };
+
+      const rowsData = D.studies.map(st => ({
+        order: st.order || '',
+        slug: st.slug,
+        program: PROG_OF_SLUG[st.slug] || 'Program V · Clinical Pharma & Oncology',
+        badge: st.wave_badge,
+        title: st.title,
+        subtitle: st.subtitle || '',
+        scale: st.patient_scale || '',
+        status: st.status || '',
+        figures: (st.figures || []).length,
+        pdbs: (st.pdbs || []).length,
+        videos: (st.videos || []).length,
+        apps: (st.apps || []).length,
+        data_files: (st.data || []).length,
+        summary: st.summary_one_liner || '',
+        cockpit_preset: st.cockpit_preset || 'hcq_mtx',
+      }));
+
+      let activeProg = 'all';
+      const tbody = document.getElementById('ov-table-body');
+      const searchEl = document.getElementById('ov-table-search');
+      const filterBar = document.getElementById('ov-table-filters');
+
+      function renderTable() {
+        const q = (searchEl.value || '').trim().toLowerCase();
+        const filtered = rowsData.filter(r => {
+          if (activeProg !== 'all' && r.program.split('·')[0].trim() !== activeProg) return false;
+          if (q) {
+            const hay = `${r.order} ${r.program} ${r.badge} ${r.title} ${r.subtitle} ${r.scale} ${r.summary}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        tbody.innerHTML = filtered.map(r => `
+          <tr>
+            <td style="font-family:var(--font-mono);font-weight:700;color:#38bdf8;">${r.order}</td>
+            <td style="white-space:nowrap;"><span class="study-meta-pill">${r.program.split('·')[0].trim()}</span></td>
+            <td style="min-width:210px;">
+              <strong style="color:#f8fafc;">${r.title}</strong>
+              <div style="font-size:0.74rem;color:#94a3b8;margin-top:0.15rem;">${r.subtitle}</div>
+            </td>
+            <td style="min-width:140px;color:#cbd5e1;">${r.scale}</td>
+            <td style="white-space:nowrap;font-family:var(--font-mono);font-size:0.74rem;color:#94a3b8;">
+              ${r.figures} fig · ${r.pdbs} pdb<br>${r.apps} app · ${r.videos} mp4
+            </td>
+            <td style="min-width:270px;color:#cbd5e1;">${r.summary}</td>
+            <td style="white-space:nowrap;">
+              <a class="btn btn-sm btn-primary" href="studies/${r.slug}/index.html">Study →</a>
+              ${r.pdbs ? `<a class="btn btn-sm" href="viewer3d.html?wave=${r.slug}" style="margin-left:0.25rem;">3D</a>` : ''}
+            </td>
+          </tr>
+        `).join('') || '<tr><td colspan="7" style="text-align:center;color:#94a3b8;padding:1.2rem;">No matching studies found.</td></tr>';
+      }
+
+      filterBar.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.onclick = () => {
+          activeProg = btn.dataset.prog;
+          filterBar.querySelectorAll('.filter-pill').forEach(b => b.classList.toggle('active', b === btn));
+          renderTable();
+        };
+      });
+      searchEl.oninput = renderTable;
+      renderTable();
+
+      document.getElementById('btn-export-compendium').onclick = () => {
+        AtlasUI.downloadCSV(
+          'LLPS_Pharmacology_Atlas_25Study_Master_Compendium.csv',
+          rowsData,
+          ['order', 'program', 'badge', 'title', 'subtitle', 'scale', 'status', 'figures', 'pdbs', 'apps', 'videos', 'data_files', 'summary']
+        );
+      };
+    });
+  </script>
+</body>
+</html>

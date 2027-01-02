@@ -17,11 +17,12 @@ Live on GitHub Pages at **[https://yorekms.github.io/llps-pharmacology-atlas/](h
 
 | Page | Direct File | What's Inside |
 |---|---|---|
-| **Main Atlas Hub** | [`index.html`](index.html) | Plain-English visual explainers (60-second intuitions), live KPI strip, clickable cards for **all 25 completed studies (`Study 1 (Wave 1)` – `Study 25`)** + Capstone Universal Laws |
-| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **38 interactive multiphysics cockpits & 3D/4D trajectory studios** (34 hosted apps + 4 connected flagships) and **32 inline 1080p H.264 MD movies** across 5 thematic suites |
+| **Main Atlas Hub** | [`index.html`](index.html) | Plain-English visual explainers, live KPI strip, thematic program filter pills, global `Ctrl+K` instant search, and clickable cards for **all 25 completed studies (`Study 1` – `Study 25`)** |
+| **25-Study Master Synthesis** | [`overview.html`](overview.html) | Unified executive map uniting all 25 studies into **5 Flagship Research Programs** (plus active `Sim_P28` pipeline slot), 5 Universal Biophysical Laws, and a searchable/CSV-exportable 25-study compendium |
+| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **38 interactive multiphysics cockpits & 3D/4D trajectory studios** (34 hosted apps + 4 connected flagships) and **32 inline 1080p H.264 MD movies** with instant preview posters across 5 suites |
 | **SCN8A 35-Drug Precision Atlas** | [`scn8a-atlas.html`](scn8a-atlas.html) | Dedicated `SCN8A` (`Nav1.6`) channelopathy portal uniting 620 ns explicit-membrane MD (WT + 9 patient mutants), 3,367 Vina dockings across 35 drugs (ROC-AUC 1.000), and 4 live MD movies |
 | **Phase-Steering Cockpit** | [`cockpit.html`](cockpit.html) | Animated HTML5 cellular particle simulator + 6 real-physics sliders + Parent vs. Redesign flip across **26 sequentially ordered presets covering all 25 studies (`Study 1` – `Study 25`)** + 4 Phone-Calculator Worked Proofs |
-| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 86 crystal-aligned, cryo-EM & Boltz-2 co-folded PDB complexes** (`Studies 1–25`) with per-ligand toggles, `4.5 Å` PPI contact sticks & pocket surface rendering |
+| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 86 crystal-aligned, cryo-EM & Boltz-2 co-folded PDB complexes** (`Studies 1–25`) with **Pure-White Goodsell Print Mode**, Goodsell Spacefill toggle, **Provenance/B-Factor coloring**, `300-DPI` PNG export, `4.5 Å` PPI sticks & metal ion highlights |
 | **300–350 DPI Figures Gallery** | [`gallery.html`](gallery.html) | Searchable gallery of **all 175 publication 300–350 DPI plates** across Studies 1–25 + Capstone with click-to-pan & wheel-zoom lightbox |
 | **Data & Chart Explorer** | [`data-explorer.html`](data-explorer.html) | Interactive Plotly explorers (1,097 All-FDA IV drugs, 110-slab Donnan ladder, 6/6 baseline waves vs. `cLogP`) + searchable CSV export |
 

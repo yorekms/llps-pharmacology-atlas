@@ -42,6 +42,7 @@ PALETTE_LIGANDS = [
 ]
 
 SKIP_HET = {"HOH", "WAT", "NA", "CL", "MG", "ZN", "CA", "K", "SO4", "PO4", "GOL", "EDO", "DMS", "ACE", "NME"}
+METAL_HET = {"MG", "ZN", "CA", "MN", "FE", "CU"}
 
 
 def sha256_file(path: Path) -> str:
@@ -60,14 +61,25 @@ def human_size(n: int) -> str:
     return f"{n} B"
 
 
-def parse_pdb_metadata(pdb_path: Path, rel_path: str, study_slug: str, study_badge: str) -> Dict[str, Any]:
-    """Parse REMARK 900/901 ligand legends, REMARK 902 PPI interface tags, chains, and HETATM layers."""
+def parse_pdb_metadata(
+    pdb_path: Path,
+    rel_path: str,
+    study_slug: str,
+    study_badge: str,
+    boltz_lookup: Dict[str, Dict[str, Any]] | None = None,
+) -> Dict[str, Any]:
+    """Parse REMARK 900/901 ligand legends, REMARK 902 PPI interface tags, provenance, metals, B-factors, chains, and HETATM layers."""
     ligands: List[Dict[str, Any]] = []
     interfaces: List[Dict[str, Any]] = []
     protein_chains: List[str] = []
+    metals: List[str] = []
     seen_chains = set()
+    seen_metals = set()
     seen_keys = set()
     remark_labels: Dict[tuple, str] = {}
+    bfactors: List[float] = []
+    is_boltz = "boltz" in pdb_path.name.lower()
+    engine_note = ""
     title_hint = pdb_path.stem.replace("_", " ").upper()
 
     text = pdb_path.read_text(errors="ignore")
@@ -91,15 +103,27 @@ def parse_pdb_metadata(pdb_path: Path, rel_path: str, study_slug: str, study_bad
             if desc.upper().startswith("INTERFACE:"):
                 desc = desc[len("INTERFACE:"):].strip()
             interfaces.append({"label": desc, "color": "#14b8a6"})
+        elif line.startswith("REMARK 903"):
+            engine_note = line[len("REMARK 903"):].lstrip(" :").strip()
+            if "boltz" in engine_note.lower():
+                is_boltz = True
         elif line.startswith("ATOM  "):
             ch = line[21].strip() or "A"
             if ch not in seen_chains:
                 seen_chains.add(ch)
                 protein_chains.append(ch)
+            if len(line) >= 66:
+                try:
+                    bfactors.append(float(line[60:66]))
+                except ValueError:
+                    pass
         elif line.startswith("HETATM"):
             resn = line[17:20].strip()
             ch = line[21].strip() or "X"
             resi = line[22:26].strip()
+            if resn in METAL_HET and resn not in seen_metals:
+                seen_metals.add(resn)
+                metals.append(resn)
             if resn in SKIP_HET or not resn:
                 continue
             key = (resn, ch, resi)
@@ -117,6 +141,9 @@ def parse_pdb_metadata(pdb_path: Path, rel_path: str, study_slug: str, study_bad
                     "color": color,
                 })
 
+    bf_min = round(min(bfactors), 2) if bfactors else 0.0
+    bf_max = round(max(bfactors), 2) if bfactors else 0.0
+    b_metrics = (boltz_lookup or {}).get(pdb_path.name)
     # Clean display title
     pretty_name = pdb_path.stem.replace("_complex", "").replace("_pareto", "").replace("_mailman", " (Mailman)").replace("_", " ").upper()
     return {
@@ -130,6 +157,11 @@ def parse_pdb_metadata(pdb_path: Path, rel_path: str, study_slug: str, study_bad
         "chains": protein_chains,
         "interfaces": interfaces,
         "ligands": ligands,
+        "metals": metals,
+        "provenance": "boltz2" if is_boltz else "experimental",
+        "engine_note": engine_note or ("Boltz-2 (MIT Open-Source) + Amber14-GBN2" if is_boltz else "Experimental RCSB X-Ray / Cryo-EM + AutoDock Vina / OpenMM"),
+        "bfactor_range": [bf_min, bf_max],
+        "boltz_metrics": b_metrics,
         "title_hint": title_hint,
     }
 
@@ -225,10 +257,11 @@ def render_study_page(study: Dict[str, Any]) -> str:
         vid_cards = []
         for vd in study["videos"]:
             vsrc = f"videos/{vd['filename']}"
+            poster_attr = f' poster="../../{esc(vd["poster"])}"' if vd.get("poster") else ""
             vid_cards.append(f"""
               <article class="card" style="padding:0.95rem;">
                 <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
-                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                  <video controls preload="none" playsinline{poster_attr} style="width:100%;display:block;max-height:360px;">
                     <source src="{esc(vsrc)}" type="video/mp4" />
                   </video>
                 </div>
@@ -497,6 +530,25 @@ def main() -> None:
     all_figures: List[Dict[str, Any]] = []
     all_pdbs: List[Dict[str, Any]] = []
 
+    # Pre-load Boltz-2 confidence metrics (pTM, ipTM, mean pLDDT, salt bridges) across studies
+    boltz_lookup: Dict[str, Dict[str, Any]] = {}
+    for bcsv in sorted(STUDIES_DIR.glob("*/data/Table_Boltz2_*.csv")):
+        for row in read_csv_dicts(bcsv):
+            fn = row.get("pdb_filename", "").strip()
+            if fn:
+                try:
+                    boltz_lookup[fn] = {
+                        "engine": row.get("cofolding_engine", "Boltz-2 (MIT Open-Source)"),
+                        "ptm": round(float(row["ptm"]), 3),
+                        "iptm": round(float(row["iptm"]), 3),
+                        "mean_plddt": round(float(row["mean_plddt_100"]), 1),
+                        "min_dist_A": round(float(row["min_interchain_heavy_dist_A"]), 2),
+                        "res_pairs_4p5A": int(float(row["interchain_residue_pairs_4p5A"])),
+                        "salt_bridges": int(float(row["interchain_salt_bridges_4p2A"])),
+                    }
+                except Exception:
+                    pass
+
     # Scan all study folders with study.json (skipping _template & capstone)
     for meta_path in sorted(STUDIES_DIR.glob("*/study.json")):
         slug = meta_path.parent.name
@@ -532,7 +584,7 @@ def main() -> None:
         if pdb_dir.exists():
             for pp in sorted(pdb_dir.glob("*.pdb")):
                 rel = f"studies/{slug}/pdbs/{pp.name}"
-                p_obj = parse_pdb_metadata(pp, rel, slug, meta["wave_badge"])
+                p_obj = parse_pdb_metadata(pp, rel, slug, meta["wave_badge"], boltz_lookup=boltz_lookup)
                 pdbs.append(p_obj)
                 all_pdbs.append(p_obj)
 
@@ -582,9 +634,12 @@ def main() -> None:
         if vid_dir.exists():
             for vp in sorted(vid_dir.glob("*.mp4")):
                 v_title = vp.stem.replace("_", " ").strip()
+                poster_rel = f"assets/posters/{slug}__{vp.stem}.jpg"
+                poster_ok = (ROOT / poster_rel).exists()
                 videos.append({
                     "filename": vp.name,
                     "path": f"studies/{slug}/videos/{vp.name}",
+                    "poster": poster_rel if poster_ok else "",
                     "title": v_title,
                     "caption": vid_caps.get(vp.name, f"High-definition simulation animation from {meta['wave_badge']}."),
                     "size_str": human_size(vp.stat().st_size),

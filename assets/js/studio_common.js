@@ -1,21 +1,111 @@
 /* ============================================================================
-   LLPS Pharmacology Atlas — Shared UI, Navigation, Lightbox & Report Reader
+   LLPS Pharmacology Atlas — Shared UI, Navigation, Global Ctrl+K Search,
+   Lightbox & Report Reader
    ============================================================================ */
 
 (function () {
+  function escHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function ensureHubData(prefix) {
+    return new Promise((resolve) => {
+      if (window.ATLAS_DATA) return resolve(window.ATLAS_DATA);
+      const existing = document.querySelector('script[data-atlas-hub-loader="1"]');
+      if (existing) {
+        const poll = () => (window.ATLAS_DATA ? resolve(window.ATLAS_DATA) : setTimeout(poll, 50));
+        return poll();
+      }
+      const s = document.createElement('script');
+      s.src = (prefix || '') + 'assets/js/hub_data.js';
+      s.dataset.atlasHubLoader = '1';
+      s.onload = () => resolve(window.ATLAS_DATA || null);
+      s.onerror = () => resolve(null);
+      document.head.appendChild(s);
+    });
+  }
+
+  function buildSearchIndex(D, prefix) {
+    const p = prefix || '';
+    const items = [];
+    if (!D) return items;
+
+    for (const st of (D.studies || [])) {
+      items.push({
+        kind: 'Study',
+        badgeCls: 'badge-emerald',
+        title: `${st.wave_badge} — ${st.title}`,
+        sub: `${st.subtitle || ''} · ${st.patient_scale || ''}`,
+        hay: `${st.wave_badge} ${st.title} ${st.subtitle} ${st.summary_one_liner} ${st.patient_scale} ${st.slug}`.toLowerCase(),
+        href: `${p}studies/${st.slug}/index.html`,
+      });
+      for (const ap of (st.apps || [])) {
+        items.push({
+          kind: 'Web App',
+          badgeCls: 'badge-sky',
+          title: ap.title || ap.filename,
+          sub: `${st.wave_badge} · ${ap.caption || ''}`.slice(0, 140),
+          hay: `${ap.title} ${ap.filename} ${ap.caption} ${st.wave_badge} ${st.title}`.toLowerCase(),
+          href: `${p}${ap.path}`,
+          ext: true,
+        });
+      }
+      for (const vd of (st.videos || [])) {
+        items.push({
+          kind: '1080p Video',
+          badgeCls: 'badge-violet',
+          title: vd.title || vd.filename,
+          sub: `${st.wave_badge} · ${vd.caption || ''}`.slice(0, 140),
+          hay: `${vd.title} ${vd.filename} ${vd.caption} ${st.wave_badge} ${st.title}`.toLowerCase(),
+          href: `${p}studies/${st.slug}/index.html#videos-section`,
+        });
+      }
+    }
+
+    for (const pdb of (D.pdbs || [])) {
+      const ligTxt = (pdb.ligands || []).map(l => `${l.resn} ${l.label}`).join(' ');
+      const provTag = pdb.provenance === 'boltz2' ? 'Boltz-2 Co-Folded PPI' : 'Experimental Crystal/Cryo-EM';
+      items.push({
+        kind: '3D PDB',
+        badgeCls: pdb.provenance === 'boltz2' ? 'badge-violet' : 'badge-amber',
+        title: pdb.name,
+        sub: `${pdb.study_badge} · ${provTag} · ${pdb.filename}`,
+        hay: `${pdb.name} ${pdb.filename} ${pdb.study_badge} ${ligTxt} ${provTag}`.toLowerCase(),
+        href: `${p}viewer3d.html?pdb=${encodeURIComponent(pdb.id)}`,
+      });
+    }
+
+    for (const fig of (D.figures || [])) {
+      items.push({
+        kind: 'Figure',
+        badgeCls: 'badge-teal',
+        title: fig.title,
+        sub: `${fig.study_badge} · ${fig.caption || ''}`.slice(0, 140),
+        hay: `${fig.title} ${fig.filename} ${fig.caption} ${fig.study_badge}`.toLowerCase(),
+        href: fig.study_slug === 'capstone' ? `${p}gallery.html` : `${p}studies/${fig.study_slug}/index.html#figures-section`,
+      });
+    }
+    return items;
+  }
+
   window.AtlasUI = {
     initNav: function (activePage, rootPrefix) {
       const p = rootPrefix || '';
       const navEl = document.getElementById('site-topbar');
       if (!navEl) return;
       const items = [
-        { id: 'home',     label: 'Atlas Hub',         href: p + 'index.html' },
+        { id: 'home',     label: 'Atlas Hub',          href: p + 'index.html' },
+        { id: 'overview', label: 'Master Synthesis',   href: p + 'overview.html' },
         { id: 'sims',     label: 'Simulators & Cinema', href: p + 'simulations.html' },
-        { id: 'scn8a',    label: 'SCN8A Atlas',       href: p + 'scn8a-atlas.html' },
-        { id: 'cockpit',  label: 'Interactive Cockpit', href: p + 'cockpit.html' },
-        { id: 'viewer3d', label: '3D Molecular Studio', href: p + 'viewer3d.html' },
-        { id: 'gallery',  label: 'Figures Gallery',   href: p + 'gallery.html' },
-        { id: 'data',     label: 'Data & Charts',     href: p + 'data-explorer.html' },
+        { id: 'scn8a',    label: 'SCN8A Atlas',        href: p + 'scn8a-atlas.html' },
+        { id: 'cockpit',  label: 'Cockpit',            href: p + 'cockpit.html' },
+        { id: 'viewer3d', label: '3D Studio',          href: p + 'viewer3d.html' },
+        { id: 'gallery',  label: 'Figures',            href: p + 'gallery.html' },
+        { id: 'data',     label: 'Data',               href: p + 'data-explorer.html' },
       ];
       navEl.innerHTML = `
         <div class="topbar-inner">
@@ -28,10 +118,140 @@
           </a>
           <nav class="nav-links" aria-label="Primary Navigation">
             ${items.map(it => `<a class="nav-link ${it.id === activePage ? 'active' : ''}" href="${it.href}">${it.label}</a>`).join('')}
-            <a class="nav-link" href="https://yorekms.github.io/condensate-pharmacology/" target="_blank" rel="noopener">PDE4 / TLR4 Hub ↗</a>
+            <button type="button" class="nav-search-btn" id="btn-global-search" title="Search all 25 studies, 86 PDBs, 34 apps, 32 movies &amp; 175 figures">
+              <span>Search</span><span class="nav-kbd">Ctrl+K</span>
+            </button>
           </nav>
         </div>
       `;
+      this.initGlobalSearch(p);
+    },
+
+    initGlobalSearch: function (rootPrefix) {
+      const p = rootPrefix || '';
+      let modal = document.getElementById('atlas-search-modal');
+      if (!modal) {
+        modal = document.createElement('div');
+        modal.id = 'atlas-search-modal';
+        modal.className = 'search-backdrop';
+        modal.innerHTML = `
+          <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Global Atlas Search">
+            <div class="search-input-wrap">
+              <span style="color:#38bdf8;font-weight:800;font-size:1rem;">⌕</span>
+              <input id="atlas-search-input" type="search" placeholder="Search genes, drugs, PDBs, studies, figures (e.g., SCN8A, 3LL8, Mg-GTP, Atorvastatin, Boltz-2)..." autocomplete="off" />
+              <button type="button" class="btn btn-sm" id="atlas-search-close">Esc</button>
+            </div>
+            <div class="search-results" id="atlas-search-results">
+              <div style="padding:1rem;color:#94a3b8;font-size:0.85rem;">Type any gene, drug, PDB ID, or mechanism to search across all 25 studies, 86 3D complexes, 34 web apps, 32 1080p videos, and 175 figures.</div>
+            </div>
+            <div class="search-footer">
+              <span id="atlas-search-count">Ready · Ctrl+K or / anywhere</span>
+              <span>↑↓ Navigate · Enter Open · Esc Close</span>
+            </div>
+          </div>
+        `;
+        document.body.appendChild(modal);
+      }
+
+      const input = document.getElementById('atlas-search-input');
+      const resultsEl = document.getElementById('atlas-search-results');
+      const countEl = document.getElementById('atlas-search-count');
+      const closeBtn = document.getElementById('atlas-search-close');
+      let cachedIndex = null;
+      let activeIdx = 0;
+      let currentHits = [];
+
+      function renderHits(q) {
+        if (!cachedIndex) return;
+        const terms = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        let hits;
+        if (!terms.length) {
+          // Featured quick jumps when empty
+          hits = cachedIndex.filter(it => it.kind === 'Study').slice(-8).reverse();
+          countEl.textContent = `Showing latest studies · ${cachedIndex.length} total searchable items`;
+        } else {
+          hits = cachedIndex.filter(it => terms.every(t => it.hay.includes(t)));
+          countEl.textContent = `${hits.length} match${hits.length === 1 ? '' : 'es'} across ${cachedIndex.length} indexed items`;
+          hits = hits.slice(0, 36);
+        }
+        currentHits = hits;
+        activeIdx = 0;
+        if (!hits.length) {
+          resultsEl.innerHTML = `<div style="padding:1.1rem;color:#94a3b8;font-size:0.86rem;">No exact matches for <strong>${escHtml(q)}</strong>. Try a gene (<code>SCN8A</code>, <code>RAB7A</code>, <code>CaMKII</code>, <code>TLR4</code>), drug (<code>Atorvastatin</code>, <code>Rapamycin</code>, <code>Relutrigine</code>), or PDB (<code>3LL8</code>, <code>8FHD</code>, <code>Boltz-2</code>).</div>`;
+          return;
+        }
+        resultsEl.innerHTML = hits.map((h, i) => `
+          <a class="search-item ${i === 0 ? 'active' : ''}" data-idx="${i}" href="${escHtml(h.href)}" ${h.ext ? 'target="_blank" rel="noopener"' : ''}>
+            <div style="min-width:0;flex:1;">
+              <span class="search-item-title">${escHtml(h.title)}</span>
+              <span class="search-item-sub" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escHtml(h.sub)}</span>
+            </div>
+            <span class="badge ${h.badgeCls}" style="flex-shrink:0;">${escHtml(h.kind)}</span>
+          </a>
+        `).join('');
+      }
+
+      async function openSearch() {
+        modal.classList.add('open');
+        input.focus();
+        input.select();
+        if (!cachedIndex) {
+          countEl.textContent = 'Indexing 25 studies, 86 PDBs, 175 figures...';
+          const D = await ensureHubData(p);
+          cachedIndex = buildSearchIndex(D, p);
+        }
+        renderHits(input.value);
+      }
+
+      function closeSearch() {
+        modal.classList.remove('open');
+      }
+
+      const triggerBtn = document.getElementById('btn-global-search');
+      if (triggerBtn) triggerBtn.onclick = openSearch;
+      if (closeBtn) closeBtn.onclick = closeSearch;
+      modal.onclick = (e) => { if (e.target === modal) closeSearch(); };
+
+      input.oninput = () => renderHits(input.value);
+      input.onkeydown = (e) => {
+        if (!currentHits.length) return;
+        const rows = resultsEl.querySelectorAll('.search-item');
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          activeIdx = (activeIdx + 1) % rows.length;
+          rows.forEach((r, i) => r.classList.toggle('active', i === activeIdx));
+          rows[activeIdx].scrollIntoView({ block: 'nearest' });
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          activeIdx = (activeIdx - 1 + rows.length) % rows.length;
+          rows.forEach((r, i) => r.classList.toggle('active', i === activeIdx));
+          rows[activeIdx].scrollIntoView({ block: 'nearest' });
+        } else if (e.key === 'Enter' && rows[activeIdx]) {
+          e.preventDefault();
+          rows[activeIdx].click();
+          closeSearch();
+        }
+      };
+
+      if (!window.__atlasSearchKeysBound) {
+        window.__atlasSearchKeysBound = true;
+        document.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            if (modal.classList.contains('open')) closeSearch();
+            else openSearch();
+          } else if (e.key === '/' && !modal.classList.contains('open')) {
+            const tag = (document.activeElement && document.activeElement.tagName || '').toLowerCase();
+            if (tag !== 'input' && tag !== 'textarea' && tag !== 'select') {
+              e.preventDefault();
+              openSearch();
+            }
+          } else if (e.key === 'Escape' && modal.classList.contains('open')) {
+            closeSearch();
+          }
+        });
+      }
+      window.AtlasUI.openSearch = openSearch;
     },
 
     initLightbox: function () {
@@ -116,7 +336,6 @@
           if (!resp.ok) throw new Error('HTTP ' + resp.status);
           const text = await resp.text();
           if (window.marked) {
-            // Protect LaTeX math spans from Marked underscore/asterisk emphasis mangling
             const mathStore = [];
             const protectedText = text.replace(/\$\$[\s\S]+?\$\$|\$(?!\s)([^$\n]+?)(?<!\s)\$/g, (m) => {
               const id = `@@MATHTOKEN${mathStore.length}@@`;
@@ -125,7 +344,6 @@
             });
             let htmlOut = window.marked.parse(protectedText);
             htmlOut = htmlOut.replace(/@@MATHTOKEN(\d+)@@/g, (_, idx) => mathStore[Number(idx)]);
-            // Resolve ../figures/ links inside study reports cleanly when opened inline from studies/<slug>/index.html
             htmlOut = htmlOut.replace(/src="\.\.\/(figures|videos|apps)\//g, 'src="$1/');
             htmlOut = htmlOut.replace(/href="\.\.\/(figures|videos|apps|data)\//g, 'href="$1/');
             body.innerHTML = htmlOut;
@@ -175,6 +393,7 @@
           </p>
           <p style="margin:0;">
             <a href="${p}index.html">Atlas Hub</a> ·
+            <a href="${p}overview.html">25-Study Master Synthesis</a> ·
             <a href="${p}simulations.html">Simulators &amp; Cinema</a> ·
             <a href="${p}cockpit.html">Phase-Steering Cockpit</a> ·
             <a href="${p}viewer3d.html">3D Molecular Studio</a> ·
