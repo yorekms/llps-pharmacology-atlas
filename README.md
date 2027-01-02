@@ -4,10 +4,10 @@
 *Matthew S. Yorek, M.S.* · Companion Repository to [condensate-pharmacology](https://yorekms.github.io/condensate-pharmacology/) (PDE4 Signalosome, TLR4 Myddosome, TRPM8 Oscillator & Paper 1/2 Preprints)
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Interactive%20Hub-38bdf8?style=flat-square)](https://yorekms.github.io/llps-pharmacology-atlas/)
-[![Studies](https://img.shields.io/badge/Completed%20Studies-24%20Studies%20(Studies%201--24)-10b981?style=flat-square)](#all-24-completed-multiscale-studies)
-[![Multiscale MD](https://img.shields.io/badge/Explicit%20OpenMM%20MD-18.75%20%CE%BCs%20(596%20CALVADOS--2%20%2B%20335%20All--Atom)-a78bfa?style=flat-square)](#all-24-completed-multiscale-studies)
-[![3D & Docking](https://img.shields.io/badge/3D%20Docking%20%26%20Structures-5%2C907%20Vina%20Runs%20%7C%2080%20WebGL%20PDBs-f59e0b?style=flat-square)](#interactive-educational-tools-zero-install-web-apps)
-[![SHA-256](https://img.shields.io/badge/Integrity-853%20SHA--256%20Verified%20Files-2dd4bf?style=flat-square)](MANIFEST_SHA256.json)
+[![Studies](https://img.shields.io/badge/Completed%20Studies-25%20Studies%20(Studies%201--25)-10b981?style=flat-square)](#all-25-completed-multiscale-studies)
+[![Multiscale MD](https://img.shields.io/badge/Explicit%20OpenMM%20MD-19.74%20%CE%BCs%20(626%20CALVADOS--2%20%2B%20341%20All--Atom)-a78bfa?style=flat-square)](#all-25-completed-multiscale-studies)
+[![3D & Docking](https://img.shields.io/badge/3D%20Docking%20%26%20Structures-5%2C907%20Vina%20Runs%20%7C%2086%20WebGL%20PDBs-f59e0b?style=flat-square)](#interactive-educational-tools-zero-install-web-apps)
+[![SHA-256](https://img.shields.io/badge/Integrity-892%20SHA--256%20Verified%20Files-2dd4bf?style=flat-square)](MANIFEST_SHA256.json)
 
 ---
 
@@ -17,17 +17,17 @@ Live on GitHub Pages at **[https://yorekms.github.io/llps-pharmacology-atlas/](h
 
 | Page | Direct File | What's Inside |
 |---|---|---|
-| **Main Atlas Hub** | [`index.html`](index.html) | Plain-English visual explainers (60-second intuitions), live KPI strip, clickable cards for **all 24 completed studies (`Study 1 (Wave 1)` – `Study 24`)** + Capstone Universal Laws |
-| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **36 interactive multiphysics cockpits & 3D/4D trajectory studios** (32 hosted apps + 4 connected flagships) and **30 inline 1080p H.264 MD movies** across 5 thematic suites |
+| **Main Atlas Hub** | [`index.html`](index.html) | Plain-English visual explainers (60-second intuitions), live KPI strip, clickable cards for **all 25 completed studies (`Study 1 (Wave 1)` – `Study 25`)** + Capstone Universal Laws |
+| **Simulators & 1080p MD Cinema** | [`simulations.html`](simulations.html) | **38 interactive multiphysics cockpits & 3D/4D trajectory studios** (34 hosted apps + 4 connected flagships) and **32 inline 1080p H.264 MD movies** across 5 thematic suites |
 | **SCN8A 35-Drug Precision Atlas** | [`scn8a-atlas.html`](scn8a-atlas.html) | Dedicated `SCN8A` (`Nav1.6`) channelopathy portal uniting 620 ns explicit-membrane MD (WT + 9 patient mutants), 3,367 Vina dockings across 35 drugs (ROC-AUC 1.000), and 4 live MD movies |
-| **Phase-Steering Cockpit** | [`cockpit.html`](cockpit.html) | Animated HTML5 cellular particle simulator + 6 real-physics sliders + Parent vs. Redesign flip across **25 sequentially ordered presets covering all 24 studies (`Study 1` – `Study 24`)** + 4 Phone-Calculator Worked Proofs |
-| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 80 crystal-aligned, cryo-EM & Boltz-2 co-folded PDB complexes** (`Studies 1–24`) with per-ligand toggles, `4.5 Å` PPI contact sticks & pocket surface rendering |
-| **300–350 DPI Figures Gallery** | [`gallery.html`](gallery.html) | Searchable gallery of **all 168 publication 300–350 DPI plates** across Studies 1–24 + Capstone with click-to-pan & wheel-zoom lightbox |
+| **Phase-Steering Cockpit** | [`cockpit.html`](cockpit.html) | Animated HTML5 cellular particle simulator + 6 real-physics sliders + Parent vs. Redesign flip across **26 sequentially ordered presets covering all 25 studies (`Study 1` – `Study 25`)** + 4 Phone-Calculator Worked Proofs |
+| **3D Molecular Studio** | [`viewer3d.html`](viewer3d.html) | Unified 3Dmol.js WebGL studio across **all 86 crystal-aligned, cryo-EM & Boltz-2 co-folded PDB complexes** (`Studies 1–25`) with per-ligand toggles, `4.5 Å` PPI contact sticks & pocket surface rendering |
+| **300–350 DPI Figures Gallery** | [`gallery.html`](gallery.html) | Searchable gallery of **all 175 publication 300–350 DPI plates** across Studies 1–25 + Capstone with click-to-pan & wheel-zoom lightbox |
 | **Data & Chart Explorer** | [`data-explorer.html`](data-explorer.html) | Interactive Plotly explorers (1,097 All-FDA IV drugs, 110-slab Donnan ladder, 6/6 baseline waves vs. `cLogP`) + searchable CSV export |
 
 ---
 
-## All 24 Completed Multiscale Studies
+## All 25 Completed Multiscale Studies
 
 | Study | Clinical & Biophysical World | Patient / Scientific Scale | Walkthrough & Open Data | Headline Discovery |
 |---|---|---|---|---|
@@ -55,6 +55,7 @@ Live on GitHub Pages at **[https://yorekms.github.io/llps-pharmacology-atlas/](h
 | **Study 22** | **`RAB7A / C5orf51` Endosomal Glutamate-Receptor Sorting & Synaptic Retention R01 Atlas** (`9X2L`, `1YHN`, `PSD-95`, `GluN2B/GluA1`, `6` Aim 3 Drugs) | NIH R01 Aims 1–3 (`Rab7` cKO CA1 epilepsy) | [`studies/study22_rab7a_c5orf51_endosomal_r01/`](studies/study22_rab7a_c5orf51_endosomal_r01/) | `900 ns` (`36` runs, `n=3` `9X2L`/`1YHN` MD + `24` CG): `ΔC5orf51` triggers `2.21×` Switch-I explosion (`p=0.0015**`, `g=+5.09`) & `−2.65 Å*` pocket collapse; `T22N` widens `1YHN` `+1.42 Å**` (`p=0.0023**`); `GluN2B` surges `4.0×` (`ΔC5orf51`)–`4.8×` (`Rab7` cKO) into `PSD-95`; zero-barrier Aim 3 drugs (`|ΔG| ≤ 0.22 kJ/mol`, `Rapamycin` `1×` vs `Chloroquine` `353k×` lysosomal trap) |
 | **Study 23** | **`CACHD1 × CaV3.1 / CaV3.2` T-Type Channel IHKA & Absence Epilepsy Atlas** (`9AYG M1549V`, `9EQ6`, `6` Clinical T-Type AEDs) | NIH `5R01NS120702-05` (IHKA TLE & Stargazer) | [`studies/study23_cachd1_cav3_ihka_epilepsy/`](studies/study23_cachd1_cav3_ihka_epilepsy/) | `900 ns` (`36` runs, `n=3` `9AYG`/`9EQ6` MD + `24` CG): `~160×` `CaV3.2` vs `CaV3.1` brake LLPS (`Kp=1,231`, `+6.11 mV`), `47×` `CACHD1` C-tail selectivity (`−12×` by `6pS`, `−40×` at `300 mM`), `9AYG M1549V` GoF rigidification (`−3.91 Å**`, `p=0.0048`, `g=−3.71`), exact 27-image Voronoi `9EQ6` audit (`31.4` contacts), and `6` `0×` lysosomal-sink T-type AEDs (`Valproate`/`TTA-P2` vs `Z944`) |
 | **Study 24** | **`TLR4` Myddosome (`TIRAP / MYD88 / TICAM2`) × `PIP2` & Sepsis Pharmacology Atlas** (`2Z5V L265P`, `2Y92 S180L`, `3MOP`, `6` Sepsis Drugs) | Sepsis, Waldenström macroglobulinemia & innate immunity | [`studies/study24_tlr4_myddosome_pip2_sepsis/`](studies/study24_tlr4_myddosome_pip2_sepsis/) | `900 ns` (`36` runs, `n=3` `2Z5V`/`2Y92` MD + `24` CG): `TIRAP–PIP2` tether inverted by Polybasic Kill-Switch (`r +0.77→−0.16`) & `300 mM` salt, amplified `9.3×` (`−7.07 mV`) at `60 mM` acidotic sepsis; `MYD88 L265P` boosts `Kp=3.81` & pre-organizes `2Z5V` CD-loop (`−21.8%*`) / AA-loop (`−23.8%**`); `2Y92 S180L` opens DD-rim (`+0.54 Å*`); `Atorvastatin` enriches `+22%*` (`Kp=1.220*`, `p=0.049*`) |
+| **Study 25** | **`80 nm` CA1 Dendritic Spine Phase 1: Crowding Ladder, `Mg²⁺`-Chelated `GMP/GDP/GTP/cAMP` Speciation, `3LL8 PP2B–AKAP79` MD & Pure-White-BG `1:1` All-Atom Spine PDBs** (`3LL8`, `1CJU`, `1WQ1`, `4HTX`, `2VZ6`, `Boltz-2 PDZ2–ESDV`) | Synaptic plasticity (LTP), febrile seizure (`42 °C`) & neurodegenerative signaling | [`studies/study25_ca1_80nm_spine_crowding_mgnucleotides/`](studies/study25_ca1_80nm_spine_crowding_mgnucleotides/) | `990 ns` (`36` runs, `30` CG + `n=3` `3LL8` `97.5k`-atom MD): `CaMKIIα+GluR` crowding (`108.6 mg/mL`) buffers `V_D` (`−1.79→−0.13 mV`); `42 °C` seizure inverts spine vs LTP (`AKAP5 ÷393×`, `AC5 ÷11.3×`, `CaMKIIα_pT286 +23.5×` + `PP2B +3.37×`); PSD Core depletes `[GTP]/[GDP]` `−22.4%**` (`p=0.0040**`, `0.68:1` at `42 °C*`) while LTP `AKAP5–AC5` Rim flips `+40.7%` (`14.1:1`, `1.82×` Core, `cAMP Kp=1.32`); pure-white-BG `0.25 Å` SSAO `1:1` all-atom spine gallery & WebGL studio |
 
 ---
 
@@ -68,4 +69,4 @@ To embed a matching portal card on your main `yorekms/condensate-pharmacology` s
 
 - **Code & Interactive Studios (`scripts/`, `assets/`, `*.html`, `studies/*/apps/*.html`):** MIT License
 - **Data Tables, 3D Structures, 1080p MD Movies, Reports & 300–350 DPI Figures (`studies/`):** CC-BY-4.0 International
-- **Cryptographic Provenance:** Verify all **853 published artifacts** anytime via [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).
+- **Cryptographic Provenance:** Verify all **892 published artifacts** anytime via [`MANIFEST_SHA256.json`](MANIFEST_SHA256.json).

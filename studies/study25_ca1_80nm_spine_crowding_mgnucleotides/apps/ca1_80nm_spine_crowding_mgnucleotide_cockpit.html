@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Study 25 (Sim_P27) · CA1 80 nm Spine Crowding &amp; Mg²⁺-Nucleotide Cockpit</title>
+<style>
+:root{--bg:#f8fafc;--card:#ffffff;--card2:#f1f5f9;--ink:#0f172a;--muted:#475569;--border:#cbd5e1;--sky:#0284c7;--teal:#0d9488;--rose:#dc2626;--amber:#d97706;--violet:#7c3aed;--emerald:#059669;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.5}
+.top{display:flex;justify-content:space-between;align-items:center;padding:13px 24px;background:#ffffff;border-bottom:2px solid var(--border);position:sticky;top:0;z-index:20}
+.top a{color:var(--sky);text-decoration:none;font-weight:700;font-size:.9rem;padding:7px 13px;border:1.5px solid var(--border);border-radius:8px;background:var(--card2)}.top a:hover{border-color:var(--sky)}
+.wrap{max-width:1380px;margin:0 auto;padding:24px 20px 56px}
+.hero{background:#ffffff;border:2px solid var(--border);border-radius:16px;padding:24px 28px;margin-bottom:20px;box-shadow:0 4px 16px rgba(15,23,42,.05)}
+.badge{display:inline-block;padding:4px 11px;border-radius:999px;font-size:.78rem;font-weight:800;background:#e0f2fe;color:#0369a1;border:1px solid #7dd3fc;margin-right:6px}
+h1{margin:10px 0 8px;font-size:1.75rem;color:#0f172a}h2{margin:0 0 12px;font-size:1.18rem;color:#0f172a}
+p.sub{margin:0;color:var(--muted);font-size:1rem;font-weight:500}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}@media(max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:#ffffff;border:2px solid var(--border);border-radius:12px;padding:14px 16px}
+.kpi .v{font-size:1.45rem;font-weight:800}.kpi .l{font-size:.86rem;color:#0f172a;font-weight:800;margin-top:2px}.kpi .s{font-size:.8rem;color:var(--muted);margin-top:2px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.tab{background:#ffffff;color:var(--muted);border:2px solid var(--border);padding:10px 16px;border-radius:10px;cursor:pointer;font-weight:800;font-size:.92rem}
+.tab.active,.tab:hover{background:#0284c7;color:#fff;border-color:#0284c7}
+.pane{display:none}.pane.active{display:block}
+.grid2{display:grid;grid-template-columns:1.22fr 1fr;gap:18px}@media(max-width:960px){.grid2{grid-template-columns:1fr}}
+.card{background:#ffffff;border:2px solid var(--border);border-radius:14px;padding:20px}
+canvas{width:100%;height:340px;background:#ffffff;border:1.5px solid var(--border);border-radius:10px;display:block}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.btn{background:var(--card2);color:#0f172a;border:1.5px solid var(--border);padding:7px 13px;border-radius:8px;cursor:pointer;font-size:.86rem;font-weight:700}
+.btn.on,.btn:hover{background:#0284c7;color:#fff;border-color:#0284c7}
+table{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:8px}
+th,td{padding:8px 10px;border-bottom:1px solid #e2e8f0;text-align:left}th{color:#0f172a;font-size:.8rem;text-transform:uppercase;background:#f1f5f9}
+.pill{display:inline-block;padding:2px 8px;border-radius:6px;font-size:.78rem;font-weight:800}
+.p-ok{background:#dcfce7;color:#15803d}.p-warn{background:#fee2e2;color:#b91c1c}.p-mid{background:#fef3c7;color:#b45309}
+</style></head><body>
+<div class="top"><div><strong>Study 25 · Sim_P27 CA1 80 nm Spine Crowding &amp; Mg²⁺-Nucleotide Cockpit (Pure-White Edition)</strong></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;"><a href="../index.html">← Study 25 Walkthrough</a><a href="ca1_80nm_spine_whitebg_pdb_and_4d_studio.html">White-BG 3D/4D PDB Studio →</a><a href="../../../viewer3d.html?wave=study25_ca1_80nm_spine_crowding_mgnucleotides">Hub 3D Studio</a><a href="../../../index.html">Atlas Hub</a></div></div>
+<div class="wrap">
+<div class="hero">
+  <span class="badge">Study 25 · Sim_P27</span><span class="badge">36/36 GPU Runs = 990 ns MD</span><span class="badge">Phase 1 of 108-Job CA1 80 nm Spine Program</span>
+  <h1>CA1 80 nm Excitatory Spine Crowding Ladder &amp; Exact Mg²⁺-Nucleotide Speciation Cockpit</h1>
+  <p class="sub">Interactive pure-white-background explorer of Sim_P27 telemetry: causal 8→18-protein crowding ladder (70→109 mg/mL), LTP Burst vs. 42 °C Febrile Seizure (+3 mM Mg²⁺) phase inversion, emergent [GTP]/[GDP] nanodomain sorting, and 3LL8 PP2B–AKAP79 explicit-water MD.</p>
+</div>
+<div class="kpis">
+  <div class="kpi"><div class="v" style="color:var(--rose)">−22.4%** / −31.9%*</div><div class="l">PSD Core [GTP]/[GDP] Depletion</div><div class="s">Resting p=0.004** (7.75:1); Seizure 0.68:1 at SynGAP1</div></div>
+  <div class="kpi"><div class="v" style="color:var(--emerald)">+40.7% (1.82× Core)</div><div class="l">AKAP5–AC5 Rim LTP Flip</div><div class="s">Expels Mg·GDP¹⁻ (0.71) &amp; enriches cAMP¹⁻ (1.32)</div></div>
+  <div class="kpi"><div class="v" style="color:var(--amber)">÷393× vs. +23.5×</div><div class="l">42 °C Seizure Phase Inversion</div><div class="s">AKAP5/AC5 ejected; CaMKII_pT286 + PP2B core trap</div></div>
+  <div class="kpi"><div class="v" style="color:var(--sky)">+0.48 Å / +9.8°</div><div class="l">3LL8 PxIxIT 15 ns Precursors</div><div class="s">β14 zipper metastable; P337A unlatches (g=+1.73)</div></div>
+</div>
+<div class="tabs">
+  <button class="tab active" onclick="showTab(0,this)">1. Emergent Mg²⁺-Nucleotide [GTP]/[GDP] Sorting (P27B)</button>
+  <button class="tab" onclick="showTab(1,this)">2. 18-Protein Crowding Ladder &amp; 42 °C Seizure Inversion (P27A)</button>
+  <button class="tab" onclick="showTab(2,this)">3. 3LL8 PP2B–AKAP79 All-Atom MD &amp; Sim_P28 Handoff (P27C)</button>
+</div>
+
+<div id="pane0" class="pane active"><div class="grid2">
+  <div class="card"><h2>Exact Unclipped Molar Partition Spectrum (7 Nucleotide &amp; Mg²⁺ Species)</h2>
+    <div class="ctrl">
+      <button class="btn on" onclick="drawNuc('psd_rest',this)">PSD Core · Resting (n=3, −22.4%**)</button>
+      <button class="btn" onclick="drawNuc('psd_seiz',this)">PSD Core · 42 °C Seizure (−31.9%*)</button>
+      <button class="btn" onclick="drawNuc('rim_ltp',this)">AKAP5 Rim · LTP Burst (+40.7% Flip!)</button>
+      <button class="btn" onclick="drawNuc('rim_rest',this)">AKAP5 Rim · Resting (Mg²⁺ Kp=1.39)</button>
+    </div>
+    <canvas id="cvNuc" width="780" height="340"></canvas>
+  </div>
+  <div class="card"><h2>Pooled Module × Environment Nucleotide Ledger</h2>
+    <table><thead><tr><th>Module / State</th><th>V_D</th><th>Kp(MgGTP)</th><th>Kp(MgGDP)</th><th>Kp(cAMP)</th><th>Γ_tot (Shift)</th></tr></thead><tbody>
+      <tr><td><strong>PSD Core · Resting (n=3)</strong></td><td>−1.88 mV</td><td>0.864</td><td>1.107</td><td>0.931</td><td><span class="pill p-warn">0.775 (−22.4%**)</span></td></tr>
+      <tr><td>PSD Core · LTP Burst</td><td>−1.76 mV</td><td>0.877</td><td>0.866</td><td>0.897</td><td>0.876 (−12.4%)</td></tr>
+      <tr><td><strong>PSD Core · 42 °C Seizure</strong></td><td>−1.82 mV</td><td>0.746</td><td>1.064</td><td>1.126</td><td><span class="pill p-warn">0.681 (−31.9%*)</span></td></tr>
+      <tr><td>AKAP5 Rim · Resting (n=3)</td><td>−2.91 mV</td><td>0.846</td><td>0.880</td><td>0.913</td><td>0.871 (−12.9%)</td></tr>
+      <tr><td><strong>AKAP5 Rim · LTP Burst</strong></td><td>−2.73 mV</td><td><strong>0.969</strong></td><td><strong>0.714</strong></td><td><strong>1.322</strong></td><td><span class="pill p-ok">1.407 (+40.7%)</span></td></tr>
+      <tr><td>AKAP5 Rim · 42 °C Seizure</td><td>−2.59 mV</td><td>0.963</td><td>0.850</td><td>0.763</td><td>0.986 (Γ_Mg 1.13)</td></tr>
+      <tr><td>Coupled Spine · Resting (n=2)</td><td>−3.17 mV</td><td>1.134</td><td>0.955</td><td>0.978</td><td><span class="pill p-ok">1.256 (+25.6%)</span></td></tr>
+      <tr><td>Coupled Spine · Seizure (n=2)</td><td>−2.70 mV</td><td>1.124</td><td>1.226</td><td>1.073</td><td>0.911 (−8.9%)</td></tr>
+    </tbody></table>
+  </div>
+</div></div>
+
+<div id="pane1" class="pane"><div class="grid2">
+  <div class="card"><h2>Full 18-Protein CA1 Spine Reorganization: Basal vs. LTP vs. 42 °C Seizure</h2>
+    <div class="ctrl">
+      <button class="btn on" onclick="drawProt('ltp_seiz',this)">LTP Burst vs. 42 °C Seizure Occupancy (f_core40)</button>
+      <button class="btn" onclick="drawProt('ladder',this)">Additive Crowding Ladder (70 → 109 mg/mL &amp; V_D)</button>
+    </div>
+    <canvas id="cvProt" width="780" height="340"></canvas>
+  </div>
+  <div class="card"><h2>Causal Spine Ladder &amp; Seizure Phase Inversion Proof</h2>
+    <table><thead><tr><th>Spine Resident</th><th>Basal (18p)</th><th>LTP Burst</th><th>42 °C Seizure</th><th>LTP → Seizure Shift</th></tr></thead><tbody>
+      <tr><td><strong>PSD-95 (Core)</strong></td><td>Kp=3.47 (0.56)</td><td>1.7e4 (0.86)</td><td>1.58 (0.55)</td><td><span class="pill p-mid">Fluidized (V_D −0.42 mV)</span></td></tr>
+      <tr><td><strong>AKAP5 (AKAP79)</strong></td><td>2.40 (0.47)</td><td><strong>3.07 (0.57)</strong></td><td><strong>0.008 (0.13)</strong></td><td><span class="pill p-warn">Ejected ÷393× (Rim 98×)</span></td></tr>
+      <tr><td><strong>AC5_IDR (Cyclase)</strong></td><td>2.04 (0.40)</td><td><strong>1.65 (0.49)</strong></td><td><strong>0.146 (0.38)</strong></td><td><span class="pill p-warn">Ejected ÷11.3× (Rim 11×)</span></td></tr>
+      <tr><td><strong>PKA_RIIβ</strong></td><td>1.26 (0.53)</td><td>1.20 (0.39)</td><td>0.214 (0.13)</td><td><span class="pill p-warn">Ejected ÷5.6×</span></td></tr>
+      <tr><td><strong>PDE2A (cGMP PDE)</strong></td><td>4.68 (0.72)</td><td>3.41 (0.67)</td><td>0.501 (0.44)</td><td><span class="pill p-warn">Displaced ÷6.8×</span></td></tr>
+      <tr><td><strong>CaMKIIα_pT286</strong></td><td>1.67 (WT)</td><td>0.269 (Shell)</td><td><strong>6.32 (0.69)</strong></td><td><span class="pill p-ok">Core Trap +23.5×</span></td></tr>
+      <tr><td><strong>PP2B (Calcineurin)</strong></td><td>0.838 (0.33)</td><td>1.15 (0.36)</td><td><strong>3.87 (0.64)</strong></td><td><span class="pill p-ok">Core Trap +3.37×</span></td></tr>
+      <tr><td><strong>PDE4B1 / PDE4D5</strong></td><td>0.00 / 3.12</td><td>93.7 / 0.84</td><td><strong>4.22 / 2.99</strong></td><td><span class="pill p-ok">Dual Core Flood (f40=0.74)</span></td></tr>
+    </tbody></table>
+  </div>
+</div></div>
+
+<div id="pane2" class="pane"><div class="grid2">
+  <div class="card"><h2>3LL8 PP2B–AKAP79 Explicit-Water All-Atom MD (E336–E346 Groove RMSF, n = 3)</h2>
+    <canvas id="cvMD" width="780" height="340"></canvas>
+  </div>
+  <div class="card"><h2>3LL8 All-Atom Audit (~97.5k Atoms, 15 ns, n = 3)</h2>
+    <table><thead><tr><th>Observable</th><th>WT EPIAIIITDTE</th><th>AxxAxA Kill</th><th>Shift / Effect Size</th></tr></thead><tbody>
+      <tr><td>PP2B Catalytic Core RMSD</td><td>2.41 ± 0.39 Å</td><td>2.21 ± 0.10 Å</td><td>Rock-solid (0 PBC tears)</td></tr>
+      <tr><td>AKAP79 Groove L-RMSD</td><td>2.37 ± 0.26 Å</td><td>2.43 ± 0.26 Å</td><td>β14 zipper metastable (τ_off ~ ms)</td></tr>
+      <tr><td><strong>PxIxIT Core (337–343) RMSF</strong></td><td>0.81 ± 0.05 Å</td><td>0.91 ± 0.07 Å</td><td>+12.8% (live CSV A:Thr14 bug fixed)</td></tr>
+      <tr><td><strong>N-Term P337–A332 Latch</strong></td><td>19.92 ± 0.07 Å</td><td>20.39 ± 0.16 Å</td><td><span class="pill p-warn">+0.48 Å (p=0.083, g=+1.73)</span></td></tr>
+      <tr><td><strong>Peptide–β14 Strand Angle</strong></td><td>148.4° ± 0.8°</td><td>158.2° ± 3.6°</td><td><span class="pill p-warn">+9.8° (p=0.104, g=+1.75)</span></td></tr>
+      <tr><td><strong>Intrinsic Self-RMSD</strong></td><td>1.33 ± 0.04 Å</td><td>1.62 ± 0.13 Å</td><td><span class="pill p-mid">+21.8% (g=+1.38)</span></td></tr>
+      <tr><td>C-Term Glu346 Groove RMSF</td><td>2.20 ± 0.36 Å</td><td>1.05 ± 0.35 Å</td><td>Compensatory clamp (g=−1.48)</td></tr>
+    </tbody></table>
+  </div>
+</div></div>
+</div>
+<script>
+const NUC_DATA = {
+  psd_rest: {title:"PSD Core · Resting (1 mM Mg²⁺, n=3): Mg·GTP²⁻ Excluded vs. Mg·GDP¹⁻ Enriched (−22.4%**)", vals:[0.677, 1.108, 0.864, 1.105, 1.107, 0.931, 1.025], col:"#0284c7"},
+  psd_seiz: {title:"PSD Core · 42 °C Seizure (3 mM Mg²⁺): Compounded GTP Starvation (Γ_tot = 0.681, −31.9%*)", vals:[0.000, 0.979, 0.746, 0.912, 1.064, 1.126, 1.055], col:"#dc2626"},
+  rim_ltp:  {title:"AKAP5–AC5 Rim · LTP Burst: +40.7% GTP/GDP Fueling Flip + cAMP¹⁻ Retention (Kp = 1.322)", vals:[1.068, 0.625, 0.969, 0.973, 0.714, 1.322, 0.934], col:"#059669"},
+  rim_rest: {title:"AKAP5–AC5 Rim · Resting (n=3): Strong Unclipped Mg²⁺ (+2e) Donnan Enrichment (Kp = 1.393)", vals:[1.096, 1.425, 0.846, 0.828, 0.880, 0.913, 1.393], col:"#7c3aed"}
+};
+const NUC_LBLS = ["GTP⁴⁻ (-4e)", "GDP³⁻ (-3e)", "Mg·GTP²⁻ (-2e)", "GMP²⁻ (-2e)", "Mg·GDP¹⁻ (-1e)", "cAMP¹⁻ (-1e)", "Mg²⁺ (+2e)"];
+
+function showTab(i, btn){
+  document.querySelectorAll(".tab").forEach(t=>t.classList.remove("active"));
+  document.querySelectorAll(".pane").forEach(p=>p.classList.remove("active"));
+  btn.classList.add("active");
+  document.getElementById("pane"+i).classList.add("active");
+  if(i===0) drawNuc('psd_rest');
+  if(i===1) drawProt('ltp_seiz');
+  if(i===2) drawMD();
+}
+
+function drawNuc(key, btn){
+  if(btn){ btn.parentElement.querySelectorAll(".btn").forEach(b=>b.classList.remove("on")); btn.classList.add("on"); }
+  const cv = document.getElementById("cvNuc"), ctx = cv.getContext("2d");
+  ctx.clearRect(0,0,cv.width,cv.height);
+  const d = NUC_DATA[key];
+  ctx.fillStyle = "#0f172a"; ctx.font = "bold 14px Segoe UI";
+  ctx.fillText(d.title, 24, 28);
+  const x0=64, y0=285, w=680, h=225, maxY=1.65;
+  // Parity line Kp=1.0
+  const y1 = y0 - (1.0/maxY)*h;
+  ctx.strokeStyle="#475569"; ctx.setLineDash([6,4]); ctx.lineWidth=1.5;
+  ctx.beginPath(); ctx.moveTo(x0, y1); ctx.lineTo(x0+w, y1); ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle="#475569"; ctx.font="bold 12px Segoe UI"; ctx.fillText("Kp = 1.00", 8, y1+4);
+  const bw = 62, step = w / NUC_LBLS.length;
+  d.vals.forEach((v, idx)=>{
+    const bx = x0 + idx*step + 16;
+    const bh = (Math.min(v, maxY)/maxY)*h;
+    ctx.fillStyle = d.col;
+    ctx.fillRect(bx, y0-bh, bw, bh);
+    ctx.strokeStyle = "#0f172a"; ctx.lineWidth=1.2; ctx.strokeRect(bx, y0-bh, bw, bh);
+    ctx.fillStyle = "#0f172a"; ctx.font="bold 12.5px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(v.toFixed(3), bx+bw/2, y0-bh-7);
+    ctx.font="bold 11.5px Segoe UI";
+    ctx.fillText(NUC_LBLS[idx], bx+bw/2, y0+20);
+  });
+  ctx.textAlign="left";
+}
+
+function drawProt(mode, btn){
+  if(btn){ btn.parentElement.querySelectorAll(".btn").forEach(b=>b.classList.remove("on")); btn.classList.add("on"); }
+  const cv = document.getElementById("cvProt"), ctx = cv.getContext("2d");
+  ctx.clearRect(0,0,cv.width,cv.height);
+  if(mode === 'ltp_seiz'){
+    ctx.fillStyle="#0f172a"; ctx.font="bold 14px Segoe UI";
+    ctx.fillText("Core Occupancy f_core40: LTP Burst (Green) vs. 42 °C Febrile Seizure (Crimson)", 24, 28);
+    const sp = ["PSD-95","AKAP5","AC5_IDR","PKA_RIIβ","PDE2A","CaMKII_pT286","PP2B","PDE4B1","PDE4D5"];
+    const ltp = [0.856, 0.571, 0.486, 0.392, 0.670, 0.197, 0.355, 0.539, 0.470];
+    const sz  = [0.547, 0.134, 0.375, 0.127, 0.436, 0.689, 0.635, 0.743, 0.744];
+    const x0=56, y0=285, w=700, h=220;
+    const yU = y0 - 0.40*h;
+    ctx.strokeStyle="#64748b"; ctx.setLineDash([5,4]); ctx.beginPath(); ctx.moveTo(x0,yU); ctx.lineTo(x0+w,yU); ctx.stroke(); ctx.setLineDash([]);
+    const step = w / sp.length;
+    sp.forEach((nm, i)=>{
+      const bx = x0 + i*step + 10;
+      const h1 = ltp[i]*h, h2 = sz[i]*h;
+      ctx.fillStyle="#059669"; ctx.fillRect(bx, y0-h1, 26, h1);
+      ctx.fillStyle="#dc2626"; ctx.fillRect(bx+28, y0-h2, 26, h2);
+      ctx.fillStyle="#0f172a"; ctx.font="bold 11px Segoe UI"; ctx.textAlign="center";
+      ctx.fillText(nm, bx+27, y0+18);
+    });
+    ctx.textAlign="left";
+  } else {
+    ctx.fillStyle="#0f172a"; ctx.font="bold 14px Segoe UI";
+    ctx.fillText("Additive CA1 Spine Crowding Ladder: Core Protein [mg/mL] & Donnan Potential V_D", 24, 28);
+    const lds = ["Ladder 0 (8p)", "Ladder 1 (+CaMKII/GluR, 11p)", "Ladder 2 (+PP2B/PKA/Shank3, 14p)", "Ladder 3 (Full 18p Spine)"];
+    const cs = [70.25, 74.32, 102.16, 108.57];
+    const vds = ["-1.79 mV", "-0.13 mV (Buffered!)", "-1.17 mV", "-1.02 mV"];
+    const x0=64, y0=285, w=680, h=215;
+    lds.forEach((nm, i)=>{
+      const bx = x0 + i*170 + 18, bh = (cs[i]/125)*h;
+      ctx.fillStyle="#0284c7"; ctx.fillRect(bx, y0-bh, 105, bh);
+      ctx.fillStyle="#0f172a"; ctx.font="bold 13px Segoe UI"; ctx.textAlign="center";
+      ctx.fillText(cs[i].toFixed(1)+" mg/mL", bx+52, y0-bh-22);
+      ctx.fillStyle="#dc2626"; ctx.font="bold 12px Segoe UI";
+      ctx.fillText("V_D = "+vds[i], bx+52, y0-bh-6);
+      ctx.fillStyle="#0f172a"; ctx.font="bold 11px Segoe UI";
+      ctx.fillText(nm, bx+52, y0+20);
+    });
+    ctx.textAlign="left";
+  }
+}
+
+function drawMD(){
+  const cv = document.getElementById("cvMD"), ctx = cv.getContext("2d");
+  ctx.clearRect(0,0,cv.width,cv.height);
+  ctx.fillStyle="#0f172a"; ctx.font="bold 14px Segoe UI";
+  ctx.fillText("AKAP79 (E336–E346) Groove-Frame Cα RMSF (Å): WT EPIAIIITDTE (Blue) vs. AxxAxA (Red)", 24, 28);
+  const res = ["E336","P337*","I338","A339","I340*","I341","I342","T343*","D344","T345","E346"];
+  const wt  = [2.346, 1.226, 0.856, 0.826, 0.699, 0.686, 0.655, 0.700, 0.820, 1.124, 2.195];
+  const mut = [2.578, 1.396, 0.889, 0.896, 0.828, 0.789, 0.759, 0.810, 0.790, 0.756, 1.052];
+  const x0=58, y0=285, w=685, h=220, maxR=2.8;
+  const step = w / (res.length - 1);
+  // Highlight PxIxIT core
+  ctx.fillStyle="#fef3c7"; ctx.fillRect(x0+step*0.7, y0-h, step*6.6, h);
+  [[wt,"#0284c7"],[mut,"#dc2626"]].forEach(([arr,col])=>{
+    ctx.strokeStyle=col; ctx.lineWidth=3; ctx.beginPath();
+    arr.forEach((v,i)=>{
+      const px = x0 + i*step, py = y0 - (v/maxR)*h;
+      if(i===0) ctx.moveTo(px,py); else ctx.lineTo(px,py);
+    });
+    ctx.stroke();
+    arr.forEach((v,i)=>{
+      const px = x0 + i*step, py = y0 - (v/maxR)*h;
+      ctx.fillStyle=col; ctx.beginPath(); ctx.arc(px,py,5,0,Math.PI*2); ctx.fill();
+    });
+  });
+  res.forEach((nm,i)=>{
+    ctx.fillStyle="#0f172a"; ctx.font="bold 11.5px Segoe UI"; ctx.textAlign="center";
+    ctx.fillText(nm, x0+i*step, y0+20);
+  });
+  ctx.textAlign="left";
+}
+window.addEventListener("DOMContentLoaded", ()=>drawNuc('psd_rest'));
+</script></body></html>

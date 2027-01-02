@@ -1,0 +1,8 @@
+pair_label,slab_job,disp_job,C_prot_core_slab_mg_mL,C_prot_core_disp_mg_mL,Vd_core_slab_mV,Vd_core_disp_mV,mean_abs_diff_f_core40_proteins,mean_abs_diff_f_core40_probes,max_abs_diff_f_core40_all
+P27A_Ladder0_Base,P27A_01_Ladder0_SimP18Base_slab,P27A_02_Ladder0_SimP18Base_disp,70.25,64.88,-1.793,-1.078,0.2065,,0.372
+P27A_Ladder1_CaMKII_Receptors,P27A_03_Ladder1_plus_CaMKII_GluA1_GluN2B_slab,P27A_04_Ladder1_plus_CaMKII_GluA1_GluN2B_disp,74.32,87.08,-0.133,-0.583,0.1061,,0.2073
+P27A_Ladder2_PP2B_PKA_Shank3,P27A_06_Ladder2_plus_PP2B_PKA_Shank3_slab,P27A_07_Ladder2_plus_PP2B_PKA_Shank3_disp,102.16,56.56,-1.168,-0.934,0.1948,,0.5307
+P27A_Ladder3_FullSpine_Basal,P27A_08_Ladder3_FullSpine_AC5_Gas_PDE2A_Ras_slab,P27A_09_Ladder3_FullSpine_AC5_Gas_PDE2A_Ras_disp,108.57,91.8,-1.023,-0.518,0.2217,,0.5124
+P27B_PSDCore_Resting_1mMMg,P27B_01_PSDCore_Env1_Resting_1mMMg_slab,P27B_02_PSDCore_Env1_Resting_1mMMg_disp,84.65,94.66,-1.542,-2.369,0.1921,0.0342,0.3452
+P27B_AKAP5Rim_Resting_1mMMg,P27B_07_AKAP5Rim_Env1_Resting_1mMMg_slab,P27B_08_AKAP5Rim_Env1_Resting_1mMMg_disp,119.0,79.16,-2.112,-3.07,0.2661,0.0475,0.7007
+P27B_CoupledSpine_Resting_1mMMg,P27B_13_CoupledSpine_Env1_Resting_1mMMg_slab,P27B_14_CoupledSpine_Env1_Resting_1mMMg_disp,75.07,84.97,-3.275,-3.059,0.1383,0.0463,0.2455

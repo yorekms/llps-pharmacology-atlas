@@ -256,6 +256,16 @@
       parent:   { mode: 'base', pka1: 8.9, pka2: 6.0, clogp: 3.6, ph: 6.8, lyso: 4.0, psi: -7.07 },
       redesign: { mode: 'acid', pka1: 4.5, pka2: 4.5, clogp: 4.4, ph: 6.8, lyso: 4.0, psi: -7.07 },
     },
+    ca1_80nm_spine_mggtp: {
+      label: 'Study 25: 80 nm CA1 Spine Crowding (−2.3 mV) & Mg²⁺-Nucleotide Sorting',
+      wave: 'Study 25 · 108.6 mg/mL 18-Protein CA1 Spine, 0.78× Core [GTP]/[GDP] & 42 °C Seizure Inversion',
+      parentName: 'Polyanionic Mg·GTP²⁻ / Unchelated GTP⁴⁻ (Donnan-Excluded from −2.27 mV PSD Core: 0.68–0.78×!)',
+      redesignName: 'Mg·GDP¹⁻ / Rim cAMP¹⁻ & Neutral Spine Modulators (Q = 0 — +40.7% LTP Rim Fueling & Zero Sink!)',
+      noteParent: 'Inside the crowded 108.6 mg/mL polyanionic PSD-95 core (−1.72 to −2.27 mV), divalent Mg·GTP²⁻ (Kp = 0.864) and free GTP⁴⁻ (Kp = 0.18) are electrostatically depleted relative to Mg·GDP¹⁻ (Kp = 1.107, p = 0.0031**), cutting core [GTP]/[GDP] −22.4% at rest and −31.9% (0.68:1) during 42 °C seizure!',
+      noteRedesign: 'At the perisynaptic AKAP5–AC5 rim during LTP, partitioning flips +40.7% in favor of Mg·GTP²⁻ (14.1:1 GTP:GDP, 1.82× Core) while cAMP¹⁻ enriches right at PKA-RIIβ (Kp = 1.322), and neutral spine modulators traverse both phases with 0% vesicle loss!',
+      parent:   { mode: 'polyacid_6', pka1: 3.2, pka2: 6.5, clogp: -1.8, ph: 7.4, lyso: 2.0, psi: -2.27 },
+      redesign: { mode: 'neutral',    pka1: 4.2, pka2: 4.0, clogp: 2.8,  ph: 7.4, lyso: 2.0, psi: -2.27 },
+    },
   };
 
   function calcPhysics(st) {

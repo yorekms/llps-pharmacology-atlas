@@ -1,8 +1,8 @@
 {
   "repository": "llps-pharmacology-atlas",
-  "generated_at": "2027-01-01T16:03:38+00:00",
-  "file_count": 853,
-  "total_bytes": 455596779,
+  "generated_at": "2027-01-02T00:00:08+00:00",
+  "file_count": 892,
+  "total_bytes": 495756867,
   "files": [
     {
       "path": "studies/capstone/data/all_110_calvados2_slabs_master.csv",
@@ -2893,6 +2893,201 @@
       "path": "studies/study24_tlr4_myddosome_pip2_sepsis/videos/Sim_P26_TLR4_Myddosome_PIP2_Sepsis_Cinema.mp4",
       "bytes": 363016,
       "sha256": "db658ad82e459e6cef2131e6229450901ab83b0408b20580691eb0a77f8d871b"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_crowding_mgnucleotide_cockpit.html",
+      "bytes": 18757,
+      "sha256": "b8b5e9ac9f7058816749ce25863326da344c009dbf10ee9250d5fb681429542e"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/apps/ca1_80nm_spine_whitebg_pdb_and_4d_studio.html",
+      "bytes": 397729,
+      "sha256": "9943c83e716b5559ea0b56571cea707cf61b1f6f84255d14ecbb57e580980878"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/LIVE_SIM_P27_CA1_SPINE_SUMMARY.csv",
+      "bytes": 8418,
+      "sha256": "532866413f52ab7aeaef88595cc4bf3d93a332c5f93abb8c3365dbb9f0d613d1"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/p27_manifest.json",
+      "bytes": 139193,
+      "sha256": "68c14cd4e9d200f70be12ba55fb0ef17bf86c80ff0c08e018e64bb19d36a795a"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Sim_P27_to_Sim_P28_CA1_80nm_Spine_Parameter_Handoff.json",
+      "bytes": 40580,
+      "sha256": "d73fc119917b120b5eb27c3419fdfdac668f8083a194abd0a30016cf73192080"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27_CG_30Jobs_JobLevel_Audit.csv",
+      "bytes": 9434,
+      "sha256": "21e54eb2c9335c298271cb0a61972e6f2262ccea8b8dc09b9fd4ed89bb5816ca"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27_Slab_vs_Disp_Convergence_Audit.csv",
+      "bytes": 1290,
+      "sha256": "2535a1ea46dd4ce76bfef7aa41d36725c03aead424a1abf35e69425d468a813f"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27A_Additive_Ladder_Pivot_Matrix.csv",
+      "bytes": 4504,
+      "sha256": "1c6a4c556286281ed4fff9b4841c732dcf50e372e3679ec9fbea21f75bda87fd"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27A_Additive_Spine_Ladder_Species_Audit.csv",
+      "bytes": 41792,
+      "sha256": "185797248a8a8578134aeca058848ace3128b42780c29ce584377f3fe5b9aaaa"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27B_MgNucleotide_3Env_Species_Audit.csv",
+      "bytes": 65170,
+      "sha256": "46b80aa31b4165ebe0368378a475a424febc5fbb1302e5439ff8afadea97ec98"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27B_Pooled_Environment_and_Gradient_Stats.csv",
+      "bytes": 4111,
+      "sha256": "982df67251cbdaab4ef7f3e0227f3a493e4893343851f3076ba906b295c18d0c"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27C_3LL8_AKAP79_PerResidue_Stats.csv",
+      "bytes": 1547,
+      "sha256": "50a0cc665a39e17288615fd7a0592c6b57a24b4be31fbab94f942c44841ec631"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27C_3LL8_PP2B_AKAP79_6Jobs_Audit.csv",
+      "bytes": 2108,
+      "sha256": "27e7571ee5698d892e5b9c3be17908f87c2f9bfa95d1a1de00b5da2003e996e5"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/data/Table_P27C_3LL8_WT_vs_AxxAxA_TwoSample_Stats.csv",
+      "bytes": 4879,
+      "sha256": "f008c577487edea477d14bbfe60860edcfcfeab38a9bbe9547a9d4619cc5a7d6"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig1_P27A_Additive_CA1_Spine_Crowding_Ladder_and_Convergence.png",
+      "bytes": 1513744,
+      "sha256": "3d1b554fd255a5cd4f8020fbc570126c26f6d1bbc8152b36fa74688f750c562a"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig2_P27A_Full18Protein_LTP_vs_42C_Seizure_Phase_Inversion.png",
+      "bytes": 1561392,
+      "sha256": "51e29bc30aa3c433707b8b6a9979ff460bc002e0c6b35e4cfd174c9db3e38084"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig3_P27B_MgNucleotide_Speciation_and_Emergent_GTP_GDP_Gradient.png",
+      "bytes": 1256610,
+      "sha256": "6e6daabe3683baa2168c5779052adc0a94cf275b8237702e2bd1d7eb8cb842ad"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig4_P27C_3LL8_PP2B_AKAP79_PxIxIT_AllAtom_MD_Audit.png",
+      "bytes": 1487906,
+      "sha256": "cac45b48c4ce7508f865c4f875655a448dcecfdf227e5e6b4b1e912c400a72a4"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig5_P27_CA1_80nm_Spine_Biophysical_Synthesis_and_SimP28_Handoff.png",
+      "bytes": 971428,
+      "sha256": "5cc75f81f5be91851a06109266d072d39d7e6782db1918aacd8b440b7ed3da13"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig6_WhiteBG_80nm_CA1_Spine_1to1_AllAtom_PDB_LTP_vs_42C_Seizure.png",
+      "bytes": 9457826,
+      "sha256": "5c1c7c5e817c0e1badc88b1c2ad9b3edcc378f2813219a564c4d5367f24a28b3"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/figures/Fig7_WhiteBG_CA1_Spine_Atomic_PDB_Switches_Gallery.png",
+      "bytes": 6790164,
+      "sha256": "9873f407541be462d9b8cdc62a335eca85b94fad51e0f3c5007d45177b7d4a15"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/pdbs/1CJU_Gas_MgGTP_Adenylyl_Cyclase_AC5_AC2_Complex.pdb",
+      "bytes": 469279,
+      "sha256": "73609c0b1dfb4e07267221e7f6daf494373607018278eb5b5d0f05a951aef6a4"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/pdbs/1WQ1_HRas_Catalytic_GAP_SynGAP1_PSD_Core_Complex.pdb",
+      "bytes": 318641,
+      "sha256": "5355e4e85f263fcfe7b8b8eabf960cc75dc85aa7e66777e8fe231057eab1b688"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/pdbs/2VZ6_Human_CaMKIIa_Kinase_Thr286_Autoregulatory_Gate.pdb",
+      "bytes": 191417,
+      "sha256": "c45839fd62871107f5b35f2759c5312fe25aa0abdb3ee48a6d708b5e432b3806"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/pdbs/3LL8_Human_PP2B_Calcineurin_AKAP79_AxxAxA_KillSwitch.pdb",
+      "bytes": 244701,
+      "sha256": "9df936b4742816396c5c619a90fec0249836e9560f6bdedf2f7975d3e779b514"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/pdbs/3LL8_Human_PP2B_Calcineurin_AKAP79_PxIxIT_WT.pdb",
+      "bytes": 245266,
+      "sha256": "1fb97aba5b4e0188b0bc837600f312c86410e62052347b478885a71062ec508a"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/pdbs/4HTX_Human_PDE2A_Catalytic_cGMP_cAMP_DualEsterase.pdb",
+      "bytes": 222316,
+      "sha256": "adbed59014c940b7ef17df0aec4361ee6f975b11fdb7ff333cef2acb80410ce6"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/reports/Master_Tables_Sim_P27_CA1_Spine.md",
+      "bytes": 6309,
+      "sha256": "4abfd1b338243be86cd7a4289389c4a819689d215c3d6a696945889c893298b1"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/reports/Sim_P27_Comprehensive_Technical_Analysis_and_CA1_Spine_Synthesis.md",
+      "bytes": 25967,
+      "sha256": "00fc777111c6323e6c01d5b98065bba5cf29f1ef41d7fa5af9a3da25b113c44f"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/scripts/01_extract_and_audit_p27.py",
+      "bytes": 39994,
+      "sha256": "cb22fe00cd42b9fc8f149168369a1dbb08ea4a49520cb29029926533df2608fe"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/scripts/02_build_handoff_and_pooled_tables_p27.py",
+      "bytes": 24136,
+      "sha256": "eef2e4a0a7559aed2bb1e33d1c99eb7f248a9d63658afc0e0ddf2e620434c810"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/scripts/03_generate_figures_p27.py",
+      "bytes": 49496,
+      "sha256": "f69287c179971b42c1864dc77cb7bf44f5c39658774fc239167e8d4ec2d8a7e2"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/scripts/04_build_executive_deck_p27.py",
+      "bytes": 26598,
+      "sha256": "7ff6a895f6106060673dba7c8ecba8c81fb99c44754010a9c8cff40ad624a4b4"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/scripts/05_render_whitebg_ca1_spine_pdb_masterpieces.py",
+      "bytes": 33252,
+      "sha256": "b91372b6542f78f3c2ff71b1a56898bb6a37ebb360bc6aa348efbbab3a8aa092"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/scripts/06_stage_study25_github_and_whitebg_cinema.py",
+      "bytes": 79378,
+      "sha256": "258b4d058c2a063c1d698bb3b22969fb2c3c2ca7487cd921d6902585829499ee"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/scripts/run_p27_ca1_spine_crowding_campaign.py",
+      "bytes": 46227,
+      "sha256": "cf99d49763da40fac07638f976afdfd9672670fe55f0de15880882c7de68be5a"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/study.json",
+      "bytes": 14341,
+      "sha256": "201b0d37a317bca0f020e67a08dd25c9b4871b06a7a337590b98ef65b521c777"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/videos/01_WhiteBG_80nm_CA1_Spine_LTP_vs_Seizure_MgGTP_1080p.mp4",
+      "bytes": 2615774,
+      "sha256": "fecdd838f2b8edfa782096223674aa7e58a3f990c3c91067290639dd0e72624b"
+    },
+    {
+      "path": "studies/study25_ca1_80nm_spine_crowding_mgnucleotides/videos/02_WhiteBG_3LL8_PP2B_AKAP79_PxIxIT_AllAtom_3D_1080p.mp4",
+      "bytes": 11728414,
+      "sha256": "402b9ec094a9c61dbd65baa9acefba1640bd41a9fa7265dff4b965cf4f6aeb04"
     },
     {
       "path": "studies/wave01_synaptic_neuropsych/data/bootstrap_and_exact_tests_summary.json",

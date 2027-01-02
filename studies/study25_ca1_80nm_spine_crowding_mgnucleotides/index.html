@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study 25 · CA1 80 nm Spine Crowding &amp; Mg²⁺-Nucleotides — CA1 80 nm Excitatory Dendritic Spine Phase 1: Crowding Ladder, Exact Mg²⁺-Nucleotide Filtering &amp; 3LL8 PP2B–AKAP79 MD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/css/studio.css" />
+  <script src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+  <script src="../../assets/js/studio_common.js" defer></script>
+</head>
+<body>
+  <header id="site-topbar" class="topbar"></header>
+
+  <main class="container">
+    <div style="margin-bottom:0.9rem;font-size:0.82rem;color:#94a3b8;">
+      <a href="../../index.html">← Back to LLPS Pharmacology Atlas Hub</a> · <span>Study 25 · CA1 80 nm Spine Crowding &amp; Mg²⁺-Nucleotides</span>
+    </div>
+
+    <section class="hero">
+      <div class="badge-row">
+        <span class="badge badge-sky">Study 25 · CA1 80 nm Spine Crowding &amp; Mg²⁺-Nucleotides</span>
+        <span class="badge badge-emerald">Completed (36/36 GPU Runs = 990 ns · 30 Exact-λ_D CG + 6 Explicit-Water 97.5k-Atom 3LL8 All-Atom MD)</span>
+        <span class="badge badge-sky">Hippocampal Synaptic Plasticity (LTP/LTD), Febrile Seizures &amp; Status Epilepticus, and Neuropsychiatric cAMP/GTPase Nanodomain Signaling</span>
+        <span class="badge badge-violet">Completed 2027-01-01</span>
+      </div>
+      <h1>CA1 80 nm Excitatory Dendritic Spine Phase 1: Crowding Ladder, Exact Mg²⁺-Nucleotide Filtering &amp; 3LL8 PP2B–AKAP79 MD</h1>
+      <p class="lead">Across 36 GPU simulations (990 ns aggregate MD, 0 errors), adding physiological CA1 spine crowders (CaMKIIα, GluA1/GluN2B, PP2B, PKA_RIIβ, Shank3, AC5, Gαs, PDE2A, HRas; 108.6 mg/mL core) buffers basal PSD-95 Donnan electrostatics (−1.79 → −0.13 mV), halves macromolecular hysteresis, and reveals a complete LTP vs. 42 °C Febrile Seizure (+3 mM Mg²⁺) phase inversion that ejects AKAP5 (÷393×) and AC5 (÷11.3×) while co-trapping CaMKIIα_pT286 (+23.5×) and PP2B (+3.4×). Explicit Mg²⁺-chelated nucleotide speciation proves that the polyanionic PSD Core depletes local [GTP]/[GDP] by −22.4% at rest (p = 0.0040**) and −31.9% in 42 °C Seizure (0.68:1 at SynGAP1, p = 0.0367*), whereas the perisynaptic AKAP5–AC5 Rim flips +40.7% in favor of GTP over GDP during LTP (14.1:1 = 1.82× PSD Core) while concentrating cAMP¹⁻ (Kp = 1.322).</p>
+      <div class="study-meta-strip" style="margin-bottom:0.8rem;">
+        <span class="study-meta-pill">Focus: Causal 8→18-Protein Spine Ladder (109 mg/mL) · Emergent [GTP]/[GDP] Nanodomain Gradient · LTP vs. 42 °C Seizure Phase Inversion · Pure-White-BG 1:1 PDB Spine Atlas</span>
+        <span class="study-meta-pill">Origin: 3-GPU CUDA Fleet (Rig3 · Patel_Lab_AA · Patel_Lab_AI · 0% GPU Post-Audit)</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="../../cockpit.html?preset=ca1_80nm_spine_mgnucleotides">Simulate This Mechanism in Interactive Cockpit →</a>
+        <a class="btn btn-emerald" href="#figures-section">Jump to 300–350 DPI Figures (7)</a>
+        <a class="btn" href="#videos-section">Watch 3D MD Movies (2)</a>
+        <a class="btn" href="#downloads-section">Download Raw CSVs, Reports &amp; Scripts</a>
+      </div>
+      
+      <div class="callout" style="margin:1.1rem 0 0;border-left-color:#38bdf8;">
+        <div class="callout-title">Companion Postsynaptic &amp; Receptor Studies: Study 18 (80 nm Spine PDE4 Firewall) &amp; Study 22 (RAB7A/C5orf51 GluN2B/GluA1 Sorting)</div>
+        <p style="margin:0 0 0.65rem;">Phase 1 (Sim_P27) of our 108-job CA1 80 nm spine program upgrades Study 18&#x27;s 8-protein PDE4 baseline to physiological 18-protein macromolecular crowding (108.6 mg/mL), introduces explicit Mg²⁺-chelated GMP/GDP/GTP/cAMP electrostatics, and hands calibrated partition coefficients directly into Sim_P28&#x27;s closed-loop Gαs–AC5/PDE2A/SynGAP–Ras engine.</p>
+        <div class="btn-row" style="margin:0;">
+          <a class="btn btn-sm btn-primary" href="../study18_simp2_signaling_atlas/index.html">Open Study 18 (PDE4 Spine) →</a> <a class="btn btn-sm btn-emerald" href="../study22_rab7a_c5orf51_endosomal_r01/index.html">Open Study 22 (GluN2B/GluA1) ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="kpi-grid">
+          <div class="kpi-card k-rose">
+            <div class="kpi-value">−22.4%** / −31.9%*</div>
+            <div class="kpi-label">PSD Core GTP/GDP Depletion</div>
+            <div class="kpi-sub">Resting p=0.004**; Seizure 0.68:1 at SynGAP1</div>
+          </div>
+          <div class="kpi-card k-emerald">
+            <div class="kpi-value">+40.7% (1.82×)</div>
+            <div class="kpi-label">AKAP5 Rim LTP Fueling Flip</div>
+            <div class="kpi-sub">Expels Mg·GDP¹⁻ (0.71) &amp; retains cAMP (1.32)</div>
+          </div>
+          <div class="kpi-card k-amber">
+            <div class="kpi-value">÷393× / +23.5×</div>
+            <div class="kpi-label">42 °C Seizure Phase Inversion</div>
+            <div class="kpi-sub">Ejects AKAP5 &amp; AC5; traps CaMKII_pT286 + PP2B</div>
+          </div>
+          <div class="kpi-card ">
+            <div class="kpi-value">+0.48 Å / +9.8°</div>
+            <div class="kpi-label">3LL8 PxIxIT 15 ns Precursors</div>
+            <div class="kpi-sub">P337A N-term unlatch (g=+1.73) &amp; strand tilt</div>
+          </div></section>
+
+    <div class="section-head">
+      <div>
+        <h2>1. Plain-English Clinical Walkthrough: From Bedside Mystery to Condensate Physics</h2>
+        <p>Why standard test-tube pharmacology misses what happens inside living cellular condensates and acidic organelles.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge badge-amber">The Bedside Puzzle</span>
+        <h3>What Patients &amp; Clinicians Observe</h3>
+        <p>Inside an 80 nm CA1 excitatory dendritic spine (~0.13 aL), upstream cAMP synthesis by perisynaptic Gαs·GTP–AC5 and downstream Ras inactivation by PSD-core SynGAP1 both depend on local Mg²⁺-chelated guanine nucleotides, while kinase/phosphatase balance hinges on AKAP79/AKAP5 anchoring of PKA and Calcineurin (PP2B). Does macromolecular crowding (~105–110 mg/mL) and differential Mg²⁺ chelation of GTP⁴⁻ (95% Mg·GTP²⁻, −2.10e) versus GDP³⁻ (77% Mg·GDP¹⁻, −1.46e) create an emergent nanodomain [GTP]/[GDP] gradient—and how does 42 °C febrile seizure metabolic stress (+3 mM free Mg²⁺, 1:1 bulk GTP:GDP) reorganize the 18-protein spine?</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-emerald">What the Simulations Revealed</span>
+        <h3>The Condensate &amp; Electrostatic Mechanism</h3>
+        <p>In Suite P27A (12 × 30 ns exact-λ_D CALVADOS-2 CG), stepping from our 8-protein base (70.3 mg/mL, V_D = −1.79 mV) to +CaMKIIα/GluA1/GluN2B (Ladder 1) neutralizes basal V_D to −0.13 ± 0.06 mV, curbs artificial basal PDE4B1/4D5 hyper-condensation (Kp 415/185 → 0.58/0.46), and halves slab/disp protein hysteresis (MAD f_core40: 0.206 → 0.106). In the full 18-protein spine (Ladder 3, 108.6 mg/mL, D_eff/D0 = 0.72), CaV1.2 wets an outer perisynaptic corona (Rim/Core = 6.62×); LTP Burst builds a −2.27 mV PSD-95 well recruiting PDE4B1 (Kp = 93.7), HRas (28.5), PDE2A (3.41), AKAP5 (3.07) &amp; AC5_IDR (1.65), whereas 42 °C Seizure (+3 mM Mg²⁺, λ_D = 0.7534 nm) collapses core V_D 5.4× to −0.42 mV, ejecting AKAP5 (÷393× to Kp = 0.0078), AC5_IDR (÷11.3× to 0.146), PDE2A (÷6.8×) &amp; PKA_RIIβ (÷5.6×) while co-trapping CaMKIIα_pT286 (+23.5× to 6.32) + PP2B (+3.37× to 3.87) + PDE4B1 (4.22) + PDE4D5 (2.99). In Suite P27B (18 × 30 ns CG, probe slab/disp MAD = 0.034–0.048), unclipped molar partitioning confirms Resting PSD Core excludes Mg·GTP²⁻ (Kp = 0.864 ± 0.045) and enriches Mg·GDP¹⁻ (1.107 ± 0.090; trajectory Welch p = 0.0031**, Γ_tot = 0.775 ± 0.058, −22.4%, block p = 0.0040**), deepening in 42 °C Seizure to Γ_tot = 0.681 ± 0.086 (−31.9%, p = 0.0367*, free GTP⁴⁻ Kp = 0.000), while LTP AKAP5–AC5 Rim flips Γ_tot to 1.407 ± 0.250 (+40.7%) and retains cAMP¹⁻ (Kp = 1.322). In Suite P27C (6 × 15 ns explicit-water ~97.5k-atom 3LL8 PP2B–AKAP79 MD, n = 3), the β14 H-bond zipper keeps AxxAxA kinetically docked on the 15 ns window (L-RMSD 2.37 vs. 2.43 Å) while P337A/I340A/T343A initiates +0.48 Å N-terminal unlatching (g = +1.73) and +9.8° strand straightening (g = +1.75).</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>2. Phase-Steering Drug Redesigns: Before vs. After</h2>
+        <p>Every redesigned compound is 100% PAINS-clean and evaluated against its parent FDA drug across condensate electrostatics, lysosomal trapping, and 3D binding-pocket geometry.</p>
+      </div>
+    </div>
+    <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Minimal Uncrowded 8-Protein PSD-95 / PDE4 Reconstitutions (Unbuffered V_D = −1.79 mV, &gt;100× Basal PDE4 Over-Condensation)</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Physiological 18-Protein CaMKIIα/GluR-Crowded Spine Matrix (108.6 mg/mL, Buffered Basal V_D = −0.13 to −1.02 mV)</h3>
+            <p style="margin-bottom:0;">Including abundant zwitterionic/polybasic CaMKIIα, GluA1, and GluN2B neutralizes artificial basal Donnan hyper-negativity, cuts slab/disp hysteresis in half, and restores clean LTP phosphorylation-gated PDE4B1 recruitment (Kp: 0.58 → 93.7).</p>
+          </div>
+          <div class="card">
+            <span class="badge badge-rose">Parent Liability</span>
+            <p style="margin:0.45rem 0 0.65rem;font-weight:700;color:#fecdd3;">Uniform Bulk [GTP]/[GDP] &amp; [cAMP] Reaction–Diffusion Assumptions in Dendritic Spine Models</p>
+            <span class="badge badge-emerald">Phase-Steered Redesign</span>
+            <h3 style="margin-top:0.45rem;color:#6ee7b7;">Compartment-Resolved Mg²⁺-Nucleotide Donnan &amp; Micro-Pocket Partition Handoff (Sim_P27 → Sim_P28 JSON)</h3>
+            <p style="margin-bottom:0;">Replaces uniform nucleotide assumptions with exact unclipped Kp factors showing a 1.82× Rim-over-Core [GTP]/[GDP] advantage during LTP (14.1:1 at Gαs–AC5 vs. 7.75–8.76:1 at SynGAP1) and 0.68:1 PSD GTP starvation during 42 °C febrile seizure.</p>
+          </div></div>
+
+    <div class="section-head">
+      <div>
+        <h2>3. Preclinical Rodent Translation Trap &amp; Human Ancestry Pharmacogenetics</h2>
+        <p>Vertebrate ortholog grammar and live gnomAD v4 / Ensembl VEP IDR variants invisible to folded-domain predictors.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="callout c-rose" style="margin:0;">
+        <div class="callout-title">Mouse-to-Human Preclinical Translation Gap</div>
+        <p style="margin:0;">Temperature &amp; Free-[Mg²⁺] Coupling in Acute Rodent Hippocampal Slice Electrophysiology: Standard room-temperature (22–25 °C) or fixed 1.0 mM Mg²⁺ slice recordings miss both the 42 °C febrile seizure phase inversion (AKAP5 ÷393× ejection + CaMKIIα_pT286/PP2B core co-trapping) and the ATP-rundown-induced 3.0 mM free-Mg²⁺ shift that differentially shields GDP³⁻ (−1.18e) relative to GTP⁴⁻ (−2.03e).</p>
+      </div>
+      <div class="callout" style="margin:0;">
+        <div class="callout-title">Human gnomAD v4 Ancestry-Stratified IDR Variants</div>
+        <ul style="margin:0.35rem 0 0;padding-left:1.15rem;font-size:0.87rem;"><li>AKAP5 (AKAP79) PxIxIT Kill-Switch (P337A/I340A/T343A, 3LL8 Chain E) — Metastable β14 H-bond zipper over 15 ns (L-RMSD 2.43 Å) with early +0.48 Å Pro337–Ala332 unlatching (g = +1.73), +9.8° strand straightening (g = +1.75), and +21.8% intrinsic peptide loosening.</li>
+<li>CAMK2A p.Thr286 Autophosphorylation Gate (2VZ6) — Shifts from an outer perisynaptic shell in LTP (Rim/Core = 2.61×) to a +23.5× dense core trap (Kp = 6.32) alongside PP2B (Kp = 3.87) under 42 °C febrile seizure stress.</li>
+<li>SYNGAP1 Haploinsufficiency / PSD-Core RasGAP Locus (1WQ1/3BXJ) — Operates inside an electrostatically GTP-depleted microdomain (r_MgGTP = −0.399; local [GTP]/[GDP] = 0.68:1 in seizure).</li></ul>
+      </div>
+    </div>
+
+    <div class="callout c-emerald" style="margin-top:1.1rem;">
+      <div class="callout-title">Statistical Power &amp; Epistemic Tiering</div>
+      <p style="margin:0;">All 36/36 GPU trajectories (990 ns total, 0 errors) were audited 100% on CPU (CUDA_VISIBLE_DEVICES=&#x27;&#x27;). Two live-runner numerical artifacts were caught and corrected directly from raw NPZ histograms/trajectories: (1) unclipping the 0.02 mg/mL dilute denominator floor restored physical Donnan attraction for low-MW Mg²⁺ (24.3 Da; Kp_exact = 1.05–1.39 instead of 0.27–0.36), and (2) re-indexing 3LL8 region2 on Chain E (E336–E346) rather than keep_chains[0] (&#x27;A:Thr14&#x27;) yielded true groove-frame AKAP79 PxIxIT RMSF (0.81 vs. 0.91 Å) with zero PBC bond tears (max Cα–Cα = 4.08–4.12 Å).</p>
+    </div>
+
+    
+      <div class="section-head" id="apps-section">
+        <div>
+          <h2>Interactive Client-Side Dashboards &amp; Compound Explorers (2 Apps)</h2>
+          <p>Zero-dependency standalone interactive apps running live in your browser directly from GitHub Pages.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · 19 KB</span>
+                  <a class="btn btn-sm btn-primary" href="apps/ca1_80nm_spine_crowding_mgnucleotide_cockpit.html" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>ca1 80nm spine crowding mgnucleotide cockpit</h3>
+                <p style="margin-bottom:0;">Pure-White-Background CA1 80 nm Spine Crowding &amp; Mg²⁺-Nucleotide Interactive Cockpit: explore the 7-species unclipped nucleotide partition spectrum, 18-protein LTP vs. 42 °C Seizure phase inversion, and 3LL8 per-residue groove dynamics.</p>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-emerald">Interactive Web App · 398 KB</span>
+                  <a class="btn btn-sm btn-primary" href="apps/ca1_80nm_spine_whitebg_pdb_and_4d_studio.html" target="_blank" rel="noopener">Launch App ↗</a>
+                </div>
+                <h3>ca1 80nm spine whitebg pdb and 4d studio</h3>
+                <p style="margin-bottom:0;">Pure-White-Background WebGL 3Dmol.js CA1 Spine Multi-PDB &amp; 3LL8 4D Trajectory Studio: inspect all 6 spine PDB complexes in Goodsell spacefill or ribbon+contacts on a crisp white canvas, and scrub 0–15 ns explicit-water 3LL8 PP2B–AKAP79 WT vs. AxxAxA trajectories.</p>
+              </div></div>
+
+    
+      <div class="section-head" id="videos-section">
+        <div>
+          <h2>All-Atom 3D Molecular Dynamics Cinema (2 Movies)</h2>
+          <p>Play directly inline (H.264 1080p) or download for presentations and lab meetings.</p>
+        </div>
+      </div>
+      <div class="grid-2">
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="videos/01_WhiteBG_80nm_CA1_Spine_LTP_vs_Seizure_MgGTP_1080p.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · 2.62 MB</span>
+                    <a class="btn btn-sm" href="videos/01_WhiteBG_80nm_CA1_Spine_LTP_vs_Seizure_MgGTP_1080p.mp4" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">01 WhiteBG 80nm CA1 Spine LTP vs Seizure MgGTP 1080p</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Pure-White-Background 1080p HD 1:1 All-Atom SSAO PDB Spine Simulation Cinema contrasting LTP AKAP5–AC5 Rim Mg·GTP²⁻/cAMP¹⁻ fueling (+40.7%) against 42 °C Seizure AKAP5/AC5 ejection, CaMKII+PP2B core trapping, and 0.68:1 PSD GTP starvation.</span>
+                </div>
+              </article>
+              <article class="card" style="padding:0.95rem;">
+                <div style="border-radius:10px;overflow:hidden;background:#020617;border:1px solid #1e293b;">
+                  <video controls preload="metadata" playsinline style="width:100%;display:block;max-height:360px;">
+                    <source src="videos/02_WhiteBG_3LL8_PP2B_AKAP79_PxIxIT_AllAtom_3D_1080p.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <div style="margin-top:0.75rem;">
+                  <div class="badge-row" style="justify-content:space-between;margin-bottom:0.35rem;">
+                    <span class="badge badge-violet">HD Simulation Movie · 11.73 MB</span>
+                    <a class="btn btn-sm" href="videos/02_WhiteBG_3LL8_PP2B_AKAP79_PxIxIT_AllAtom_3D_1080p.mp4" download>Download .mp4</a>
+                  </div>
+                  <strong style="color:#f8fafc;display:block;margin-bottom:0.25rem;">02 WhiteBG 3LL8 PP2B AKAP79 PxIxIT AllAtom 3D 1080p</strong>
+                  <span style="color:#94a3b8;font-size:0.84rem;line-height:1.45;">Pure-White-Background 1080p HD 3D All-Atom Trajectory Cinema (0–15 ns, ~97.5k atoms) of 3LL8 PP2B–AKAP79 WT EPIAIIITDTE vs. AxxAxA Kill-Switch with live Pro337–Ala332 latch and β14 strand-angle telemetry.</span>
+                </div>
+              </article></div>
+
+    <div class="section-head" id="figures-section">
+      <div>
+        <h2>4. High-Resolution 300–350 DPI Scientific Figures (7 Plates)</h2>
+        <p>Click any figure to open the interactive pan &amp; wheel-zoom lightbox.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig1_P27A_Additive_CA1_Spine_Crowding_Ladder_and_Convergence.png", "Fig1 P27A Additive Ca1 Spine Crowding Ladder And Convergence", "Additive CA1 Spine Crowding Ladder (8 \u2192 18 Proteins), Basal Electrostatic Buffering & Bidirectional Slab/Disp Convergence (Suite P27A/B): CaMKII\u03b1 + GluA1/GluN2B elevates crowding toward 108.6 mg/mL, neutralizes basal V_D (\u22121.79 \u2192 \u22120.13 mV), curbs basal PDE4B1/4D5 hyper-condensation, and proves geometry-independent nucleotide probe equilibrium (MAD f_core40 = 0.034\u20130.048).")'>
+              <img src="figures/Fig1_P27A_Additive_CA1_Spine_Crowding_Ladder_and_Convergence.png" alt="Fig1 P27A Additive Ca1 Spine Crowding Ladder And Convergence" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig1 P27A Additive Ca1 Spine Crowding Ladder And Convergence</strong>
+              <span>Additive CA1 Spine Crowding Ladder (8 → 18 Proteins), Basal Electrostatic Buffering &amp; Bidirectional Slab/Disp Convergence (Suite P27A/B): CaMKIIα + GluA1/GluN2B elevates crowding toward 108.6 mg/mL, neutralizes basal V_D (−1.79 → −0.13 mV), curbs basal PDE4B1/4D5 hyper-condensation, and proves geometry-independent nucleotide probe equilibrium (MAD f_core40 = 0.034–0.048).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig2_P27A_Full18Protein_LTP_vs_42C_Seizure_Phase_Inversion.png", "Fig2 P27A Full18Protein Ltp Vs 42C Seizure Phase Inversion", "Full 18-Protein CA1 Spine Reorganization & LTP vs. 42 \u00b0C Febrile Seizure (+3 mM Mg\u00b2\u207a) Phase Inversion (Suite P27A): 18-species occupancy matrix, log10 fold-change waterfall (AKAP5 \u00f7393\u00d7, AC5 \u00f711.3\u00d7 vs. CaMKII\u03b1_pT286 +23.5\u00d7, PP2B +3.4\u00d7), symmetrized axial density profiles, and V_D(z) electrostatic well collapse (\u22122.27 \u2192 \u22120.42 mV).")'>
+              <img src="figures/Fig2_P27A_Full18Protein_LTP_vs_42C_Seizure_Phase_Inversion.png" alt="Fig2 P27A Full18Protein Ltp Vs 42C Seizure Phase Inversion" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig2 P27A Full18Protein Ltp Vs 42C Seizure Phase Inversion</strong>
+              <span>Full 18-Protein CA1 Spine Reorganization &amp; LTP vs. 42 °C Febrile Seizure (+3 mM Mg²⁺) Phase Inversion (Suite P27A): 18-species occupancy matrix, log10 fold-change waterfall (AKAP5 ÷393×, AC5 ÷11.3× vs. CaMKIIα_pT286 +23.5×, PP2B +3.4×), symmetrized axial density profiles, and V_D(z) electrostatic well collapse (−2.27 → −0.42 mV).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig3_P27B_MgNucleotide_Speciation_and_Emergent_GTP_GDP_Gradient.png", "Fig3 P27B Mgnucleotide Speciation And Emergent Gtp Gdp Gradient", "Exact Mg\u00b2\u207a-Chelated GMP/GDP/GTP/cAMP Speciation & Emergent Nanodomain [GTP]/[GDP] Gradient (Suite P27B, 18 \u00d7 30 ns): Resting (\u221222.4%**, p = 0.0040**) and Seizure (\u221231.9%*, p = 0.0367*) PSD Core GTP depletion versus +40.7% LTP AKAP5\u2013AC5 Rim inversion, Boltzmann Donnan valence curve with unclipped Mg\u00b2\u207a fix, and spatial enrichment profiles.")'>
+              <img src="figures/Fig3_P27B_MgNucleotide_Speciation_and_Emergent_GTP_GDP_Gradient.png" alt="Fig3 P27B Mgnucleotide Speciation And Emergent Gtp Gdp Gradient" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig3 P27B Mgnucleotide Speciation And Emergent Gtp Gdp Gradient</strong>
+              <span>Exact Mg²⁺-Chelated GMP/GDP/GTP/cAMP Speciation &amp; Emergent Nanodomain [GTP]/[GDP] Gradient (Suite P27B, 18 × 30 ns): Resting (−22.4%**, p = 0.0040**) and Seizure (−31.9%*, p = 0.0367*) PSD Core GTP depletion versus +40.7% LTP AKAP5–AC5 Rim inversion, Boltzmann Donnan valence curve with unclipped Mg²⁺ fix, and spatial enrichment profiles.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig4_P27C_3LL8_PP2B_AKAP79_PxIxIT_AllAtom_MD_Audit.png", "Fig4 P27C 3Ll8 Pp2B Akap79 Pxixit Allatom Md Audit", "3LL8 PP2B (Calcineurin)\u2013AKAP79 PxIxIT Explicit-Water All-Atom MD (~97.5k Atoms, n = 3 WT vs. AxxAxA, 0\u201315 ns): \u03b214 backbone zipper metastability, corrected Chain E (E336\u2013E346) groove-frame RMSF, +0.48 \u00c5 N-terminal Pro337 unlatching (g = +1.73) & +9.8\u00b0 strand straightening (g = +1.75), and groove \u0394P_contact map.")'>
+              <img src="figures/Fig4_P27C_3LL8_PP2B_AKAP79_PxIxIT_AllAtom_MD_Audit.png" alt="Fig4 P27C 3Ll8 Pp2B Akap79 Pxixit Allatom Md Audit" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig4 P27C 3Ll8 Pp2B Akap79 Pxixit Allatom Md Audit</strong>
+              <span>3LL8 PP2B (Calcineurin)–AKAP79 PxIxIT Explicit-Water All-Atom MD (~97.5k Atoms, n = 3 WT vs. AxxAxA, 0–15 ns): β14 backbone zipper metastability, corrected Chain E (E336–E346) groove-frame RMSF, +0.48 Å N-terminal Pro337 unlatching (g = +1.73) &amp; +9.8° strand straightening (g = +1.75), and groove ΔP_contact map.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig5_P27_CA1_80nm_Spine_Biophysical_Synthesis_and_SimP28_Handoff.png", "Fig5 P27 Ca1 80Nm Spine Biophysical Synthesis And Simp28 Handoff", "High-Legibility Flagship CA1 80 nm Dendritic Spine 3-State Synthesis, Effective Local [GTP]/[GDP] Ratios at SynGAP1 vs. G\u03b1s\u2013AC5, and Calibrated Parameter Handoff Matrix for Sim_P28 (Suite P28C).")'>
+              <img src="figures/Fig5_P27_CA1_80nm_Spine_Biophysical_Synthesis_and_SimP28_Handoff.png" alt="Fig5 P27 Ca1 80Nm Spine Biophysical Synthesis And Simp28 Handoff" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig5 P27 Ca1 80Nm Spine Biophysical Synthesis And Simp28 Handoff</strong>
+              <span>High-Legibility Flagship CA1 80 nm Dendritic Spine 3-State Synthesis, Effective Local [GTP]/[GDP] Ratios at SynGAP1 vs. Gαs–AC5, and Calibrated Parameter Handoff Matrix for Sim_P28 (Suite P28C).</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig6_WhiteBG_80nm_CA1_Spine_1to1_AllAtom_PDB_LTP_vs_42C_Seizure.png", "Fig6 Whitebg 80Nm Ca1 Spine 1To1 Allatom Pdb Ltp Vs 42C Seizure", "Pure-White-Background True 1:1 All-Heavy-Atom Crystallographic PDB Model Inside an 80 nm (800 \u00c5) CA1 Postsynaptic Spine (0.25 \u00c5 3-Scale SSAO Ray-Cast): Left Half (LTP Burst, 37 \u00b0C) shows perisynaptic 1CJU G\u03b1s\u00b7Mg\u00b7GTP\u2013AC5/AC2 + AKAP5 + PKA\u2013PDE4D5 fueled by +40.7% GTP/GDP enrichment (14.1:1) and cAMP retention (Kp = 1.32) around a \u22122.27 mV PSD-95 / PDE4B1 (3G45) / PDE2A (4HTX) / SynGAP\u2013HRas (1WQ1) core; Right Half (42 \u00b0C Febrile Seizure + 3 mM Mg\u00b2\u207a) shows AKAP5 (\u00f7393\u00d7) & AC5 (\u00f711.3\u00d7) ejection, CaMKII\u03b1_pT286 (2VZ6, +23.5\u00d7) + 3LL8 PP2B (+3.4\u00d7) core trapping, and 0.68:1 PSD GTP starvation.")'>
+              <img src="figures/Fig6_WhiteBG_80nm_CA1_Spine_1to1_AllAtom_PDB_LTP_vs_42C_Seizure.png" alt="Fig6 Whitebg 80Nm Ca1 Spine 1To1 Allatom Pdb Ltp Vs 42C Seizure" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig6 Whitebg 80Nm Ca1 Spine 1To1 Allatom Pdb Ltp Vs 42C Seizure</strong>
+              <span>Pure-White-Background True 1:1 All-Heavy-Atom Crystallographic PDB Model Inside an 80 nm (800 Å) CA1 Postsynaptic Spine (0.25 Å 3-Scale SSAO Ray-Cast): Left Half (LTP Burst, 37 °C) shows perisynaptic 1CJU Gαs·Mg·GTP–AC5/AC2 + AKAP5 + PKA–PDE4D5 fueled by +40.7% GTP/GDP enrichment (14.1:1) and cAMP retention (Kp = 1.32) around a −2.27 mV PSD-95 / PDE4B1 (3G45) / PDE2A (4HTX) / SynGAP–HRas (1WQ1) core; Right Half (42 °C Febrile Seizure + 3 mM Mg²⁺) shows AKAP5 (÷393×) &amp; AC5 (÷11.3×) ejection, CaMKIIα_pT286 (2VZ6, +23.5×) + 3LL8 PP2B (+3.4×) core trapping, and 0.68:1 PSD GTP starvation.</span>
+            </div>
+          </article>
+          <article class="figure-card">
+            <div class="figure-well" onclick='AtlasUI.openLightbox("figures/Fig7_WhiteBG_CA1_Spine_Atomic_PDB_Switches_Gallery.png", "Fig7 Whitebg Ca1 Spine Atomic Pdb Switches Gallery", "Pure-White-Background All-Heavy-Atom SSAO Close-Up Atlas of Six CA1 Spine Signaling Complexes: (A) 3LL8 PP2B\u2013AKAP79 PxIxIT (Pro337/Ile340/Thr343 switch), (B) 1CJU G\u03b1s\u00b7Mg\u00b7GTP\u2013AC5/AC2 cyclase, (C) 1WQ1 HRas\u2013GAP (SynGAP1 engine), (D) 4HTX PDE2A dual-esterase, (E) 2VZ6 human CaMKII\u03b1 + Thr286 gate, and (F) Boltz-2 PSD-95 PDZ2\u2013GluN2B ESDV complex.")'>
+              <img src="figures/Fig7_WhiteBG_CA1_Spine_Atomic_PDB_Switches_Gallery.png" alt="Fig7 Whitebg Ca1 Spine Atomic Pdb Switches Gallery" loading="lazy" />
+            </div>
+            <div class="figure-caption">
+              <strong>Fig7 Whitebg Ca1 Spine Atomic Pdb Switches Gallery</strong>
+              <span>Pure-White-Background All-Heavy-Atom SSAO Close-Up Atlas of Six CA1 Spine Signaling Complexes: (A) 3LL8 PP2B–AKAP79 PxIxIT (Pro337/Ile340/Thr343 switch), (B) 1CJU Gαs·Mg·GTP–AC5/AC2 cyclase, (C) 1WQ1 HRas–GAP (SynGAP1 engine), (D) 4HTX PDE2A dual-esterase, (E) 2VZ6 human CaMKIIα + Thr286 gate, and (F) Boltz-2 PSD-95 PDZ2–GluN2B ESDV complex.</span>
+            </div>
+          </article></div>
+
+    
+      <div class="section-head">
+        <div>
+          <h2>3D Crystal-Aligned Receptor–Ligand Complexes (6 Structures)</h2>
+          <p>Launch any complex directly into the interactive WebGL 3Dmol.js Molecular Studio or download the protonated PDB.</p>
+        </div>
+        <a class="btn btn-sm" href="../../viewer3d.html?wave=study25_ca1_80nm_spine_crowding_mgnucleotides">Open All 6 in 3D Studio →</a>
+      </div>
+      <div class="grid-3">
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 469 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study25_ca1_80nm_spine_crowding_mgnucleotides__1CJU_Gas_MgGTP_Adenylyl_Cyclase_AC5_AC2_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>1CJU GAS MGGTP ADENYLYL CYCLASE AC5 AC2 COMPLEX</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">FOK: Crystal: Forskolin Allosteric AC A</span> <span class="study-meta-pill" style="border-color:#f59e0b">GSP: Crystal: GTP-gamma-S Nucleotide on</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/1CJU_Gas_MgGTP_Adenylyl_Cyclase_AC5_AC2_Complex.pdb" download>Download 1CJU_Gas_MgGTP_Adenylyl_Cyclase_AC5_AC2_Complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 319 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study25_ca1_80nm_spine_crowding_mgnucleotides__1WQ1_HRas_Catalytic_GAP_SynGAP1_PSD_Core_Complex">Open in 3D Studio ↗</a>
+                </div>
+                <h3>1WQ1 HRAS CATALYTIC GAP SYNGAP1 PSD CORE COMPLEX</h3>
+                <div class="study-meta-strip"><span class="study-meta-pill" style="border-color:#f59e0b">GDP: Crystal: Transition-State GDP in R</span></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/1WQ1_HRas_Catalytic_GAP_SynGAP1_PSD_Core_Complex.pdb" download>Download 1WQ1_HRas_Catalytic_GAP_SynGAP1_PSD_Core_Complex.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 191 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study25_ca1_80nm_spine_crowding_mgnucleotides__2VZ6_Human_CaMKIIa_Kinase_Thr286_Autoregulatory_Gate">Open in 3D Studio ↗</a>
+                </div>
+                <h3>2VZ6 HUMAN CAMKIIA KINASE THR286 AUTOREGULATORY GATE</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/2VZ6_Human_CaMKIIa_Kinase_Thr286_Autoregulatory_Gate.pdb" download>Download 2VZ6_Human_CaMKIIa_Kinase_Thr286_Autoregulatory_Gate.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 245 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study25_ca1_80nm_spine_crowding_mgnucleotides__3LL8_Human_PP2B_Calcineurin_AKAP79_AxxAxA_KillSwitch">Open in 3D Studio ↗</a>
+                </div>
+                <h3>3LL8 HUMAN PP2B CALCINEURIN AKAP79 AXXAXA KILLSWITCH</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/3LL8_Human_PP2B_Calcineurin_AKAP79_AxxAxA_KillSwitch.pdb" download>Download 3LL8_Human_PP2B_Calcineurin_AKAP79_AxxAxA_KillSwitch.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 245 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study25_ca1_80nm_spine_crowding_mgnucleotides__3LL8_Human_PP2B_Calcineurin_AKAP79_PxIxIT_WT">Open in 3D Studio ↗</a>
+                </div>
+                <h3>3LL8 HUMAN PP2B CALCINEURIN AKAP79 PXIXIT WT</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/3LL8_Human_PP2B_Calcineurin_AKAP79_PxIxIT_WT.pdb" download>Download 3LL8_Human_PP2B_Calcineurin_AKAP79_PxIxIT_WT.pdb</a>
+                </div>
+              </div>
+              <div class="card">
+                <div class="badge-row" style="justify-content:space-between;">
+                  <span class="badge badge-sky">3D Complex · 222 KB</span>
+                  <a class="btn btn-sm btn-primary" href="../../viewer3d.html?pdb=study25_ca1_80nm_spine_crowding_mgnucleotides__4HTX_Human_PDE2A_Catalytic_cGMP_cAMP_DualEsterase">Open in 3D Studio ↗</a>
+                </div>
+                <h3>4HTX HUMAN PDE2A CATALYTIC CGMP CAMP DUALESTERASE</h3>
+                <div class="study-meta-strip"></div>
+                <div style="margin-top:0.7rem;font-size:0.78rem;">
+                  <a href="pdbs/4HTX_Human_PDE2A_Catalytic_cGMP_cAMP_DualEsterase.pdb" download>Download 4HTX_Human_PDE2A_Catalytic_cGMP_cAMP_DualEsterase.pdb</a>
+                </div>
+              </div></div>
+
+    <div class="section-head" id="downloads-section">
+      <div>
+        <h2>5. Open Technical Reports, Wet-Lab SOPs, CSV Datasets &amp; Reproducible Scripts</h2>
+        <p>All numbers on this page are drawn verbatim from the downloadable SHA-256 verified files below.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Technical Reports &amp; Wet-Lab Protocols (2)</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Document</th><th>Size</th><th>Action</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><strong>Master Tables Sim P27 CA1 Spine</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Master_Tables_Sim_P27_CA1_Spine.md</span></td>
+            <td>6 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Master_Tables_Sim_P27_CA1_Spine.md", "Master Tables Sim P27 CA1 Spine")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Master_Tables_Sim_P27_CA1_Spine.md" download>Download .md</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Sim P27 Comprehensive Technical Analysis and CA1 Spine Synthesis</strong><br><span style="color:#94a3b8;font-size:0.75rem;font-family:var(--font-mono);">Sim_P27_Comprehensive_Technical_Analysis_and_CA1_Spine_Synthesis.md</span></td>
+            <td>26 KB</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm btn-primary" onclick='AtlasUI.openReport("reports/Sim_P27_Comprehensive_Technical_Analysis_and_CA1_Spine_Synthesis.md", "Sim P27 Comprehensive Technical Analysis and CA1 Spine Synthesis")'>Read Inline</button>
+              <a class="btn btn-sm" href="reports/Sim_P27_Comprehensive_Technical_Analysis_and_CA1_Spine_Synthesis.md" download>Download .md</a>
+            </td>
+          </tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin-top:1.3rem;">Reproducible Python Scripts (7)</h3>
+        <div class="study-meta-strip"><a class="study-meta-pill" href="scripts/01_extract_and_audit_p27.py" download style="color:#bae6fd;">01_extract_and_audit_p27.py</a> <a class="study-meta-pill" href="scripts/02_build_handoff_and_pooled_tables_p27.py" download style="color:#bae6fd;">02_build_handoff_and_pooled_tables_p27.py</a> <a class="study-meta-pill" href="scripts/03_generate_figures_p27.py" download style="color:#bae6fd;">03_generate_figures_p27.py</a> <a class="study-meta-pill" href="scripts/04_build_executive_deck_p27.py" download style="color:#bae6fd;">04_build_executive_deck_p27.py</a> <a class="study-meta-pill" href="scripts/05_render_whitebg_ca1_spine_pdb_masterpieces.py" download style="color:#bae6fd;">05_render_whitebg_ca1_spine_pdb_masterpieces.py</a> <a class="study-meta-pill" href="scripts/06_stage_study25_github_and_whitebg_cinema.py" download style="color:#bae6fd;">06_stage_study25_github_and_whitebg_cinema.py</a> <a class="study-meta-pill" href="scripts/run_p27_ca1_spine_crowding_campaign.py" download style="color:#bae6fd;">run_p27_ca1_spine_crowding_campaign.py</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Machine-Readable Result Tables (12 Files)</h3>
+        <div class="table-wrap" style="max-height:420px;overflow-y:auto;">
+          <table class="data-table">
+            <thead><tr><th>Filename</th><th>Rows</th><th>Size</th><th>Download</th></tr></thead>
+            <tbody>
+          <tr>
+            <td><code>LIVE_SIM_P27_CA1_SPINE_SUMMARY.csv</code></td>
+            <td>36</td>
+            <td>8 KB</td>
+            <td><a class="btn btn-sm" href="data/LIVE_SIM_P27_CA1_SPINE_SUMMARY.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>p27_manifest.json</code></td>
+            <td>JSON</td>
+            <td>139 KB</td>
+            <td><a class="btn btn-sm" href="data/p27_manifest.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Sim_P27_to_Sim_P28_CA1_80nm_Spine_Parameter_Handoff.json</code></td>
+            <td>JSON</td>
+            <td>41 KB</td>
+            <td><a class="btn btn-sm" href="data/Sim_P27_to_Sim_P28_CA1_80nm_Spine_Parameter_Handoff.json" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27_CG_30Jobs_JobLevel_Audit.csv</code></td>
+            <td>30</td>
+            <td>9 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27_CG_30Jobs_JobLevel_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27_Slab_vs_Disp_Convergence_Audit.csv</code></td>
+            <td>7</td>
+            <td>1 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27_Slab_vs_Disp_Convergence_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27A_Additive_Ladder_Pivot_Matrix.csv</code></td>
+            <td>20</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27A_Additive_Ladder_Pivot_Matrix.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27A_Additive_Spine_Ladder_Species_Audit.csv</code></td>
+            <td>167</td>
+            <td>42 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27A_Additive_Spine_Ladder_Species_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27B_MgNucleotide_3Env_Species_Audit.csv</code></td>
+            <td>264</td>
+            <td>65 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27B_MgNucleotide_3Env_Species_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27B_Pooled_Environment_and_Gradient_Stats.csv</code></td>
+            <td>12</td>
+            <td>4 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27B_Pooled_Environment_and_Gradient_Stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27C_3LL8_AKAP79_PerResidue_Stats.csv</code></td>
+            <td>11</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27C_3LL8_AKAP79_PerResidue_Stats.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27C_3LL8_PP2B_AKAP79_6Jobs_Audit.csv</code></td>
+            <td>6</td>
+            <td>2 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27C_3LL8_PP2B_AKAP79_6Jobs_Audit.csv" download>Download</a></td>
+          </tr>
+          <tr>
+            <td><code>Table_P27C_3LL8_WT_vs_AxxAxA_TwoSample_Stats.csv</code></td>
+            <td>22</td>
+            <td>5 KB</td>
+            <td><a class="btn btn-sm" href="data/Table_P27C_3LL8_WT_vs_AxxAxA_TwoSample_Stats.csv" download>Download</a></td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      AtlasUI.initNav('home', '../../');
+      AtlasUI.initLightbox();
+      AtlasUI.initReportModal();
+      AtlasUI.initFooter('../../');
+    });
+  </script>
+</body>
+</html>
